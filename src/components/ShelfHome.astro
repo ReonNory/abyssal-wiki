@@ -221,6 +221,24 @@ const books = SHAPES.map((s) => {
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
+// ── 觉知条（2026-12-13 深夜，用户要求）──
+// 左下角的「眼睛 + 分段条」，点一下切换到高觉知状态：条变红（满一格）、
+// 墙上四幅画换成游戏里的扭曲版（_HighAwareness）。
+// 「觉知」的官方译名来自游戏本地化（值见 localization.json：Awareness / 觉知）
+const AWARENESS: Record<string, string> = {
+	'zh-CN': '觉知',
+	en: 'Awareness',
+	'zh-Hant': '覺知',
+	ja: '覚知',
+	ko: '각성도',
+	de: 'Bewusstsein',
+	fr: 'Conscience',
+	es: 'Conciencia',
+	ru: 'Осознание',
+	'pt-BR': 'Consciência',
+};
+const awarenessLabel = AWARENESS[locale] ?? AWARENESS['zh-CN'];
+
 // 背景墙上挂的画，都来自游戏资产（见 scripts/extract-paintings.py）。
 // 位置按用户给的排布：左上竖画（猫）、右上横画（星空）、左下横画（火车）、右下横画（地图）。
 //
@@ -241,11 +259,39 @@ const PAINTINGS = [
 		<div class="wall-paintings" aria-hidden="true">
 			{PAINTINGS.map((p) => (
 				<figure class={`wall-painting ${p.cls}`}>
-					<img src={`${BASE}/paintings/${p.slug}.jpg`} alt="" loading="lazy" decoding="async" />
+					<img
+						class="painting painting-normal"
+						src={`${BASE}/paintings/${p.slug}.jpg`}
+						alt=""
+						loading="lazy"
+						decoding="async" />
+					<img
+						class="painting painting-twisted"
+						src={`${BASE}/paintings/${p.slug}-twisted.jpg`}
+						alt=""
+						loading="lazy"
+						decoding="async" />
 				</figure>
 			))}
 		</div>
 	)}
+
+	<button
+		class="awareness"
+		id="awareness-toggle"
+		type="button"
+		aria-pressed="false"
+		aria-label={awarenessLabel}
+		title={awarenessLabel}
+	>
+		<span
+			class="awareness-eye"
+			aria-hidden="true"
+			style={`--eye:url('${BASE}/icons/awareness.png')`}></span>
+		<span class="awareness-track" aria-hidden="true">
+			<span class="awareness-fill"></span>
+		</span>
+	</button>
 	<header class="shelf-head">
 		<h1>{head.title}</h1>
 		<p class="tagline">
@@ -326,13 +372,28 @@ const PAINTINGS = [
 		border-right: 1px solid rgba(0, 0, 0, 0.45);
 		border-bottom: 1px solid rgba(0, 0, 0, 0.6);
 	}
-	.wall-painting img {
+	.wall-painting .painting {
 		display: block;
 		width: 100%;
 		height: auto;
 		/* 挂在墙上的画是房间里受光的那一面，比墙亮才成立。
 		   墙纸本身已经压过一层 50~66% 的黑，所以这里往上提而不是往下压 */
 		filter: saturate(0.94) brightness(1.12) contrast(1.03);
+	}
+	/* 高觉知（污染）版盖在正常版上，默认全透明。
+	   两版图的宽高比不一定一样（星星正常版 488×370、扭曲版 1400×957），所以用 cover 填满 */
+	.wall-painting .painting-twisted {
+		position: absolute;
+		inset: 7px;
+		width: auto;
+		height: auto;
+		object-fit: cover;
+		opacity: 0;
+		transition: opacity 0.8s ease;
+	}
+	/* 觉知满了：四张画一起换成污染版 */
+	.shelf-home.is-polluted .painting-twisted {
+		opacity: 1;
 	}
 	/* ── 四张的位置与大小 ──
 	   2026-12-13 22:25 用户在自己 24 寸屏最大化后的截图上用橙框逐张标定；
@@ -361,6 +422,82 @@ const PAINTINGS = [
 		right: 1.5%;
 		width: 12.45vw;
 	}
+	/* ── 左下角的觉知条（2026-12-13 深夜，用户要求）──
+	   游戏里的「眼睛 + 分段条」，点一下切到高觉知状态：
+	   第一格填红，墙上四幅画换成扭曲版。位置 fixed，不跟内容走 */
+	.awareness {
+		position: fixed;
+		left: clamp(0.75rem, 1.6vw, 1.5rem);
+		bottom: clamp(0.75rem, 1.6vw, 1.5rem);
+		z-index: 30;
+		display: flex;
+		align-items: center;
+		gap: 0.55rem;
+		padding: 0.3rem;
+		border: 0;
+		background: none;
+		color: #e6d5bc;
+		cursor: pointer;
+		opacity: 0.72;
+		transition: opacity 0.2s ease, transform 0.15s ease;
+	}
+	.awareness:hover { opacity: 1; }
+	.awareness:active { transform: scale(0.97); }
+	.awareness:focus-visible {
+		outline: 2px solid var(--sl-color-text-accent);
+		outline-offset: 3px;
+	}
+	.awareness-eye {
+		width: 30px;
+		height: 30px;
+		flex: none;
+		color: #e6d5bc;
+		background-color: currentColor;
+		-webkit-mask: var(--eye) center / contain no-repeat;
+		mask: var(--eye) center / contain no-repeat;
+		transition: color 0.3s ease;
+	}
+	.awareness-track {
+		position: relative;
+		width: clamp(120px, 22vw, 220px);
+		height: 16px;
+		border: 1px solid rgba(232, 214, 186, 0.4);
+		background: rgba(0, 0, 0, 0.45);
+		box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.8);
+	}
+	/* 两段分隔线，把条分成三格 */
+	.awareness-track::before,
+	.awareness-track::after {
+		content: '';
+		position: absolute;
+		top: 1px;
+		bottom: 1px;
+		width: 1px;
+		background: rgba(232, 214, 186, 0.32);
+	}
+	.awareness-track::before { left: 33.33%; }
+	.awareness-track::after { left: 66.66%; }
+	.awareness-fill {
+		position: absolute;
+		top: 2px;
+		bottom: 2px;
+		left: 2px;
+		width: 0;
+		background: linear-gradient(180deg, #b3202a 0%, #7d1119 55%, #5c0c12 100%);
+		box-shadow: 0 0 8px rgba(179, 32, 42, 0.55);
+		transition: width 0.6s ease;
+	}
+	/* 觉知满了：第一格填红、眼睛转红 */
+	.shelf-home.is-polluted .awareness-fill {
+		width: calc(33.333% - 2px);
+	}
+	.shelf-home.is-polluted .awareness-eye {
+		color: #d9535c;
+	}
+	.shelf-home.is-polluted .awareness {
+		opacity: 1;
+	}
+
 	/* 1400px 以下整组隐藏。这是实测的安全下限：
 	   画的位置是视口比例，所以再窄也不会压到书（书是固定 386px 宽）——
 	   真正的冲突对象是标题和引言，1350 时星空会压到引言，1100 时猫和素描会压到 h1。
@@ -561,3 +698,16 @@ const PAINTINGS = [
 		display: none;
 	}
 </style>
+
+<script>
+	// 觉知条：点一下在「正常 / 高觉知」之间切换。
+	// 状态挂在 .shelf-home 上，画作和条子的样式都由它驱动（见上面的 .shelf-home.is-polluted 规则）。
+	const awarenessBtn = document.getElementById('awareness-toggle');
+	const shelfRoot = document.querySelector('.shelf-home');
+	if (awarenessBtn && shelfRoot) {
+		awarenessBtn.addEventListener('click', () => {
+			const on = shelfRoot.classList.toggle('is-polluted');
+			awarenessBtn.setAttribute('aria-pressed', String(on));
+		});
+	}
+</script>

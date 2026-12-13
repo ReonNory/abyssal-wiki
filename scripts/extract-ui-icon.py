@@ -30,6 +30,7 @@ JOBS = {
     'world': ('T_Icon_World', None),
     'relic': ('T_Icon_Relic', None),
     'microscope': ('T_Icon_Microscope', None),
+    'awareness': ('T_Icon_Awareness', None),
     'oddities': ('T_Icon_Cube', [
         # 立方体三个面的中心和问号字号（在 256px 网格上量的）
         (128, 74, 58),   # 顶面
