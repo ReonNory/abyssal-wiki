@@ -1,0 +1,16 @@
+---
+import RelicIndex from '../../components/RelicIndex.astro';
+import { relicsUI, type LocaleKey } from '../../i18n/relics';
+
+export function getStaticPaths() {
+	const langs: LocaleKey[] = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+	return langs.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as LocaleKey;
+if (!relicsUI[lang]) {
+	throw new Error(`Unknown locale: ${lang}`);
+}
+---
+
+<RelicIndex locale={lang} />

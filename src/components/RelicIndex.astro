@@ -1,0 +1,189 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import relics from '../data/relics-deep.json';
+import i18n from '../data/relics-i18n.json';
+import { relicsUI, type LocaleKey } from '../i18n/relics';
+
+interface Props {
+	locale: LocaleKey;
+}
+const { locale } = Astro.props;
+const ui = relicsUI[locale];
+
+// 按中文名索引多语言数据
+const byZh = new Map<string, any>();
+for (const r of i18n.relics as any[]) byZh.set(r.zh, r);
+
+function relicName(zh: string) {
+	if (locale === 'zh-CN') return zh;
+	return byZh.get(zh)?.names?.[locale] || zh;
+}
+function relicDesc(zhName: string, fallback: string) {
+	if (locale === 'zh-CN') return fallback;
+	const row = byZh.get(zhName);
+	const d = row?.descs?.[locale];
+	return d || fallback;
+}
+function attrName(zhAttr: string) {
+	if (!zhAttr) return ui.noAttr;
+	if (locale === 'zh-CN') return zhAttr;
+	return byZh.get(zhAttr)?.attrs?.[locale] || zhAttr;
+}
+
+// 属性名多语言：取第一条有 attr 的遗物里的映射
+function attrLabel(zhAttr: string) {
+	if (!zhAttr) return ui.noAttr;
+	if (locale === 'zh-CN') return zhAttr;
+	for (const r of i18n.relics as any[]) {
+		if (r.attrZh === zhAttr && r.attrs?.[locale]) return r.attrs[locale];
+	}
+	return zhAttr;
+}
+
+// 分组
+const groups = new Map<string, any[]>();
+for (const r of relics as any[]) {
+	const key = r.effectAttr || '__none__';
+	if (!groups.has(key)) groups.set(key, []);
+	groups.get(key)!.push(r);
+}
+const sortedGroups = [...groups.entries()]
+	.map(([attr, list]) => ({
+		attr,
+		label: attr === '__none__' ? ui.noAttr : attrLabel(attr),
+		list: [...list].sort((a, b) => (b.effectValue ?? 0) - (a.effectValue ?? 0)),
+	}))
+	.sort((a, b) => b.list.length - a.list.length);
+---
+
+<StarlightPage frontmatter={{ title: ui.title, description: ui.lede(relics.length) }}>
+	<p class="lede">{ui.lede(relics.length)}</p>
+
+	<h2>{ui.sectionTitle}</h2>
+
+	{sortedGroups.map((g) => (
+		<section class="attr-section">
+			<h3>{g.label}</h3>
+			<table class="relic-table">
+				<thead>
+					<tr>
+						<th>{ui.cols.bonus}</th>
+						<th>{ui.cols.name}</th>
+						<th>{ui.cols.en}</th>
+						<th>{ui.cols.desc}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{g.list.map((r) => (
+						<tr>
+							<td class={`bonus-cell ${(r.effectValue ?? 1) < 1 ? 'neg' : ''}`}>{r.effect || '—'}</td>
+							<td class="name-cell">{relicName(r.name)}</td>
+							<td class="en-cell">{r.en?.replace(/^Relic_/, '')}</td>
+							<td class="desc-cell">{relicDesc(r.name, r.desc)}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</section>
+	))}
+
+	<h2>{ui.ruleTitle}</h2>
+	<div class="rule-grid">
+		<div class="rule-card">
+			<div class="rule-title">{ui.rule1.t}</div>
+			<p>{ui.rule1.b}</p>
+			<p class="dim">{ui.rule1.note}</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">{ui.rule2.t}</div>
+			<p>{ui.rule2.b}</p>
+			<p class="dim">{ui.rule2.note}</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">{ui.rule3.t}</div>
+			<p>{ui.rule3.b}</p>
+		</div>
+	</div>
+
+	<p class="source-note">{ui.note}</p>
+</StarlightPage>
+
+<style>
+	.lede {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		margin-block: 0 1.25rem;
+		max-width: 48rem;
+	}
+	.dim { color: var(--sl-color-gray-3); }
+	.attr-section { margin-block: 0 1.5rem; }
+	.attr-section h3 {
+		font-size: 1rem;
+		margin-block: 1.25rem 0.4rem;
+	}
+	.relic-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: var(--sl-text-sm);
+	}
+	.relic-table th {
+		text-align: left;
+		padding: 0.4rem 0.55rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		background: var(--sl-color-bg-nav);
+		white-space: nowrap;
+		font-size: var(--sl-text-xs);
+	}
+	.relic-table td {
+		padding: 0.4rem 0.55rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		vertical-align: top;
+	}
+	.relic-table tbody tr:hover { background: var(--sl-color-gray-6); }
+	.bonus-cell {
+		font-weight: 700;
+		color: #5fd39a;
+		white-space: nowrap;
+		font-variant-numeric: tabular-nums;
+		width: 5.5rem;
+	}
+	.bonus-cell.neg { color: #f0808c; }
+	.name-cell { font-weight: 600; white-space: nowrap; }
+	.en-cell {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+		white-space: nowrap;
+	}
+	.desc-cell {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-xs);
+		max-width: 34rem;
+	}
+	.rule-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+		gap: 0.9rem;
+		margin-block: 0.75rem;
+	}
+	.rule-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		padding: 0.85rem 1rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.rule-card p {
+		margin-block: 0.35rem 0;
+		font-size: var(--sl-text-sm);
+	}
+	.rule-title {
+		font-weight: 700;
+		color: var(--sl-color-white);
+	}
+	.source-note {
+		margin-top: 2rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+</style>
