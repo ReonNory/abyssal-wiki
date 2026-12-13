@@ -25,7 +25,7 @@
     "ru": "Рудная азалия",
     "pt-BR": "Azaleia do Minério"
    },
-   "group": "表面附着",
+   "group": "附着",
    "confirmed": true,
    "descZh": "敏感的花朵，受到刺激时释放致人发狂的花粉，需要小心处理。生长有杜鹃的矿石，通常有更高的品质。",
    "descs": {
@@ -54,7 +54,7 @@
     "ru": "Рудный шляпочный гриб",
     "pt-BR": "Agárico do Minério"
    },
-   "group": "表面附着",
+   "group": "附着",
    "confirmed": true,
    "descZh": "受到刺激时释放令人不悦的孢子，需要小心处理。生长有伞菌的矿石，通常有更高的品质。",
    "descs": {
@@ -83,7 +83,7 @@
     "ru": "Усоногий рак подземной реки",
     "pt-BR": "Craca do Rio Subterrâneo"
    },
-   "group": "表面附着",
+   "group": "附着",
    "confirmed": true,
    "descZh": "长期浸泡在地下河水中的矿石容易附着这种藤壶，质地异常坚硬，建议先用锤子将其敲松，再以钳子拔除。",
    "descs": {
@@ -112,7 +112,7 @@
     "ru": "Запечатывающий штырь",
     "pt-BR": "Estaca de Selamento"
    },
-   "group": "表面附着",
+   "group": "附着",
    "confirmed": true,
    "descZh": "恒定与静滞是“铅”的契语。这种封印桩能抑制矿石中的某些异常活动。",
    "descs": {
@@ -128,25 +128,6 @@
    }
   },
   {
-   "zh": "矿石蘑菇",
-   "en": "Ore Mushroom",
-   "names": {
-    "en": "Ore Mushroom",
-    "zh-Hant": "礦石蘑菇",
-    "ja": "鉱石キノコ",
-    "ko": "광석 버섯",
-    "de": "Erzpilz",
-    "fr": "Champignon minéral",
-    "es": "Seta mineral",
-    "ru": "Рудный гриб",
-    "pt-BR": "Cogumelo de Minério"
-   },
-   "group": "表面附着",
-   "confirmed": false,
-   "descZh": "",
-   "descs": {}
-  },
-  {
    "zh": "地桩赘生物",
    "en": "Stake Excrescence",
    "names": {
@@ -160,20 +141,86 @@
     "ru": "Земляной нарост",
     "pt-BR": "Excrescência em Estaca"
    },
-   "group": "表面附着",
+   "group": "赘生",
+   "confirmed": true,
+   "descZh": "",
+   "descs": {}
+  },
+  {
+   "zh": "尖刺赘生物",
+   "en": "Spined Excrescence",
+   "names": {
+    "en": "Spined Excrescence",
+    "zh-Hant": "尖刺贅生物",
+    "ja": "棘状増殖物",
+    "ko": "가시 증식물",
+    "de": "Stachelwucherung",
+    "fr": "Excroissance épineuse",
+    "es": "Excrecencia espinosa",
+    "ru": "Шипастый нарост",
+    "pt-BR": "Excrescência Espinhosa"
+   },
+   "group": "赘生",
+   "confirmed": true,
+   "descZh": "",
+   "descs": {}
+  },
+  {
+   "zh": "放电赘生物",
+   "en": "Discharging Excrescence",
+   "names": {
+    "en": "Discharging Excrescence",
+    "zh-Hant": "放電贅生物",
+    "ja": "放電増殖物",
+    "ko": "방전 증식체",
+    "de": "Entladende Wucherung",
+    "fr": "Excroissance électrique",
+    "es": "Excrecencia electroactiva",
+    "ru": "Разрядный нарост",
+    "pt-BR": "Excrescência Elétrica"
+   },
+   "group": "赘生",
+   "confirmed": true,
+   "descZh": "",
+   "descs": {}
+  },
+  {
+   "zh": "电流赘生物",
+   "en": "Galvanic Excrescence",
+   "names": {
+    "en": "Galvanic Excrescence",
+    "zh-Hant": "電流贅生物",
+    "ja": "電流増殖物",
+    "ko": "전류 증식체",
+    "de": "Stromauswuchs",
+    "fr": "Excroissance électrique",
+    "es": "Excrecencia eléctrica",
+    "ru": "Электрический нарост",
+    "pt-BR": "Excrescência Galvânica"
+   },
+   "group": "赘生",
+   "confirmed": true,
+   "descZh": "",
+   "descs": {}
+  },
+  {
+   "zh": "矿石蘑菇",
+   "en": "Ore Mushroom",
+   "names": {
+    "en": "Ore Mushroom",
+    "zh-Hant": "礦石蘑菇",
+    "ja": "鉱石キノコ",
+    "ko": "광석 버섯",
+    "de": "Erzpilz",
+    "fr": "Champignon minéral",
+    "es": "Seta mineral",
+    "ru": "Рудный гриб",
+    "pt-BR": "Cogumelo de Minério"
+   },
+   "group": "附着",
    "confirmed": false,
-   "descZh": "周期性放电的矿石赘生物，需看好时机处理。",
-   "descs": {
-    "en": "An ore overgrowth that discharges electricity periodically; requires careful timing to handle.",
-    "zh-Hant": "週期性放電的礦石贅生物，需看好時機處理。",
-    "ja": "周期的に放電する、鉱石のこぶ。放電の間合いを見計らって処理すること。",
-    "ko": "주기적으로 방전하는 광석 증식물로, 타이밍을 잘 맞춰 처리해야 한다.",
-    "de": "Ein Auswuchs am Erz, der sich in regelmäßigen Abständen elektrisch entlädt. Bei der Bearbeitung kommt es auf den richtigen Zeitpunkt an.",
-    "fr": "Excroissance minérale qui émet périodiquement des décharges électriques. Il faut choisir le bon moment pour la traiter.",
-    "es": "Excrecencia mineral que descarga electricidad periódicamente; hay que tratarla en el momento adecuado.",
-    "ru": "Периодически разряжающийся рудный нарост, требует обработки в подходящий момент.",
-    "pt-BR": "Uma excrescência do minério que libera descargas elétricas periodicamente. É preciso escolher bem o momento de lidar com ela."
-   }
+   "descZh": "",
+   "descs": {}
   }
  ]
 }

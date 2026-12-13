@@ -81,6 +81,21 @@ const UI: Record<string, { title: string; lede: string; cols: [string, string]; 
 
 const ui = UI[locale] ?? UI['zh-CN'];
 
+// 子类标签
+const GROUP_LABEL: Record<string, Record<string, string>> = {
+	'zh-CN': { '附着': '表面附着物', '赘生': '赘生物' },
+	en: { '附着': 'Surface attachments', '赘生': 'Excrescences' },
+	'zh-Hant': { '附着': '表面附著物', '赘生': '贅生物' },
+	ja: { '附着': '表面付着物', '赘生': '増殖物' },
+	ko: { '附着': '표면 부착물', '赘生': '증식물' },
+	de: { '附着': 'Oberflächenanhaftungen', '赘生': 'Wucherungen' },
+	fr: { '附着': 'Attaches de surface', '赘生': 'Excroissances' },
+	es: { '附着': 'Adherencias superficiales', '赘生': 'Excrecencias' },
+	ru: { '附着': 'Поверхностные наросты', '赘生': 'Разрастания' },
+	'pt-BR': { '附着': 'Aderências de superfície', '赘生': 'Excrecências' },
+};
+const groupLabel = (g: string) => GROUP_LABEL[locale]?.[g] ?? GROUP_LABEL['zh-CN'][g] ?? g;
+
 function loc(v: any, field: string) {
 	if (locale === 'zh-CN') return v[field === 'names' ? 'zh' : 'descZh'];
 	const m = field === 'names' ? v.names : v.descs;
@@ -88,23 +103,29 @@ function loc(v: any, field: string) {
 }
 
 const items = data.items as any[];
+const groups = ['附着', '赘生'].filter((g) => items.some((it) => it.group === g));
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
 	<p class="lede">{ui.lede}</p>
 
-	<div class="anomaly-grid">
-		{items.map((it) => (
-			<article class="anomaly-card">
-				<div class="anomaly-head">
-					<h3>{loc(it, 'names')}</h3>
-					<span class="en">{it.en}</span>
-					{!it.confirmed && <span class="badge">{ui.unconfirmed}</span>}
-				</div>
-				{loc(it, 'descs') && <p class="desc">{loc(it, 'descs')}</p>}
-			</article>
-		))}
-	</div>
+	{groups.map((g) => (
+		<section class="group">
+			<h2>{groupLabel(g)}</h2>
+			<div class="anomaly-grid">
+				{items.filter((it) => it.group === g).map((it) => (
+					<article class="anomaly-card">
+						<div class="anomaly-head">
+							<h3>{loc(it, 'names')}</h3>
+							<span class="en">{it.en}</span>
+							{!it.confirmed && <span class="badge">{ui.unconfirmed}</span>}
+						</div>
+						{loc(it, 'descs') && <p class="desc">{loc(it, 'descs')}</p>}
+					</article>
+				))}
+			</div>
+		</section>
+	))}
 
 	<p class="source-note">{ui.note}</p>
 </StarlightPage>
@@ -116,6 +137,8 @@ const items = data.items as any[];
 		margin-block: 0 1.5rem;
 		max-width: 48rem;
 	}
+	.group { margin-block: 1.25rem; }
+	.group h2 { font-size: 1.05rem; margin-block: 0 0.5rem; }
 	.anomaly-grid {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));

@@ -25,12 +25,15 @@ def en(v):
 
 # 图鉴里已确认的 + 资源目录里存在的同类
 CANDIDATES = [
-    {"zh": "矿石杜鹃", "kw": "杜鹃", "group": "表面附着", "confirmed": True},
-    {"zh": "矿石伞菌", "kw": "伞菌", "group": "表面附着", "confirmed": True},
-    {"zh": "地下河藤壶", "kw": "藤壶", "group": "表面附着", "confirmed": True},
-    {"zh": "封印桩", "kw": "封印桩", "group": "表面附着", "confirmed": True},
-    {"zh": "矿石蘑菇", "kw": "蘑菇", "group": "表面附着", "confirmed": False},
-    {"zh": "地桩赘生物", "kw": "赘生物", "group": "表面附着", "confirmed": False},
+    {"zh": "矿石杜鹃", "kw": "杜鹃", "group": "附着", "confirmed": True},
+    {"zh": "矿石伞菌", "kw": "伞菌", "group": "附着", "confirmed": True},
+    {"zh": "地下河藤壶", "kw": "藤壶", "group": "附着", "confirmed": True},
+    {"zh": "封印桩", "kw": "封印桩", "group": "附着", "confirmed": True},
+    {"zh": "地桩赘生物", "kw": "地桩赘生物", "group": "赘生", "confirmed": True},
+    {"zh": "尖刺赘生物", "kw": "尖刺赘生物", "group": "赘生", "confirmed": True},
+    {"zh": "放电赘生物", "kw": "放电赘生物", "group": "赘生", "confirmed": True},
+    {"zh": "电流赘生物", "kw": "电流赘生物", "group": "赘生", "confirmed": True},
+    {"zh": "矿石蘑菇", "kw": "蘑菇", "group": "附着", "confirmed": False},
 ]
 
 rows = []
