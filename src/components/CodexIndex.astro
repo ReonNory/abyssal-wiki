@@ -42,6 +42,14 @@ const t = (m: Record<string, string>) => m[locale] ?? m['zh'] ?? '';
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const fmt = (s: string) => esc(s).replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
 
+// 原文用 \r\n 分行：单个换行是排版断行（应连成一段），空行才是真正的分段。
+// 之前把整段丢给 pre-line，导致「硬度」这类两段之间空出一大截。
+const paras = (s: string) =>
+	(s || '')
+		.split(/\n{2,}/)
+		.map((p) => p.replace(/\n/g, ''))
+		.filter(Boolean);
+
 const bookTitle = data.bookTitle as Record<string, string>;
 const all = data.sections as any[];
 const sections = section ? all.filter((s) => s.id === section) : all;
@@ -60,22 +68,33 @@ const pageTitle = section
 ---
 
 <StarlightPage frontmatter={{ title: pageTitle, description: lede }}>
-	<p class="lede">{lede}</p>
+	<div class="codex-page">
+		<p class="lede">{lede}</p>
 
-	{sections.map((s, si) => (
-		<section class="section" id={s.id}>
-			{!section && <h2>{toc[all.indexOf(s)] ?? t(s.label)}</h2>}
-			<div class="entries">
-				{s.items.map((it: any) => (
-					<div class="entry">
-						<h3>{t(it.title)}</h3>
-						<p class="desc" set:html={fmt(t(it.desc))} />
-					</div>
-				))}
-			</div>
-		</section>
-	))}
+		{sections.map((s, si) => (
+			<section class="section" id={s.id}>
+				{!section && <h2>{toc[all.indexOf(s)] ?? t(s.label)}</h2>}
+				<div class="entries">
+					{s.items.map((it: any) => (
+						<div class="entry">
+							<h3>{t(it.title)}</h3>
+							{paras(t(it.desc)).map((p: string) => (
+								<p class="desc" set:html={fmt(p)} />
+							))}
+						</div>
+					))}
+				</div>
+			</section>
+		))}
+	</div>
 </StarlightPage>
+
+<style is:global>
+	/* 放宽内容区；条目用自适应多列排，窄屏自动退回单列 */
+	body:has(.codex-page) {
+		--sl-content-width: 100rem;
+	}
+</style>
 
 <style>
 	.lede {
@@ -91,7 +110,14 @@ const pageTitle = section
 		padding-bottom: 0.4rem;
 		border-bottom: 1px solid var(--sl-color-gray-6);
 	}
-	.entries { display: grid; gap: 1.15rem; }
+	.entries {
+		display: grid;
+		gap: 1.3rem 2.2rem;
+		grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr));
+		align-items: start;
+	}
+	/* Starlight 会给「非第一个」的块加 margin-top，网格里会导致同一行高低错开 */
+	.entries > * { margin-block: 0; }
 	.entry {
 		border-left: 2px solid var(--sl-color-gray-6);
 		padding-left: 0.9rem;
@@ -105,10 +131,10 @@ const pageTitle = section
 		margin: 0;
 		font-size: var(--sl-text-sm);
 		color: var(--sl-color-gray-2);
-		line-height: 1.7;
-		white-space: pre-line;
-		max-width: 52rem;
+		line-height: 1.75;
 	}
+	/* 同一词条内的多段：留一点呼吸，但不要像空行那么大 */
+	.desc + .desc { margin-top: 0.55rem; }
 	.desc :global(em) {
 		font-style: normal;
 		color: var(--sl-text-accent);
