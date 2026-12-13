@@ -112,7 +112,7 @@ function searchText(m: (typeof minerals)[number]) {
 				</tr>
 			</thead>
 			{categories.map((cat) => (
-				<tbody data-group={cat}>
+				<tbody data-group={cat} id={`cat-${cat}`}>
 					<tr class="group-row">
 						<th colspan="9">
 							<span class="group-name">{localCategory(cat)}</span>
@@ -291,6 +291,7 @@ function searchText(m: (typeof minerals)[number]) {
 	.lic-大师 { background: #a06fd633; color: #c9a3f0; }
 	.special { color: var(--sl-color-accent-high); }
 	.commission { color: var(--sl-color-gray-3); }
+	tbody[id^="cat-"] { scroll-margin-top: 6rem; }
 	.mineral-empty {
 		padding: 1rem;
 		color: var(--sl-color-gray-3);

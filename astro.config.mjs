@@ -70,14 +70,30 @@ export default defineConfig({
 					].join('\n'),
 				},
 			],
-			// 侧边栏直接平铺，不套折叠分组
+			// 侧边栏：机制概览置顶，矿物总表展开为分类
 			sidebar: [
-				{ label: '矿物总表', translations: { en: 'Mineral index' }, link: '/minerals' },
+				{ slug: 'start-here' },
+				{
+					label: '矿物总表',
+					translations: { en: 'Mineral index' },
+					items: [
+						{ label: '贵晶', translations: { en: 'Precious gems' }, link: '/minerals#cat-贵晶' },
+						{ label: '水晶', translations: { en: 'Quartz' }, link: '/minerals#cat-水晶' },
+						{ label: '金刚石', translations: { en: 'Diamond' }, link: '/minerals#cat-金刚石' },
+						{ label: '刚玉', translations: { en: 'Corundum' }, link: '/minerals#cat-刚玉' },
+						{ label: '类玉宝石', translations: { en: 'Jade-like' }, link: '/minerals#cat-类玉宝石' },
+						{ label: '生体组织', translations: { en: 'Organic' }, link: '/minerals#cat-生体组织' },
+						{ label: '贵金属', translations: { en: 'Noble metal' }, link: '/minerals#cat-贵金属' },
+						{ label: '贱金属', translations: { en: 'Base metal' }, link: '/minerals#cat-贱金属' },
+						{ label: '岩石', translations: { en: 'Rock' }, link: '/minerals#cat-岩石' },
+						{ label: '异质', translations: { en: 'Anomalous' }, link: '/minerals#cat-异质' },
+						{ label: '废料', translations: { en: 'Waste' }, link: '/minerals#cat-废料' },
+					],
+				},
 				{ label: '赌石与货源', translations: { en: 'Ore sources' }, link: '/ores' },
 				{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
 				{ label: '矿物猎人', translations: { en: 'Mineral hunter' }, link: '/hunts' },
 				{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
-				{ slug: 'start-here' },
 				{ slug: 'changelog' },
 			],
 		}),
