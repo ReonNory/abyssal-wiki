@@ -38,7 +38,6 @@ export default defineConfig({
 						{ label: '矿物猎人', translations: { en: 'Mineral hunter' }, link: '/hunts' },
 						{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
 						{ slug: 'start-here' },
-						{ slug: 'mechanics' },
 						{ slug: 'changelog' },
 					],
 				},
