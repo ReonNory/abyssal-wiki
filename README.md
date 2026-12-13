@@ -84,6 +84,22 @@ git push -u origin main
 
 `site` 和 `base` 由 workflow 根据仓库信息自动注入，不用手填。
 
+## 字体
+
+站点用**思源宋体（Source Han Serif）**，和游戏内一致。字体已经子集化并自托管在 `public/fonts/`，两个字重共约 500 KB（源文件约 22 MB）。
+
+- 字体授权：SIL Open Font License 1.1，可自由使用与再分发
+- 等宽场景（代码块）不走宋体，另配了 fallback 链
+- `@font-face` 在 `astro.config.mjs` 的 `head` 里注入，这样字体 URL 能带上 GitHub Pages 的 `base` 前缀
+
+**要注意的一点**：子集只包含当前页面和数据里出现过的字符（约 940 个汉字）。以后新增内容如果出现没收录的汉字，那些字会回退到系统宋体，和正文不一致。补的方法是重跑一次：
+
+```bash
+pwsh -File scripts/build-fonts.ps1
+```
+
+需要 Python 3 + `fonttools` + `brotli`（`python -m pip install fonttools brotli`）。源字体 `.otf` 放在 `.tools/fonts/`（不进仓库），丢了重新从 [source-han-serif](https://github.com/adobe-fonts/source-han-serif) 下载 `SubsetOTF/CN/` 下的 Regular 和 Bold 即可。
+
 ## 两个容易踩的地方
 
 **1. `base` 会让本地 dev 的 `/` 变 404。**
