@@ -305,8 +305,8 @@ const PAINTINGS = [
 		display: block;
 		width: 100%;
 		height: auto;
-		/* 压暗一点，让它像挂在墙上而不是贴上去的 */
-		filter: saturate(0.9) brightness(0.86) contrast(1.02);
+		/* 压暗 30%（brightness 0.7）、降一点饱和，让它像挂在墙上而不是贴上去的 */
+		filter: saturate(0.85) brightness(0.7) contrast(1.02);
 	}
 	.wp-cats {
 		/* 竖画，比其它三张更靠内、更大（用户指定位置） */
