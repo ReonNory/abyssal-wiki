@@ -83,10 +83,12 @@ export default defineConfig({
 				ru: { label: 'Русский', lang: 'ru' },
 				'pt-BR': { label: 'Português (BR)', lang: 'pt-BR' },
 			},
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/ReonNory' }],
+			// 顶栏右侧那个图标：覆盖成 Steam 商店页（见 src/components/SocialIcons.astro）。
+			// Starlight 的 social 配置只认内置图标名、没有 steam，所以那套配置不用了。
 			// 覆盖页脚：加一行「数据对应游戏版本」标注（见 src/components/Footer.astro）
 			components: {
 				Footer: './src/components/Footer.astro',
+				SocialIcons: './src/components/SocialIcons.astro',
 				// 站点固定深色主题，主题切换器没有意义，覆盖成空组件（见该文件注释）
 				ThemeSelect: './src/components/ThemeSelect.astro',
 			},
