@@ -1,84 +1,233 @@
 {
  "全局售价": {
+  "de": "Globaler Verkaufspreis",
   "en": "Overall Sale Price",
+  "es": "Precio de venta global",
+  "fr": "Prix de vente global",
+  "ja": "全商品の売値",
+  "ko": "전체 판매가",
+  "pt-BR": "Preço Geral de Venda",
+  "ru": "Общий модификатор цен продажи",
   "zh-Hant": "全局售價"
  },
  "刻面完成加分": {
+  "de": "Bonus für abgeschlossene Facettierung",
   "en": "Facet Completion Score Bonus",
+  "es": "Bonificación por completar el facetado",
+  "fr": "Bonus de fin de facettage",
+  "ja": "カット完了ボーナス",
+  "ko": "패싯 완성 보너스 점수",
+  "pt-BR": "Bônus de Pontuação por Faceta Concluída",
+  "ru": "Бонус за завершение огранки",
   "zh-Hant": "刻面完成加分"
  },
  "加工耗时": {
+  "de": "Bearbeitungsdauer",
   "en": "Processing Time",
+  "es": "Tiempo de procesamiento",
+  "fr": "Temps de traitement",
+  "ja": "加工時間",
+  "ko": "가공 소요 시간",
+  "pt-BR": "Tempo de Processamento",
+  "ru": "Время обработки",
   "zh-Hant": "加工耗時"
  },
  "升温效率": {
+  "de": "Aufheizeffizienz",
   "en": "Heating Efficiency",
+  "es": "Eficiencia de calentamiento",
+  "fr": "Efficacité de chauffe",
+  "ja": "加熱効率",
+  "ko": "가열 효율",
+  "pt-BR": "Eficiência de aquecimento",
+  "ru": "Эффективность нагрева",
   "zh-Hant": "升溫效率"
  },
  "委托声望": {
-  "en": "Commission Reputation"
+  "de": "Auftragsruf",
+  "en": "Commission Reputation",
+  "es": "Reputación de encargo",
+  "fr": "Réputation de commande",
+  "ja": "依頼の声望",
+  "ko": "의뢰 명성",
+  "pt-BR": "Reputação de Encomenda",
+  "ru": "Репутация за заказы",
+  "zh-Hant": "委託聲望"
  },
  "工具耐久节约概率": {
+  "de": "Chance, Werkzeughaltbarkeit zu sparen",
   "en": "Tool durability saving chance",
+  "es": "Probabilidad de no consumir durabilidad de la herramienta",
+  "fr": "Probabilité de préserver la durabilité des outils",
+  "ja": "工具の耐久度を消費しない確率",
+  "ko": "도구 내구도 절약 확률",
+  "pt-BR": "Chance de poupar durabilidade das ferramentas",
+  "ru": "Вероятность экономии прочности инструмента",
   "zh-Hant": "工具耐久節約機率"
  },
  "操作速度": {
+  "de": "Arbeitsgeschwindigkeit",
   "en": "Handling Speed",
+  "es": "Velocidad de trabajo",
+  "fr": "Vitesse d'opération",
+  "ja": "操作速度",
+  "ko": "조작 속도",
+  "pt-BR": "Velocidade de Operação",
+  "ru": "Скорость работы",
   "zh-Hant": "操作速度"
  },
  "消耗品使用节约概率": {
+  "de": "Chance, Verbrauchsmaterial zu sparen",
   "en": "Chance to Save Consumables on Use",
+  "es": "Ahorro de consumibles",
+  "fr": "Chance d’économiser des consommables",
+  "ja": "使用時に消耗品が減らない確率",
+  "ko": "소모품 절약 확률",
+  "pt-BR": "Chance de Poupar Consumíveis no Uso",
+  "ru": "Вероятность сберечь расходный материал",
   "zh-Hant": "節省消耗品的機率"
  },
  "火力": {
+  "de": "Flammenstärke",
   "en": "Heat Output",
+  "es": "Potencia de la llama",
+  "fr": "Intensité de la flamme",
+  "ja": "火力",
+  "ko": "화력",
+  "pt-BR": "Intensidade da Chama",
+  "ru": "Мощность пламени",
   "zh-Hant": "火力"
  },
  "矿潮与矿荒预报天数": {
+  "de": "Vorhersage für Erzschwemme und Erzknappheit (Tage)",
   "en": "Ore Surge and Shortage Forecast Days",
+  "es": "Días de previsión de auge y escasez de menas",
+  "fr": "Jours de prévision des afflux et pénuries de minerai",
+  "ja": "鉱石増潮・鉱石不足の予報日数",
+  "ko": "광석 쇄도 및 광석 부족 예보 일수",
+  "pt-BR": "Dias de Previsão de Abundância e Escassez de Minério",
+  "ru": "Горизонт прогноза избытка и нехватки руды",
   "zh-Hant": "礦潮與礦荒預報天數"
  },
  "矿石售价": {
+  "de": "Erzverkaufspreis",
   "en": "Ore Sell Price",
+  "es": "Precio de venta de minerales",
+  "fr": "Prix de vente du minerai",
+  "ja": "鉱石の売値",
+  "ko": "광석 판매가",
+  "pt-BR": "Preço de Venda de Minério",
+  "ru": "Цена продажи руды",
   "zh-Hant": "礦石售價"
  },
  "矿石工具使用速度": {
+  "de": "Arbeitstempo (Erzwerkzeuge)",
   "en": "Ore Tool Use Speed",
+  "es": "Velocidad de trabajo de las herramientas de procesamiento de menas",
+  "fr": "Vitesse d'utilisation des outils de traitement du minerai",
+  "ja": "鉱石加工工具の使用速度",
+  "ko": "광석 도구 사용 속도",
+  "pt-BR": "Velocidade de Uso das Ferramentas de Minério",
+  "ru": "Скорость использования инструмента для руды",
   "zh-Hant": "礦石工具使用速度"
  },
  "矿石工具加工范围": {
+  "de": "Wirkungsbereich (Erzwerkzeuge)",
   "en": "Ore Tool Processing Range",
+  "es": "Alcance de las herramientas de procesamiento de menas",
+  "fr": "Zone d'action des outils de traitement du minerai",
+  "ja": "鉱石加工工具の作用範囲",
+  "ko": "광석 도구 가공 범위",
+  "pt-BR": "Alcance de Trabalho das Ferramentas de Minério",
+  "ru": "Диапазон обработки руды инструментом",
   "zh-Hant": "礦石工具加工範圍"
  },
  "矿石收购偏好预报天数": {
+  "de": "Vorhersage für Erzankaufsvorlieben (Tage)",
   "en": "Ore Buyer Preference Forecast Days",
+  "es": "Días de previsión de las preferencias de compra de menas",
+  "fr": "Jours de prévision des préférences d'achat de minerai",
+  "ja": "鉱石買取傾向の予報日数",
+  "ko": "광석 매입상 선호 예보 일수",
+  "pt-BR": "Dias de Previsão das Preferências dos Compradores de Minério",
+  "ru": "Горизонт прогноза предпочтений скупщика руды",
   "zh-Hant": "礦石收購偏好預報天數"
  },
  "矿石鉴定速度": {
+  "de": "Geschwindigkeit der Erzbestimmung",
   "en": "Ore Appraisal Speed",
+  "es": "Velocidad de identificación de menas",
+  "fr": "Vitesse d’identification du minerai",
+  "ja": "鉱石の鑑定速度",
+  "ko": "광석 감정 속도",
+  "pt-BR": "Velocidade de Avaliação de Minério",
+  "ru": "Скорость оценки руды",
   "zh-Hant": "礦石鑑定速度"
  },
  "经验获取速度": {
+  "de": "Erfahrungsgewinn",
   "en": "Experience Gain Rate",
+  "es": "Velocidad de obtención de experiencia",
+  "fr": "Vitesse d'acquisition d'expérience",
+  "ja": "経験値獲得速度",
+  "ko": "경험치 획득 속도",
+  "pt-BR": "Taxa de Ganho de Experiência",
+  "ru": "Скорость получения опыта",
   "zh-Hant": "經驗獲取速度"
  },
  "综合破坏效率": {
+  "de": "Gesamtzerstörungseffizienz",
   "en": "Overall Break Efficiency",
+  "es": "Eficiencia de destrucción combinada",
+  "fr": "Efficacité globale de destruction",
+  "ja": "総合破壊効率",
+  "ko": "종합 파괴 효율",
+  "pt-BR": "Eficiência Geral de Quebra",
+  "ru": "Общая эффективность разрушения",
   "zh-Hant": "綜合破壞效率"
  },
  "觉知上限": {
+  "de": "Maximales Bewusstsein",
   "en": "Max Awareness",
+  "es": "Límite de conciencia",
+  "fr": "Conscience maximale",
+  "ja": "覚知上限",
+  "ko": "최대 각성도",
+  "pt-BR": "Consciência Máxima",
+  "ru": "Макс. уровень осознания",
   "zh-Hant": "覺知上限"
  },
  "觉知条直接上涨一个档位": {
-  "en": "The Awareness bar rises by one full segment"
+  "de": "Der Bewusstseinsbalken steigt um ein Segment",
+  "en": "The Awareness bar rises by one full segment",
+  "es": "La barra de Conciencia sube un nivel",
+  "fr": "La barre de Conscience monte d’un cran",
+  "ja": "覚知ゲージが一段階上がる",
+  "ko": "각성도 게이지가 한 단계 상승",
+  "pt-BR": "A barra de Consciência sobe um nível",
+  "ru": "Шкала осознания поднимается на одно деление",
+  "zh-Hant": "覺知條直接上漲一個檔位"
  },
  "觉知污染抗性": {
+  "de": "Resistenz gegen Bewusstseinsbelastung",
   "en": "Awareness Taint Resistance",
+  "es": "Resistencia a la contaminación de Conciencia",
+  "fr": "Résistance à la contamination de la Conscience",
+  "ja": "覚知汚染耐性",
+  "ko": "각성도 오염 저항",
+  "pt-BR": "Resistência à Contaminação da Consciência",
+  "ru": "Сопротивление загрязнению осознания",
   "zh-Hant": "覺知污染抗性"
  },
  "饰品售价": {
+  "de": "Schmuckverkaufspreis",
   "en": "Jewellery Sale Price",
+  "es": "Precio de venta de joyas",
+  "fr": "Prix de vente des bijoux",
+  "ja": "アクセサリーの売値",
+  "ko": "장식품 판매가",
+  "pt-BR": "Preço de Venda de Joias",
+  "ru": "Цена продажи украшений",
   "zh-Hant": "飾品售價"
  }
 }

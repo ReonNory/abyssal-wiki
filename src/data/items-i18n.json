@@ -121,221 +121,529 @@
  },
  "刚玉锯条": {
   "descs": {
+   "de": "Ein Sägeblatt mit Korundkorn in der Schneide; schneidet harte Edelsteine, nutzt sich aber schnell ab.",
    "en": "A saw blade with corundum grit set into the edge; cuts high-hardness gems but wears quickly.",
+   "es": "Una hoja con grano de corindón en el filo; corta gemas muy duras pero se desgasta rápido.",
+   "fr": "Une lame dont le tranchant est garni de corindon ; coupe les gemmes dures mais s’use vite.",
+   "ja": "刃先にコランダム粒を埋めたのこ刃。硬い宝石も切れるが摩耗が早い。",
+   "ko": "날에 커런덤 입자를 박은 톱날. 단단한 보석도 자르지만 마모가 빠르다.",
+   "pt-BR": "Uma lâmina com grão de coríndon na borda; corta gemas muito duras, mas desgasta rápido.",
+   "ru": "Полотно с корундовым зерном по кромке; режет твёрдые камни, но быстро изнашивается.",
    "zh-Hant": "刃口嵌著剛玉砂的鋸條，能切開高硬度的寶石，但磨損較快。"
   },
   "names": {
+   "de": "Korundsägeblatt",
    "en": "Corundum Saw Blade",
+   "es": "Hoja de sierra de corindón",
+   "fr": "Lame de scie en corindon",
+   "ja": "コランダムのこ刃",
+   "ko": "강옥 톱날",
+   "pt-BR": "Lâmina de Serra de Coríndon",
+   "ru": "Корундовое пильное полотно",
    "zh-Hant": "剛玉鋸條"
   }
  },
  "制作图纸：修补脂罐": {
   "descs": {
+   "de": "Mit dem Bauplan lassen sich an der Werkbank Reparaturfettkanister passender Qualität aus überwiegend lebendem Gewebe herstellen.",
    "en": "Holding the blueprint lets you make repair grease canisters of the matching quality at the tool station, using ore that is mainly living tissue.",
-   "zh-Hant": "持有圖紙即可在工具站選用以生體組織為主的原礦，製作對應品質的修補脂罐。"
+   "es": "Con el plano se fabrican en el banco de herramientas depósitos de grasa de reparación de la calidad correspondiente, usando mineral mayoritariamente de tejido vivo.",
+   "fr": "Avec le plan, on fabrique à l’établi des réservoirs de graisse de réparation de qualité correspondante, à partir de minerai majoritairement vivant.",
+   "ja": "設計図があれば、工具台で生体組織を主とする原石を選び、対応品質の補修脂缶を作れる。",
+   "ko": "도면이 있으면 공구대에서 생체 조직이 주된 원석을 선택해 해당 품질의 수리 그리스통을 만들 수 있다.",
+   "pt-BR": "Com o projeto, dá-se para produzir na bancada recipientes de graxa de reparo da qualidade correspondente, usando minério de tecido vivo.",
+   "ru": "С чертежом на верстаке можно делать канистры ремонтной смазки нужного качества из руды, основу которой составляют живые ткани.",
+   "zh-Hant": "持有圖紙即可在工具站選用以生體組織為主體的原礦，製作對應品質的修補脂罐。"
   },
   "names": {
+   "de": "Bauplan: Reparaturfettbehälter",
    "en": "Blueprint: Repair Grease Canister",
+   "es": "Plano de fabricación: depósito de grasa reparadora",
+   "fr": "Plan de fabrication : réservoir de graisse réparatrice",
+   "ja": "製作図：補修グリース缶",
+   "ko": "제작 도면: 보수 그리스 통",
+   "pt-BR": "Projeto de reservatório de graxa reparadora",
+   "ru": "Чертёж баллона с ремонтной смазкой",
    "zh-Hant": "製作圖紙：修補脂罐"
   }
  },
  "制作图纸：刚玉锯条": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Corundum Saw Blade",
+   "de": "Bauplan: Korundsägeblatt",
+   "en": "Crafting Blueprint: Corundum Saw Blade",
+   "es": "Plano de fabricación: hoja de sierra de corindón",
+   "fr": "Plan de fabrication : lame de scie au corindon",
+   "ja": "設計図：コランダムのこ刃",
+   "ko": "제작 도면: 강옥 톱날",
+   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Coríndon",
+   "ru": "Чертёж: корундовое полотно",
    "zh-Hant": "製作圖紙：剛玉鋸條"
   }
  },
  "制作图纸：大师锯条": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Master Saw Blade",
+   "de": "Bauplan: Meistersägeblatt",
+   "en": "Crafting Blueprint: Master Fretsaw Blade",
+   "es": "Plano de fabricación: hoja de sierra maestra",
+   "fr": "Plan de fabrication : lame de scie de maître",
+   "ja": "設計図：名工ののこ刃",
+   "ko": "제작 도면: 장인의 톱날",
+   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Mestre",
+   "ru": "Чертёж: пильное полотно мастера",
    "zh-Hant": "製作圖紙：大師鋸條"
   }
  },
  "制作图纸：安全炸药": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Safety Dynamite",
+   "de": "Bauplan: Sicherheitssprengstoff",
+   "en": "Crafting Blueprint: Safety Dynamite",
+   "es": "Plano de fabricación: dinamita de seguridad",
+   "fr": "Plan de fabrication : explosif de sûreté",
+   "ja": "設計図：安全爆薬",
+   "ko": "제작 도면: 안전 다이너마이트",
+   "pt-BR": "Projeto de fabricação: Dinamite Segura",
+   "ru": "Чертёж: безопасная взрывчатка",
    "zh-Hant": "製作圖紙：安全炸藥"
   }
  },
  "制作图纸：扩容燃料罐": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Expanded Fuel Canister",
+   "de": "Bauplan: Großer Brennstoffbehälter",
+   "en": "Crafting Blueprint: High-Capacity Fuel Canister",
+   "es": "Plano de fabricación: Depósito ampliado de combustible",
+   "fr": "Plan de fabrication : Grand réservoir de combustible",
+   "ja": "設計図：大容量燃料缶",
+   "ko": "제작 도면: 대용량 연료통",
+   "pt-BR": "Projeto de fabricação: Reservatório Ampliado de Combustível",
+   "ru": "Чертёж: Вместительный топливный баллон",
    "zh-Hant": "製作圖紙：擴容燃料罐"
   }
  },
  "制作图纸：扩容高温燃料罐": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Expanded High-Temperature Fuel Canister",
+   "de": "Bauplan: Großer Hochtemperatur-Brennstoffbehälter",
+   "en": "Crafting Blueprint: High-Capacity High-Temperature Fuel Canister",
+   "es": "Plano de fabricación: Depósito ampliado de combustible de alta temperatura",
+   "fr": "Plan de fabrication : Grand réservoir de combustible haute température",
+   "ja": "設計図：大容量高温燃料缶",
+   "ko": "제작 도면: 대용량 고온 연료통",
+   "pt-BR": "Projeto de fabricação: Reservatório Ampliado de Combustível de Alta Temperatura",
+   "ru": "Чертёж: Вместительный баллон высокотемпературного топлива",
    "zh-Hant": "製作圖紙：擴容高溫燃料罐"
   }
  },
  "制作图纸：抑制剂液罐": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Inhibitor Canister",
+   "de": "Bauplan: Hemmstofftank",
+   "en": "Crafting Blueprint: Suppressant Canister",
+   "es": "Plano de fabricación: depósito de inhibidor",
+   "fr": "Plan de fabrication : réservoir d’inhibiteur",
+   "ja": "設計図：抑制剤スプレー缶",
+   "ko": "제작 도면: 억제제 통",
+   "pt-BR": "Projeto de fabricação: Reservatório de Supressor",
+   "ru": "Чертёж: баллон с ингибитором",
    "zh-Hant": "製作圖紙：抑制劑液罐"
   }
  },
  "制作图纸：炸药": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Dynamite",
+   "de": "Bauplan: Sprengstoff",
+   "en": "Crafting Blueprint: Dynamite",
+   "es": "Plano de fabricación: dinamita",
+   "fr": "Plan de fabrication : dynamite",
+   "ja": "設計図：爆薬",
+   "ko": "제작 도면: 다이너마이트",
+   "pt-BR": "Projeto de fabricação: Dinamite",
+   "ru": "Чертёж: взрывчатка",
    "zh-Hant": "製作圖紙：炸藥"
   }
  },
  "制作图纸：燃料罐": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Fuel Canister",
+   "de": "Bauplan: Brennstoffbehälter",
+   "en": "Crafting Blueprint: Fuel Canister",
+   "es": "Plano de fabricación: Depósito de combustible",
+   "fr": "Plan de fabrication : Réservoir de combustible",
+   "ja": "設計図：燃料缶",
+   "ko": "제작 도면: 연료통",
+   "pt-BR": "Projeto de fabricação: Reservatório de Combustível",
+   "ru": "Чертёж: Топливный баллон",
    "zh-Hant": "製作圖紙：燃料罐"
   }
  },
  "制作图纸：精钢锯条": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Fine Steel Saw Blade",
+   "de": "Bauplan: Feinstahlsägeblatt",
+   "en": "Crafting Blueprint: Fine Steel Blade",
+   "es": "Plano de fabricación: hoja de sierra de acero refinado",
+   "fr": "Plan de fabrication : lame de scie en acier raffiné",
+   "ja": "設計図：精鋼のこ刃",
+   "ko": "제작 도면: 고급 강철 톱날",
+   "pt-BR": "Projeto de fabricação: Lâmina de Aço Refinado",
+   "ru": "Чертёж: полотно из высококачественной стали",
    "zh-Hant": "製作圖紙：精鋼鋸條"
   }
  },
  "制作图纸：腐化接种针": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Corruption Inoculation Needle",
+   "de": "Bauplan: Verderbnis-Impfnadel",
+   "en": "Crafting Blueprint: Corruption Inoculation Needle",
+   "es": "Plano de fabricación: Aguja de inoculación de corrupción",
+   "fr": "Plan de fabrication : Aiguille d’inoculation de corruption",
+   "ja": "設計図：腐化接種針",
+   "ko": "제작 도면: 부패 접종침",
+   "pt-BR": "Projeto de fabricação: Agulha de Inoculação de Corrupção",
+   "ru": "Чертёж: Игла для прививки порчи",
    "zh-Hant": "製作圖紙：腐化接種針"
   }
  },
  "制作图纸：透照仪核心-品质": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Fluoroscope Core - Quality",
+   "de": "Bauplan: Durchleuchterkern – Qualität",
+   "en": "Crafting Blueprint: Transilluminator Core - Quality",
+   "es": "Plano de fabricación: núcleo del transiluminador: calidad",
+   "fr": "Plan de fabrication : noyau de transilluminateur — qualité",
+   "ja": "設計図：透視器コア・品質",
+   "ko": "제작 도면: 투과 관측기 코어-품질",
+   "pt-BR": "Projeto de fabricação: Núcleo do Transiluminador - Qualidade",
+   "ru": "Чертёж: ядро просвечивателя — качество",
    "zh-Hant": "製作圖紙：透照儀核心-品質"
   }
  },
  "制作图纸：透照仪核心-矿物类型": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Fluoroscope Core - Mineral Type",
+   "de": "Bauplan: Durchleuchterkern – Mineraltyp",
+   "en": "Crafting Blueprint: Transilluminator Core - Mineral Type",
+   "es": "Plano de fabricación: núcleo del transiluminador: tipo de mineral",
+   "fr": "Plan de fabrication : noyau de transilluminateur — type de minéral",
+   "ja": "設計図：透視器コア・鉱物の分類",
+   "ko": "제작 도면: 투과 관측기 코어-광물 유형",
+   "pt-BR": "Projeto de fabricação: Núcleo do Transiluminador - Tipo de Mineral",
+   "ru": "Чертёж: ядро просвечивателя — тип минерала",
    "zh-Hant": "製作圖紙：透照儀核心-礦物類型"
   }
  },
  "制作图纸：透照仪核心-破损度": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Fluoroscope Core - Damage",
-   "zh-Hant": "製作圖紙：透照儀核心-破損度"
+   "de": "Bauplan: Durchleuchterkern – Beschädigungsgrad",
+   "en": "Crafting Blueprint: Transilluminator Core — Damage",
+   "es": "Plano de fabricación: núcleo del transiluminador: grado de daño",
+   "fr": "Plan de fabrication : noyau de transilluminateur — Dégradation",
+   "ja": "設計図：透視器コア・損傷度",
+   "ko": "제작 도면: 투과 관측기 코어-손상도",
+   "pt-BR": "Projeto de fabricação: Núcleo do Transiluminador - Danos",
+   "ru": "Чертёж: Ядро просвечивателя — повреждения",
+   "zh-Hant": "製作圖紙：透照儀核心－破損度"
   }
  },
  "制作图纸：透照仪核心-颜色": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Fluoroscope Core - Color",
+   "de": "Bauplan: Durchleuchterkern – Farbe",
+   "en": "Crafting Blueprint: Transilluminator Core - Colour",
+   "es": "Plano de fabricación: núcleo del transiluminador: color",
+   "fr": "Plan de fabrication : noyau de transilluminateur — Couleur",
+   "ja": "設計図：透視器コア・色",
+   "ko": "제작 도면: 투과 관측기 코어-색상",
+   "pt-BR": "Projeto de fabricação: Núcleo do Transiluminador - Cor",
+   "ru": "Чертёж: ядро просвечивателя — цвет",
    "zh-Hant": "製作圖紙：透照儀核心-顏色"
   }
  },
  "制作图纸：酸液罐": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Acid Canister",
+   "de": "Bauplan: Säuretank",
+   "en": "Crafting Blueprint: Acid Canister",
+   "es": "Plano de fabricación: depósito de ácido",
+   "fr": "Plan de fabrication : réservoir d’acide",
+   "ja": "設計図：酸液スプレー缶",
+   "ko": "제작 도면: 산성 용액 탱크",
+   "pt-BR": "Projeto de fabricação: Reservatório de Ácido",
+   "ru": "Чертёж: баллон с кислотой",
    "zh-Hant": "製作圖紙：酸液罐"
   }
  },
  "制作图纸：金刚石锯条": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Diamond Saw Blade",
+   "de": "Bauplan: Diamantsägeblatt",
+   "en": "Crafting Blueprint: Diamond Blade",
+   "es": "Plano de fabricación: hoja de sierra de diamante",
+   "fr": "Plan de fabrication : lame de scie diamantée",
+   "ja": "設計図：ダイヤモンドのこ刃",
+   "ko": "제작 도면: 다이아몬드 톱날",
+   "pt-BR": "Projeto de fabricação: Lâmina de Diamante",
+   "ru": "Чертёж: алмазное полотно",
    "zh-Hant": "製作圖紙：金剛石鋸條"
   }
  },
  "制作图纸：钢锯条": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Steel Saw Blade",
+   "de": "Bauplan: Stahlsägeblatt",
+   "en": "Crafting Blueprint: Steel Fretsaw Blade",
+   "es": "Plano de fabricación: hoja de sierra de acero",
+   "fr": "Plan de fabrication : lame de scie en acier",
+   "ja": "設計図：鋼のこ刃",
+   "ko": "제작 도면: 강철 톱날",
+   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Aço",
+   "ru": "Чертёж: стальное пильное полотно",
    "zh-Hant": "製作圖紙：鋼鋸條"
   }
  },
  "制作图纸：铁锯条": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Iron Saw Blade",
+   "de": "Bauplan: Eisensägeblatt",
+   "en": "Crafting Blueprint: Iron Saw Blade",
+   "es": "Plano de fabricación: hoja de sierra de hierro",
+   "fr": "Plan de fabrication : lame de scie en fer",
+   "ja": "設計図：鉄のこ刃",
+   "ko": "제작 도면: 철 톱날",
+   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Ferro",
+   "ru": "Чертёж: железное пильное полотно",
    "zh-Hant": "製作圖紙：鐵鋸條"
   }
  },
  "制作图纸：高温燃料罐": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: High-Temperature Fuel Canister",
+   "de": "Bauplan: Hochtemperatur-Brennstoffbehälter",
+   "en": "Crafting Blueprint: High-Temperature Fuel Canister",
+   "es": "Plano de fabricación: Depósito de combustible de alta temperatura",
+   "fr": "Plan de fabrication : Réservoir de combustible haute température",
+   "ja": "設計図：高温燃料缶",
+   "ko": "제작 도면: 고온 연료통",
+   "pt-BR": "Projeto de fabricação: Reservatório de Combustível de Alta Temperatura",
+   "ru": "Чертёж: Баллон высокотемпературного топлива",
    "zh-Hant": "製作圖紙：高溫燃料罐"
   }
  },
  "制作图纸：黑金刚锯条": {
   "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
    "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "en": "Blueprint: Black Diamond Saw Blade",
+   "de": "Bauplan: Sägeblatt aus schwarzem Diamant",
+   "en": "Crafting Blueprint: Black Diamond Saw Blade",
+   "es": "Plano de fabricación: hoja de sierra de diamante negro",
+   "fr": "Plan de fabrication : lame de scie en diamant noir",
+   "ja": "設計図：ブラックダイヤモンドののこ刃",
+   "ko": "제작 도면: 블랙 다이아몬드 톱날",
+   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Diamante Negro",
+   "ru": "Чертёж: пильное полотно с чёрным алмазом",
    "zh-Hant": "製作圖紙：黑金剛鋸條"
   }
  },
@@ -413,11 +721,25 @@
  },
  "大师锯条": {
   "descs": {
+   "de": "Der ultimative Schnittplan ohne Nachteile.",
    "en": "The ultimate cutting plan, with no drawbacks.",
+   "es": "El plan de corte definitivo, sin desventajas.",
+   "fr": "Le plan de taille ultime, sans inconvénient.",
+   "ja": "欠点のない究極のカット方案。",
+   "ko": "결점 없는 궁극의 절단 방식.",
+   "pt-BR": "O plano de corte definitivo, sem desvantagens.",
+   "ru": "Идеальный план огранки, без недостатков.",
    "zh-Hant": "沒有缺點的終極切割方案。"
   },
   "names": {
-   "en": "Master Saw Blade",
+   "de": "Meistersägeblatt",
+   "en": "Master Fretsaw Blade",
+   "es": "Hoja de sierra maestra",
+   "fr": "Lame de scie de maître",
+   "ja": "名工ののこ刃",
+   "ko": "장인의 톱날",
+   "pt-BR": "Lâmina de Serra de Mestre",
+   "ru": "Мастерское пильное полотно",
    "zh-Hant": "大師鋸條"
   }
  },
@@ -567,31 +889,73 @@
  },
  "扩容燃料罐": {
   "descs": {
+   "de": "Ein Kraftstoffkanister für das Brennstoff-Spritzgerät. Eingesetzt erhitzt es Erz kontinuierlich.",
    "en": "A fuel canister for the fuel spray gun; once loaded it keeps the torch heating ore continuously.",
+   "es": "Un depósito para la pistola de combustible. Una vez cargado, calienta el mineral de forma continua.",
+   "fr": "Un réservoir pour le pistolet à combustible. Une fois chargé, il chauffe le minerai en continu.",
+   "ja": "燃料吹付銃用の燃料缶。装填すると鉱石を継続的に加熱できる。",
+   "ko": "연료 분사총에 맞는 연료통. 장전하면 광석을 계속 가열할 수 있다.",
+   "pt-BR": "Um recipiente para a pistola de combustível. Quando carregado, aquece o minério continuamente.",
+   "ru": "Канистра для топливного распылителя. После заправки непрерывно нагревает руду.",
    "zh-Hant": "與燃料噴槍配套的燃料罐，裝入後可供火槍持續加熱礦石。"
   },
   "names": {
-   "en": "Expanded Fuel Canister",
+   "de": "Großer Brennstoffbehälter",
+   "en": "High-Capacity Fuel Canister",
+   "es": "Depósito ampliado de combustible",
+   "fr": "Grand réservoir de combustible",
+   "ja": "大容量燃料缶",
+   "ko": "대용량 연료통",
+   "pt-BR": "Reservatório Ampliado de Combustível",
+   "ru": "Вместительный топливный баллон",
    "zh-Hant": "擴容燃料罐"
   }
  },
  "扩容高温燃料罐": {
   "descs": {
+   "de": "Ein Kraftstoffkanister für das Brennstoff-Spritzgerät. Eingesetzt erhitzt es Erz kontinuierlich.",
    "en": "A fuel canister for the fuel spray gun; once loaded it keeps the torch heating ore continuously.",
+   "es": "Un depósito para la pistola de combustible. Una vez cargado, calienta el mineral de forma continua.",
+   "fr": "Un réservoir pour le pistolet à combustible. Une fois chargé, il chauffe le minerai en continu.",
+   "ja": "燃料吹付銃用の燃料缶。装填すると鉱石を継続的に加熱できる。",
+   "ko": "연료 분사총에 맞는 연료통. 장전하면 광석을 계속 가열할 수 있다.",
+   "pt-BR": "Um recipiente para a pistola de combustível. Quando carregado, aquece o minério continuamente.",
+   "ru": "Канистра для топливного распылителя. После заправки непрерывно нагревает руду.",
    "zh-Hant": "與燃料噴槍配套的燃料罐，裝入後可供火槍持續加熱礦石。"
   },
   "names": {
-   "en": "Expanded High-Temperature Fuel Canister",
+   "de": "Großer Hochtemperatur-Brennstoffbehälter",
+   "en": "High-Capacity High-Temperature Fuel Canister",
+   "es": "Depósito ampliado de combustible de alta temperatura",
+   "fr": "Grand réservoir de combustible haute température",
+   "ja": "大容量高温燃料缶",
+   "ko": "대용량 고온 연료통",
+   "pt-BR": "Reservatório Ampliado de Combustível de Alta Temperatura",
+   "ru": "Вместительный баллон высокотемпературного топлива",
    "zh-Hant": "擴容高溫燃料罐"
   }
  },
  "抑制剂液罐": {
   "descs": {
+   "de": "Ein Kanister für das Sprühgerät. Er hemmt die Ausbreitung von Verfall, macht ihn aber nicht rückgängig.",
    "en": "A canister for the liquid sprayer. It suppresses the spread of corruption but cannot reverse it.",
-   "zh-Hant": "用於噴液裝置的一種液罐。\n能抑制腐化的擴散，但不能逆轉腐化。"
+   "es": "Un depósito para el pulverizador. Frena la propagación de la corrupción pero no la revierte.",
+   "fr": "Un réservoir pour le pulvérisateur. Il freine la corruption sans pouvoir l’inverser.",
+   "ja": "噴霧装置用の液缶。腐敗の拡散を抑えるが、元に戻すことはできない。",
+   "ko": "분사 장치용 액체통. 부패의 확산을 억제하지만 되돌릴 수는 없다.",
+   "pt-BR": "Um recipiente para o pulverizador. Freia a propagação da corrupção, mas não a reverte.",
+   "ru": "Канистра для распылителя. Сдерживает распространение скверны, но не обращает его.",
+   "zh-Hant": "用於噴液裝置的一種液罐。能抑制腐化的擴散，但不能逆轉腐化。"
   },
   "names": {
-   "en": "Inhibitor Canister",
+   "de": "Hemmstofftank",
+   "en": "Suppressant Canister",
+   "es": "Depósito de inhibidor",
+   "fr": "Réservoir d’inhibiteur",
+   "ja": "抑制剤スプレー缶",
+   "ko": "억제제 용액통",
+   "pt-BR": "Reservatório de Inibidor",
+   "ru": "Баллон с ингибитором",
    "zh-Hant": "抑制劑液罐"
   }
  },
@@ -693,11 +1057,25 @@
  },
  "普通修补脂罐": {
   "descs": {
+   "de": "Wird mit der Spritze verwendet.",
    "en": "Used with the syringe.",
+   "es": "Se usa con la jeringa.",
+   "fr": "S’utilise avec la seringue.",
+   "ja": "注射器に使う。",
+   "ko": "주사기에 사용한다.",
+   "pt-BR": "Usado com a seringa.",
+   "ru": "Используется со шприцем.",
    "zh-Hant": "用於注射器。"
   },
   "names": {
-   "en": "Basic Repair Grease Canister",
+   "de": "Gewöhnlicher Reparaturfettbehälter",
+   "en": "Ordinary Repair Grease Canister",
+   "es": "Depósito de grasa reparadora (común)",
+   "fr": "Réservoir de graisse réparatrice de qualité ordinaire",
+   "ja": "普通の補修グリース缶",
+   "ko": "보통 보수 그리스 통",
+   "pt-BR": "Reservatório de Graxa Reparadora Comum",
+   "ru": "Обычный баллон с ремонтной смазкой",
    "zh-Hant": "普通修補脂罐"
   }
  },
@@ -895,11 +1273,25 @@
  },
  "燃料罐": {
   "descs": {
+   "de": "Ein Kraftstoffkanister für das Brennstoff-Spritzgerät. Eingesetzt erhitzt es Erz kontinuierlich.",
    "en": "A fuel canister for the fuel spray gun; once loaded it keeps the torch heating ore continuously.",
+   "es": "Un depósito para la pistola de combustible. Una vez cargado, calienta el mineral de forma continua.",
+   "fr": "Un réservoir pour le pistolet à combustible. Une fois chargé, il chauffe le minerai en continu.",
+   "ja": "燃料吹付銃用の燃料缶。装填すると鉱石を継続的に加熱できる。",
+   "ko": "연료 분사총에 맞는 연료통. 장전하면 광석을 계속 가열할 수 있다.",
+   "pt-BR": "Um recipiente para a pistola de combustível. Quando carregado, aquece o minério continuamente.",
+   "ru": "Канистра для топливного распылителя. После заправки непрерывно нагревает руду.",
    "zh-Hant": "與燃料噴槍配套的燃料罐，裝入後可供火槍持續加熱礦石。"
   },
   "names": {
+   "de": "Brennstoffbehälter",
    "en": "Fuel Canister",
+   "es": "Depósito de combustible",
+   "fr": "Réservoir de combustible",
+   "ja": "燃料缶",
+   "ko": "연료통",
+   "pt-BR": "Reservatório de Combustível",
+   "ru": "Топливный баллон",
    "zh-Hant": "燃料罐"
   }
  },
@@ -1001,11 +1393,25 @@
  },
  "精钢锯条": {
   "descs": {
+   "de": "Eine mehrfach geschmiedete Feinstahlklinge; schneidet fast jedes Gestein und hält lange.",
    "en": "A repeatedly forged fine steel blade; cuts nearly all rock and lasts a long time.",
+   "es": "Una hoja de acero fino forjada repetidamente; corta casi toda roca y dura mucho.",
+   "fr": "Une lame en acier fin maintes fois forgée ; coupe presque toute roche et dure longtemps.",
+   "ja": "幾度も鍛えた精鋼ののこ刃。ほとんどの岩石を切れ、長持ちする。",
+   "ko": "거듭 단련한 정강 톱날. 대부분의 암석을 자르고 오래 간다.",
+   "pt-BR": "Uma lâmina de aço fino forjada repetidamente; corta quase toda rocha e dura muito.",
+   "ru": "Многократно кованое полотно из высококачественной стали; режет почти любой камень и служит долго.",
    "zh-Hant": "反覆鍛打的精鋼鋸條，能切開絕大多數岩石，且經久耐用。"
   },
   "names": {
-   "en": "Fine Steel Saw Blade",
+   "de": "Feinstahlsägeblatt",
+   "en": "Fine Steel Blade",
+   "es": "Hoja de sierra de acero refinado",
+   "fr": "Lame de scie en acier raffiné",
+   "ja": "精鋼のこ刃",
+   "ko": "고급 강철 톱날",
+   "pt-BR": "Lâmina de Aço Refinado",
+   "ru": "Полотно из высококачественной стали",
    "zh-Hant": "精鋼鋸條"
   }
  },
@@ -1107,11 +1513,25 @@
  },
  "腐化接种针": {
   "descs": {
+   "de": "Für den Messingdurchstecher. Injiziert Samen ins Erz und hinterlässt weiterlaufenden Verfall.",
    "en": "Used with the brass piercer. Injects seeds into ore, leaving corruption that keeps spreading.",
-   "zh-Hant": "用於黃銅穿刺器。\n將種子注入礦石，留下可以繼續擴散的腐化。"
+   "es": "Para el perforador de latón. Inyecta semillas en el mineral y deja una corrupción que sigue extendiéndose.",
+   "fr": "Pour le perceur en laiton. Injecte des graines dans le minerai et laisse une corruption qui se propage.",
+   "ja": "真鍮の穿刺器に使う。鉱石に種を注入し、広がり続ける腐敗を残す。",
+   "ko": "황동 천자기에 사용한다. 광석에 씨앗을 주입해 계속 퍼지는 부패를 남긴다.",
+   "pt-BR": "Para o perfurador de latão. Injeta sementes no minério e deixa corrupção que continua se espalhando.",
+   "ru": "Для латунного пробойника. Вводит семена в руду, оставляя распространяющуюся скверну.",
+   "zh-Hant": "用於黃銅穿刺器。將種子注入礦石，留下可以繼續擴散的腐化。"
   },
   "names": {
+   "de": "Verderbnis-Impfnadel",
    "en": "Corruption Inoculation Needle",
+   "es": "Aguja de inoculación de corrupción",
+   "fr": "Aiguille d’inoculation de corruption",
+   "ja": "腐化接種針",
+   "ko": "부패 접종침",
+   "pt-BR": "Agulha de Inoculação de Corrupção",
+   "ru": "Игла для прививки порчи",
    "zh-Hant": "腐化接種針"
   }
  },
@@ -1261,42 +1681,98 @@
  },
  "透照仪核心-品质": {
   "descs": {
+   "de": "Zeigt die Qualitätsverteilung im Erz.",
    "en": "Shows the quality distribution inside the ore.",
+   "es": "Muestra la distribución de calidad dentro del mineral.",
+   "fr": "Affiche la répartition de la qualité dans le minerai.",
+   "ja": "鉱石内部の品質分布を表示する。",
+   "ko": "광석 내부의 품질 분포를 표시한다.",
+   "pt-BR": "Mostra a distribuição de qualidade dentro do minério.",
+   "ru": "Показывает распределение качества внутри руды.",
    "zh-Hant": "顯示礦石內部的品質分布。"
   },
   "names": {
-   "en": "Fluoroscope Core - Quality",
+   "de": "Durchleuchterkern – Qualität",
+   "en": "Transilluminator Core - Quality",
+   "es": "Núcleo del transiluminador: calidad",
+   "fr": "Noyau de transilluminateur — Qualité",
+   "ja": "透視器コア・品質",
+   "ko": "투과 관측기 코어-품질",
+   "pt-BR": "Núcleo do Transiluminador: Qualidade",
+   "ru": "Ядро просвечивателя — качество",
    "zh-Hant": "透照儀核心-品質"
   }
  },
  "透照仪核心-矿物类型": {
   "descs": {
+   "de": "Zeigt die Mineralart im Erz.",
    "en": "Shows the mineral type inside the ore.",
+   "es": "Muestra el tipo de mineral dentro del mineral.",
+   "fr": "Affiche le type de minéral dans le minerai.",
+   "ja": "鉱石内部の鉱物種を表示する。",
+   "ko": "광석 내부의 광물 종류를 표시한다.",
+   "pt-BR": "Mostra o tipo de mineral dentro do minério.",
+   "ru": "Показывает тип минерала внутри руды.",
    "zh-Hant": "顯示礦石內部的礦物類型。"
   },
   "names": {
-   "en": "Fluoroscope Core - Mineral Type",
+   "de": "Durchleuchterkern – Mineraltyp",
+   "en": "Transilluminator Core - Mineral Type",
+   "es": "Núcleo del transiluminador: tipo de mineral",
+   "fr": "Noyau de transilluminateur — Type de minéral",
+   "ja": "透視器コア・鉱物の分類",
+   "ko": "투과 관측기 코어-광물 유형",
+   "pt-BR": "Núcleo do Transiluminador: Tipo de Mineral",
+   "ru": "Ядро просвечивателя — тип минерала",
    "zh-Hant": "透照儀核心-礦物類型"
   }
  },
  "透照仪核心-破损度": {
   "descs": {
+   "de": "Zeigt die Schadensverteilung im Erz.",
    "en": "Shows the damage distribution inside the ore.",
+   "es": "Muestra la distribución de daño dentro del mineral.",
+   "fr": "Affiche la répartition des dommages dans le minerai.",
+   "ja": "鉱石内部の損傷分布を表示する。",
+   "ko": "광석 내부의 손상도 분포를 표시한다.",
+   "pt-BR": "Mostra a distribuição de dano dentro do minério.",
+   "ru": "Показывает распределение повреждений внутри руды.",
    "zh-Hant": "顯示礦石內部的破損度分布。"
   },
   "names": {
-   "en": "Fluoroscope Core - Damage",
-   "zh-Hant": "透照儀核心-破損度"
+   "de": "Durchleuchterkern – Beschädigungsgrad",
+   "en": "Transilluminator Core — Damage",
+   "es": "Núcleo del transiluminador: grado de daño",
+   "fr": "Noyau de transilluminateur — Dégradation",
+   "ja": "透視器コア・損傷度",
+   "ko": "투과 관측기 코어 — 손상도",
+   "pt-BR": "Núcleo do Transiluminador: Danos",
+   "ru": "Ядро просвечивателя — повреждения",
+   "zh-Hant": "透照儀核心－破損度"
   }
  },
  "透照仪核心-颜色": {
   "descs": {
+   "de": "Zeigt die Farbverteilung im Erz.",
    "en": "Shows the color distribution inside the ore.",
+   "es": "Muestra la distribución de color dentro del mineral.",
+   "fr": "Affiche la répartition des couleurs dans le minerai.",
+   "ja": "鉱石内部の色分布を表示する。",
+   "ko": "광석 내부의 색 분포를 표시한다.",
+   "pt-BR": "Mostra a distribuição de cor dentro do minério.",
+   "ru": "Показывает распределение цвета внутри руды.",
    "zh-Hant": "顯示礦石內部的顏色分布。"
   },
   "names": {
-   "en": "Fluoroscope Core - Color",
-   "zh-Hant": "透照儀核心-顏色"
+   "de": "Durchleuchterkern – Farbe",
+   "en": "Transilluminator Core - Colour",
+   "es": "Núcleo del transiluminador: color",
+   "fr": "Noyau de transilluminateur — Couleur",
+   "ja": "透視器コア・色",
+   "ko": "투과 관측기 코어-색상",
+   "pt-BR": "Núcleo do Transiluminador: Cor",
+   "ru": "Ядро просвечивателя — цвет",
+   "zh-Hant": "透照儀核心－顏色"
   }
  },
  "通气管计划纪实": {
@@ -1349,41 +1825,97 @@
  },
  "酸液罐": {
   "descs": {
+   "de": "Ein Kanister für das Sprühgerät. Die Säure darin behandelt Mineralien mit schwacher Säureresistenz.",
    "en": "A canister for the liquid sprayer. The acid inside can treat minerals with weak acid resistance.",
-   "zh-Hant": "用於噴液裝置的一種液罐。\n其中存儲的酸液可用於處理酸抗性弱的礦物。"
+   "es": "Un depósito para el pulverizador. El ácido que contiene trata minerales con poca resistencia ácida.",
+   "fr": "Un réservoir pour le pulvérisateur. L’acide qu’il contient traite les minéraux peu résistants aux acides.",
+   "ja": "噴霧装置用の液缶。中の酸は酸耐性の弱い鉱物の処理に使える。",
+   "ko": "분사 장치용 액체통. 안의 산은 산 저항이 약한 광물 처리에 쓸 수 있다.",
+   "pt-BR": "Um recipiente para o pulverizador. O ácido dentro trata minerais com baixa resistência ácida.",
+   "ru": "Канистра для распылителя. Кислота внутри обрабатывает минералы со слабой кислотостойкостью.",
+   "zh-Hant": "用於噴液裝置的一種液罐。其中存儲的酸液可用於處理酸抗性弱的礦物。"
   },
   "names": {
+   "de": "Säuretank",
    "en": "Acid Canister",
+   "es": "Depósito de ácido",
+   "fr": "Réservoir d’acide",
+   "ja": "酸液スプレー缶",
+   "ko": "산성 용액통",
+   "pt-BR": "Reservatório de Ácido",
+   "ru": "Баллон с кислотой",
    "zh-Hant": "酸液罐"
   }
  },
  "金刚石锯条": {
   "descs": {
+   "de": "Ein Sägeblatt mit Diamant in der Schneide; nutzt sich schnell ab.",
    "en": "A saw blade with diamond set into the edge; wears quickly.",
+   "es": "Una hoja con diamante en el filo; se desgasta rápido.",
+   "fr": "Une lame dont le tranchant est garni de diamant ; s’use vite.",
+   "ja": "刃先にダイヤモンドを埋めたのこ刃。摩耗が早い。",
+   "ko": "날에 다이아몬드를 박은 톱날. 마모가 빠르다.",
+   "pt-BR": "Uma lâmina com diamante na borda; desgasta rápido.",
+   "ru": "Полотно с алмазной кромкой; быстро изнашивается.",
    "zh-Hant": "刃口嵌著金剛石的鋸條，磨損較快。"
   },
   "names": {
-   "en": "Diamond Saw Blade",
+   "de": "Diamantsägeblatt",
+   "en": "Diamond Blade",
+   "es": "Hoja de sierra de diamante",
+   "fr": "Lame de scie diamantée",
+   "ja": "ダイヤモンドのこ刃",
+   "ko": "다이아몬드 톱날",
+   "pt-BR": "Lâmina de Diamante",
+   "ru": "Алмазное полотно",
    "zh-Hant": "金剛石鋸條"
   }
  },
  "钢锯条": {
   "descs": {
+   "de": "Ein Sägeblatt mit ausgewogener Härte und Lebensdauer; geeignet für Gestein.",
    "en": "A saw blade balancing hardness and lifespan; suited to working rock.",
+   "es": "Una hoja de sierra que equilibra dureza y vida útil; adecuada para trabajar roca.",
+   "fr": "Une lame de scie équilibrant dureté et durée de vie ; adaptée au travail de la roche.",
+   "ja": "硬さと寿命のバランスを取ったのこ刃。岩石の加工に向く。",
+   "ko": "경도와 수명의 균형을 맞춘 톱날. 암석 가공에 적합하다.",
+   "pt-BR": "Uma lâmina de serra que equilibra dureza e vida útil; adequada para trabalhar rocha.",
+   "ru": "Полотно, сочетающее твёрдость и долговечность; подходит для обработки камня.",
    "zh-Hant": "兼顧硬度與壽命的鋸條，適合加工岩石。"
   },
   "names": {
-   "en": "Steel Saw Blade",
+   "de": "Stahlsägeblatt",
+   "en": "Steel Fretsaw Blade",
+   "es": "Hoja de sierra de acero",
+   "fr": "Lame de scie en acier",
+   "ja": "鋼のこ刃",
+   "ko": "강철 톱날",
+   "pt-BR": "Lâmina de Serra de Aço",
+   "ru": "Стальное полотно",
    "zh-Hant": "鋼鋸條"
   }
  },
  "铁锯条": {
   "descs": {
+   "de": "Ein robustes Standard-Sägeblatt; geeignet für Gestein geringer Härte.",
    "en": "A durable standard saw blade; suited to low-hardness rock.",
+   "es": "Una hoja estándar resistente; adecuada para roca de baja dureza.",
+   "fr": "Une lame standard robuste ; adaptée à la roche peu dure.",
+   "ja": "丈夫な標準ののこ刃。硬度の低い岩石の加工に向く。",
+   "ko": "튼튼한 표준 톱날. 경도가 낮은 암석 가공에 적합하다.",
+   "pt-BR": "Uma lâmina padrão resistente; adequada para rocha de baixa dureza.",
+   "ru": "Прочное стандартное полотно; подходит для камня низкой твёрдости.",
    "zh-Hant": "耐用的普通鋸條，適合加工低硬度岩石。"
   },
   "names": {
+   "de": "Eisensägeblatt",
    "en": "Iron Saw Blade",
+   "es": "Hoja de sierra de hierro",
+   "fr": "Lame de scie en fer",
+   "ja": "鉄のこ刃",
+   "ko": "철 톱날",
+   "pt-BR": "Lâmina de Serra de Ferro",
+   "ru": "Железное пильное полотно",
    "zh-Hant": "鐵鋸條"
   }
  },
@@ -1509,11 +2041,25 @@
  },
  "高温燃料罐": {
   "descs": {
+   "de": "Ein Kraftstoffkanister für das Brennstoff-Spritzgerät. Eingesetzt erhitzt es Erz kontinuierlich.",
    "en": "A fuel canister for the fuel spray gun; once loaded it keeps the torch heating ore continuously.",
+   "es": "Un depósito para la pistola de combustible. Una vez cargado, calienta el mineral de forma continua.",
+   "fr": "Un réservoir pour le pistolet à combustible. Une fois chargé, il chauffe le minerai en continu.",
+   "ja": "燃料吹付銃用の燃料缶。装填すると鉱石を継続的に加熱できる。",
+   "ko": "연료 분사총에 맞는 연료통. 장전하면 광석을 계속 가열할 수 있다.",
+   "pt-BR": "Um recipiente para a pistola de combustível. Quando carregado, aquece o minério continuamente.",
+   "ru": "Канистра для топливного распылителя. После заправки непрерывно нагревает руду.",
    "zh-Hant": "與燃料噴槍配套的燃料罐，裝入後可供火槍持續加熱礦石。"
   },
   "names": {
+   "de": "Hochtemperatur-Brennstoffbehälter",
    "en": "High-Temperature Fuel Canister",
+   "es": "Depósito de combustible de alta temperatura",
+   "fr": "Réservoir de combustible haute température",
+   "ja": "高温燃料缶",
+   "ko": "고온 연료통",
+   "pt-BR": "Reservatório de Combustível de Alta Temperatura",
+   "ru": "Баллон высокотемпературного топлива",
    "zh-Hant": "高溫燃料罐"
   }
  },
@@ -1543,11 +2089,25 @@
  },
  "黑金刚锯条": {
   "descs": {
+   "de": "Mit schwarzem Diamantkorn besetzt; schneidet fast alles, nutzt sich aber schnell ab.",
    "en": "A saw blade edged with black diamond grit; almost nothing it cannot cut, and it wears quickly.",
+   "es": "Con grano de diamante negro; corta casi todo pero se desgasta rápido.",
+   "fr": "Garni de grains de diamant noir ; coupe presque tout mais s’use vite.",
+   "ja": "刃先に黒ダイヤの粒を埋めたのこ刃。切れない宝石はほぼ無いが摩耗が早い。",
+   "ko": "날에 흑다이아몬드 입자를 박았다. 거의 모든 보석을 자르지만 마모가 빠르다.",
+   "pt-BR": "Com grão de diamante negro; corta quase tudo, mas desgasta rápido.",
+   "ru": "С зерном чёрного алмаза; режет почти всё, но быстро изнашивается.",
    "zh-Hant": "刃口嵌著黑金剛碎粒，幾乎沒有切不開的寶石，磨損較快。"
   },
   "names": {
+   "de": "Sägeblatt aus schwarzem Diamant",
    "en": "Black Diamond Saw Blade",
+   "es": "Hoja de sierra de diamante negro",
+   "fr": "Lame de scie en diamant noir",
+   "ja": "ブラックダイヤモンドののこ刃",
+   "ko": "블랙 다이아몬드 톱날",
+   "pt-BR": "Lâmina de Serra de Diamante Negro",
+   "ru": "Полотно с чёрным алмазом",
    "zh-Hant": "黑金剛鋸條"
   }
  },

@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""收集嗜好品/工具里出现的属性名，查它们的官方英文，生成 src/data/attrs-i18n.json。
+"""生成嗜好品/工具的效果属性名多语言表（src/data/attrs-i18n.json）。
 
-这些属性名（饰品售价、矿潮与矿荒预报天数…）与矿物效果名不是同一套，
-locres 里能查到就取官方译名，查不到的手写。
+这些属性名和矿物效果名不是同一套，但大部分在 localization.json 里能查到官方译名。
+查不到的手写（目前只有「觉知条直接上涨一个档位」这一条是描述性的）。
 """
 import json
 import pathlib
@@ -10,29 +10,32 @@ import re
 
 DATA = pathlib.Path(r'F:\wiki\src\data')
 LOC = json.loads((DATA / 'localization.json').read_text(encoding='utf-8'))
+LANGS = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR']
 
-# 手写兜底（游戏里查不到或查到的不是我们要的意思时用）
+# locres 里查不到的，手写全 9 种
 MANUAL = {
-    '饰品售价': 'Jewellery Sale Price',
-    '矿石售价': 'Ore Sale Price',
-    '全局售价': 'Overall Sale Price',
-    '委托声望': 'Commission Reputation',
-    '矿潮与矿荒预报天数': 'Ore Tide & Famine Forecast Days',
-    '矿石收购偏好预报天数': 'Ore Buyer Preference Forecast Days',
-    '刻面完成加分': 'Facet Completion Score Bonus',
-    '综合破坏效率': 'Overall Break Efficiency',
-    '矿石工具加工范围': 'Ore Tool Processing Range',
-    '矿石工具使用速度': 'Ore Tool Use Speed',
-    '矿石鉴定速度': 'Ore Appraisal Speed',
-    '觉知污染抗性': 'Awareness Taint Resistance',
-    '觉知上限': 'Max Awareness',
-    '经验获取速度': 'Experience Gain Rate',
-    '工具耐久节约概率': 'Tool Durability Saving Chance',
-    '消耗品使用节约概率': 'Chance to Save Consumables on Use',
-    '加工耗时': 'Processing Time',
-    '精力上限': 'Max Stamina',
-    '血量上限': 'Max Health',
-    '觉知条直接上涨一个档位': 'The Awareness bar rises by one full segment',
+    '觉知条直接上涨一个档位': {
+        'en': 'The Awareness bar rises by one full segment',
+        'zh-Hant': '覺知條直接上漲一個檔位',
+        'ja': '覚知ゲージが一段階上がる',
+        'ko': '각성도 게이지가 한 단계 상승',
+        'de': 'Der Bewusstseinsbalken steigt um ein Segment',
+        'fr': 'La barre de Conscience monte d’un cran',
+        'es': 'La barra de Conciencia sube un nivel',
+        'ru': 'Шкала осознания поднимается на одно деление',
+        'pt-BR': 'A barra de Consciência sobe um nível',
+    },
+    '委托声望': {
+        'en': 'Commission Reputation',
+        'zh-Hant': '委託聲望',
+        'ja': '依頼の声望',
+        'ko': '의뢰 명성',
+        'de': 'Auftragsruf',
+        'fr': 'Réputation de commande',
+        'es': 'Reputación de encargo',
+        'ru': 'Репутация за заказы',
+        'pt-BR': 'Reputação de Encomenda',
+    },
 }
 
 zh_index = {}
@@ -53,21 +56,31 @@ for f in ('indulgences.json', 'tools.json'):
                 attrs.add(a)
 
 out = {}
+missing = []
 for a in sorted(attrs):
-    row = {}
-    loc_row = zh_index.get(a)
-    for L in ('en', 'zh-Hant'):
-        if loc_row and (loc_row.get(L) or '').strip():
-            row[L] = re.sub(r'<[^>]*>', '', loc_row[L]).strip()
-    if a in MANUAL and not row.get('en'):
-        row['en'] = MANUAL[a]
-    out[a] = row
+    if a in MANUAL:
+        out[a] = dict(MANUAL[a])
+        continue
+    row = zh_index.get(a)
+    got = {}
+    if row:
+        for L in LANGS:
+            v = re.sub(r'<[^>]*>', '', (row.get(L) or '')).strip()
+            if v:
+                got[L] = v
+    if len(got) >= 6:
+        out[a] = got
+    else:
+        out[a] = {}
+        missing.append(a)
 
 (DATA / 'attrs-i18n.json').write_text(
     json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
 
 lines = [f'attrs-i18n.json: {len(out)} 个属性名']
+if missing:
+    lines.append('  本地化里缺（会回退中文）: ' + ', '.join(missing))
 for a, r in out.items():
-    lines.append(f"  {a:22s} en={r.get('en') or '(缺)'}  hant={r.get('zh-Hant') or '(缺)'}")
+    lines.append(f"  {a:22s} ja={r.get('ja') or '(缺)'}")
 pathlib.Path(r'F:\wiki\_attrs_i18n.txt').write_text('\n'.join(lines), encoding='utf-8')
 print('done')

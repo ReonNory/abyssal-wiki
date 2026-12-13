@@ -5,21 +5,20 @@ import starlight from '@astrojs/starlight';
 import { MINERAL_CATEGORIES } from './src/data/mineral-categories.js';
 import sidebarHant from './src/data/sidebar-labels.json';
 
-// 侧边栏的中文 label -> 繁体写法（scripts/build-sidebar-labels.py 生成，优先取游戏官方译名）。
-// Starlight 的 sidebar 只支持逐条写 translations，这里在定义完数组后统一套一层，
-// 省得 54 条各写一遍。以后加了新条目，重跑那个脚本就会带上。
+// 侧边栏的中文 label -> 各语言（scripts/build-sidebar-labels.py 生成，优先取游戏官方译名）。
+// Starlight 的 sidebar 只支持逐条写 translations，这里在定义完数组后统一套一层。
 function withHant(items) {
 	return items.map((it) => {
 		const out = { ...it };
 		const row = it.label ? sidebarHant[it.label] : undefined;
-		if (row) {
+		if (row && typeof row === 'object') {
 			const tr = { ...(it.translations ?? {}) };
-			// 注意 key 用 'zh-TW'：Starlight 的 translations 是按 locales 里的 lang 字段匹配的，
-			// 而繁体的 lang 是 zh-TW（locale key 才是 zh-Hant）
-			const hant = typeof row === 'string' ? row : row['zh-Hant'];
-			const en = typeof row === 'string' ? undefined : row.en;
-			if (hant) tr['zh-TW'] = hant;
-			if (en && !tr.en) tr.en = en;
+			for (const [lang, value] of Object.entries(row)) {
+				// 注意 key 用 'zh-TW'：Starlight 按 locales 里的 lang 字段匹配，
+				// 繁体的 lang 是 zh-TW（locale key 才是 zh-Hant）
+				const key = lang === 'zh-Hant' ? 'zh-TW' : lang;
+				if (value && !tr[key]) tr[key] = value;
+			}
 			if (Object.keys(tr).length) out.translations = tr;
 		}
 		if (Array.isArray(it.items)) out.items = withHant(it.items);

@@ -18,217 +18,585 @@
   "zh-Hant": "Русский"
  },
  "“茶商”卡玛拉·萨赫尼": {
+  "de": "„Teehändlerin“ Kamala Sahni",
   "en": "\"Tea Merchant\" Kamala Sahni",
+  "es": "«Comerciante de té» Kamala Sahni",
+  "fr": "« Marchande de thé » Kamala Sahni",
+  "ja": "「茶商」カマラ・サフニ",
+  "ko": "\"차 상인\" 카말라 사니",
+  "pt-BR": "Kamala Sahni, \"Comerciante de Chá\"",
+  "ru": "«Торговка чаем» Камала Сахни",
   "zh-Hant": "「茶商」卡瑪拉·薩赫尼"
  },
  "侵入体清除工头": {
+  "de": "Vorarbeiter der Intrusionsräumung",
   "en": "Intrusion Removal Foreman",
+  "es": "Capataz de retirada de entidades intrusas",
+  "fr": "Contremaître du déblaiement des intrusions",
+  "ja": "貫入体撤去の職長",
+  "ko": "침입체 철거반장",
+  "pt-BR": "Encarregado da Remoção de Rochas Intrusas",
+  "ru": "Бригадир по удалению вторгшихся камней",
   "zh-Hant": "侵入體清除工頭"
  },
  "信鼠训练师": {
+  "de": "Briefrattentrainer",
   "en": "Courier Rat Trainer",
+  "es": "Adiestrador de ratas mensajeras",
+  "fr": "Dresseur de rats messagers",
+  "ja": "伝書ネズミの調教師",
+  "ko": "전서쥐 조련사",
+  "pt-BR": "Treinador de Ratos-Correio",
+  "ru": "Дрессировщик почтовых крыс",
   "zh-Hant": "信鼠訓練師"
  },
  "俱乐部供货人": {
+  "de": "Klublieferant",
   "en": "Club Supplier",
+  "es": "Proveedor del club",
+  "fr": "Fournisseur du club",
+  "ja": "クラブの納入業者",
+  "ko": "클럽 공급상",
+  "pt-BR": "Fornecedor do Clube",
+  "ru": "Поставщик клуба",
   "zh-Hant": "俱樂部供貨人"
  },
  "其他客人": {
   "zh-Hant": "其他客人"
  },
  "其他知识": {
+  "de": "Weiteres Wissen",
+  "en": "Miscellanea",
+  "es": "Otros conocimientos",
+  "fr": "Autres connaissances",
+  "ja": "その他の知識",
+  "ko": "기타 지식",
+  "pt-BR": "Outros Conhecimentos",
+  "ru": "Прочие знания",
   "zh-Hant": "其他知識"
  },
  "内贼": {
+  "de": "Betriebsspion",
   "en": "Inside Man",
+  "es": "Topo",
+  "fr": "Rat d'entreprise",
+  "ja": "内部の裏切り者",
+  "ko": "내부 도둑",
+  "pt-BR": "Negociante Interno",
+  "ru": "Крыса компании",
   "zh-Hant": "內賊"
  },
  "刚玉": {
+  "de": "Korund",
   "en": "Corundum",
+  "es": "Corindón",
+  "fr": "Corindon",
+  "ja": "剛玉",
+  "ko": "강옥",
+  "pt-BR": "Coríndon",
+  "ru": "Корунд",
   "zh-Hant": "剛玉"
  },
  "刻面加工": {
   "zh-Hant": "刻面加工"
  },
  "卖书的放贷人": {
+  "de": "Geldverleiher und Buchhändler",
   "en": "Book-selling Moneylender",
+  "es": "El prestamista librero",
+  "fr": "Le prêteur libraire",
+  "ja": "本を売る金貸し",
+  "ko": "책 파는 대금업자",
+  "pt-BR": "Credor Livreiro",
+  "ru": "Книготорговец-ростовщик",
   "zh-Hant": "賣書的放貸人"
  },
  "原矿商人": {
+  "de": "Erzhändler",
+  "en": "Ore Merchant",
+  "es": "Comerciante de mineral en bruto",
+  "fr": "Marchand de minerai brut",
+  "ja": "原石商人",
+  "ko": "원광 상인",
+  "pt-BR": "Comerciante de Minério Bruto",
+  "ru": "Торговец рудой",
   "zh-Hant": "原礦商人"
  },
  "大图书馆颜料师": {
+  "de": "Pigmentmacher der Großen Bibliothek",
   "en": "Great Library Pigment Master",
+  "es": "Pigmentador de la Gran Biblioteca",
+  "fr": "Préparateur de pigments de la Grande Bibliothèque",
+  "ja": "大図書館の顔料師",
+  "ko": "대도서관 안료 장인",
+  "pt-BR": "Mestre de Pigmentos da Grande Biblioteca",
+  "ru": "Изготовитель пигментов Великой библиотеки",
   "zh-Hant": "大圖書館顏料師"
  },
  "奥利弗，遗物收购人": {
+  "de": "Oliver, Reliktaufkäufer",
   "en": "Oliver, Relic Buyer",
+  "es": "Oliver, Comprador de Reliquias",
+  "fr": "Oliver, acheteur de reliques",
+  "ja": "オリバー（遺物買取人）",
+  "ko": "올리버, 유물 매입자",
+  "pt-BR": "Oliver, Comprador de Relíquias",
+  "ru": "Оливер, скупщик реликвий",
   "zh-Hant": "奧利弗，遺物收購人"
  },
  "委托人": {
+  "de": "Auftraggeber",
+  "en": "Client",
+  "es": "Cliente de encargos",
+  "fr": "Client",
+  "ja": "依頼人",
+  "ko": "의뢰인",
+  "pt-BR": "Cliente de encomendas",
+  "ru": "Заказчик",
   "zh-Hant": "委託人"
  },
  "威廉明娜，寰茵目录长": {
+  "de": "Wilhelmina, Leiterin des Vasternity-Katalogs",
   "en": "Wilhelmina, Catalog Master of Vasternity",
+  "es": "Guillermina, directora del Catálogo de Vasternidad",
+  "fr": "Wilhelmine, responsable du Catalogue de Vasternité",
+  "ja": "ウィルヘルミナ（カンユイン目録長）",
+  "ko": "빌헬미나, 환인 목록 책임자",
+  "pt-BR": "Wilhelmina, Chefe do Catálogo de Vasternity",
+  "ru": "Вильгельмина, заведующая Каталогом Хуаньиня",
   "zh-Hant": "威廉明娜，寰茵目錄長"
  },
  "宝石饲育者": {
+  "de": "Edelsteinzüchter",
   "en": "Gem Breeder",
+  "es": "Criador de gemas",
+  "fr": "Éleveur de gemmes",
+  "ja": "宝石の飼育者",
+  "ko": "보석 사육사",
+  "pt-BR": "Criador de Gemas",
+  "ru": "Заводчик самоцветов",
   "zh-Hant": "寶石飼育者"
  },
  "岩石": {
+  "de": "Gestein",
   "en": "Rock",
+  "es": "Roca",
+  "fr": "Roche",
+  "ja": "岩石",
+  "ko": "암석",
+  "pt-BR": "Rocha",
+  "ru": "Порода",
   "zh-Hant": "岩石"
  },
  "废料": {
+  "de": "Altmaterial",
   "en": "Scrap",
+  "es": "Desechos",
+  "fr": "Débris",
+  "ja": "廃材",
+  "ko": "폐자재",
+  "pt-BR": "Resíduos",
+  "ru": "Отходы",
   "zh-Hant": "廢料"
  },
  "异物": {
+  "de": "Fremdkörper",
+  "en": "Oddities",
+  "es": "Objetos extraños",
+  "fr": "Corps étranger",
+  "ja": "異物",
+  "ko": "이물질",
+  "pt-BR": "Estranhezas",
+  "ru": "Инородный предмет",
   "zh-Hant": "異物"
  },
  "异象研究者": {
+  "de": "Anomalieforscher",
   "en": "Anomaly Researcher",
+  "es": "Investigador de Anomalías",
+  "fr": "Chercheur en anomalies",
+  "ja": "異象の研究者",
+  "ko": "이상 연구자",
+  "pt-BR": "Pesquisador de Anomalias",
+  "ru": "Исследователь аномалий",
   "zh-Hant": "異象研究者"
  },
  "异质": {
+  "de": "Andersartigkeit",
   "en": "Otherness",
+  "es": "Otredad",
+  "fr": "Altérité",
+  "ja": "異質",
+  "ko": "이질",
+  "pt-BR": "Alteridade",
+  "ru": "Инородное вещество",
   "zh-Hant": "異質"
  },
  "成就": {
   "zh-Hant": "成就"
  },
  "抱匣人": {
+  "de": "Der Kassettenträger",
   "en": "The Case Bearer",
+  "es": "El portador del estuche",
+  "fr": "Le porteur de coffret",
+  "ja": "小箱を抱えた人",
+  "ko": "함을 안은 사람",
+  "pt-BR": "Homem com o Estojo",
+  "ru": "Человек с ларцом",
   "zh-Hant": "抱匣人"
  },
  "收藏家": {
+  "de": "Sammler",
   "en": "Collector",
+  "es": "Coleccionista",
+  "fr": "Collectionneur",
+  "ja": "収集家",
+  "ko": "수집가",
+  "pt-BR": "Colecionador",
+  "ru": "Коллекционер",
   "zh-Hant": "收藏家"
  },
  "收购商": {
+  "de": "Aufkäufer",
+  "en": "Buyer",
+  "es": "Comprador",
+  "fr": "Acheteur",
+  "ja": "買取商",
+  "ko": "매입상",
+  "pt-BR": "Comprador",
+  "ru": "Скупщик",
   "zh-Hant": "收購商"
  },
  "日本語": {
   "zh-Hant": "日本語"
  },
  "杂货商": {
+  "de": "Gemischtwarenhändler",
+  "en": "Chandler",
+  "es": "Tendero",
+  "fr": "Marchand de produits divers",
+  "ja": "雑貨商",
+  "ko": "잡화상",
+  "pt-BR": "Vendedor de Artigos Diversos",
+  "ru": "Торговец разными товарами",
   "zh-Hant": "雜貨商"
  },
  "梅森，工具商": {
+  "de": "Mason, Werkzeughändler",
   "en": "Mason, Ironmonger",
+  "es": "Mason, comerciante de herramientas",
+  "fr": "Mason, marchand d'outils",
+  "ja": "メイソン（道具商）",
+  "ko": "메이슨, 도구 상인",
+  "pt-BR": "Mason, Comerciante de Ferramentas",
+  "ru": "Мейсон, торговец инструментами",
   "zh-Hant": "梅森，工具商"
  },
  "水晶": {
+  "de": "Quarz",
   "en": "Crystal",
+  "es": "Cuarzo",
+  "fr": "Cristal",
+  "ja": "水晶",
+  "ko": "수정",
+  "pt-BR": "Cristal",
+  "ru": "Кристалл",
   "zh-Hant": "水晶"
  },
  "水晶商人": {
+  "de": "Kristallhändler",
   "en": "Crystalmonger",
+  "es": "Comerciante de cuarzo",
+  "fr": "Marchand de cristaux",
+  "ja": "水晶商人",
+  "ko": "수정 상인",
+  "pt-BR": "Comerciante de Cristais",
+  "ru": "Торговец кристаллами",
   "zh-Hant": "水晶商人"
  },
  "清垢工": {
+  "de": "Rohrreiniger",
   "en": "Pipe Descaler",
+  "es": "Desincrustador de tuberías",
+  "fr": "Détartreur de conduites",
+  "ja": "配管の垢取り職人",
+  "ko": "배관 관석 청소부",
+  "pt-BR": "Limpador de Tubulações",
+  "ru": "Чистильщик труб",
   "zh-Hant": "清垢工"
  },
  "灰衣来客": {
+  "de": "Gast in Grau",
   "en": "Grey-Clad Visitor",
+  "es": "Visitante de gris",
+  "fr": "Visiteur en gris",
+  "ja": "灰衣の客",
+  "ko": "회색 옷을 입은 손님",
+  "pt-BR": "Visitante de Cinza",
+  "ru": "Посетитель в сером",
   "zh-Hant": "灰衣來客"
  },
  "特许供货代表": {
+  "de": "Konzessionierter Liefervertreter",
   "en": "Licensed Supply Agent",
+  "es": "Representante de suministro autorizado",
+  "fr": "Représentant des fournisseurs agréés",
+  "ja": "認定供給業者の代表",
+  "ko": "특별 공급권 대표",
+  "pt-BR": "Representante de Fornecimento Licenciado",
+  "ru": "Уполномоченный представитель поставщика",
   "zh-Hant": "特許供貨代表"
  },
  "玉石商人": {
+  "de": "Jadehändler",
   "en": "Jademonger",
+  "es": "Comerciante de Jade",
+  "fr": "Marchand de jade",
+  "ja": "玉石商人",
+  "ko": "옥석 상인",
+  "pt-BR": "Comerciante de Jade",
+  "ru": "Торговец нефритом",
   "zh-Hant": "玉石商人"
  },
  "珠宝匠常识": {
+  "de": "Grundwissen für Juweliere",
+  "en": "Lapidary's Lore",
+  "es": "Nociones de lapidaria",
+  "fr": "Savoirs du lapidaire",
+  "ja": "宝石職人の基礎知識",
+  "ko": "보석 세공사의 상식",
+  "pt-BR": "Conhecimentos do Lapidário",
+  "ru": "Основы ремесла огранщика",
   "zh-Hant": "珠寶匠常識"
  },
  "生体组织": {
+  "de": "Biologisches Gewebe",
   "en": "Living Tissue",
+  "es": "Tejido orgánico",
+  "fr": "Tissus organiques",
+  "ja": "生体組織",
+  "ko": "생체 조직",
+  "pt-BR": "Tecido Vivo",
+  "ru": "Биологическая ткань",
   "zh-Hant": "生體組織"
  },
  "矿工代表": {
+  "de": "Bergmannsvertreter",
   "en": "Miners' Delegate",
+  "es": "Representante de los mineros",
+  "fr": "Représentant des mineurs",
+  "ja": "鉱夫の代表",
+  "ko": "광부 대표",
+  "pt-BR": "Representante dos Mineiros",
+  "ru": "Представитель шахтёров",
   "zh-Hant": "礦工代表"
  },
  "矿权继承人": {
+  "de": "Erbin der Schürfrechte",
   "en": "Mining Rights Heiress",
+  "es": "Heredera de la concesión minera",
+  "fr": "Héritière d’une concession minière",
+  "ja": "採掘権の相続人",
+  "ko": "채굴권 상속인",
+  "pt-BR": "Herdeira dos Direitos de Lavra",
+  "ru": "Наследница прав на добычу",
   "zh-Hant": "礦權繼承人"
  },
  "矿物": {
+  "de": "Mineral",
+  "en": "Minerals",
+  "es": "Mineral",
+  "fr": "Minéraux",
+  "ja": "鉱物",
+  "ko": "광물",
+  "pt-BR": "Minerais",
+  "ru": "Минералы",
   "zh-Hant": "礦物"
  },
  "矿物属性": {
+  "de": "Mineraleigenschaften",
+  "en": "Mineral Properties",
+  "es": "Propiedades del Mineral",
+  "fr": "Propriétés du minéral",
+  "ja": "鉱物の特性",
+  "ko": "광물 속성",
+  "pt-BR": "Propriedades dos Minerais",
+  "ru": "Свойства минералов",
   "zh-Hant": "礦物屬性"
  },
  "矿物猎人": {
+  "de": "Mineralienjäger",
   "en": "Mineral Hunter",
+  "es": "Cazador de minerales",
+  "fr": "Chasseur de minéraux",
+  "ja": "鉱物ハンター",
+  "ko": "광물 사냥꾼",
+  "pt-BR": "Caçador de Minerais",
+  "ru": "Охотник за минералами",
   "zh-Hant": "礦物獵人"
  },
  "矿石异象": {
+  "de": "Erzanomalien",
+  "en": "Ore Anomalies",
+  "es": "Anomalías de las menas",
+  "fr": "Anomalies du minerai",
+  "ja": "鉱石の異象",
+  "ko": "광석 이상",
+  "pt-BR": "Anomalias do Minério",
+  "ru": "Рудные аномалии",
   "zh-Hant": "礦石異象"
  },
  "矿石收购商": {
+  "de": "Erzaufkäufer",
   "en": "Ore Buyer",
+  "es": "Comprador de Minerales",
+  "fr": "Acheteur de minerai",
+  "ja": "鉱石買取商",
+  "ko": "광석 매입상",
+  "pt-BR": "Comprador de Minério",
+  "ru": "Скупщик руды",
   "zh-Hant": "礦石收購商"
  },
  "简体中文": {
   "zh-Hant": "簡體中文"
  },
  "类玉宝石": {
+  "de": "Jadeähnlicher Edelstein",
   "en": "Jadelike Gems",
+  "es": "Gema similar al jade",
+  "fr": "Gemme de type jade",
+  "ja": "ヒスイ系の宝石",
+  "ko": "유사옥 보석",
+  "pt-BR": "Gemas Semelhantes ao Jade",
+  "ru": "Нефритоподобный драгоценный камень",
   "zh-Hant": "類玉寶石"
  },
  "繁體中文": {
   "zh-Hant": "繁體中文"
  },
  "缎白夫人": {
+  "de": "Madame Seidenweiß",
   "en": "Satin-White Lady",
+  "es": "Señora Satén Blanco",
+  "fr": "Madame Satin Blanc",
+  "ja": "緞白夫人",
+  "ko": "단백 부인",
+  "pt-BR": "Dama Branca de Cetim",
+  "ru": "Госпожа Атласная Белизна",
   "zh-Hant": "緞白夫人"
  },
  "考古学者": {
+  "de": "Archäologe",
   "en": "Archaeologist",
+  "es": "Arqueólogo",
+  "fr": "Archéologue",
+  "ja": "考古学者",
+  "ko": "고고학자",
+  "pt-BR": "Arqueólogo",
+  "ru": "Археолог",
   "zh-Hant": "考古學者"
  },
  "莱因霍尔德，前跛行者": {
+  "de": "Reinhold, ehemaliger Hinkender",
   "en": "Reinhold, Former Limper",
+  "es": "Reinhold, antiguo miembro de los Cojos",
+  "fr": "Reinhold, ancien Boiteux",
+  "ja": "ラインホルト（元跛行者）",
+  "ko": "라인홀트, 전직 절름발이",
+  "pt-BR": "Reinhold, Ex-Manco",
+  "ru": "Рейнгольд, бывший хромоногий",
   "zh-Hant": "萊因霍爾德，前跛行者"
  },
  "货源": {
   "zh-Hant": "貨源"
  },
  "贱金属": {
+  "de": "Unedles Metall",
   "en": "Base Metals",
+  "es": "Metal base",
+  "fr": "Métaux communs",
+  "ja": "卑金属",
+  "ko": "비귀금속",
+  "pt-BR": "Metais Comuns",
+  "ru": "Неблагородные металлы",
   "zh-Hant": "賤金屬"
  },
  "贵晶": {
+  "de": "Edelkristall",
   "en": "Noble Crystal",
+  "es": "Cristal noble",
+  "fr": "Cristal précieux",
+  "ja": "貴晶",
+  "ko": "귀정",
+  "pt-BR": "Cristal Nobre",
+  "ru": "Драгоценный кристалл",
   "zh-Hant": "貴晶"
  },
  "贵金属": {
+  "de": "Edelmetall",
   "en": "Precious Metals",
+  "es": "Metal precioso",
+  "fr": "Métaux précieux",
+  "ja": "貴金属",
+  "ko": "귀금속",
+  "pt-BR": "Metais Preciosos",
+  "ru": "Благородные металлы",
   "zh-Hant": "貴金屬"
  },
  "通气管样本中间人": {
+  "de": "Probenhändler des Schnorchelprojekts",
   "en": "Snorkel Sample Broker",
+  "es": "Intermediario de muestras del Proyecto Esnórquel",
+  "fr": "Intermédiaire en échantillons du projet Tuba",
+  "ja": "シュノーケル計画の試料仲買人",
+  "ko": "통기관 계획 표본 중개인",
+  "pt-BR": "Intermediário de amostras do Projeto Tubo de Respiração",
+  "ru": "Посредник по образцам проекта «Шноркель»",
   "zh-Hant": "通氣管樣本中間人"
  },
  "遗物": {
+  "de": "Relikt",
+  "en": "Relics",
+  "es": "Reliquia",
+  "fr": "Reliques",
+  "ja": "遺物",
+  "ko": "유물",
+  "pt-BR": "Relíquias",
+  "ru": "Реликвия",
   "zh-Hant": "遺物"
  },
  "金刚石": {
+  "de": "Diamant",
   "en": "Diamond",
+  "es": "Diamante",
+  "fr": "Diamant",
+  "ja": "金剛石",
+  "ko": "다이아몬드",
+  "pt-BR": "Diamante",
+  "ru": "Алмаз",
   "zh-Hant": "金剛石"
  },
  "集市商人": {
+  "de": "Markthändler",
   "en": "Terracotta Trader",
+  "es": "Comerciante del mercado",
+  "fr": "Marchand du bazar",
+  "ja": "市場の商人",
+  "ko": "장터 상인",
+  "pt-BR": "Comerciante do Mercado Terracota",
+  "ru": "Рыночный торговец",
   "zh-Hant": "集市商人"
  },
  "香水大师": {
+  "de": "Meisterparfümeur",
   "en": "Master Perfumer",
+  "es": "Maestro perfumista",
+  "fr": "Maître parfumeur",
+  "ja": "調香の名匠",
+  "ko": "조향의 대가",
+  "pt-BR": "Mestre Perfumista",
+  "ru": "Мастер-парфюмер",
   "zh-Hant": "香水大師"
  },
  "한국어": {

@@ -1,618 +1,1696 @@
 {
  "1 级": {
+  "de": "Grad 1",
   "en": "Grade 1",
+  "es": "Grado 1",
+  "fr": "Grade 1",
+  "ja": "グレード 1",
+  "ko": "1등급",
+  "pt-BR": "Grau 1",
+  "ru": "Класс 1",
   "zh-Hant": "1 級"
  },
  "10 级": {
+  "de": "Grad 10",
   "en": "Grade 10",
+  "es": "Grado 10",
+  "fr": "Grade 10",
+  "ja": "グレード 10",
+  "ko": "10등급",
+  "pt-BR": "Grau 10",
+  "ru": "Класс 10",
   "zh-Hant": "10 級"
  },
  "1000°F：分解": {
+  "de": "1000°F: Zersetzung",
   "en": "1000°F: Decomposes",
-  "zh-Hant": "1000°F：分解"
+  "es": "1000°F: descomposición",
+  "fr": "1000°F: décomposition",
+  "ja": "1000°F: 分解",
+  "ko": "1000°F: 분해",
+  "pt-BR": "1000°F: decomposição",
+  "ru": "1000°F: разложение",
+  "zh-Hant": "1000°F: 分解"
  },
  "1000°F：崩解": {
+  "de": "1000°F: Zerfall",
   "en": "1000°F: Disintegrates",
-  "zh-Hant": "1000°F：崩解"
+  "es": "1000°F: desintegración",
+  "fr": "1000°F: désintégration",
+  "ja": "1000°F: 崩壊",
+  "ko": "1000°F: 붕괴",
+  "pt-BR": "1000°F: desintegração",
+  "ru": "1000°F: распад",
+  "zh-Hant": "1000°F: 崩解"
  },
  "1000°F：物理效率变为 0.8": {
+  "de": "1000°F: physische Effizienz → 0.8",
   "en": "1000°F: Physical efficiency → 0.8",
-  "zh-Hant": "1000°F：物理效率變為 0.8"
+  "es": "1000°F: eficiencia física → 0.8",
+  "fr": "1000°F: efficacité physique → 0.8",
+  "ja": "1000°F: 物理効率 → 0.8",
+  "ko": "1000°F: 물리 효율 → 0.8",
+  "pt-BR": "1000°F: eficiência física → 0.8",
+  "ru": "1000°F: физическая эффективность → 0.8",
+  "zh-Hant": "1000°F: 物理效率 → 0.8"
  },
  "1000°F：硬度变为 4；物理效率变为 0.5": {
+  "de": "1000°F: Härte → 4, physische Effizienz → 0.5",
   "en": "1000°F: Hardness → 4, Physical efficiency → 0.5",
-  "zh-Hant": "1000°F：硬度變為 4；物理效率變為 0.5"
+  "es": "1000°F: dureza → 4, eficiencia física → 0.5",
+  "fr": "1000°F: dureté → 4, efficacité physique → 0.5",
+  "ja": "1000°F: 硬度 → 4, 物理効率 → 0.5",
+  "ko": "1000°F: 경도 → 4, 물리 효율 → 0.5",
+  "pt-BR": "1000°F: dureza → 4, eficiência física → 0.5",
+  "ru": "1000°F: твёрдость → 4, физическая эффективность → 0.5",
+  "zh-Hant": "1000°F: 硬度 → 4, 物理效率 → 0.5"
  },
  "1000°F：韧性变为 3": {
+  "de": "1000°F: Zähigkeit → 3",
   "en": "1000°F: Toughness → 3",
-  "zh-Hant": "1000°F：韌性變為 3"
+  "es": "1000°F: tenacidad → 3",
+  "fr": "1000°F: ténacité → 3",
+  "ja": "1000°F: 靭性 → 3",
+  "ko": "1000°F: 인성 → 3",
+  "pt-BR": "1000°F: tenacidade → 3",
+  "ru": "1000°F: вязкость → 3",
+  "zh-Hant": "1000°F: 韌性 → 3"
  },
  "1050°F：崩解": {
+  "de": "1050°F: Zerfall",
   "en": "1050°F: Disintegrates",
-  "zh-Hant": "1050°F：崩解"
+  "es": "1050°F: desintegración",
+  "fr": "1050°F: désintégration",
+  "ja": "1050°F: 崩壊",
+  "ko": "1050°F: 붕괴",
+  "pt-BR": "1050°F: desintegração",
+  "ru": "1050°F: распад",
+  "zh-Hant": "1050°F: 崩解"
  },
  "1050°F：物理效率变为 0.85": {
+  "de": "1050°F: physische Effizienz → 0.85",
   "en": "1050°F: Physical efficiency → 0.85",
-  "zh-Hant": "1050°F：物理效率變為 0.85"
+  "es": "1050°F: eficiencia física → 0.85",
+  "fr": "1050°F: efficacité physique → 0.85",
+  "ja": "1050°F: 物理効率 → 0.85",
+  "ko": "1050°F: 물리 효율 → 0.85",
+  "pt-BR": "1050°F: eficiência física → 0.85",
+  "ru": "1050°F: физическая эффективность → 0.85",
+  "zh-Hant": "1050°F: 物理效率 → 0.85"
  },
  "1050°F：硬度变为 2": {
+  "de": "1050°F: Härte → 2",
   "en": "1050°F: Hardness → 2",
-  "zh-Hant": "1050°F：硬度變為 2"
+  "es": "1050°F: dureza → 2",
+  "fr": "1050°F: dureté → 2",
+  "ja": "1050°F: 硬度 → 2",
+  "ko": "1050°F: 경도 → 2",
+  "pt-BR": "1050°F: dureza → 2",
+  "ru": "1050°F: твёрдость → 2",
+  "zh-Hant": "1050°F: 硬度 → 2"
  },
  "1050°F：韧性变为 1": {
+  "de": "1050°F: Zähigkeit → 1",
   "en": "1050°F: Toughness → 1",
-  "zh-Hant": "1050°F：韌性變為 1"
+  "es": "1050°F: tenacidad → 1",
+  "fr": "1050°F: ténacité → 1",
+  "ja": "1050°F: 靭性 → 1",
+  "ko": "1050°F: 인성 → 1",
+  "pt-BR": "1050°F: tenacidade → 1",
+  "ru": "1050°F: вязкость → 1",
+  "zh-Hant": "1050°F: 韌性 → 1"
  },
  "1050°F：韧性变为 2": {
+  "de": "1050°F: Zähigkeit → 2",
   "en": "1050°F: Toughness → 2",
-  "zh-Hant": "1050°F：韌性變為 2"
+  "es": "1050°F: tenacidad → 2",
+  "fr": "1050°F: ténacité → 2",
+  "ja": "1050°F: 靭性 → 2",
+  "ko": "1050°F: 인성 → 2",
+  "pt-BR": "1050°F: tenacidade → 2",
+  "ru": "1050°F: вязкость → 2",
+  "zh-Hant": "1050°F: 韌性 → 2"
  },
  "1050°F：韧性变为 3": {
+  "de": "1050°F: Zähigkeit → 3",
   "en": "1050°F: Toughness → 3",
-  "zh-Hant": "1050°F：韌性變為 3"
+  "es": "1050°F: tenacidad → 3",
+  "fr": "1050°F: ténacité → 3",
+  "ja": "1050°F: 靭性 → 3",
+  "ko": "1050°F: 인성 → 3",
+  "pt-BR": "1050°F: tenacidade → 3",
+  "ru": "1050°F: вязкость → 3",
+  "zh-Hant": "1050°F: 韌性 → 3"
  },
  "1050°F：韧性变为 4": {
+  "de": "1050°F: Zähigkeit → 4",
   "en": "1050°F: Toughness → 4",
-  "zh-Hant": "1050°F：韌性變為 4"
+  "es": "1050°F: tenacidad → 4",
+  "fr": "1050°F: ténacité → 4",
+  "ja": "1050°F: 靭性 → 4",
+  "ko": "1050°F: 인성 → 4",
+  "pt-BR": "1050°F: tenacidade → 4",
+  "ru": "1050°F: вязкость → 4",
+  "zh-Hant": "1050°F: 韌性 → 4"
  },
  "10级": {
+  "de": "Grad 10",
   "en": "Grade 10",
-  "zh-Hant": "10級"
+  "es": "Grado 10",
+  "fr": "Grade 10",
+  "ja": "グレード 10",
+  "ko": "10등급",
+  "pt-BR": "Grau 10",
+  "ru": "Класс 10",
+  "zh-Hant": "10 級"
  },
  "1100°F：分解": {
+  "de": "1100°F: Zersetzung",
   "en": "1100°F: Decomposes",
-  "zh-Hant": "1100°F：分解"
+  "es": "1100°F: descomposición",
+  "fr": "1100°F: décomposition",
+  "ja": "1100°F: 分解",
+  "ko": "1100°F: 분해",
+  "pt-BR": "1100°F: decomposição",
+  "ru": "1100°F: разложение",
+  "zh-Hant": "1100°F: 分解"
  },
  "1150°F：分解": {
+  "de": "1150°F: Zersetzung",
   "en": "1150°F: Decomposes",
-  "zh-Hant": "1150°F：分解"
+  "es": "1150°F: descomposición",
+  "fr": "1150°F: décomposition",
+  "ja": "1150°F: 分解",
+  "ko": "1150°F: 분해",
+  "pt-BR": "1150°F: decomposição",
+  "ru": "1150°F: разложение",
+  "zh-Hant": "1150°F: 分解"
  },
  "1150°F：崩解": {
+  "de": "1150°F: Zerfall",
   "en": "1150°F: Disintegrates",
-  "zh-Hant": "1150°F：崩解"
+  "es": "1150°F: desintegración",
+  "fr": "1150°F: désintégration",
+  "ja": "1150°F: 崩壊",
+  "ko": "1150°F: 붕괴",
+  "pt-BR": "1150°F: desintegração",
+  "ru": "1150°F: распад",
+  "zh-Hant": "1150°F: 崩解"
  },
  "1150°F：物理效率变为 1": {
+  "de": "1150°F: physische Effizienz → 1",
   "en": "1150°F: Physical efficiency → 1",
-  "zh-Hant": "1150°F：物理效率變為 1"
+  "es": "1150°F: eficiencia física → 1",
+  "fr": "1150°F: efficacité physique → 1",
+  "ja": "1150°F: 物理効率 → 1",
+  "ko": "1150°F: 물리 효율 → 1",
+  "pt-BR": "1150°F: eficiência física → 1",
+  "ru": "1150°F: физическая эффективность → 1",
+  "zh-Hant": "1150°F: 物理效率 → 1"
  },
  "1150°F：硬度变为 3": {
+  "de": "1150°F: Härte → 3",
   "en": "1150°F: Hardness → 3",
-  "zh-Hant": "1150°F：硬度變為 3"
+  "es": "1150°F: dureza → 3",
+  "fr": "1150°F: dureté → 3",
+  "ja": "1150°F: 硬度 → 3",
+  "ko": "1150°F: 경도 → 3",
+  "pt-BR": "1150°F: dureza → 3",
+  "ru": "1150°F: твёрдость → 3",
+  "zh-Hant": "1150°F: 硬度 → 3"
  },
  "1150°F：韧性变为 3": {
+  "de": "1150°F: Zähigkeit → 3",
   "en": "1150°F: Toughness → 3",
-  "zh-Hant": "1150°F：韌性變為 3"
+  "es": "1150°F: tenacidad → 3",
+  "fr": "1150°F: ténacité → 3",
+  "ja": "1150°F: 靭性 → 3",
+  "ko": "1150°F: 인성 → 3",
+  "pt-BR": "1150°F: tenacidade → 3",
+  "ru": "1150°F: вязкость → 3",
+  "zh-Hant": "1150°F: 韌性 → 3"
  },
  "1150°F：韧性变为 4": {
+  "de": "1150°F: Zähigkeit → 4",
   "en": "1150°F: Toughness → 4",
-  "zh-Hant": "1150°F：韌性變為 4"
+  "es": "1150°F: tenacidad → 4",
+  "fr": "1150°F: ténacité → 4",
+  "ja": "1150°F: 靭性 → 4",
+  "ko": "1150°F: 인성 → 4",
+  "pt-BR": "1150°F: tenacidade → 4",
+  "ru": "1150°F: вязкость → 4",
+  "zh-Hant": "1150°F: 韌性 → 4"
  },
  "1200°F：分解": {
+  "de": "1200°F: Zersetzung",
   "en": "1200°F: Decomposes",
-  "zh-Hant": "1200°F：分解"
+  "es": "1200°F: descomposición",
+  "fr": "1200°F: décomposition",
+  "ja": "1200°F: 分解",
+  "ko": "1200°F: 분해",
+  "pt-BR": "1200°F: decomposição",
+  "ru": "1200°F: разложение",
+  "zh-Hant": "1200°F: 分解"
  },
  "1200°F：崩解": {
+  "de": "1200°F: Zerfall",
   "en": "1200°F: Disintegrates",
-  "zh-Hant": "1200°F：崩解"
+  "es": "1200°F: desintegración",
+  "fr": "1200°F: désintégration",
+  "ja": "1200°F: 崩壊",
+  "ko": "1200°F: 붕괴",
+  "pt-BR": "1200°F: desintegração",
+  "ru": "1200°F: распад",
+  "zh-Hant": "1200°F: 崩解"
  },
  "1200°F：硬度变为 3": {
+  "de": "1200°F: Härte → 3",
   "en": "1200°F: Hardness → 3",
-  "zh-Hant": "1200°F：硬度變為 3"
+  "es": "1200°F: dureza → 3",
+  "fr": "1200°F: dureté → 3",
+  "ja": "1200°F: 硬度 → 3",
+  "ko": "1200°F: 경도 → 3",
+  "pt-BR": "1200°F: dureza → 3",
+  "ru": "1200°F: твёрдость → 3",
+  "zh-Hant": "1200°F: 硬度 → 3"
  },
  "1200°F：韧性变为 1": {
+  "de": "1200°F: Zähigkeit → 1",
   "en": "1200°F: Toughness → 1",
-  "zh-Hant": "1200°F：韌性變為 1"
+  "es": "1200°F: tenacidad → 1",
+  "fr": "1200°F: ténacité → 1",
+  "ja": "1200°F: 靭性 → 1",
+  "ko": "1200°F: 인성 → 1",
+  "pt-BR": "1200°F: tenacidade → 1",
+  "ru": "1200°F: вязкость → 1",
+  "zh-Hant": "1200°F: 韌性 → 1"
  },
  "1200°F：韧性变为 3": {
+  "de": "1200°F: Zähigkeit → 3",
   "en": "1200°F: Toughness → 3",
-  "zh-Hant": "1200°F：韌性變為 3"
+  "es": "1200°F: tenacidad → 3",
+  "fr": "1200°F: ténacité → 3",
+  "ja": "1200°F: 靭性 → 3",
+  "ko": "1200°F: 인성 → 3",
+  "pt-BR": "1200°F: tenacidade → 3",
+  "ru": "1200°F: вязкость → 3",
+  "zh-Hant": "1200°F: 韌性 → 3"
  },
  "1200°F：韧性变为 4": {
+  "de": "1200°F: Zähigkeit → 4",
   "en": "1200°F: Toughness → 4",
-  "zh-Hant": "1200°F：韌性變為 4"
+  "es": "1200°F: tenacidad → 4",
+  "fr": "1200°F: ténacité → 4",
+  "ja": "1200°F: 靭性 → 4",
+  "ko": "1200°F: 인성 → 4",
+  "pt-BR": "1200°F: tenacidade → 4",
+  "ru": "1200°F: вязкость → 4",
+  "zh-Hant": "1200°F: 韌性 → 4"
  },
  "1200°F：韧性变为 5": {
+  "de": "1200°F: Zähigkeit → 5",
   "en": "1200°F: Toughness → 5",
-  "zh-Hant": "1200°F：韌性變為 5"
+  "es": "1200°F: tenacidad → 5",
+  "fr": "1200°F: ténacité → 5",
+  "ja": "1200°F: 靭性 → 5",
+  "ko": "1200°F: 인성 → 5",
+  "pt-BR": "1200°F: tenacidade → 5",
+  "ru": "1200°F: вязкость → 5",
+  "zh-Hant": "1200°F: 韌性 → 5"
  },
  "1300°F：崩解": {
+  "de": "1300°F: Zerfall",
   "en": "1300°F: Disintegrates",
-  "zh-Hant": "1300°F：崩解"
+  "es": "1300°F: desintegración",
+  "fr": "1300°F: désintégration",
+  "ja": "1300°F: 崩壊",
+  "ko": "1300°F: 붕괴",
+  "pt-BR": "1300°F: desintegração",
+  "ru": "1300°F: распад",
+  "zh-Hant": "1300°F: 崩解"
  },
  "1300°F：硬度变为 3": {
+  "de": "1300°F: Härte → 3",
   "en": "1300°F: Hardness → 3",
-  "zh-Hant": "1300°F：硬度變為 3"
+  "es": "1300°F: dureza → 3",
+  "fr": "1300°F: dureté → 3",
+  "ja": "1300°F: 硬度 → 3",
+  "ko": "1300°F: 경도 → 3",
+  "pt-BR": "1300°F: dureza → 3",
+  "ru": "1300°F: твёрдость → 3",
+  "zh-Hant": "1300°F: 硬度 → 3"
  },
  "1300°F：硬度变为 4": {
+  "de": "1300°F: Härte → 4",
   "en": "1300°F: Hardness → 4",
-  "zh-Hant": "1300°F：硬度變為 4"
+  "es": "1300°F: dureza → 4",
+  "fr": "1300°F: dureté → 4",
+  "ja": "1300°F: 硬度 → 4",
+  "ko": "1300°F: 경도 → 4",
+  "pt-BR": "1300°F: dureza → 4",
+  "ru": "1300°F: твёрдость → 4",
+  "zh-Hant": "1300°F: 硬度 → 4"
  },
  "1300°F：硬度变为 6；韧性变为 1": {
+  "de": "1300°F: Härte → 6, Zähigkeit → 1",
   "en": "1300°F: Hardness → 6, Toughness → 1",
-  "zh-Hant": "1300°F：硬度變為 6；韌性變為 1"
+  "es": "1300°F: dureza → 6, tenacidad → 1",
+  "fr": "1300°F: dureté → 6, ténacité → 1",
+  "ja": "1300°F: 硬度 → 6, 靭性 → 1",
+  "ko": "1300°F: 경도 → 6, 인성 → 1",
+  "pt-BR": "1300°F: dureza → 6, tenacidade → 1",
+  "ru": "1300°F: твёрдость → 6, вязкость → 1",
+  "zh-Hant": "1300°F: 硬度 → 6, 韌性 → 1"
  },
  "1300°F：转化为 页岩": {
+  "de": "1300°F: wird zu Schiefer",
   "en": "1300°F: Turns into Shale",
-  "zh-Hant": "1300°F：轉化為 頁岩"
+  "es": "1300°F: se convierte en Lutita",
+  "fr": "1300°F: devient Schiste",
+  "ja": "1300°F: 変化： 頁岩",
+  "ko": "1300°F: 변화: 셰일",
+  "pt-BR": "1300°F: transforma-se em Folhelho",
+  "ru": "1300°F: превращается в Сланец",
+  "zh-Hant": "1300°F: 轉化為 頁岩"
  },
  "1300°F：韧性变为 2": {
+  "de": "1300°F: Zähigkeit → 2",
   "en": "1300°F: Toughness → 2",
-  "zh-Hant": "1300°F：韌性變為 2"
+  "es": "1300°F: tenacidad → 2",
+  "fr": "1300°F: ténacité → 2",
+  "ja": "1300°F: 靭性 → 2",
+  "ko": "1300°F: 인성 → 2",
+  "pt-BR": "1300°F: tenacidade → 2",
+  "ru": "1300°F: вязкость → 2",
+  "zh-Hant": "1300°F: 韌性 → 2"
  },
  "1400°F：崩解": {
+  "de": "1400°F: Zerfall",
   "en": "1400°F: Disintegrates",
-  "zh-Hant": "1400°F：崩解"
+  "es": "1400°F: desintegración",
+  "fr": "1400°F: désintégration",
+  "ja": "1400°F: 崩壊",
+  "ko": "1400°F: 붕괴",
+  "pt-BR": "1400°F: desintegração",
+  "ru": "1400°F: распад",
+  "zh-Hant": "1400°F: 崩解"
  },
  "1400°F：硬度变为 5": {
+  "de": "1400°F: Härte → 5",
   "en": "1400°F: Hardness → 5",
-  "zh-Hant": "1400°F：硬度變為 5"
+  "es": "1400°F: dureza → 5",
+  "fr": "1400°F: dureté → 5",
+  "ja": "1400°F: 硬度 → 5",
+  "ko": "1400°F: 경도 → 5",
+  "pt-BR": "1400°F: dureza → 5",
+  "ru": "1400°F: твёрдость → 5",
+  "zh-Hant": "1400°F: 硬度 → 5"
  },
  "1400°F：转化为 页岩": {
+  "de": "1400°F: wird zu Schiefer",
   "en": "1400°F: Turns into Shale",
-  "zh-Hant": "1400°F：轉化為 頁岩"
+  "es": "1400°F: se convierte en Lutita",
+  "fr": "1400°F: devient Schiste",
+  "ja": "1400°F: 変化： 頁岩",
+  "ko": "1400°F: 변화: 셰일",
+  "pt-BR": "1400°F: transforma-se em Folhelho",
+  "ru": "1400°F: превращается в Сланец",
+  "zh-Hant": "1400°F: 轉化為 頁岩"
  },
  "1400°F：韧性变为 6": {
+  "de": "1400°F: Zähigkeit → 6",
   "en": "1400°F: Toughness → 6",
-  "zh-Hant": "1400°F：韌性變為 6"
+  "es": "1400°F: tenacidad → 6",
+  "fr": "1400°F: ténacité → 6",
+  "ja": "1400°F: 靭性 → 6",
+  "ko": "1400°F: 인성 → 6",
+  "pt-BR": "1400°F: tenacidade → 6",
+  "ru": "1400°F: вязкость → 6",
+  "zh-Hant": "1400°F: 韌性 → 6"
  },
  "1450°F：崩解": {
+  "de": "1450°F: Zerfall",
   "en": "1450°F: Disintegrates",
-  "zh-Hant": "1450°F：崩解"
+  "es": "1450°F: desintegración",
+  "fr": "1450°F: désintégration",
+  "ja": "1450°F: 崩壊",
+  "ko": "1450°F: 붕괴",
+  "pt-BR": "1450°F: desintegração",
+  "ru": "1450°F: распад",
+  "zh-Hant": "1450°F: 崩解"
  },
  "1450°F：硬度变为 5": {
+  "de": "1450°F: Härte → 5",
   "en": "1450°F: Hardness → 5",
-  "zh-Hant": "1450°F：硬度變為 5"
+  "es": "1450°F: dureza → 5",
+  "fr": "1450°F: dureté → 5",
+  "ja": "1450°F: 硬度 → 5",
+  "ko": "1450°F: 경도 → 5",
+  "pt-BR": "1450°F: dureza → 5",
+  "ru": "1450°F: твёрдость → 5",
+  "zh-Hant": "1450°F: 硬度 → 5"
  },
  "1450°F：硬度变为 5；物理效率变为 0.45": {
+  "de": "1450°F: Härte → 5, physische Effizienz → 0.45",
   "en": "1450°F: Hardness → 5, Physical efficiency → 0.45",
-  "zh-Hant": "1450°F：硬度變為 5；物理效率變為 0.45"
+  "es": "1450°F: dureza → 5, eficiencia física → 0.45",
+  "fr": "1450°F: dureté → 5, efficacité physique → 0.45",
+  "ja": "1450°F: 硬度 → 5, 物理効率 → 0.45",
+  "ko": "1450°F: 경도 → 5, 물리 효율 → 0.45",
+  "pt-BR": "1450°F: dureza → 5, eficiência física → 0.45",
+  "ru": "1450°F: твёрдость → 5, физическая эффективность → 0.45",
+  "zh-Hant": "1450°F: 硬度 → 5, 物理效率 → 0.45"
  },
  "1550°F：崩解": {
+  "de": "1550°F: Zerfall",
   "en": "1550°F: Disintegrates",
-  "zh-Hant": "1550°F：崩解"
+  "es": "1550°F: desintegración",
+  "fr": "1550°F: désintégration",
+  "ja": "1550°F: 崩壊",
+  "ko": "1550°F: 붕괴",
+  "pt-BR": "1550°F: desintegração",
+  "ru": "1550°F: распад",
+  "zh-Hant": "1550°F: 崩解"
  },
  "1600°F：崩解": {
+  "de": "1600°F: Zerfall",
   "en": "1600°F: Disintegrates",
-  "zh-Hant": "1600°F：崩解"
+  "es": "1600°F: desintegración",
+  "fr": "1600°F: désintégration",
+  "ja": "1600°F: 崩壊",
+  "ko": "1600°F: 붕괴",
+  "pt-BR": "1600°F: desintegração",
+  "ru": "1600°F: распад",
+  "zh-Hant": "1600°F: 崩解"
  },
  "160°F：韧性变为 1": {
+  "de": "160°F: Zähigkeit → 1",
   "en": "160°F: Toughness → 1",
-  "zh-Hant": "160°F：韌性變為 1"
+  "es": "160°F: tenacidad → 1",
+  "fr": "160°F: ténacité → 1",
+  "ja": "160°F: 靭性 → 1",
+  "ko": "160°F: 인성 → 1",
+  "pt-BR": "160°F: tenacidade → 1",
+  "ru": "160°F: вязкость → 1",
+  "zh-Hant": "160°F: 韌性 → 1"
  },
  "2 级": {
+  "de": "Grad 2",
   "en": "Grade 2",
+  "es": "Grado 2",
+  "fr": "Grade 2",
+  "ja": "グレード 2",
+  "ko": "2등급",
+  "pt-BR": "Grau 2",
+  "ru": "Класс 2",
   "zh-Hant": "2 級"
  },
  "200°F：硬度变为 2": {
+  "de": "200°F: Härte → 2",
   "en": "200°F: Hardness → 2",
-  "zh-Hant": "200°F：硬度變為 2"
+  "es": "200°F: dureza → 2",
+  "fr": "200°F: dureté → 2",
+  "ja": "200°F: 硬度 → 2",
+  "ko": "200°F: 경도 → 2",
+  "pt-BR": "200°F: dureza → 2",
+  "ru": "200°F: твёрдость → 2",
+  "zh-Hant": "200°F: 硬度 → 2"
  },
  "200°F：韧性变为 1": {
+  "de": "200°F: Zähigkeit → 1",
   "en": "200°F: Toughness → 1",
-  "zh-Hant": "200°F：韌性變為 1"
+  "es": "200°F: tenacidad → 1",
+  "fr": "200°F: ténacité → 1",
+  "ja": "200°F: 靭性 → 1",
+  "ko": "200°F: 인성 → 1",
+  "pt-BR": "200°F: tenacidade → 1",
+  "ru": "200°F: вязкость → 1",
+  "zh-Hant": "200°F: 韌性 → 1"
  },
  "250°F：转化为 解冻土": {
-  "en": "250°F: Turns into Thawed soil",
-  "zh-Hant": "250°F：轉化為 解凍土"
+  "de": "250°F: wird zu Aufgetaute Erde",
+  "en": "250°F: Turns into Thawed Soil",
+  "es": "250°F: se convierte en Tierra descongelada",
+  "fr": "250°F: devient Sol dégelé",
+  "ja": "250°F: 変化： 解凍土",
+  "ko": "250°F: 변화: 해동토",
+  "pt-BR": "250°F: transforma-se em Solo Descongelado",
+  "ru": "250°F: превращается в Оттаявшая почва",
+  "zh-Hant": "250°F: 轉化為 解凍土"
  },
  "250°F：韧性变为 1": {
+  "de": "250°F: Zähigkeit → 1",
   "en": "250°F: Toughness → 1",
-  "zh-Hant": "250°F：韌性變為 1"
+  "es": "250°F: tenacidad → 1",
+  "fr": "250°F: ténacité → 1",
+  "ja": "250°F: 靭性 → 1",
+  "ko": "250°F: 인성 → 1",
+  "pt-BR": "250°F: tenacidade → 1",
+  "ru": "250°F: вязкость → 1",
+  "zh-Hant": "250°F: 韌性 → 1"
  },
  "3 级": {
+  "de": "Grad 3",
   "en": "Grade 3",
+  "es": "Grado 3",
+  "fr": "Grade 3",
+  "ja": "グレード 3",
+  "ko": "3등급",
+  "pt-BR": "Grau 3",
+  "ru": "Класс 3",
   "zh-Hant": "3 級"
  },
  "300°F：韧性变为 1": {
+  "de": "300°F: Zähigkeit → 1",
   "en": "300°F: Toughness → 1",
-  "zh-Hant": "300°F：韌性變為 1"
+  "es": "300°F: tenacidad → 1",
+  "fr": "300°F: ténacité → 1",
+  "ja": "300°F: 靭性 → 1",
+  "ko": "300°F: 인성 → 1",
+  "pt-BR": "300°F: tenacidade → 1",
+  "ru": "300°F: вязкость → 1",
+  "zh-Hant": "300°F: 韌性 → 1"
  },
  "350°F：分解": {
+  "de": "350°F: Zersetzung",
   "en": "350°F: Decomposes",
-  "zh-Hant": "350°F：分解"
+  "es": "350°F: descomposición",
+  "fr": "350°F: décomposition",
+  "ja": "350°F: 分解",
+  "ko": "350°F: 분해",
+  "pt-BR": "350°F: decomposição",
+  "ru": "350°F: разложение",
+  "zh-Hant": "350°F: 分解"
  },
  "4 级": {
+  "de": "Grad 4",
   "en": "Grade 4",
+  "es": "Grado 4",
+  "fr": "Grade 4",
+  "ja": "グレード 4",
+  "ko": "4등급",
+  "pt-BR": "Grau 4",
+  "ru": "Класс 4",
   "zh-Hant": "4 級"
  },
  "400°F：韧性变为 1": {
+  "de": "400°F: Zähigkeit → 1",
   "en": "400°F: Toughness → 1",
-  "zh-Hant": "400°F：韌性變為 1"
+  "es": "400°F: tenacidad → 1",
+  "fr": "400°F: ténacité → 1",
+  "ja": "400°F: 靭性 → 1",
+  "ko": "400°F: 인성 → 1",
+  "pt-BR": "400°F: tenacidade → 1",
+  "ru": "400°F: вязкость → 1",
+  "zh-Hant": "400°F: 韌性 → 1"
  },
  "5 级": {
+  "de": "Grad 5",
   "en": "Grade 5",
+  "es": "Grado 5",
+  "fr": "Grade 5",
+  "ja": "グレード 5",
+  "ko": "5등급",
+  "pt-BR": "Grau 5",
+  "ru": "Класс 5",
   "zh-Hant": "5 級"
  },
  "500°F：分解": {
+  "de": "500°F: Zersetzung",
   "en": "500°F: Decomposes",
-  "zh-Hant": "500°F：分解"
+  "es": "500°F: descomposición",
+  "fr": "500°F: décomposition",
+  "ja": "500°F: 分解",
+  "ko": "500°F: 분해",
+  "pt-BR": "500°F: decomposição",
+  "ru": "500°F: разложение",
+  "zh-Hant": "500°F: 分解"
  },
  "500°F：韧性变为 1": {
+  "de": "500°F: Zähigkeit → 1",
   "en": "500°F: Toughness → 1",
-  "zh-Hant": "500°F：韌性變為 1"
+  "es": "500°F: tenacidad → 1",
+  "fr": "500°F: ténacité → 1",
+  "ja": "500°F: 靭性 → 1",
+  "ko": "500°F: 인성 → 1",
+  "pt-BR": "500°F: tenacidade → 1",
+  "ru": "500°F: вязкость → 1",
+  "zh-Hant": "500°F: 韌性 → 1"
  },
  "6 级": {
+  "de": "Grad 6",
   "en": "Grade 6",
+  "es": "Grado 6",
+  "fr": "Grade 6",
+  "ja": "グレード 6",
+  "ko": "6등급",
+  "pt-BR": "Grau 6",
+  "ru": "Класс 6",
   "zh-Hant": "6 級"
  },
  "600°F：分解": {
+  "de": "600°F: Zersetzung",
   "en": "600°F: Decomposes",
-  "zh-Hant": "600°F：分解"
+  "es": "600°F: descomposición",
+  "fr": "600°F: décomposition",
+  "ja": "600°F: 分解",
+  "ko": "600°F: 분해",
+  "pt-BR": "600°F: decomposição",
+  "ru": "600°F: разложение",
+  "zh-Hant": "600°F: 分解"
  },
  "600°F：韧性变为 1": {
+  "de": "600°F: Zähigkeit → 1",
   "en": "600°F: Toughness → 1",
-  "zh-Hant": "600°F：韌性變為 1"
+  "es": "600°F: tenacidad → 1",
+  "fr": "600°F: ténacité → 1",
+  "ja": "600°F: 靭性 → 1",
+  "ko": "600°F: 인성 → 1",
+  "pt-BR": "600°F: tenacidade → 1",
+  "ru": "600°F: вязкость → 1",
+  "zh-Hant": "600°F: 韌性 → 1"
  },
  "600°F：韧性变为 3；物理效率变为 0.6": {
+  "de": "600°F: Zähigkeit → 3, physische Effizienz → 0.6",
   "en": "600°F: Toughness → 3, Physical efficiency → 0.6",
-  "zh-Hant": "600°F：韌性變為 3；物理效率變為 0.6"
+  "es": "600°F: tenacidad → 3, eficiencia física → 0.6",
+  "fr": "600°F: ténacité → 3, efficacité physique → 0.6",
+  "ja": "600°F: 靭性 → 3, 物理効率 → 0.6",
+  "ko": "600°F: 인성 → 3, 물리 효율 → 0.6",
+  "pt-BR": "600°F: tenacidade → 3, eficiência física → 0.6",
+  "ru": "600°F: вязкость → 3, физическая эффективность → 0.6",
+  "zh-Hant": "600°F: 韌性 → 3, 物理效率 → 0.6"
  },
  "650°F：分解": {
+  "de": "650°F: Zersetzung",
   "en": "650°F: Decomposes",
-  "zh-Hant": "650°F：分解"
+  "es": "650°F: descomposición",
+  "fr": "650°F: décomposition",
+  "ja": "650°F: 分解",
+  "ko": "650°F: 분해",
+  "pt-BR": "650°F: decomposição",
+  "ru": "650°F: разложение",
+  "zh-Hant": "650°F: 分解"
  },
  "650°F：崩解": {
+  "de": "650°F: Zerfall",
   "en": "650°F: Disintegrates",
-  "zh-Hant": "650°F：崩解"
+  "es": "650°F: desintegración",
+  "fr": "650°F: désintégration",
+  "ja": "650°F: 崩壊",
+  "ko": "650°F: 붕괴",
+  "pt-BR": "650°F: desintegração",
+  "ru": "650°F: распад",
+  "zh-Hant": "650°F: 崩解"
  },
  "650°F：物理效率变为 0.8": {
+  "de": "650°F: physische Effizienz → 0.8",
   "en": "650°F: Physical efficiency → 0.8",
-  "zh-Hant": "650°F：物理效率變為 0.8"
+  "es": "650°F: eficiencia física → 0.8",
+  "fr": "650°F: efficacité physique → 0.8",
+  "ja": "650°F: 物理効率 → 0.8",
+  "ko": "650°F: 물리 효율 → 0.8",
+  "pt-BR": "650°F: eficiência física → 0.8",
+  "ru": "650°F: физическая эффективность → 0.8",
+  "zh-Hant": "650°F: 物理效率 → 0.8"
  },
  "650°F：韧性变为 1": {
+  "de": "650°F: Zähigkeit → 1",
   "en": "650°F: Toughness → 1",
-  "zh-Hant": "650°F：韌性變為 1"
+  "es": "650°F: tenacidad → 1",
+  "fr": "650°F: ténacité → 1",
+  "ja": "650°F: 靭性 → 1",
+  "ko": "650°F: 인성 → 1",
+  "pt-BR": "650°F: tenacidade → 1",
+  "ru": "650°F: вязкость → 1",
+  "zh-Hant": "650°F: 韌性 → 1"
  },
  "7 级": {
+  "de": "Grad 7",
   "en": "Grade 7",
+  "es": "Grado 7",
+  "fr": "Grade 7",
+  "ja": "グレード 7",
+  "ko": "7등급",
+  "pt-BR": "Grau 7",
+  "ru": "Класс 7",
   "zh-Hant": "7 級"
  },
  "750°F：崩解": {
+  "de": "750°F: Zerfall",
   "en": "750°F: Disintegrates",
-  "zh-Hant": "750°F：崩解"
+  "es": "750°F: desintegración",
+  "fr": "750°F: désintégration",
+  "ja": "750°F: 崩壊",
+  "ko": "750°F: 붕괴",
+  "pt-BR": "750°F: desintegração",
+  "ru": "750°F: распад",
+  "zh-Hant": "750°F: 崩解"
  },
  "750°F：韧性变为 1": {
+  "de": "750°F: Zähigkeit → 1",
   "en": "750°F: Toughness → 1",
-  "zh-Hant": "750°F：韌性變為 1"
+  "es": "750°F: tenacidad → 1",
+  "fr": "750°F: ténacité → 1",
+  "ja": "750°F: 靭性 → 1",
+  "ko": "750°F: 인성 → 1",
+  "pt-BR": "750°F: tenacidade → 1",
+  "ru": "750°F: вязкость → 1",
+  "zh-Hant": "750°F: 韌性 → 1"
  },
  "8 级": {
+  "de": "Grad 8",
   "en": "Grade 8",
+  "es": "Grado 8",
+  "fr": "Grade 8",
+  "ja": "グレード 8",
+  "ko": "8등급",
+  "pt-BR": "Grau 8",
+  "ru": "Класс 8",
   "zh-Hant": "8 級"
  },
  "800°F：崩解": {
+  "de": "800°F: Zerfall",
   "en": "800°F: Disintegrates",
-  "zh-Hant": "800°F：崩解"
+  "es": "800°F: desintegración",
+  "fr": "800°F: désintégration",
+  "ja": "800°F: 崩壊",
+  "ko": "800°F: 붕괴",
+  "pt-BR": "800°F: desintegração",
+  "ru": "800°F: распад",
+  "zh-Hant": "800°F: 崩解"
  },
  "800°F：硬度变为 3；物理效率变为 0.6": {
+  "de": "800°F: Härte → 3, physische Effizienz → 0.6",
   "en": "800°F: Hardness → 3, Physical efficiency → 0.6",
-  "zh-Hant": "800°F：硬度變為 3；物理效率變為 0.6"
+  "es": "800°F: dureza → 3, eficiencia física → 0.6",
+  "fr": "800°F: dureté → 3, efficacité physique → 0.6",
+  "ja": "800°F: 硬度 → 3, 物理効率 → 0.6",
+  "ko": "800°F: 경도 → 3, 물리 효율 → 0.6",
+  "pt-BR": "800°F: dureza → 3, eficiência física → 0.6",
+  "ru": "800°F: твёрдость → 3, физическая эффективность → 0.6",
+  "zh-Hant": "800°F: 硬度 → 3, 物理效率 → 0.6"
  },
  "800°F：韧性变为 1": {
+  "de": "800°F: Zähigkeit → 1",
   "en": "800°F: Toughness → 1",
-  "zh-Hant": "800°F：韌性變為 1"
+  "es": "800°F: tenacidad → 1",
+  "fr": "800°F: ténacité → 1",
+  "ja": "800°F: 靭性 → 1",
+  "ko": "800°F: 인성 → 1",
+  "pt-BR": "800°F: tenacidade → 1",
+  "ru": "800°F: вязкость → 1",
+  "zh-Hant": "800°F: 韌性 → 1"
  },
  "800°F：韧性变为 2": {
+  "de": "800°F: Zähigkeit → 2",
   "en": "800°F: Toughness → 2",
-  "zh-Hant": "800°F：韌性變為 2"
+  "es": "800°F: tenacidad → 2",
+  "fr": "800°F: ténacité → 2",
+  "ja": "800°F: 靭性 → 2",
+  "ko": "800°F: 인성 → 2",
+  "pt-BR": "800°F: tenacidade → 2",
+  "ru": "800°F: вязкость → 2",
+  "zh-Hant": "800°F: 韌性 → 2"
  },
  "800°F：韧性变为 2；物理效率变为 0.7": {
+  "de": "800°F: Zähigkeit → 2, physische Effizienz → 0.7",
   "en": "800°F: Toughness → 2, Physical efficiency → 0.7",
-  "zh-Hant": "800°F：韌性變為 2；物理效率變為 0.7"
+  "es": "800°F: tenacidad → 2, eficiencia física → 0.7",
+  "fr": "800°F: ténacité → 2, efficacité physique → 0.7",
+  "ja": "800°F: 靭性 → 2, 物理効率 → 0.7",
+  "ko": "800°F: 인성 → 2, 물리 효율 → 0.7",
+  "pt-BR": "800°F: tenacidade → 2, eficiência física → 0.7",
+  "ru": "800°F: вязкость → 2, физическая эффективность → 0.7",
+  "zh-Hant": "800°F: 韌性 → 2, 物理效率 → 0.7"
  },
  "850°F：分解": {
+  "de": "850°F: Zersetzung",
   "en": "850°F: Decomposes",
-  "zh-Hant": "850°F：分解"
+  "es": "850°F: descomposición",
+  "fr": "850°F: décomposition",
+  "ja": "850°F: 分解",
+  "ko": "850°F: 분해",
+  "pt-BR": "850°F: decomposição",
+  "ru": "850°F: разложение",
+  "zh-Hant": "850°F: 分解"
  },
  "850°F：转化为 黄水晶": {
+  "de": "850°F: wird zu Citrin",
   "en": "850°F: Turns into Citrine",
-  "zh-Hant": "850°F：轉化為 黃水晶"
+  "es": "850°F: se convierte en Citrino",
+  "fr": "850°F: devient Citrine",
+  "ja": "850°F: 変化： シトリン",
+  "ko": "850°F: 변화: 황수정",
+  "pt-BR": "850°F: transforma-se em Citrino",
+  "ru": "850°F: превращается в Цитрин",
+  "zh-Hant": "850°F: 轉化為 黃水晶"
  },
  "9 级": {
+  "de": "Grad 9",
   "en": "Grade 9",
+  "es": "Grado 9",
+  "fr": "Grade 9",
+  "ja": "グレード 9",
+  "ko": "9등급",
+  "pt-BR": "Grau 9",
+  "ru": "Класс 9",
   "zh-Hant": "9 級"
  },
  "900°F：分解": {
+  "de": "900°F: Zersetzung",
   "en": "900°F: Decomposes",
-  "zh-Hant": "900°F：分解"
+  "es": "900°F: descomposición",
+  "fr": "900°F: décomposition",
+  "ja": "900°F: 分解",
+  "ko": "900°F: 분해",
+  "pt-BR": "900°F: decomposição",
+  "ru": "900°F: разложение",
+  "zh-Hant": "900°F: 分解"
  },
  "900°F：崩解": {
+  "de": "900°F: Zerfall",
   "en": "900°F: Disintegrates",
-  "zh-Hant": "900°F：崩解"
+  "es": "900°F: desintegración",
+  "fr": "900°F: désintégration",
+  "ja": "900°F: 崩壊",
+  "ko": "900°F: 붕괴",
+  "pt-BR": "900°F: desintegração",
+  "ru": "900°F: распад",
+  "zh-Hant": "900°F: 崩解"
  },
  "900°F：韧性变为 1": {
+  "de": "900°F: Zähigkeit → 1",
   "en": "900°F: Toughness → 1",
-  "zh-Hant": "900°F：韌性變為 1"
+  "es": "900°F: tenacidad → 1",
+  "fr": "900°F: ténacité → 1",
+  "ja": "900°F: 靭性 → 1",
+  "ko": "900°F: 인성 → 1",
+  "pt-BR": "900°F: tenacidade → 1",
+  "ru": "900°F: вязкость → 1",
+  "zh-Hant": "900°F: 韌性 → 1"
  },
  "950°F：转化为 黄水晶": {
+  "de": "950°F: wird zu Citrin",
   "en": "950°F: Turns into Citrine",
-  "zh-Hant": "950°F：轉化為 黃水晶"
+  "es": "950°F: se convierte en Citrino",
+  "fr": "950°F: devient Citrine",
+  "ja": "950°F: 変化： シトリン",
+  "ko": "950°F: 변화: 황수정",
+  "pt-BR": "950°F: transforma-se em Citrino",
+  "ru": "950°F: превращается в Цитрин",
+  "zh-Hant": "950°F: 轉化為 黃水晶"
  },
  "【事件】前跛行者": {
+  "de": "[Ereignis] ehemaliger Hinkender",
   "en": "[Event] Limper",
-  "zh-Hant": "【事件】前跛行者"
+  "es": "[Evento] antiguo Cojo",
+  "fr": "[Événement] ancien Boiteux",
+  "ja": "【イベント】 元跛行者",
+  "ko": "[이벤트] 전직 절름발이",
+  "pt-BR": "[Evento] Ex-Manco",
+  "ru": "[Событие] бывший хромоногий",
+  "zh-Hant": "【事件】 前跛行者"
  },
  "【事件】坠落的金属块": {
+  "de": "[Ereignis] gefallener Metallbrocken",
   "en": "[Event] Fallen Metal Chunk",
-  "zh-Hant": "【事件】墜落的金屬塊"
+  "es": "[Evento] Trozo de metal caído",
+  "fr": "[Événement] Bloc de métal tombé",
+  "ja": "【イベント】 落下した金属塊",
+  "ko": "[이벤트] 떨어진 금속 덩어리",
+  "pt-BR": "[Evento] Pedaço de Metal Caído",
+  "ru": "[Событие] Упавший кусок металла",
+  "zh-Hant": "【事件】 墜落的金屬塊"
  },
  "【事件】放贷人": {
+  "de": "[Ereignis] Geldverleiher",
   "en": "[Event] Moneylender",
-  "zh-Hant": "【事件】放貸人"
+  "es": "[Evento] Prestamista",
+  "fr": "[Événement] Prêteur",
+  "ja": "【イベント】 貸金業者",
+  "ko": "[이벤트] 대출업자",
+  "pt-BR": "[Evento] Agiota",
+  "ru": "[Событие] Ростовщик",
+  "zh-Hant": "【事件】 放貸人"
  },
  "【事件】金属立方": {
+  "de": "[Ereignis] Metallwürfel",
   "en": "[Event] Metal Cube",
-  "zh-Hant": "【事件】金屬立方"
+  "es": "[Evento] Cubo de metal",
+  "fr": "[Événement] Cube de métal",
+  "ja": "【イベント】 金属立方体",
+  "ko": "[이벤트] 금속 입방체",
+  "pt-BR": "[Evento] Cubo de Metal",
+  "ru": "[Событие] Металлический куб",
+  "zh-Hant": "【事件】 金屬立方"
  },
  "【加热】冻土": {
+  "de": "[Erhitzen] Permafrost",
   "en": "[Heating] Permafrost",
-  "zh-Hant": "【加熱】凍土"
+  "es": "[Calentamiento] Suelo Helado",
+  "fr": "[Chauffage] Sol gelé",
+  "ja": "【加熱】 凍土",
+  "ko": "[가열] 동토",
+  "pt-BR": "[Aquecimento] Solo Congelado",
+  "ru": "[Нагрев] Мерзлая почва",
+  "zh-Hant": "【加熱】 凍土"
  },
  "【委托】大图书馆颜料师": {
+  "de": "[Auftrag] Pigmentmacher der Großen Bibliothek",
   "en": "[Commission] Great Library Pigment Master",
-  "zh-Hant": "【委託】大圖書館顏料師"
+  "es": "[Encargo] Pigmentador de la Gran Biblioteca",
+  "fr": "[Commande] Préparateur de pigments de la Grande Bibliothèque",
+  "ja": "【依頼】 大図書館の顔料師",
+  "ko": "[의뢰] 대도서관 안료 장인",
+  "pt-BR": "[Encomenda] Mestre de Pigmentos da Grande Biblioteca",
+  "ru": "[Заказ] Изготовитель пигментов Великой библиотеки",
+  "zh-Hant": "【委託】 大圖書館顏料師"
  },
  "【委托】香水大师": {
+  "de": "[Auftrag] Meisterparfümeur",
   "en": "[Commission] Master Perfumer",
-  "zh-Hant": "【委託】香水大師"
+  "es": "[Encargo] Maestro perfumista",
+  "fr": "[Commande] Maître parfumeur",
+  "ja": "【依頼】 調香の名匠",
+  "ko": "[의뢰] 조향의 대가",
+  "pt-BR": "[Encomenda] Mestre Perfumista",
+  "ru": "[Заказ] Мастер-парфюмер",
+  "zh-Hant": "【委託】 香水大師"
  },
  "【放置】蛰金": {
+  "de": "[Aufstellung] Schlummergold",
   "en": "[Placement] Dormant Gold",
-  "zh-Hant": "【放置】蟄金"
+  "es": "[Colocación] Oro durmiente",
+  "fr": "[Placement] Or dormant",
+  "ja": "【設置】 眠り金",
+  "ko": "[배치] 잠든 금",
+  "pt-BR": "[Colocação] Ouro Dormente",
+  "ru": "[Размещение] Дремлющее золото",
+  "zh-Hant": "【放置】 蟄金"
  },
  "【石碑】催化石碑": {
+  "de": "[Stele] Katalysator-Stele",
   "en": "[Stele] Catalyst Stele",
-  "zh-Hant": "【石碑】催化石碑"
+  "es": "[Estela] Estela de catálisis",
+  "fr": "[Stèle] Stèle de catalyse",
+  "ja": "【石碑】 触媒の石碑",
+  "ko": "[석비] 촉매 석비",
+  "pt-BR": "[Estela] Estela de Catálise",
+  "ru": "[Стела] Стела катализа",
+  "zh-Hant": "【石碑】 催化石碑"
  },
  "侵入体清除工头": {
+  "de": "Vorarbeiter der Intrusionsräumung",
   "en": "Intrusion Removal Foreman",
+  "es": "Capataz de retirada de entidades intrusas",
+  "fr": "Contremaître du déblaiement des intrusions",
+  "ja": "貫入体撤去の職長",
+  "ko": "침입체 철거반장",
+  "pt-BR": "Encarregado da Remoção de Rochas Intrusas",
+  "ru": "Бригадир по удалению вторгшихся камней",
   "zh-Hant": "侵入體清除工頭"
  },
  "信鼠训练师": {
+  "de": "Briefrattentrainer",
   "en": "Courier Rat Trainer",
+  "es": "Adiestrador de ratas mensajeras",
+  "fr": "Dresseur de rats messagers",
+  "ja": "伝書ネズミの調教師",
+  "ko": "전서쥐 조련사",
+  "pt-BR": "Treinador de Ratos-Correio",
+  "ru": "Дрессировщик почтовых крыс",
   "zh-Hant": "信鼠訓練師"
  },
  "俱乐部供货人": {
+  "de": "Klublieferant",
   "en": "Club Supplier",
+  "es": "Proveedor del club",
+  "fr": "Fournisseur du club",
+  "ja": "クラブの納入業者",
+  "ko": "클럽 공급상",
+  "pt-BR": "Fornecedor do Clube",
+  "ru": "Поставщик клуба",
   "zh-Hant": "俱樂部供貨人"
  },
  "内贼": {
+  "de": "Betriebsspion",
   "en": "Inside Man",
+  "es": "Topo",
+  "fr": "Rat d'entreprise",
+  "ja": "内部の裏切り者",
+  "ko": "내부 도둑",
+  "pt-BR": "Negociante Interno",
+  "ru": "Крыса компании",
   "zh-Hant": "內賊"
  },
  "前跛行者|特殊事件": {
+  "de": "ehemaliger Hinkender (besonderes Ereignis)",
   "en": "Limper (special event)",
-  "zh-Hant": "前跛行者|特殊事件"
+  "es": "antiguo Cojo (evento especial)",
+  "fr": "ancien Boiteux (événement spécial)",
+  "ja": "元跛行者 (特殊イベント)",
+  "ko": "전직 절름발이 (특수 이벤트)",
+  "pt-BR": "Ex-Manco (evento especial)",
+  "ru": "бывший хромоногий (особое событие)",
+  "zh-Hant": "前跛行者 (特殊事件)"
  },
  "坠落的金属块|特殊事件": {
+  "de": "gefallener Metallbrocken (besonderes Ereignis)",
   "en": "Fallen Metal Chunk (special event)",
-  "zh-Hant": "墜落的金屬塊|特殊事件"
+  "es": "Trozo de metal caído (evento especial)",
+  "fr": "Bloc de métal tombé (événement spécial)",
+  "ja": "落下した金属塊 (特殊イベント)",
+  "ko": "떨어진 금속 덩어리 (특수 이벤트)",
+  "pt-BR": "Pedaço de Metal Caído (evento especial)",
+  "ru": "Упавший кусок металла (особое событие)",
+  "zh-Hant": "墜落的金屬塊 (特殊事件)"
  },
  "大师执照": {
+  "de": "Meister",
   "en": "Master",
+  "es": "Maestro",
+  "fr": "Maître",
+  "ja": "マスター",
+  "ko": "마스터",
+  "pt-BR": "Mestre",
+  "ru": "Мастер",
   "zh-Hant": "大師"
  },
  "宝石饲育者": {
+  "de": "Edelsteinzüchter",
   "en": "Gem Breeder",
+  "es": "Criador de gemas",
+  "fr": "Éleveur de gemmes",
+  "ja": "宝石の飼育者",
+  "ko": "보석 사육사",
+  "pt-BR": "Criador de Gemas",
+  "ru": "Заводчик самоцветов",
   "zh-Hant": "寶石飼育者"
  },
  "拍卖行|内场/外场/特邀场": {
+  "de": "Auktionshaus (Innenbereich / Außenbereich / nur mit Einladung)",
   "en": "Auction house (main hall / outer hall / invitation-only)",
-  "zh-Hant": "拍賣行|內場/外場/特邀場"
+  "es": "Casa de subastas (sala interior / sala exterior / solo por invitación)",
+  "fr": "Salle des ventes (salle intérieure / salle extérieure / sur invitation)",
+  "ja": "オークション会場 (内場/外場/招待限定)",
+  "ko": "경매장 (내부/외부/초대 전용)",
+  "pt-BR": "Casa de leilões (sala interna / sala externa / somente por convite)",
+  "ru": "Аукционный дом (внутренний зал / внешний зал / только по приглашению)",
+  "zh-Hant": "拍賣行 (內場/外場/特邀場)"
  },
  "拍卖行|内场/特邀场": {
+  "de": "Auktionshaus (Innenbereich / nur mit Einladung)",
   "en": "Auction house (main hall / invitation-only)",
-  "zh-Hant": "拍賣行|內場/特邀場"
+  "es": "Casa de subastas (sala interior / solo por invitación)",
+  "fr": "Salle des ventes (salle intérieure / sur invitation)",
+  "ja": "オークション会場 (内場/招待限定)",
+  "ko": "경매장 (내부/초대 전용)",
+  "pt-BR": "Casa de leilões (sala interna / somente por convite)",
+  "ru": "Аукционный дом (внутренний зал / только по приглашению)",
+  "zh-Hant": "拍賣行 (內場/特邀場)"
  },
  "拍卖行|特邀场": {
+  "de": "Auktionshaus (nur mit Einladung)",
   "en": "Auction house (invitation-only)",
-  "zh-Hant": "拍賣行|特邀場"
+  "es": "Casa de subastas (solo por invitación)",
+  "fr": "Salle des ventes (sur invitation)",
+  "ja": "オークション会場 (招待限定)",
+  "ko": "경매장 (초대 전용)",
+  "pt-BR": "Casa de leilões (somente por convite)",
+  "ru": "Аукционный дом (только по приглашению)",
+  "zh-Hant": "拍賣行 (特邀場)"
  },
  "放贷人|特殊事件": {
+  "de": "Geldverleiher (besonderes Ereignis)",
   "en": "Moneylender (special event)",
-  "zh-Hant": "放貸人|特殊事件"
+  "es": "Prestamista (evento especial)",
+  "fr": "Prêteur (événement spécial)",
+  "ja": "貸金業者 (特殊イベント)",
+  "ko": "대출업자 (특수 이벤트)",
+  "pt-BR": "Agiota (evento especial)",
+  "ru": "Ростовщик (особое событие)",
+  "zh-Hant": "放貸人 (特殊事件)"
  },
  "橙色": {
-  "en": "orange",
+  "de": "Orange",
+  "en": "Orange",
+  "es": "Naranja",
+  "fr": "Orange",
+  "ja": "オレンジ",
+  "ko": "주황색",
+  "pt-BR": "Laranja",
+  "ru": "Оранжевый",
   "zh-Hant": "橙色"
  },
  "水晶商人": {
+  "de": "Kristallhändler",
   "en": "Crystalmonger",
+  "es": "Comerciante de cuarzo",
+  "fr": "Marchand de cristaux",
+  "ja": "水晶商人",
+  "ko": "수정 상인",
+  "pt-BR": "Comerciante de Cristais",
+  "ru": "Торговец кристаллами",
   "zh-Hant": "水晶商人"
  },
  "水晶执照": {
+  "de": "Kristall",
   "en": "Crystal",
+  "es": "Cristal",
+  "fr": "Cristal",
+  "ja": "水晶",
+  "ko": "수정",
+  "pt-BR": "Cristal",
+  "ru": "Кристалл",
   "zh-Hant": "水晶"
  },
  "浅橙色": {
-  "en": "pale orange",
+  "de": "Hellorange",
+  "en": "Light Orange",
+  "es": "Naranja claro",
+  "fr": "Orange clair",
+  "ja": "薄オレンジ",
+  "ko": "밝은 주황색",
+  "pt-BR": "Laranja-Claro",
+  "ru": "Светло-оранжевый",
   "zh-Hant": "淺橙色"
  },
  "浅橙黄色": {
-  "en": "pale orange-yellow",
+  "de": "Hellorangegelb",
+  "en": "Light Marigold",
+  "es": "Naranja amarillento claro",
+  "fr": "Orange-jaune clair",
+  "ja": "薄オレンジイエロー",
+  "ko": "밝은 주황노랑",
+  "pt-BR": "Amarelo-Alaranjado Claro",
+  "ru": "Светло-оранжево-жёлтый",
   "zh-Hant": "淺橙黃色"
  },
  "浅紫红色": {
-  "en": "pale magenta",
+  "de": "Hellpurpurrot",
+  "en": "Light Magenta",
+  "es": "Rojo violáceo claro",
+  "fr": "Violet-rouge clair",
+  "ja": "ライトパープルレッド",
+  "ko": "밝은 자주색",
+  "pt-BR": "Vermelho-Arroxeado Claro",
+  "ru": "Светло-пурпурно-красный",
   "zh-Hant": "淺紫紅色"
  },
  "浅紫色": {
-  "en": "pale purple",
+  "de": "Hellviolett",
+  "en": "Light Purple",
+  "es": "Morado claro",
+  "fr": "Violet clair",
+  "ja": "ライトパープル",
+  "ko": "밝은 보라색",
+  "pt-BR": "Roxo-Claro",
+  "ru": "Светло-фиолетовый",
   "zh-Hant": "淺紫色"
  },
  "浅绿色": {
-  "en": "pale green",
+  "de": "Hellgrün",
+  "en": "Light Green",
+  "es": "Verde claro",
+  "fr": "Vert clair",
+  "ja": "ライトグリーン",
+  "ko": "밝은 녹색",
+  "pt-BR": "Verde-Claro",
+  "ru": "Светло-зелёный",
   "zh-Hant": "淺綠色"
  },
  "浅蓝色": {
-  "en": "pale blue",
+  "de": "Hellblau",
+  "en": "Light Blue",
+  "es": "Azul claro",
+  "fr": "Bleu clair",
+  "ja": "ライトブルー",
+  "ko": "밝은 파란색",
+  "pt-BR": "Azul-Claro",
+  "ru": "Светло-синий",
   "zh-Hant": "淺藍色"
  },
  "浅青色": {
-  "en": "pale cyan",
+  "de": "Hellcyan",
+  "en": "Light Cyan",
+  "es": "Cian claro",
+  "fr": "Cyan clair",
+  "ja": "ライトシアン",
+  "ko": "밝은 청록색",
+  "pt-BR": "Ciano-Claro",
+  "ru": "Светло-голубой",
   "zh-Hant": "淺青色"
  },
  "淡紫红色": {
-  "en": "light magenta",
+  "de": "Blasspurpurrot",
+  "en": "Pale Magenta",
+  "es": "Rojo violáceo pálido",
+  "fr": "Violet-rouge pâle",
+  "ja": "淡紫紅色",
+  "ko": "연한 자주색",
+  "pt-BR": "Vermelho-Arroxeado Pálido",
+  "ru": "Бледно-пурпурно-красный",
   "zh-Hant": "淡紫紅色"
  },
  "淡紫色": {
-  "en": "light purple",
+  "de": "Blassviolett",
+  "en": "Pale Purple",
+  "es": "Morado pálido",
+  "fr": "Violet pâle",
+  "ja": "淡い紫",
+  "ko": "연한 보라색",
+  "pt-BR": "Roxo-Pálido",
+  "ru": "Бледно-фиолетовый",
   "zh-Hant": "淡紫色"
  },
  "淡红色": {
-  "en": "light red",
+  "de": "Blassrot",
+  "en": "Pale Red",
+  "es": "Rojo pálido",
+  "fr": "Rouge pâle",
+  "ja": "ペールレッド",
+  "ko": "연한 빨간색",
+  "pt-BR": "Vermelho-Pálido",
+  "ru": "Бледно-красный",
   "zh-Hant": "淡紅色"
  },
  "淡蓝紫色": {
-  "en": "light blue-purple",
+  "de": "Blassblauviolett",
+  "en": "Pale Violet",
+  "es": "Azul violáceo pálido",
+  "fr": "Bleu-violet pâle",
+  "ja": "淡い青紫",
+  "ko": "연한 청보라색",
+  "pt-BR": "Azul-Violeta Pálido",
+  "ru": "Бледно-сине-фиолетовый",
   "zh-Hant": "淡藍紫色"
  },
  "淡蓝色": {
-  "en": "light blue",
+  "de": "Blassblau",
+  "en": "Pale Blue",
+  "es": "Azul pálido",
+  "fr": "Bleu pâle",
+  "ja": "淡い青",
+  "ko": "연한 파란색",
+  "pt-BR": "Azul-Pálido",
+  "ru": "Бледно-синий",
   "zh-Hant": "淡藍色"
  },
  "淡青绿色": {
-  "en": "light cyan-green",
+  "de": "Blassblaugrün",
+  "en": "Pale Teal",
+  "es": "Verde azulado pálido",
+  "fr": "Vert-cyan pâle",
+  "ja": "淡い青緑",
+  "ko": "연한 청록색",
+  "pt-BR": "Verde-Azulado Pálido",
+  "ru": "Бледно-бирюзово-зелёный",
   "zh-Hant": "淡青綠色"
  },
  "淡黄绿色": {
-  "en": "light yellow-green",
+  "de": "Blassgelbgrün",
+  "en": "Pale Lime",
+  "es": "Amarillo verdoso pálido",
+  "fr": "Jaune-vert pâle",
+  "ja": "淡い黄緑",
+  "ko": "연한 노란녹색",
+  "pt-BR": "Amarelo-Esverdeado Pálido",
+  "ru": "Бледно-жёлто-зелёный",
   "zh-Hant": "淡黃綠色"
  },
  "深橙红色": {
-  "en": "deep orange-red",
+  "de": "Dunkelorangerot",
+  "en": "Dark Scarlet",
+  "es": "Rojo anaranjado oscuro",
+  "fr": "Orange-rouge foncé",
+  "ja": "ダークオレンジレッド",
+  "ko": "진한 주홍색",
+  "pt-BR": "Vermelho-Alaranjado Escuro",
+  "ru": "Тёмно-оранжево-красный",
   "zh-Hant": "深橙紅色"
  },
  "深橙色": {
-  "en": "deep orange",
+  "de": "Dunkelorange",
+  "en": "Dark Orange",
+  "es": "Naranja oscuro",
+  "fr": "Orange foncé",
+  "ja": "ダークオレンジ",
+  "ko": "진한 주황색",
+  "pt-BR": "Laranja-Escuro",
+  "ru": "Тёмно-оранжевый",
   "zh-Hant": "深橙色"
  },
  "深红色": {
-  "en": "deep red",
+  "de": "Dunkelrot",
+  "en": "Dark Red",
+  "es": "Rojo oscuro",
+  "fr": "Rouge foncé",
+  "ja": "ダークレッド",
+  "ko": "진한 빨간색",
+  "pt-BR": "Vermelho-Escuro",
+  "ru": "Тёмно-красный",
   "zh-Hant": "深紅色"
  },
  "深蓝色": {
-  "en": "deep blue",
+  "de": "Dunkelblau",
+  "en": "Dark Blue",
+  "es": "Azul oscuro",
+  "fr": "Bleu foncé",
+  "ja": "ダークブルー",
+  "ko": "진한 파란색",
+  "pt-BR": "Azul-Escuro",
+  "ru": "Тёмно-синий",
   "zh-Hant": "深藍色"
  },
  "深青色": {
-  "en": "deep cyan",
+  "de": "Dunkelcyan",
+  "en": "Dark Cyan",
+  "es": "Cian oscuro",
+  "fr": "Cyan foncé",
+  "ja": "濃いシアン",
+  "ko": "진한 청록색",
+  "pt-BR": "Ciano-Escuro",
+  "ru": "Тёмно-голубой",
   "zh-Hant": "深青色"
  },
  "清垢工": {
+  "de": "Rohrreiniger",
   "en": "Pipe Descaler",
+  "es": "Desincrustador de tuberías",
+  "fr": "Détartreur de conduites",
+  "ja": "配管の垢取り職人",
+  "ko": "배관 관석 청소부",
+  "pt-BR": "Limpador de Tubulações",
+  "ru": "Чистильщик труб",
   "zh-Hant": "清垢工"
  },
  "特许供货代表": {
+  "de": "Konzessionierter Liefervertreter",
   "en": "Licensed Supply Agent",
+  "es": "Representante de suministro autorizado",
+  "fr": "Représentant des fournisseurs agréés",
+  "ja": "認定供給業者の代表",
+  "ko": "특별 공급권 대표",
+  "pt-BR": "Representante de Fornecimento Licenciado",
+  "ru": "Уполномоченный представитель поставщика",
   "zh-Hant": "特許供貨代表"
  },
  "玉石商人": {
+  "de": "Jadehändler",
   "en": "Jademonger",
+  "es": "Comerciante de Jade",
+  "fr": "Marchand de jade",
+  "ja": "玉石商人",
+  "ko": "옥석 상인",
+  "pt-BR": "Comerciante de Jade",
+  "ru": "Торговец нефритом",
   "zh-Hant": "玉石商人"
  },
  "白色": {
-  "en": "white",
+  "de": "Weiß",
+  "en": "White",
+  "es": "Blanco",
+  "fr": "Blanc",
+  "ja": "白",
+  "ko": "흰색",
+  "pt-BR": "Branco",
+  "ru": "Белый",
   "zh-Hant": "白色"
  },
  "矿工代表": {
+  "de": "Bergmannsvertreter",
   "en": "Miners' Delegate",
+  "es": "Representante de los mineros",
+  "fr": "Représentant des mineurs",
+  "ja": "鉱夫の代表",
+  "ko": "광부 대표",
+  "pt-BR": "Representante dos Mineiros",
+  "ru": "Представитель шахтёров",
   "zh-Hant": "礦工代表"
  },
  "矿权继承人": {
+  "de": "Erbin der Schürfrechte",
   "en": "Mining Rights Heiress",
+  "es": "Heredera de la concesión minera",
+  "fr": "Héritière d’une concession minière",
+  "ja": "採掘権の相続人",
+  "ko": "채굴권 상속인",
+  "pt-BR": "Herdeira dos Direitos de Lavra",
+  "ru": "Наследница прав на добычу",
   "zh-Hant": "礦權繼承人"
  },
  "矿物猎人|特殊委托": {
+  "de": "Mineralienjäger (besonderer Auftrag)",
   "en": "Mineral Hunter (special commission)",
-  "zh-Hant": "礦物獵人|特殊委託"
+  "es": "Cazador de minerales (encargo especial)",
+  "fr": "Chasseur de minéraux (commande spéciale)",
+  "ja": "鉱物ハンター (特殊依頼)",
+  "ko": "광물 사냥꾼 (특수 의뢰)",
+  "pt-BR": "Caçador de Minerais (encomenda especial)",
+  "ru": "Охотник за минералами (особый заказ)",
+  "zh-Hant": "礦物獵人 (特殊委託)"
  },
  "祖母绿执照": {
+  "de": "Smaragd",
   "en": "Emerald",
+  "es": "Esmeralda",
+  "fr": "Émeraude",
+  "ja": "エメラルド",
+  "ko": "에메랄드",
+  "pt-BR": "Esmeralda",
+  "ru": "Изумруд",
   "zh-Hant": "祖母綠"
  },
  "神秘商人": {
+  "de": "Geheimnisvoller Händler",
   "en": "Mystery Merchant",
+  "es": "Comerciante misterioso",
+  "fr": "Marchand mystérieux",
+  "ja": "謎の商人",
+  "ko": "신비한 상인",
+  "pt-BR": "Comerciante Misterioso",
+  "ru": "Таинственный торговец",
   "zh-Hant": "神秘商人"
  },
  "紫红色": {
-  "en": "magenta",
+  "de": "Purpurrot",
+  "en": "Magenta",
+  "es": "Rojo violáceo",
+  "fr": "Violet-rouge",
+  "ja": "紫紅",
+  "ko": "자주색",
+  "pt-BR": "Vermelho-Arroxeado",
+  "ru": "Пурпурно-красный",
   "zh-Hant": "紫紅色"
  },
  "紫色": {
-  "en": "purple",
+  "de": "Violett",
+  "en": "Purple",
+  "es": "Morado",
+  "fr": "Violet",
+  "ja": "紫",
+  "ko": "보라색",
+  "pt-BR": "Roxo",
+  "ru": "Фиолетовый",
   "zh-Hant": "紫色"
  },
  "红宝石执照": {
+  "de": "Rubin",
   "en": "Ruby",
+  "es": "Rubí",
+  "fr": "Rubis",
+  "ja": "ルビー",
+  "ko": "루비",
+  "pt-BR": "Rubi",
+  "ru": "Рубин",
   "zh-Hant": "紅寶石"
  },
  "红色": {
-  "en": "red",
+  "de": "Rot",
+  "en": "Red",
+  "es": "Rojo",
+  "fr": "Rouge",
+  "ja": "赤",
+  "ko": "빨간색",
+  "pt-BR": "Vermelho",
+  "ru": "Красный",
   "zh-Hant": "紅色"
  },
  "绿色": {
-  "en": "green",
+  "de": "Grün",
+  "en": "Green",
+  "es": "Verde",
+  "fr": "Vert",
+  "ja": "緑",
+  "ko": "녹색",
+  "pt-BR": "Verde",
+  "ru": "Зелёный",
   "zh-Hant": "綠色"
  },
  "考古学者": {
+  "de": "Archäologe",
   "en": "Archaeologist",
+  "es": "Arqueólogo",
+  "fr": "Archéologue",
+  "ja": "考古学者",
+  "ko": "고고학자",
+  "pt-BR": "Arqueólogo",
+  "ru": "Археолог",
   "zh-Hant": "考古學者"
  },
  "蓝宝石执照": {
+  "de": "Saphir",
   "en": "Sapphire",
+  "es": "Zafiro",
+  "fr": "Saphir",
+  "ja": "サファイア",
+  "ko": "사파이어",
+  "pt-BR": "Safira",
+  "ru": "Сапфир",
   "zh-Hant": "藍寶石"
  },
  "蓝紫色": {
-  "en": "blue-purple",
+  "de": "Blauviolett",
+  "en": "Violet",
+  "es": "Azul violáceo",
+  "fr": "Bleu-violet",
+  "ja": "青紫",
+  "ko": "청보라색",
+  "pt-BR": "Azul-Violeta",
+  "ru": "Сине-фиолетовый",
   "zh-Hant": "藍紫色"
  },
  "蓝色": {
-  "en": "blue",
+  "de": "Blau",
+  "en": "Blue",
+  "es": "Azul",
+  "fr": "Bleu",
+  "ja": "青",
+  "ko": "파란색",
+  "pt-BR": "Azul",
+  "ru": "Синий",
   "zh-Hant": "藍色"
  },
  "通气管样本中间人": {
+  "de": "Probenhändler des Schnorchelprojekts",
   "en": "Snorkel Sample Broker",
+  "es": "Intermediario de muestras del Proyecto Esnórquel",
+  "fr": "Intermédiaire en échantillons du projet Tuba",
+  "ja": "シュノーケル計画の試料仲買人",
+  "ko": "통기관 계획 표본 중개인",
+  "pt-BR": "Intermediário de amostras do Projeto Tubo de Respiração",
+  "ru": "Посредник по образцам проекта «Шноркель»",
   "zh-Hant": "通氣管樣本中間人"
  },
  "金属立方|特殊事件": {
+  "de": "Metallwürfel (besonderes Ereignis)",
   "en": "Metal Cube (special event)",
-  "zh-Hant": "金屬立方|特殊事件"
+  "es": "Cubo de metal (evento especial)",
+  "fr": "Cube de métal (événement spécial)",
+  "ja": "金属立方体 (特殊イベント)",
+  "ko": "금속 입방체 (특수 이벤트)",
+  "pt-BR": "Cubo de Metal (evento especial)",
+  "ru": "Металлический куб (особое событие)",
+  "zh-Hant": "金屬立方 (特殊事件)"
  },
  "金执照": {
+  "de": "Gold",
   "en": "Gold",
+  "es": "Oro",
+  "fr": "Or",
+  "ja": "金",
+  "ko": "금",
+  "pt-BR": "Ouro",
+  "ru": "Золото",
   "zh-Hant": "金"
  },
  "钻石执照": {
+  "de": "Diamant",
   "en": "Diamond",
+  "es": "Diamante",
+  "fr": "Diamant",
+  "ja": "ダイヤモンド",
+  "ko": "다이아몬드",
+  "pt-BR": "Diamante",
+  "ru": "Алмаз",
   "zh-Hant": "鑽石"
  },
  "铜执照": {
+  "de": "Kupfer",
   "en": "Copper",
+  "es": "Cobre",
+  "fr": "Cuivre",
+  "ja": "銅",
+  "ko": "동",
+  "pt-BR": "Cobre",
+  "ru": "Медь",
   "zh-Hant": "銅"
  },
  "银执照": {
+  "de": "Silber",
   "en": "Silver",
+  "es": "Plata",
+  "fr": "Argent",
+  "ja": "銀",
+  "ko": "은",
+  "pt-BR": "Prata",
+  "ru": "Серебро",
   "zh-Hant": "銀"
  },
  "集市商人": {
+  "de": "Markthändler",
   "en": "Terracotta Trader",
+  "es": "Comerciante del mercado",
+  "fr": "Marchand du bazar",
+  "ja": "市場の商人",
+  "ko": "장터 상인",
+  "pt-BR": "Comerciante do Mercado Terracota",
+  "ru": "Рыночный торговец",
   "zh-Hant": "集市商人"
  },
  "青绿色": {
-  "en": "cyan-green",
+  "de": "Blaugrün",
+  "en": "Teal",
+  "es": "Verde azulado",
+  "fr": "Vert-cyan",
+  "ja": "青緑",
+  "ko": "청록색",
+  "pt-BR": "Verde-Azulado",
+  "ru": "Бирюзово-зелёный",
   "zh-Hant": "青綠色"
  },
  "青色": {
-  "en": "cyan",
+  "de": "Cyan",
+  "en": "Cyan",
+  "es": "Cian",
+  "fr": "Cyan",
+  "ja": "シアン",
+  "ko": "청록색",
+  "pt-BR": "Ciano",
+  "ru": "Голубой",
   "zh-Hant": "青色"
  },
  "黄绿色": {
-  "en": "yellow-green",
+  "de": "Gelbgrün",
+  "en": "Lime",
+  "es": "Amarillo verdoso",
+  "fr": "Jaune-vert",
+  "ja": "黄緑",
+  "ko": "노란녹색",
+  "pt-BR": "Amarelo-Esverdeado",
+  "ru": "Жёлто-зелёный",
   "zh-Hant": "黃綠色"
  },
  "黄色": {
-  "en": "yellow",
+  "de": "Gelb",
+  "en": "Yellow",
+  "es": "Amarillo",
+  "fr": "Jaune",
+  "ja": "黄色",
+  "ko": "노란색",
+  "pt-BR": "Amarelo",
+  "ru": "Жёлтый",
   "zh-Hant": "黃色"
  }
 }

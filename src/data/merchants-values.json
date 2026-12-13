@@ -6,29 +6,64 @@
   "zh-Hant": "「茶商」卡瑪拉·薩赫尼"
  },
  "一位转而从事香水工艺的医师。": {
+  "de": "Ein Arzt, der sich der Parfümherstellung zugewandt hat.",
   "en": "A physician who turned to perfumery.",
+  "es": "Médico reconvertido en perfumista.",
+  "fr": "Un médecin reconverti dans la parfumerie.",
+  "ja": "医師から調香師に転じた人物。",
+  "ko": "향수 제조로 전향한 의사.",
+  "pt-BR": "Um médico que passou a se dedicar à perfumaria.",
+  "ru": "Врач, сменивший медицину на парфюмерное дело.",
   "zh-Hant": "一位轉而從事香水工藝的醫師。"
  },
  "一滴朱红": {
+  "de": "Ein Tropfen Zinnoberrot",
   "en": "Vermilion Drop",
+  "es": "Gota de bermellón",
+  "fr": "Goutte de vermillon",
+  "ja": "朱のひとしずく",
+  "ko": "주홍 한 방울",
+  "pt-BR": "Gota de Vermelhão",
+  "ru": "Капля алого",
   "zh-Hant": "一滴朱紅"
  },
  "专门收购高度腐化矿石的客人。": {
+  "de": "Ein Gast, der stark verdorbenes Erz ankauft.",
   "en": "A visitor who specialises in buying heavily corrupted ore.",
+  "es": "Un cliente especializado en comprar minerales muy corrompidos.",
+  "fr": "Un visiteur spécialisé dans l’achat de minerai fortement corrompu.",
+  "ja": "腐化がかなり進んだ鉱石を専門に買い取る客。",
+  "ko": "부패가 심한 광석을 전문적으로 사들이는 손님입니다.",
+  "pt-BR": "Um visitante especializado em comprar minérios muito corrompidos.",
+  "ru": "Посетитель, скупающий руду с высокой степенью порчи.",
   "zh-Hant": "專門收購高度腐化礦石的客人。"
  },
  "你好，我是梅森五金的繼承人，往後店裡的事就由我接手了。": {
   "zh-Hant": "你好，我是梅森五金的繼承人，往後店裡的事就由我接手了。"
  },
  "你好，我是梅森五金的继承人，往后店里的事就由我接手了。": {
+  "de": "Hallo, ich bin der Erbe von Masons Eisenwaren. Ich übernehme ab jetzt den Laden.",
   "en": "Hello. I'm the heir to Mason's Ironmongery. I'll be taking over the shop from now on.",
+  "es": "Hola, soy el heredero de la ferretería Mason. A partir de ahora me haré cargo de la tienda.",
+  "fr": "Bonjour, je suis l'héritier de la quincaillerie Mason. Je reprends la boutique à partir de maintenant.",
+  "ja": "こんにちは。メイソン金物店の跡取りです。これから店のことは私が引き継ぎます。",
+  "ko": "안녕하세요. 메이슨 철물점의 후계자입니다. 앞으로 가게 일은 제가 맡게 됐습니다.",
+  "pt-BR": "Olá. Sou o herdeiro das Ferragens Mason. De agora em diante, vou assumir os negócios.",
+  "ru": "Здравствуйте. Я наследник скобяной лавки Мейсона. Отныне делами лавки буду заниматься я.",
   "zh-Hant": "你好，我是梅森五金的繼承人，往後店裡的事就由我接手了。"
  },
  "你已經把寰椎交給奧利弗，由大圖書館研究，現在只需要等待結論。": {
   "zh-Hant": "你已經把寰椎交給奧利弗，由大圖書館研究，現在只需要等待結論。"
  },
  "侵入体清除工头": {
+  "de": "Vorarbeiter der Intrusionsräumung",
   "en": "Intrusion Removal Foreman",
+  "es": "Capataz de retirada de entidades intrusas",
+  "fr": "Contremaître du déblaiement des intrusions",
+  "ja": "貫入体撤去の職長",
+  "ko": "침입체 철거반장",
+  "pt-BR": "Encarregado da Remoção de Rochas Intrusas",
+  "ru": "Бригадир по удалению вторгшихся камней",
   "zh-Hant": "侵入體清除工頭"
  },
  "侵入體清除工頭": {
@@ -38,15 +73,36 @@
   "zh-Hant": "信鼠訓練師"
  },
  "信鼠训练师": {
+  "de": "Briefrattentrainer",
   "en": "Courier Rat Trainer",
+  "es": "Adiestrador de ratas mensajeras",
+  "fr": "Dresseur de rats messagers",
+  "ja": "伝書ネズミの調教師",
+  "ko": "전서쥐 조련사",
+  "pt-BR": "Treinador de Ratos-Correio",
+  "ru": "Дрессировщик почтовых крыс",
   "zh-Hant": "信鼠訓練師"
  },
  "俯首石": {
+  "de": "Demutsstein",
   "en": "Kneeling Stone",
+  "es": "Piedra de sumisión",
+  "fr": "Pierre de soumission",
+  "ja": "服従の石",
+  "ko": "고개 숙이는 돌",
+  "pt-BR": "Pedra da Submissão",
+  "ru": "Камень преклонения",
   "zh-Hant": "俯首石"
  },
  "俱乐部供货人": {
+  "de": "Klublieferant",
   "en": "Club Supplier",
+  "es": "Proveedor del club",
+  "fr": "Fournisseur du club",
+  "ja": "クラブの納入業者",
+  "ko": "클럽 공급상",
+  "pt-BR": "Fornecedor do Clube",
+  "ru": "Поставщик клуба",
   "zh-Hant": "俱樂部供貨人"
  },
  "俱樂部供貨人": {
@@ -59,113 +115,274 @@
   "zh-Hant": "其他客人"
  },
  "内贼": {
+  "de": "Betriebsspion",
   "en": "Inside Man",
+  "es": "Topo",
+  "fr": "Rat d'entreprise",
+  "ja": "内部の裏切り者",
+  "ko": "내부 도둑",
+  "pt-BR": "Negociante Interno",
+  "ru": "Крыса компании",
   "zh-Hant": "內賊"
  },
  "冻土": {
+  "de": "Permafrost",
   "en": "Permafrost",
+  "es": "Suelo Helado",
+  "fr": "Sol gelé",
+  "ja": "凍土",
+  "ko": "동토",
+  "pt-BR": "Solo Congelado",
+  "ru": "Мерзлая почва",
   "zh-Hant": "凍土"
  },
  "刚玉岩": {
+  "de": "Korundgestein",
   "en": "Corundum Rock",
+  "es": "Roca de corindón",
+  "fr": "Roche de corindon",
+  "ja": "コランダム岩",
+  "ko": "강옥암",
+  "pt-BR": "Rocha de Coríndon",
+  "ru": "Корундовая порода",
   "zh-Hant": "剛玉岩"
  },
  "前跛行者的徒弟。": {
+  "de": "Der Lehrling des ehemaligen Hinkenden.",
   "en": "The former Limper's apprentice.",
+  "es": "El aprendiz del antiguo Cojo.",
+  "fr": "L’apprenti de l’ancien Boiteux.",
+  "ja": "元跛行者の弟子。",
+  "ko": "전직 절름발이의 제자.",
+  "pt-BR": "O aprendiz do Ex-Manco.",
+  "ru": "Ученик бывшего хромоногого.",
   "zh-Hant": "前跛行者的徒弟。"
  },
  "前跛行者，有一些奇怪的矿石委托。": {
+  "de": "Ehemaliger Hinkender mit ungewöhnlichen Erzaufträgen.",
   "en": "A former Limper with some strange ore commissions.",
+  "es": "Antiguo miembro de los Cojos. Tiene algunos encargos de minerales poco habituales.",
+  "fr": "Ancien Boiteux, avec d'étranges commandes de minerai.",
+  "ja": "元跛行者。少々風変わりな鉱石の依頼を持ち込む。",
+  "ko": "전직 절름발이. 별난 광석 의뢰를 몇 가지 맡깁니다.",
+  "pt-BR": "Um ex-Manco com algumas encomendas estranhas de minério.",
+  "ru": "Бывший хромоногий с несколькими необычными поручениями на руду.",
   "zh-Hant": "前跛行者，有一些奇怪的礦石委託。"
  },
  "动石": {
+  "de": "Bewegter Stein",
   "en": "Quickstone",
+  "es": "Piedra móvil",
+  "fr": "Pierre mouvante",
+  "ja": "動石",
+  "ko": "움직이는 돌",
+  "pt-BR": "Pedra Inquieta",
+  "ru": "Живой камень",
   "zh-Hant": "動石"
  },
  "卖书的放贷人": {
+  "de": "Geldverleiher und Buchhändler",
   "en": "Book-selling Moneylender",
+  "es": "El prestamista librero",
+  "fr": "Le prêteur libraire",
+  "ja": "本を売る金貸し",
+  "ko": "책 파는 대금업자",
+  "pt-BR": "Credor Livreiro",
+  "ru": "Книготорговец-ростовщик",
   "zh-Hant": "賣書的放貸人"
  },
  "卡玛拉": {
   "zh-Hant": "卡瑪拉"
  },
  "原生质": {
+  "de": "Protoplasma",
   "en": "Protoplasm",
+  "es": "Protoplasma",
+  "fr": "Protoplasme",
+  "ja": "原形質",
+  "ko": "원형질",
+  "pt-BR": "Protoplasma",
+  "ru": "Протоплазма",
   "zh-Hant": "原生質"
  },
  "原矿商人": {
+  "de": "Erzhändler",
   "en": "Ore Merchant",
+  "es": "Comerciante de mineral en bruto",
+  "fr": "Marchand de minerai brut",
+  "ja": "原石商人",
+  "ko": "원광 상인",
+  "pt-BR": "Comerciante de Minério Bruto",
+  "ru": "Торговец рудой",
   "zh-Hant": "原礦商人"
  },
  "収集家": {
   "zh-Hant": "収集家"
  },
  "告解石": {
+  "de": "Beichtstein",
   "en": "Shrift Stone",
+  "es": "Piedra de confesión",
+  "fr": "Pierre de confession",
+  "ja": "告解石",
+  "ko": "고해석",
+  "pt-BR": "Pedra da Confissão",
+  "ru": "Камень исповеди",
   "zh-Hant": "告解石"
  },
  "在失忆热疫情期间愈发活跃的放贷人，平日多以一名书商的身份出现。": {
+  "de": "Ein Geldverleiher, der während der Amnesiefieber-Epidemie immer aktiver wurde. Meist tritt er als Buchhändler auf.",
   "en": "A moneylender whose business has flourished during the Lethe Fever epidemic. Most days, he goes about as a bookseller.",
+  "es": "Prestamista cada vez más activo durante la epidemia de fiebre amnésica. Suele presentarse como librero.",
+  "fr": "Prêteur dont l’activité s’est intensifiée pendant l’épidémie de fièvre amnésique. Il se présente le plus souvent en libraire.",
+  "ja": "記憶喪失熱の流行中に商いを広げた金貸し。普段は書店主として人前に出ることが多い。",
+  "ko": "실열병이 유행하는 동안 더욱 활발히 활동한 대금업자. 평소에는 서적상으로 모습을 드러낸다.",
+  "pt-BR": "Um credor cujos negócios cresceram durante a epidemia da Febre do Esquecimento. No dia a dia, costuma aparecer como livreiro.",
+  "ru": "Ростовщик, ставший особенно активным во время эпидемии амнезической лихорадки, обычно появляется под видом продавца книг.",
   "zh-Hant": "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。"
  },
  "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。": {
   "zh-Hant": "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。"
  },
  "地蜡": {
+  "de": "Ozokerit",
   "en": "Ozokerite",
+  "es": "Ozoquerita",
+  "fr": "Ozokérite",
+  "ja": "地蝋",
+  "ko": "지랍",
+  "pt-BR": "Ozocerita",
+  "ru": "Озокерит",
   "zh-Hant": "地蠟"
  },
  "坚冰": {
+  "de": "Festes Eis",
   "en": "Hard Ice",
+  "es": "Hielo sólido",
+  "fr": "Glace compacte",
+  "ja": "硬い氷",
+  "ko": "단단한 얼음",
+  "pt-BR": "Gelo Duro",
+  "ru": "Прочный лёд",
   "zh-Hant": "堅冰"
  },
  "塔菲石": {
+  "de": "Taaffeit",
   "en": "Taaffeite",
+  "es": "Taaffeíta",
+  "fr": "Taafféite",
+  "ja": "ターフェアイト",
+  "ko": "태퍼이트",
+  "pt-BR": "Taaffeíta",
+  "ru": "Тааффеит",
   "zh-Hant": "塔菲石"
  },
  "壑岩": {
+  "de": "Ripplit",
   "en": "Chasmstone",
+  "es": "Roca del Cañón",
+  "fr": "Ripplite",
+  "ja": "壑岩",
+  "ko": "협곡암",
+  "pt-BR": "Pedra do Abismo",
+  "ru": "Хэянь",
   "zh-Hant": "壑岩"
  },
  "外形似孩童般的陶質偶像，質地粗糙，表面殘留少量燒製痕跡。據信出自紅陶文明早期，用作某種祭祀或煉金儀式。雖然沒有明確用途，但仍被部分收藏家視為不祥之物。": {
   "zh-Hant": "外形似孩童般的陶質偶像，質地粗糙，表面殘留少量燒製痕跡。據信出自紅陶文明早期，用作某種祭祀或煉金儀式。雖然沒有明確用途，但仍被部分收藏家視為不祥之物。"
  },
  "大图书馆三大目录中，寰茵目录的目录长。": {
+  "de": "Die Leiterin des Vasternity-Katalogs, eines der drei Hauptkataloge der Großen Bibliothek.",
   "en": "The Catalog Master of the Vasternity Catalog, one of the three major catalogs of the Great Library.",
+  "es": "Directora del Catálogo de Vasternidad, uno de los tres grandes catálogos de la Gran Biblioteca.",
+  "fr": "Responsable du Catalogue de Vasternité, l’un des trois grands catalogues de la Grande Bibliothèque.",
+  "ja": "大図書館の三大目録の一つ、カンユイン目録の目録長。",
+  "ko": "대도서관의 세 가지 목록 중, 환인 목록의 목록장입니다.",
+  "pt-BR": "Chefe do Catálogo de Vasternity, um dos três grandes catálogos da Grande Biblioteca.",
+  "ru": "Заведующая Каталогом Хуаньиня, одним из трёх главных каталогов Великой библиотеки.",
   "zh-Hant": "大圖書館三大目錄中，寰茵目錄的目錄長。"
  },
  "大图书馆的颜料师，需要各类染色矿石。": {
+  "de": "Pigmentmacher der Großen Bibliothek. Benötigt verschiedene Erze zur Herstellung von Pigmenten.",
   "en": "The Great Library’s pigment master needs various dye ores.",
+  "es": "Pigmentador de la Gran Biblioteca. Necesita todo tipo de minerales colorantes.",
+  "fr": "Le préparateur de pigments de la Grande Bibliothèque a besoin de plusieurs sortes de minerais colorants.",
+  "ja": "大図書館の顔料師。顔料の原料になる鉱石を幅広く求めている。",
+  "ko": "대도서관의 안료 장인. 여러 종류의 염료용 광석이 필요합니다.",
+  "pt-BR": "O mestre de pigmentos da Grande Biblioteca precisa de vários tipos de minério para corantes.",
+  "ru": "Мастер по изготовлению пигментов в Великой библиотеке. Ему нужна разная руда, из которой получают красители.",
   "zh-Hant": "大圖書館的顏料師，需要各類染色礦石。"
  },
  "大图书馆颜料师": {
+  "de": "Pigmentmacher der Großen Bibliothek",
   "en": "Great Library Pigment Master",
+  "es": "Pigmentador de la Gran Biblioteca",
+  "fr": "Préparateur de pigments de la Grande Bibliothèque",
+  "ja": "大図書館の顔料師",
+  "ko": "대도서관 안료 장인",
+  "pt-BR": "Mestre de Pigmentos da Grande Biblioteca",
+  "ru": "Изготовитель пигментов Великой библиотеки",
   "zh-Hant": "大圖書館顏料師"
  },
  "大圖書館顏料師": {
   "zh-Hant": "大圖書館顏料師"
  },
  "大师执照": {
+  "de": "Meisterlizenz",
   "en": "Master Licence",
+  "es": "Licencia de maestro",
+  "fr": "Licence de maître",
+  "ja": "マスターライセンス",
+  "ko": "장인 면허",
+  "pt-BR": "Licença de Mestre",
+  "ru": "Лицензия мастера",
   "zh-Hant": "大師執照"
  },
  "大理石": {
+  "de": "Marmor",
   "en": "Marble",
+  "es": "Mármol",
+  "fr": "Marbre",
+  "ja": "大理石",
+  "ko": "대리석",
+  "pt-BR": "Mármore",
+  "ru": "Мрамор",
   "zh-Hant": "大理石"
  },
  "天穹水晶": {
+  "de": "Himmelskristall",
   "en": "Firmament Crystal",
+  "es": "Cuarzo del firmamento",
+  "fr": "Cristal de la voûte céleste",
+  "ja": "天穹水晶",
+  "ko": "천궁 수정",
+  "pt-BR": "Cristal do Firmamento",
+  "ru": "Кристалл небосвода",
   "zh-Hant": "天穹水晶"
  },
  "奇怪的肉": {
+  "de": "Seltsames Fleisch",
   "en": "Peculiar Flesh",
+  "es": "carne extraña",
+  "fr": "Chair étrange",
+  "ja": "奇妙な肉",
+  "ko": "이상한 고기",
+  "pt-BR": "Carne Estranha",
+  "ru": "странное мясо",
   "zh-Hant": "奇怪的肉"
  },
  "奥利弗": {
   "zh-Hant": "奧利弗"
  },
  "奥利弗，遗物收购人": {
+  "de": "Oliver, Reliktaufkäufer",
   "en": "Oliver, Relic Buyer",
+  "es": "Oliver, Comprador de Reliquias",
+  "fr": "Oliver, acheteur de reliques",
+  "ja": "オリバー（遺物買取人）",
+  "ko": "올리버, 유물 매입자",
+  "pt-BR": "Oliver, Comprador de Relíquias",
+  "ru": "Оливер, скупщик реликвий",
   "zh-Hant": "奧利弗，遺物收購人"
  },
  "奧利弗，遺物收購人": {
@@ -175,323 +392,820 @@
   "zh-Hant": "如果你認識礦物獵人，可以向他打聽。"
  },
  "姐姐在大图书馆的同事。": {
+  "de": "Eine Kollegin deiner Schwester in der Großen Bibliothek.",
   "en": "A colleague of your sister's at the Great Library.",
-  "zh-Hant": "姐姐在大圖書館的同事。"
+  "es": "Una colega de tu hermana en la Gran Biblioteca.",
+  "fr": "Une collègue de votre sœur à la Grande Bibliothèque.",
+  "ja": "大図書館に勤める姉の同僚。",
+  "ko": "대도서관에서 일하는 누나의 동료.",
+  "pt-BR": "Uma colega da sua irmã na Grande Biblioteca.",
+  "ru": "Коллега вашей сестры из Великой библиотеки.",
+  "zh-Hant": "姊姊在大圖書館的同事。"
  },
  "委托人": {
+  "de": "Auftraggeber",
   "en": "Client",
+  "es": "Cliente de encargos",
+  "fr": "Client",
+  "ja": "依頼人",
+  "ko": "의뢰인",
+  "pt-BR": "Cliente de encomendas",
+  "ru": "Заказчик",
   "zh-Hant": "委託人"
  },
  "威廉明娜": {
   "zh-Hant": "威廉明娜"
  },
  "威廉明娜，寰茵目录长": {
+  "de": "Wilhelmina, Leiterin des Vasternity-Katalogs",
   "en": "Wilhelmina, Catalog Master of Vasternity",
+  "es": "Guillermina, directora del Catálogo de Vasternidad",
+  "fr": "Wilhelmine, responsable du Catalogue de Vasternité",
+  "ja": "ウィルヘルミナ（カンユイン目録長）",
+  "ko": "빌헬미나, 환인 목록 책임자",
+  "pt-BR": "Wilhelmina, Chefe do Catálogo de Vasternity",
+  "ru": "Вильгельмина, заведующая Каталогом Хуаньиня",
   "zh-Hant": "威廉明娜，寰茵目錄長"
  },
  "威廉明娜，寰茵目錄長": {
   "zh-Hant": "威廉明娜，寰茵目錄長"
  },
  "孔雀石": {
+  "de": "Malachit",
   "en": "Malachite",
+  "es": "Malaquita",
+  "fr": "Malachite",
+  "ja": "孔雀石",
+  "ko": "공작석",
+  "pt-BR": "Malaquita",
+  "ru": "Малахит",
   "zh-Hant": "孔雀石"
  },
  "宝石饲育者": {
+  "de": "Edelsteinzüchter",
   "en": "Gem Breeder",
+  "es": "Criador de gemas",
+  "fr": "Éleveur de gemmes",
+  "ja": "宝石の飼育者",
+  "ko": "보석 사육사",
+  "pt-BR": "Criador de Gemas",
+  "ru": "Заводчик самоцветов",
   "zh-Hant": "寶石飼育者"
  },
  "寰茵之皮": {
+  "de": "Vasternity-Haut",
   "en": "Vasternity Hide",
+  "es": "Piel de Vasternidad",
+  "fr": "Peau de Vasternité",
+  "ja": "カンユインの皮",
+  "ko": "환인의 가죽",
+  "pt-BR": "Pele de Vasternity",
+  "ru": "Шкура Хуаньиня",
   "zh-Hant": "寰茵之皮"
  },
  "寶石飼育者": {
   "zh-Hant": "寶石飼育者"
  },
  "尖晶石": {
+  "de": "Spinell",
   "en": "Spinel",
+  "es": "Espinela",
+  "fr": "Spinelle",
+  "ja": "スピネル",
+  "ko": "스피넬",
+  "pt-BR": "Espinélio",
+  "ru": "Шпинель",
   "zh-Hant": "尖晶石"
  },
  "帕帕拉恰": {
+  "de": "Padparadscha",
   "en": "Padparadscha",
+  "es": "Padparadscha",
+  "fr": "Padparadscha",
+  "ja": "パパラチア",
+  "ko": "파파라차",
+  "pt-BR": "Padparadscha",
+  "ru": "Падпараджа",
   "zh-Hant": "帕帕拉恰"
  },
  "幫抱匣人準備一塊帶有腐化的礦石，品質須達到優良以上，分量不能太輕。": {
   "zh-Hant": "幫抱匣人準備一塊帶有腐化的礦石，品質須達到優良以上，分量不能太輕。"
  },
  "开尔文父子石化的摄影师，对矿石中出现的异象很感兴趣。": {
+  "de": "Ein Fotograf von Kelvin & Sohn Petrochemie, der sich sehr für Anomalien in Erzen interessiert.",
   "en": "A photographer from Kelvin & Son Petrochemical, very interested in anomalies appearing in ore.",
+  "es": "Fotógrafo de Kelvin & Sons Petroquímica, muy interesado en las anomalías que aparecen en los minerales.",
+  "fr": "Photographe de Kelvin & Fils Pétrochimie, très intéressé par les anomalies qui apparaissent dans le minerai.",
+  "ja": "ケルビン父子石油化学に勤める写真家。鉱石に現れる異象に強い関心を抱いている。",
+  "ko": "켈빈 앤 선 석유화학 소속 사진사. 광석 속에서 나타나는 이상 현상에 관심이 많다.",
+  "pt-BR": "Um fotógrafo da Petroquímica Kelvin & Filho, muito interessado nas anomalias que aparecem no minério.",
+  "ru": "Фотограф компании «Кельвин и сын — Петрохимия», интересуется аномалиями в руде.",
   "zh-Hant": "開爾文父子石化的攝影師，對礦石中出現的異象很感興趣。"
  },
  "开尔文石": {
+  "de": "Kelvinit",
   "en": "Kelvinite",
+  "es": "Kelvinita",
+  "fr": "Kelvinite",
+  "ja": "ケルビン石",
+  "ko": "켈빈석",
+  "pt-BR": "Kelvinita",
+  "ru": "Кельвинит",
   "zh-Hant": "開爾文石"
  },
  "异象研究者": {
+  "de": "Anomalieforscher",
   "en": "Anomaly Researcher",
+  "es": "Investigador de Anomalías",
+  "fr": "Chercheur en anomalies",
+  "ja": "異象の研究者",
+  "ko": "이상 연구자",
+  "pt-BR": "Pesquisador de Anomalias",
+  "ru": "Исследователь аномалий",
   "zh-Hant": "異象研究者"
  },
  "從礦石中挖出一枚標識物·I，交給威廉明娜。": {
   "zh-Hant": "從礦石中挖出一枚標識物·I，交給威廉明娜。"
  },
  "抱匣人": {
+  "de": "Der Kassettenträger",
   "en": "The Case Bearer",
+  "es": "El portador del estuche",
+  "fr": "Le porteur de coffret",
+  "ja": "小箱を抱えた人",
+  "ko": "함을 안은 사람",
+  "pt-BR": "Homem com o Estojo",
+  "ru": "Человек с ларцом",
   "zh-Hant": "抱匣人"
  },
  "拍下二樓的侵入體，把照片帶給異象研究者。": {
   "zh-Hant": "拍下二樓的侵入體，把照片帶給異象研究者。"
  },
  "摩根石": {
+  "de": "Morganit",
   "en": "Morganite",
+  "es": "Morganita",
+  "fr": "Morganite",
+  "ja": "モルガナイト",
+  "ko": "모거나이트",
+  "pt-BR": "Morganita",
+  "ru": "Морганит",
   "zh-Hant": "摩根石"
  },
  "收藏家": {
+  "de": "Sammler",
   "en": "Collector",
+  "es": "Coleccionista",
+  "fr": "Collectionneur",
+  "ja": "収集家",
+  "ko": "수집가",
+  "pt-BR": "Colecionador",
+  "ru": "Коллекционер",
   "zh-Hant": "收藏家"
  },
  "收购加工后的各种矿石，价格公道。": {
+  "de": "Kauft verschiedene aufbereitete Erze zu fairen Preisen.",
   "en": "Buys various processed ores at a fair price.",
+  "es": "Compra diversos minerales procesados a un precio justo.",
+  "fr": "Achète divers minerais transformés à un prix honnête.",
+  "ja": "加工後の各種鉱石を買い取る。価格は良心的。",
+  "ko": "가공된 각종 광석을 산다. 값은 공정하다.",
+  "pt-BR": "Compra diversos minérios processados a um preço justo.",
+  "ru": "Скупает различные обработанные руды по честной цене.",
   "zh-Hant": "收購加工後的各種礦石，價格公道。"
  },
  "收购商": {
+  "de": "Aufkäufer",
   "en": "Buyer",
+  "es": "Comprador",
+  "fr": "Acheteur",
+  "ja": "買取商",
+  "ko": "매입상",
+  "pt-BR": "Comprador",
+  "ru": "Скупщик",
   "zh-Hant": "收購商"
  },
  "放贷人": {
   "zh-Hant": "放貸人"
  },
  "断代刚玉": {
+  "de": "Epochenkorund",
   "en": "Pre-Epoch Corundum",
+  "es": "Corindón anterior a la Ruptura",
+  "fr": "Corindon des ères révolues",
+  "ja": "断代剛玉",
+  "ko": "단절 강옥",
+  "pt-BR": "Coríndon Pré-Ruptura",
+  "ru": "Корунд ушедшей эпохи",
   "zh-Hant": "斷代剛玉"
  },
  "方柱石": {
+  "de": "Skapolith",
   "en": "Scapolite",
+  "es": "Escapolita",
+  "fr": "Scapolite",
+  "ja": "スキャポライト",
+  "ko": "스캐폴라이트",
+  "pt-BR": "Escapolita",
+  "ru": "Скаполит",
   "zh-Hant": "方柱石"
  },
  "星之垢": {
+  "de": "Sternenkruste",
   "en": "Stardross",
+  "es": "Costra estelar",
+  "fr": "Crasse d’étoile",
+  "ja": "星の垢",
+  "ko": "별의 때",
+  "pt-BR": "Escória Estelar",
+  "ru": "Звёздный шлак",
   "zh-Hant": "星之垢"
  },
  "星腔水晶": {
+  "de": "Sternhöhlenkristall",
   "en": "Starhollow Crystal",
+  "es": "Cuarzo de cavidad estelar",
+  "fr": "Cristal de cavité stellaire",
+  "ja": "星腔水晶",
+  "ko": "별 공동 수정",
+  "pt-BR": "Cristal da Cavidade Estelar",
+  "ru": "Кристалл звёздной полости",
   "zh-Hant": "星腔水晶"
  },
  "暮蓝石": {
+  "de": "Dämmerblaustein",
   "en": "Duskstone",
+  "es": "Piedra crepuscular",
+  "fr": "Pierre du crépuscule",
+  "ja": "暮藍石",
+  "ko": "황혼석",
+  "pt-BR": "Pedra do Crepúsculo",
+  "ru": "Сумеречный камень",
   "zh-Hant": "暮藍石"
  },
  "有了水晶執照，就能向考古學者購買小粒原石了。要是碰上從舊礦權範圍裡挖出來的礦料，也值得看一看。": {
   "zh-Hant": "有了水晶執照，就能向考古學者購買小粒原石了。要是碰上從舊礦權範圍裡挖出來的礦料，也值得看一看。"
  },
  "朱砂": {
+  "de": "Zinnober",
   "en": "Cinnabar",
+  "es": "Cinabrio",
+  "fr": "Cinabre",
+  "ja": "辰砂",
+  "ko": "주사",
+  "pt-BR": "Cinábrio",
+  "ru": "Киноварь",
   "zh-Hant": "硃砂"
  },
  "杂货商": {
+  "de": "Gemischtwarenhändler",
   "en": "Chandler",
+  "es": "Tendero",
+  "fr": "Marchand de produits divers",
+  "ja": "雑貨商",
+  "ko": "잡화상",
+  "pt-BR": "Vendedor de Artigos Diversos",
+  "ru": "Торговец разными товарами",
   "zh-Hant": "雜貨商"
  },
  "梅森": {
   "zh-Hant": "梅森"
  },
  "梅森，工具商": {
+  "de": "Mason, Werkzeughändler",
   "en": "Mason, Ironmonger",
+  "es": "Mason, comerciante de herramientas",
+  "fr": "Mason, marchand d'outils",
+  "ja": "メイソン（道具商）",
+  "ko": "메이슨, 도구 상인",
+  "pt-BR": "Mason, Comerciante de Ferramentas",
+  "ru": "Мейсон, торговец инструментами",
   "zh-Hant": "梅森，工具商"
  },
  "棕玻璃块": {
+  "de": "Brauner Glasblock",
   "en": "Brown Cullet",
+  "es": "Bloque de vidrio marrón",
+  "fr": "Bloc de verre brun",
+  "ja": "茶色のガラスの塊",
+  "ko": "갈색 유리 덩어리",
+  "pt-BR": "Bloco de Vidro Marrom",
+  "ru": "Кусок коричневого стекла",
   "zh-Hant": "棕玻璃塊"
  },
  "橄榄岩": {
+  "de": "Peridotit",
   "en": "Peridotite",
+  "es": "Peridotita",
+  "fr": "Péridotite",
+  "ja": "かんらん岩",
+  "ko": "감람암",
+  "pt-BR": "Peridotito",
+  "ru": "Перидотит",
   "zh-Hant": "橄欖岩"
  },
  "橄榄石": {
+  "de": "Olivin",
   "en": "Peridot",
+  "es": "Peridoto",
+  "fr": "Olivine",
+  "ja": "橄欖石",
+  "ko": "감람석",
+  "pt-BR": "Peridoto",
+  "ru": "Оливин",
   "zh-Hant": "橄欖石"
  },
  "橙钻石": {
+  "de": "Orangefarbener Diamant",
   "en": "Orange Diamond",
+  "es": "Diamante naranja",
+  "fr": "Diamant orange",
+  "ja": "オレンジダイヤモンド",
+  "ko": "오렌지 다이아몬드",
+  "pt-BR": "Diamante Laranja",
+  "ru": "Оранжевый алмаз",
   "zh-Hant": "橙鑽石"
  },
  "水兽香": {
+  "de": "Wasserbestienmoschus",
   "en": "Waterbeast Musk",
+  "es": "Almizcle de bestia acuática",
+  "fr": "Musc de bête aquatique",
+  "ja": "水獣の麝香",
+  "ko": "물짐승 사향",
+  "pt-BR": "Almíscar de Fera Aquática",
+  "ru": "Мускус водяного зверя",
   "zh-Hant": "水獸香"
  },
  "水晶商人": {
+  "de": "Kristallhändler",
   "en": "Crystalmonger",
+  "es": "Comerciante de cuarzo",
+  "fr": "Marchand de cristaux",
+  "ja": "水晶商人",
+  "ko": "수정 상인",
+  "pt-BR": "Comerciante de Cristais",
+  "ru": "Торговец кристаллами",
   "zh-Hant": "水晶商人"
  },
  "水晶执照": {
+  "de": "Kristalllizenz",
   "en": "Quartz Licence",
+  "es": "Licencia de cuarzo",
+  "fr": "Licence de cristal",
+  "ja": "水晶ライセンス",
+  "ko": "수정 면허",
+  "pt-BR": "Licença de Cristal",
+  "ru": "Кварцевая лицензия",
   "zh-Hant": "水晶執照"
  },
  "水晶执照能买到考古学者的小粒原石了。要是碰上旧矿权里挖出来的料，也值得看一看。": {
+  "de": "Mit der Kristalllizenz kannst du beim Archäologen Erz mit kleinen Kristallen kaufen. Falls du auf Erz aus einem alten Schürfgebiet stößt, sieh es dir ebenfalls an.",
   "en": "With a Quartz Licence, you can buy ore with tiny crystals from the Archaeologist. If you come across ore dug up on an old mining claim, that's worth a look too.",
+  "es": "Con la licencia de cuarzo puedes comprarle al arqueólogo mineral con cristales pequeños. Si encuentras mineral extraído de una antigua concesión, también vale la pena examinarlo.",
+  "fr": "Avec la licence de cristal, vous pouvez acheter du minerai à petits cristaux à l’archéologue. Si vous tombez sur du minerai extrait d’une ancienne concession, il mérite aussi un coup d’œil.",
+  "ja": "水晶ライセンスがあれば、考古学者から小粒の結晶を含む原石を買えるよ。古い鉱区から掘り出された鉱石を見かけたら、それも調べてみるといい。",
+  "ko": "수정 면허가 있으면 고고학자에게서 작은 결정이 박힌 원석을 살 수 있어. 옛 채굴권 구역에서 캐낸 광석이 보이면 그것도 한번 살펴봐.",
+  "pt-BR": "Com a Licença de Cristal, você pode comprar do arqueólogo minério com pequenos cristais. Se encontrar minério extraído de uma antiga concessão de mineração, também vale a pena dar uma olhada.",
+  "ru": "С кварцевой лицензией вы можете покупать у археолога руду с мелкими кристаллами. Если попадётся руда со старого горного отвода, её тоже стоит осмотреть.",
   "zh-Hant": "有了水晶執照，就能向考古學者購買小粒原石了。要是碰上從舊礦權範圍裡挖出來的礦料，也值得看一看。"
  },
  "水硅钾锂石": {
+  "de": "Poudretteit",
   "en": "Poudretteite",
+  "es": "Poudretteíta",
+  "fr": "Poudrettéite",
+  "ja": "プードレッタイト",
+  "ko": "푸드레타이트",
+  "pt-BR": "Poudretteíta",
+  "ru": "Сугилит",
   "zh-Hant": "水矽鉀鋰石"
  },
  "法顿霍姆上城区的有钱人，出于个人兴趣收藏各种矿石。\n\n他的资产中，最昂贵的是矿石收藏，第二昂贵的则是存放那些矿石的仓库。": {
+  "de": "Ein reicher Mann aus der Oberstadt von Fathomholm, der aus Liebhaberei allerlei Erze sammelt.\nSein wertvollster Besitz ist die Erzsammlung. Gleich danach kommt das Lagerhaus, in dem er sie aufbewahrt.",
   "en": "A wealthy person from the Upper District of Fathomholm, who collects various ores as a personal hobby.\nAmong his assets, the most expensive is his ore collection, and the second most expensive is the warehouse that stores those ores.",
-  "zh-Hant": "法頓霍姆上城區的有錢人，出於個人興趣收藏各種礦石。\n他的資產中，最昂貴的是礦石收藏，第二昂貴的則是存放那些礦石的倉庫。"
+  "es": "Un hombre adinerado del distrito alto de Fathomholm que colecciona todo tipo de minerales por afición.\nSu posesión más valiosa es la colección de minerales. La segunda es el almacén donde la guarda.",
+  "fr": "Un riche habitant du quartier supérieur de Fathomholm qui collectionne toutes sortes de minerais par passion.\nSon bien le plus précieux est sa collection de minerais. L’entrepôt où il la conserve vient en deuxième position.",
+  "ja": "ファゾムホルム上城区の金持ちで、個人的な興味から様々な鉱石を収集している。\n彼の資産の中で最も高価なのは鉱石コレクションであり、二番目に高価なのはそれらの鉱石を保管する倉庫である。",
+  "ko": "패덤홀름 상성구의 부유한 사람으로, 개인적인 취미로 각종 광석을 수집합니다.\n그의 자산 중 가장 비싼 것은 광석 컬렉션이며, 두 번째로 비싼 것은 그 광석들을 보관하는 창고입니다.",
+  "pt-BR": "Um homem rico do Distrito Superior de Fathomholm que coleciona minérios por interesse pessoal.\nSeu bem mais valioso é a coleção de minérios. O segundo é o depósito onde a guarda.",
+  "ru": "Богач из Верхнего города Фатомхольма, который собирает руду для собственного удовольствия.\nСамое дорогое его имущество — коллекция руды. На втором месте — склад, где он её хранит.",
+  "zh-Hant": "法頓霍姆上城區的有錢人，出於個人興趣收藏各種礦石。\r\n他的資產中，最昂貴的是礦石收藏，第二昂貴的則是存放那些礦石的倉庫。"
  },
  "流形残余": {
+  "de": "Mannigfaltigkeitsrest",
   "en": "Manifold Remnant",
+  "es": "Residuo de Flujo",
+  "fr": "Résidu de variété",
+  "ja": "多様体残渣",
+  "ko": "다양체 잔재",
+  "pt-BR": "Remanescente de Variedade",
+  "ru": "Остаточное многообразие",
   "zh-Hant": "流形殘餘"
  },
  "浪花石": {
+  "de": "Wellenstein",
   "en": "Spumestone",
+  "es": "Piedra de Espuma",
+  "fr": "Pierre des vagues",
+  "ja": "浪花石",
+  "ko": "물결석",
+  "pt-BR": "Pedra de Espuma",
+  "ru": "Волновой камень",
   "zh-Hant": "浪花石"
  },
  "海蓝宝石": {
+  "de": "Aquamarin",
   "en": "Aquamarine",
+  "es": "Aguamarina",
+  "fr": "Aigue-marine",
+  "ja": "アクアマリン",
+  "ko": "아쿠아마린",
+  "pt-BR": "Água-Marinha",
+  "ru": "Аквамарин",
   "zh-Hant": "海藍寶石"
  },
  "深渊之喉": {
+  "de": "Abgrundschlund",
   "en": "Abyssmaw",
+  "es": "Garganta del Abismo",
+  "fr": "Abyssmaw",
+  "ja": "深淵の喉",
+  "ko": "어비스모",
+  "pt-BR": "Abyssmaw",
+  "ru": "Пасть Бездны",
   "zh-Hant": "深淵之喉"
  },
  "清垢工": {
+  "de": "Rohrreiniger",
   "en": "Pipe Descaler",
+  "es": "Desincrustador de tuberías",
+  "fr": "Détartreur de conduites",
+  "ja": "配管の垢取り職人",
+  "ko": "배관 관석 청소부",
+  "pt-BR": "Limpador de Tubulações",
+  "ru": "Чистильщик труб",
   "zh-Hant": "清垢工"
  },
  "火珊瑚": {
+  "de": "Feuerkoralle",
   "en": "Fire Coral",
+  "es": "Coral de Fuego",
+  "fr": "Corail de feu",
+  "ja": "火サンゴ",
+  "ko": "불 산호",
+  "pt-BR": "Coral de Fogo",
+  "ru": "Огненный коралл",
   "zh-Hant": "火珊瑚"
  },
  "灰白骨骼": {
+  "de": "Grauweiße Knochen",
   "en": "Ashen Bone",
+  "es": "Hueso gris blanquecino",
+  "fr": "Os gris pâle",
+  "ja": "灰白色の骨格",
+  "ko": "회백색 뼈",
+  "pt-BR": "Ossatura Acinzentada",
+  "ru": "Серовато-белая кость",
   "zh-Hant": "灰白骨骼"
  },
  "灰衣來客": {
   "zh-Hant": "灰衣來客"
  },
  "灰衣来客": {
+  "de": "Gast in Grau",
   "en": "Grey-Clad Visitor",
+  "es": "Visitante de gris",
+  "fr": "Visiteur en gris",
+  "ja": "灰衣の客",
+  "ko": "회색 옷을 입은 손님",
+  "pt-BR": "Visitante de Cinza",
+  "ru": "Посетитель в сером",
   "zh-Hant": "灰衣來客"
  },
  "烟晶": {
+  "de": "Rauchquarz",
   "en": "Smoky Quartz",
+  "es": "Cristal Ahumado",
+  "fr": "Quartz fumé",
+  "ja": "スモーキークォーツ",
+  "ko": "연수정",
+  "pt-BR": "Quartzo Fumê",
+  "ru": "Дымчатый кварц",
   "zh-Hant": "煙晶"
  },
  "焦油晶": {
+  "de": "Teerkristall",
   "en": "Tarsugar",
+  "es": "Cristal de alquitrán",
+  "fr": "Cristal de goudron",
+  "ja": "タール晶",
+  "ko": "타르 결정",
+  "pt-BR": "Cristal de Alcatrão",
+  "ru": "Смоляной кристалл",
   "zh-Hant": "焦油晶"
  },
  "片麻岩": {
+  "de": "Gneis",
   "en": "Gneiss",
+  "es": "Gneis",
+  "fr": "Gneiss",
+  "ja": "片麻岩",
+  "ko": "편마암",
+  "pt-BR": "Gnaisse",
+  "ru": "Гнейс",
   "zh-Hant": "片麻岩"
  },
  "特許供貨代表": {
   "zh-Hant": "特許供貨代表"
  },
  "特许供货代表": {
+  "de": "Konzessionierter Liefervertreter",
   "en": "Licensed Supply Agent",
+  "es": "Representante de suministro autorizado",
+  "fr": "Représentant des fournisseurs agréés",
+  "ja": "認定供給業者の代表",
+  "ko": "특별 공급권 대표",
+  "pt-BR": "Representante de Fornecimento Licenciado",
+  "ru": "Уполномоченный представитель поставщика",
   "zh-Hant": "特許供貨代表"
  },
  "玄武岩": {
+  "de": "Basalt",
   "en": "Basalt",
+  "es": "Basalto",
+  "fr": "Basalte",
+  "ja": "玄武岩",
+  "ko": "현무암",
+  "pt-BR": "Basalto",
+  "ru": "Базальт",
   "zh-Hant": "玄武岩"
  },
  "玉石商人": {
+  "de": "Jadehändler",
   "en": "Jademonger",
+  "es": "Comerciante de Jade",
+  "fr": "Marchand de jade",
+  "ja": "玉石商人",
+  "ko": "옥석 상인",
+  "pt-BR": "Comerciante de Jade",
+  "ru": "Торговец нефритом",
   "zh-Hant": "玉石商人"
  },
  "玛瑙": {
+  "de": "Achat",
   "en": "Agate",
+  "es": "Ágata",
+  "fr": "Agate",
+  "ja": "メノウ",
+  "ko": "마노",
+  "pt-BR": "Ágata",
+  "ru": "Агат",
   "zh-Hant": "瑪瑙"
  },
  "玫红碧玺": {
+  "de": "Rosenroter Turmalin",
   "en": "Rose-Pink Tourmaline",
+  "es": "Turmalina rosa intenso",
+  "fr": "Tourmaline rose vif",
+  "ja": "ローズピンクトルマリン",
+  "ko": "장밋빛 전기석",
+  "pt-BR": "Turmalina Rosa-Intenso",
+  "ru": "Малиновый турмалин",
   "zh-Hant": "玫紅碧璽"
  },
  "珊瑚岩": {
+  "de": "Korallenfels",
   "en": "Coral Rock",
+  "es": "Roca de Coral",
+  "fr": "Roche de corail",
+  "ja": "サンゴ岩",
+  "ko": "산호암",
+  "pt-BR": "Rocha de Coral",
+  "ru": "Коралловая порода",
   "zh-Hant": "珊瑚岩"
  },
  "異象研究者": {
   "zh-Hant": "異象研究者"
  },
  "白水晶": {
+  "de": "Bergkristall",
   "en": "Rock Crystal",
+  "es": "Cristal de roca",
+  "fr": "Cristal de roche",
+  "ja": "無色水晶",
+  "ko": "백수정",
+  "pt-BR": "Cristal de Rocha",
+  "ru": "Горный хрусталь",
   "zh-Hant": "白水晶"
  },
  "白玉": {
+  "de": "Weiße Jade",
   "en": "White Jade",
+  "es": "Jade blanco",
+  "fr": "Jade blanc",
+  "ja": "白玉",
+  "ko": "백옥",
+  "pt-BR": "Jade Branco",
+  "ru": "Белый нефрит",
   "zh-Hant": "白玉"
  },
  "白玻璃块": {
+  "de": "Weißer Glasblock",
   "en": "White Glass Block",
+  "es": "Bloque de vidrio blanco",
+  "fr": "Bloc de verre blanc",
+  "ja": "白いガラスの塊",
+  "ko": "흰 유리 덩어리",
+  "pt-BR": "Bloco de Vidro Branco",
+  "ru": "Кусок белого стекла",
   "zh-Hant": "白玻璃塊"
  },
  "矢车菊蓝宝石": {
+  "de": "Kornblumenblauer Saphir",
   "en": "Cornflower Sapphire",
+  "es": "Zafiro azul aciano",
+  "fr": "Saphir bleu bleuet",
+  "ja": "コーンフラワーブルーサファイア",
+  "ko": "콘플라워 블루 사파이어",
+  "pt-BR": "Safira Azul-Centáurea",
+  "ru": "Васильковый сапфир",
   "zh-Hant": "矢車菊藍寶石"
  },
  "石榴石": {
+  "de": "Granat",
   "en": "Garnet",
+  "es": "Granate",
+  "fr": "Grenat",
+  "ja": "ガーネット",
+  "ko": "석류석",
+  "pt-BR": "Granada",
+  "ru": "Гранат",
   "zh-Hant": "石榴石"
  },
  "石灰岩": {
+  "de": "Kalkstein",
   "en": "Limestone",
+  "es": "Caliza",
+  "fr": "Calcaire",
+  "ja": "石灰岩",
+  "ko": "석회암",
+  "pt-BR": "Calcário",
+  "ru": "известняк",
   "zh-Hant": "石灰岩"
  },
  "石英岩": {
+  "de": "Quarzit",
   "en": "Quartzite",
+  "es": "Cuarcita",
+  "fr": "Quartzite",
+  "ja": "珪岩",
+  "ko": "규암",
+  "pt-BR": "Quartzito",
+  "ru": "Кварцит",
   "zh-Hant": "石英岩"
  },
  "矿工代表": {
+  "de": "Bergmannsvertreter",
   "en": "Miners' Delegate",
+  "es": "Representante de los mineros",
+  "fr": "Représentant des mineurs",
+  "ja": "鉱夫の代表",
+  "ko": "광부 대표",
+  "pt-BR": "Representante dos Mineiros",
+  "ru": "Представитель шахтёров",
   "zh-Hant": "礦工代表"
  },
  "矿权继承人": {
+  "de": "Erbin der Schürfrechte",
   "en": "Mining Rights Heiress",
+  "es": "Heredera de la concesión minera",
+  "fr": "Héritière d’une concession minière",
+  "ja": "採掘権の相続人",
+  "ko": "채굴권 상속인",
+  "pt-BR": "Herdeira dos Direitos de Lavra",
+  "ru": "Наследница прав на добычу",
   "zh-Hant": "礦權繼承人"
  },
  "矿物猎人": {
+  "de": "Mineralienjäger",
   "en": "Mineral Hunter",
+  "es": "Cazador de minerales",
+  "fr": "Chasseur de minéraux",
+  "ja": "鉱物ハンター",
+  "ko": "광물 사냥꾼",
+  "pt-BR": "Caçador de Minerais",
+  "ru": "Охотник за минералами",
   "zh-Hant": "礦物獵人"
  },
  "矿物猎人退休前在开尔文父子公司跑货。跛行者活动范围以外的矿产几乎都由这家公司开采，他至今还和几位老同事有往来：付得起钱，就能托他们从公司的矿货里留出你要的那一种，次日送到物流窗口。偶尔，他也会带来名录之外的消息。": {
+  "de": "Vor seinem Ruhestand transportierte der Mineralienjäger Waren für Kelvin & Sohn. Fast alle Lagerstätten außerhalb des Gebiets der Hinkenden werden von dieser Firma ausgebeutet. Er ist noch mit einigen ehemaligen Kollegen in Verbindung. Wer zahlen kann, kann sich über sie die gewünschte Erzsorte aus den Beständen der Firma zurücklegen lassen. Am nächsten Tag liegt sie an der Lieferluke bereit. Gelegentlich hat er auch einen Tipp, der in keinem Verzeichnis steht.",
   "en": "Before he retired, the Mineral Hunter hauled freight for Kelvin & Son. The company mines nearly all the deposits beyond the Limpers' range. He still knows people there. If you can pay, he can have them set aside the mineral you want from company stock and deliver it to the hatch the next day. Now and then he also brings word of something that isn't in the catalogue.",
+  "es": "Antes de jubilarse, el cazador de minerales transportaba mercancía para Kelvin & Sons. La empresa explota casi todos los yacimientos fuera del territorio de los cojos. Aún tiene trato con varios antiguos compañeros: si puedes pagar, harán que te aparten el mineral que buscas de entre las existencias de la empresa y lo entregarán al día siguiente en la ventanilla de entregas. De vez en cuando también trae noticias de hallazgos que no figuran en el catálogo.",
+  "fr": "Avant sa retraite, le chasseur de minéraux transportait des marchandises pour Kelvin & Fils. La société exploite presque tous les gisements hors du territoire des Boiteux. Il est resté en contact avec quelques anciens collègues : si vous en avez les moyens, ils réserveront pour vous le minerai souhaité dans les stocks de la société et le feront livrer le lendemain au guichet. Il lui arrive aussi d’avoir vent de trouvailles que le catalogue ne mentionne pas.",
+  "ja": "鉱物ハンターは引退前、ケルビン父子社で荷を運んでいた。跛行者の活動圏外の鉱床は、ほとんどがこの会社の採掘場だ。今も何人かの昔の仲間と付き合いがある。代金さえ払えば、会社の鉱石から目当ての品を取り置いてもらい、翌日には物流窓口に届けてくれる。ときには目録にない品の情報も持ってくる。",
+  "ko": "광물 사냥꾼은 은퇴하기 전 켈빈 앤 선에서 화물을 날랐다. 절름발이의 활동 범위 밖에 있는 광물은 거의 다 이 회사에서 채굴한다. 아직도 옛 동료 몇몇과 연락하고 있어, 값을 치를 수만 있다면 회사 광물 화물에서 원하는 종류를 빼 두었다가 이튿날 물류 창구로 보내 달라고 부탁할 수 있다. 이따금 목록에 없는 광물 소식도 가져온다.",
+  "pt-BR": "Antes de se aposentar, o Caçador de Minerais transportava mercadorias para a Kelvin & Filho. Quase toda a extração mineral fora do território percorrido pelos Mancos está nas mãos da empresa. Ele ainda mantém contato com alguns ex-colegas. Por um preço, eles separam o mineral que você procura das remessas da empresa e o entregam no dia seguinte na janela de entregas. Às vezes, o caçador também traz pistas que não constam do catálogo.",
+  "ru": "До выхода на пенсию охотник за минералами занимался поставками для компании «Кельвин и сын». Почти все месторождения за пределами земель, куда ходят хромоногие, разрабатывает эта компания. У него по-прежнему есть связи среди бывших сослуживцев. За соответствующую плату они отложат нужный минерал из партий компании и на следующий день доставят к окну выдачи. Иногда охотник приносит и вести о том, чего нет в каталоге.",
   "zh-Hant": "礦物獵人退休前在開爾文父子公司跑貨。跛行者活動範圍以外的礦產幾乎都由這家公司開採。他至今還和幾位老同事有往來，付得起錢，就能託他們從公司的礦貨裡留出你要的那一種，隔天送到物流窗口。偶爾，他也會帶來名錄之外的消息。"
  },
  "矿石收购商": {
+  "de": "Erzaufkäufer",
   "en": "Ore Buyer",
+  "es": "Comprador de Minerales",
+  "fr": "Acheteur de minerai",
+  "ja": "鉱石買取商",
+  "ko": "광석 매입상",
+  "pt-BR": "Comprador de Minério",
+  "ru": "Скупщик руды",
   "zh-Hant": "礦石收購商"
  },
  "砂岩": {
+  "de": "Sandstein",
   "en": "Sandstone",
+  "es": "Arenisca",
+  "fr": "Grès",
+  "ja": "砂岩",
+  "ko": "사암",
+  "pt-BR": "Arenito",
+  "ru": "Песчаник",
   "zh-Hant": "砂岩"
  },
  "硅硼镁铝矿": {
+  "de": "Grandidierit",
   "en": "Grandidierite",
+  "es": "Kornerupina",
+  "fr": "Grandidiérite",
+  "ja": "グランディディエライト",
+  "ko": "그란디디어라이트",
+  "pt-BR": "Grandidierita",
+  "ru": "Грандидьерит",
   "zh-Hant": "矽硼鎂鋁礦"
  },
  "硅铍石": {
+  "de": "Phenakit",
   "en": "Phenakite",
+  "es": "Fenaquita",
+  "fr": "Phénakite",
+  "ja": "フェナカイト",
+  "ko": "페나카이트",
+  "pt-BR": "Fenaquita",
+  "ru": "Фенакит",
   "zh-Hant": "矽鈹石"
  },
  "硼铝石": {
+  "de": "Jeremejewit",
   "en": "Jeremejevite",
+  "es": "Jeremejevita",
+  "fr": "Jéréméjevite",
+  "ja": "エレメージェバイト",
+  "ko": "제레메예바이트",
+  "pt-BR": "Jeremejevita",
+  "ru": "Еремеевит",
   "zh-Hant": "硼鋁石"
  },
  "硼铝钙锆石": {
+  "de": "Painit",
   "en": "Painite",
+  "es": "Painita",
+  "fr": "Painite",
+  "ja": "ペイナイト",
+  "ko": "페이나이트",
+  "pt-BR": "Painita",
+  "ru": "Пейнит",
   "zh-Hant": "硼鋁鈣鋯石"
  },
  "磁铁矿": {
+  "de": "Magnetit",
   "en": "Magnetite",
+  "es": "Magnetita",
+  "fr": "Magnétite",
+  "ja": "磁鉄鉱",
+  "ko": "자철석",
+  "pt-BR": "Magnetita",
+  "ru": "Магнетит",
   "zh-Hant": "磁鐵礦"
  },
  "磷叶石": {
+  "de": "Phosphophyllit",
   "en": "Phosphophyllite",
+  "es": "Fosfofilita",
+  "fr": "Phosphophyllite",
+  "ja": "フォスフォフィライト",
+  "ko": "포스포필라이트",
+  "pt-BR": "Fosfofilita",
+  "ru": "Фосфофиллит",
   "zh-Hant": "磷葉石"
  },
  "磷灰石": {
+  "de": "Apatit",
   "en": "Apatite",
+  "es": "Apatito",
+  "fr": "Apatite",
+  "ja": "アパタイト",
+  "ko": "인회석",
+  "pt-BR": "Apatita",
+  "ru": "Апатит",
   "zh-Hant": "磷灰石"
  },
  "礦工代表": {
@@ -507,43 +1221,113 @@
   "zh-Hant": "礦石收購商"
  },
  "祖母绿": {
+  "de": "Smaragd",
   "en": "Emerald",
+  "es": "Esmeralda",
+  "fr": "Émeraude",
+  "ja": "エメラルド",
+  "ko": "에메랄드",
+  "pt-BR": "Esmeralda",
+  "ru": "Изумруд",
   "zh-Hant": "祖母綠"
  },
  "祖母绿执照": {
+  "de": "Smaragdlizenz",
   "en": "Emerald Licence",
+  "es": "Licencia Esmeralda",
+  "fr": "Licence d’émeraude",
+  "ja": "エメラルドライセンス",
+  "ko": "에메랄드 면허증",
+  "pt-BR": "Licença de Esmeralda",
+  "ru": "Изумрудная лицензия",
   "zh-Hant": "祖母綠執照"
  },
  "科巴脂": {
+  "de": "Kopal",
   "en": "Copal",
+  "es": "Copal",
+  "fr": "Copal",
+  "ja": "コーパル樹脂",
+  "ko": "코팔",
+  "pt-BR": "Copal",
+  "ru": "Кобский жир",
   "zh-Hant": "柯巴脂"
  },
  "第三城合金": {
+  "de": "Drittstadtlegierung",
   "en": "Third-City Alloy",
+  "es": "Aleación de la Tercera Ciudad",
+  "fr": "Alliage de la Troisième Cité",
+  "ja": "第三都市の合金",
+  "ko": "제3도시 합금",
+  "pt-BR": "Liga da Terceira Cidade",
+  "ru": "Сплав Третьего города",
   "zh-Hant": "第三城合金"
  },
  "第三城鎏晶": {
+  "de": "Vergoldeter Kristall der Dritten Stadt",
   "en": "Third City Gilt",
+  "es": "Cristal dorado de la Tercera Ciudad",
+  "fr": "Cristal doré de la Troisième Cité",
+  "ja": "第三都市の金彩晶",
+  "ko": "제3도시 금빛 수정",
+  "pt-BR": "Cristal Dourado da Terceira Cidade",
+  "ru": "Позолоченный кристалл Третьего города",
   "zh-Hant": "第三城鎏晶"
  },
  "第二城琥珀": {
+  "de": "Zweitstadtbernstein",
   "en": "Second-City Amber",
+  "es": "Ámbar de la Segunda Ciudad",
+  "fr": "Ambre de la Deuxième Cité",
+  "ja": "第二都市の琥珀",
+  "ko": "제2도시 호박",
+  "pt-BR": "Âmbar da Segunda Cidade",
+  "ru": "Янтарь Второго города",
   "zh-Hant": "第二城琥珀"
  },
  "粉色钻石": {
+  "de": "Rosa Diamant",
   "en": "Pink Diamond",
+  "es": "Diamante rosa",
+  "fr": "Diamant rose",
+  "ja": "ピンクダイヤモンド",
+  "ko": "핑크 다이아몬드",
+  "pt-BR": "Diamante Rosa",
+  "ru": "Розовый алмаз",
   "zh-Hant": "粉色鑽石"
  },
  "紫水晶": {
+  "de": "Amethyst",
   "en": "Amethyst",
+  "es": "Amatista",
+  "fr": "Améthyste",
+  "ja": "アメジスト",
+  "ko": "자수정",
+  "pt-BR": "Ametista",
+  "ru": "Аметист",
   "zh-Hant": "紫水晶"
  },
  "紫牙乌": {
+  "de": "Rhodolith",
   "en": "Rhodolite",
+  "es": "Granate rodolita",
+  "fr": "Rhodolite",
+  "ja": "ロードライトガーネット",
+  "ko": "로돌라이트",
+  "pt-BR": "Rodolita",
+  "ru": "Альмандин",
   "zh-Hant": "紫牙烏"
  },
  "紫玻璃块": {
+  "de": "Violettes Glasstück",
   "en": "Purple Cullet",
+  "es": "Bloque de vidrio violeta",
+  "fr": "Bloc de verre violet",
+  "ja": "紫のガラスの塊",
+  "ko": "보라색 유리 덩어리",
+  "pt-BR": "Bloco de Vidro Roxo",
+  "ru": "Кусок фиолетового стекла",
   "zh-Hant": "紫玻璃塊"
  },
  "緞白夫人": {
@@ -553,303 +1337,786 @@
   "zh-Hant": "緞白夫人代一位不願留名的上城區客人訂製的飾品。須以鐵為主體金屬，主石選用品質普通以上的靜默石，飾品種類與切法不限。"
  },
  "红宝石": {
+  "de": "Rubin",
   "en": "Ruby",
+  "es": "Rubí",
+  "fr": "Rubis",
+  "ja": "ルビー",
+  "ko": "루비",
+  "pt-BR": "Rubi",
+  "ru": "Рубин",
   "zh-Hant": "紅寶石"
  },
  "红宝石执照": {
+  "de": "Rubinlizenz",
   "en": "Ruby Licence",
+  "es": "Licencia Rubí",
+  "fr": "Licence de rubis",
+  "ja": "ルビーライセンス",
+  "ko": "루비 면허증",
+  "pt-BR": "Licença de Rubi",
+  "ru": "Рубиновая лицензия",
   "zh-Hant": "紅寶石執照"
  },
  "红玻璃块": {
+  "de": "Roter Glasblock",
   "en": "Red Cullet",
+  "es": "Trozo de vidrio rojo",
+  "fr": "Bloc de verre rouge",
+  "ja": "赤いガラスの塊",
+  "ko": "붉은 유리 덩어리",
+  "pt-BR": "Bloco de Vidro Vermelho",
+  "ru": "Кусок красного стекла",
   "zh-Hant": "紅玻璃塊"
  },
  "红翡": {
+  "de": "Roter Jadeit",
   "en": "Red Jadeite",
+  "es": "Jadeíta roja",
+  "fr": "Jadéite rouge",
+  "ja": "赤ヒスイ",
+  "ko": "붉은 비취",
+  "pt-BR": "Jadeíta Vermelha",
+  "ru": "Красный жадеит",
   "zh-Hant": "紅翡"
  },
  "红色绿柱石": {
+  "de": "Roter Beryll",
   "en": "Red Beryl",
+  "es": "Berilo rojo",
+  "fr": "Béryl rouge",
+  "ja": "レッドベリル",
+  "ko": "레드 베릴",
+  "pt-BR": "Berilo Vermelho",
+  "ru": "Красный берилл",
   "zh-Hant": "紅色綠柱石"
  },
  "红钻石": {
+  "de": "Roter Diamant",
   "en": "Red Diamond",
+  "es": "Diamante rojo",
+  "fr": "Diamant rouge",
+  "ja": "レッドダイヤモンド",
+  "ko": "레드 다이아몬드",
+  "pt-BR": "Diamante Vermelho",
+  "ru": "Красный алмаз",
   "zh-Hant": "紅鑽石"
  },
  "绿松石": {
+  "de": "Türkis",
   "en": "Turquoise",
+  "es": "Turquesa",
+  "fr": "Turquoise",
+  "ja": "ターコイズ",
+  "ko": "터키석",
+  "pt-BR": "Turquesa",
+  "ru": "Бирюза",
   "zh-Hant": "綠松石"
  },
  "绿玻璃块": {
+  "de": "Grüner Glasblock",
   "en": "Green Cullet",
+  "es": "Trozo de vidrio verde",
+  "fr": "Bloc de verre vert",
+  "ja": "緑のガラスの塊",
+  "ko": "녹색 유리 덩어리",
+  "pt-BR": "Bloco de Vidro Verde",
+  "ru": "Кусок зелёного стекла",
   "zh-Hant": "綠玻璃塊"
  },
  "绿碧玺": {
+  "de": "Grüner Turmalin",
   "en": "Verdelite",
+  "es": "Turmalina verde",
+  "fr": "Tourmaline verte",
+  "ja": "グリーントルマリン",
+  "ko": "녹색 전기석",
+  "pt-BR": "Verdelita",
+  "ru": "Зелёный турмалин",
   "zh-Hant": "綠碧璽"
  },
  "绿钻石": {
+  "de": "Grüner Diamant",
   "en": "Green Diamond",
+  "es": "Diamante verde",
+  "fr": "Diamant vert",
+  "ja": "グリーンダイヤモンド",
+  "ko": "그린 다이아몬드",
+  "pt-BR": "Diamante Verde",
+  "ru": "Зелёный алмаз",
   "zh-Hant": "綠鑽石"
  },
  "缎白夫人": {
+  "de": "Madame Seidenweiß",
   "en": "Satin-White Lady",
+  "es": "Señora Satén Blanco",
+  "fr": "Madame Satin Blanc",
+  "ja": "緞白夫人",
+  "ko": "단백 부인",
+  "pt-BR": "Dama Branca de Cetim",
+  "ru": "Госпожа Атласная Белизна",
   "zh-Hant": "緞白夫人"
  },
  "缎白夫人代一位不愿留名的上城区客人订制的饰品。须以铁为主体金属，主石选用普通及以上品质的静默石，饰品种类与切法不限。": {
+  "de": "Madame Seidenweiß bestellt dieses Schmuckstück für einen Kunden aus der Oberstadt, der ungenannt bleiben möchte. Das Hauptmetall muss Eisen sein, der Hauptstein ein Stiller Stein von mindestens gewöhnlicher Qualität. Schmuckart und Schliff sind frei wählbar.",
   "en": "A piece commissioned by the Satin-White Lady for an anonymous client in the Upper District. Use iron as the main metal and Hushstone of Ordinary quality or better as the main stone. Any jewellery type or cut is acceptable.",
+  "es": "La Señora Satén Blanco encarga esta joya para un cliente del distrito alto que desea permanecer en el anonimato. El metal principal debe ser hierro y la gema principal, una piedra del silencio de calidad común o superior. Tanto el tipo de joya como la talla son de libre elección.",
+  "fr": "Madame Satin Blanc commande ce bijou pour un client du quartier supérieur qui souhaite rester anonyme. Le métal principal doit être le fer et la pierre principale, une pierre du silence de qualité ordinaire ou supérieure. Le type de bijou et la taille sont libres.",
+  "ja": "緞白夫人が、名を伏せたい上層区の客に代わって注文した宝飾品。主な金属は鉄、メインストーンは品質が普通以上のサイレンスストーンを使う。宝飾品の種類とカットは自由。",
+  "ko": "단백 부인이 이름을 밝히고 싶지 않은 상성구 손님 대신 주문한 장신구. 주 금속은 철로 하고, 메인 보석은 보통 품질 이상의 침묵석을 사용한다. 장신구 종류와 커팅 방식은 자유다.",
+  "pt-BR": "A Dama Branca de Cetim encomendou uma joia para um cliente do Distrito Superior que prefere manter o anonimato. O metal principal deve ser ferro, e a pedra principal, uma Pedra do Silêncio de qualidade comum ou superior. O tipo de joia e a lapidação ficam a seu critério.",
+  "ru": "Госпожа Атласная Белизна заказала украшение для клиента из Верхнего города, который не желает называть своё имя. Основной металл — железо, главный камень — камень безмолвия обычного качества или выше. Вид украшения и огранку можно выбрать свободно.",
   "zh-Hant": "緞白夫人代一位不願留名的上城區客人訂製的飾品。須以鐵為主體金屬，主石選用品質普通以上的靜默石，飾品種類與切法不限。"
  },
  "缎白夫人是上城区某些贵族沙龙的礼仪顾问，她带来的委托往往来自那些不愿在朱红馆留下姓名、却仍需要珠宝维持体面、或完成某场社交交易的人。": {
+  "de": "Madame Seidenweiß ist Etiketteberaterin in einigen adligen Salons der Oberstadt. Ihre Aufträge stammen oft von Menschen, die im Purpurgemach keinen Namen hinterlassen wollen, aber dennoch Schmuck brauchen, um ihr Ansehen zu wahren oder ein gesellschaftliches Geschäft abzuschließen.",
   "en": "Satin-White Lady is an etiquette consultant for noble salons in the Upper District. She often brings commissions from people who would rather keep their names out of Vermilion House’s records but need jewellery to keep up appearances or seal a social bargain.",
+  "es": "La señora Satén Blanco es asesora de etiqueta en algunos salones aristocráticos del Distrito Alto. Los encargos que trae suelen proceder de quienes no quieren dejar su nombre en la Mansión Escarlata, pero aun así necesitan joyas para guardar las apariencias o cerrar algún trato social.",
+  "fr": "Madame Satin Blanc est conseillère en étiquette auprès de certains salons aristocratiques du quartier supérieur. Elle apporte souvent les commandes de personnes qui souhaitent garder l’anonymat à la Maison Écarlate, mais ont tout de même besoin de bijoux pour tenir leur rang ou conclure un arrangement mondain.",
+  "ja": "緞白夫人は、上層区のいくつかの貴族サロンで礼儀作法の顧問を務める。体面を保つため、あるいは社交の場で取引をまとめるために宝飾品は要る。だが、朱紅館に名を残したくはない。夫人が持ち込む依頼は、そうした客からのものが多い。",
+  "ko": "단백 부인은 상성구 일부 귀족 살롱의 예법 고문입니다. 부인이 가져오는 의뢰는 대개 주홍관에 이름을 남기기는 꺼리지만, 체면을 지키거나 사교계의 거래를 성사시키는 데 보석이 필요한 사람들에게서 옵니다.",
+  "pt-BR": "A Dama Branca de Cetim é consultora de etiqueta de certos salões aristocráticos do Distrito Superior. Suas encomendas costumam vir de pessoas que não querem deixar o nome na Casa Vermelha, mas ainda precisam de joias para manter as aparências ou concluir algum acordo social.",
+  "ru": "Госпожа Атласная Белизна — консультант по этикету в некоторых аристократических салонах Верхнего города. Поручения, которые она приносит, часто исходят от тех, кто не желает оставлять своё имя в Алом павильоне, но всё же нуждается в драгоценностях для поддержания репутации или завершения светской сделки.",
   "zh-Hant": "緞白夫人是上城區某些貴族沙龍的禮儀顧問，她帶來的委託往往來自那些不願在朱紅館留下姓名、卻仍需要珠寶維持體面、或完成某場社交交易的人。"
  },
  "翠榴石": {
+  "de": "Demantoid",
   "en": "Demantoid",
+  "es": "Demantoide",
+  "fr": "Démantoïde",
+  "ja": "デマントイドガーネット",
+  "ko": "데만토이드",
+  "pt-BR": "Demantoide",
+  "ru": "Демантоид",
   "zh-Hant": "翠榴石"
  },
  "翡翠": {
+  "de": "Jade",
   "en": "Jadeite",
+  "es": "Jade",
+  "fr": "Jadéite",
+  "ja": "翡翠",
+  "ko": "비취",
+  "pt-BR": "Jadeíta",
+  "ru": "Жадеит",
   "zh-Hant": "翡翠"
  },
  "考古学者": {
+  "de": "Archäologe",
   "en": "Archaeologist",
+  "es": "Arqueólogo",
+  "fr": "Archéologue",
+  "ja": "考古学者",
+  "ko": "고고학자",
+  "pt-BR": "Arqueólogo",
+  "ru": "Археолог",
   "zh-Hant": "考古學者"
  },
  "考古學者": {
   "zh-Hant": "考古學者"
  },
  "胎铁": {
+  "de": "Ungeborenes Eisen",
   "en": "Unborn Iron",
+  "es": "Hierro fetal",
+  "fr": "Fer embryonnaire",
+  "ja": "胎鉄",
+  "ko": "태철",
+  "pt-BR": "Ferro Embrionário",
+  "ru": "Утробное железо",
   "zh-Hant": "胎鐵"
  },
  "腐泥": {
+  "de": "Faulschlamm",
   "en": "Sapropel",
+  "es": "Lodo de descomposición",
+  "fr": "Vase putride",
+  "ja": "腐泥",
+  "ko": "부식토",
+  "pt-BR": "Sapropel",
+  "ru": "Сапропель",
   "zh-Hant": "腐泥"
  },
  "自備一顆齋戒石作為主石，替香水大師訂製一條項鍊。": {
   "zh-Hant": "自備一顆齋戒石作為主石，替香水大師訂製一條項鍊。"
  },
  "自然金": {
+  "de": "Gediegen Gold",
   "en": "Native Gold",
+  "es": "Oro Nativo",
+  "fr": "Or natif",
+  "ja": "自然金",
+  "ko": "자연금",
+  "pt-BR": "Ouro Nativo",
+  "ru": "Самородное золото",
   "zh-Hant": "自然金"
  },
  "自然银": {
+  "de": "Gediegenes Silber",
   "en": "Native Silver",
+  "es": "Plata nativa",
+  "fr": "Argent natif",
+  "ja": "自然銀",
+  "ko": "자연은",
+  "pt-BR": "Prata Nativa",
+  "ru": "Самородное серебро",
   "zh-Hant": "自然銀"
  },
  "花岗岩": {
+  "de": "Granit",
   "en": "Granite",
+  "es": "Granito",
+  "fr": "Granit",
+  "ja": "花崗岩",
+  "ko": "화강암",
+  "pt-BR": "Granito",
+  "ru": "Гранит",
   "zh-Hant": "花崗岩"
  },
  "苍青骨骼": {
+  "de": "Blassblaue Knochen",
   "en": "Glaucous Bone",
+  "es": "Hueso azul verdoso",
+  "fr": "Os céruléens",
+  "ja": "蒼い骨格",
+  "ko": "창청색 뼈",
+  "pt-BR": "Ossatura Azul-Pálida",
+  "ru": "Лазурные кости",
   "zh-Hant": "蒼青骨骼"
  },
  "莱因霍尔德": {
   "zh-Hant": "萊因霍爾德"
  },
  "莱因霍尔德，前跛行者": {
+  "de": "Reinhold, ehemaliger Hinkender",
   "en": "Reinhold, Former Limper",
+  "es": "Reinhold, antiguo miembro de los Cojos",
+  "fr": "Reinhold, ancien Boiteux",
+  "ja": "ラインホルト（元跛行者）",
+  "ko": "라인홀트, 전직 절름발이",
+  "pt-BR": "Reinhold, Ex-Manco",
+  "ru": "Рейнгольд, бывший хромоногий",
   "zh-Hant": "萊因霍爾德，前跛行者"
  },
  "萊因霍爾德，前跛行者": {
   "zh-Hant": "萊因霍爾德，前跛行者"
  },
  "萤石": {
+  "de": "Fluorit",
   "en": "Fluorite",
+  "es": "Fluorita",
+  "fr": "Fluorite",
+  "ja": "蛍石",
+  "ko": "형석",
+  "pt-BR": "Fluorita",
+  "ru": "Флюорит",
   "zh-Hant": "螢石"
  },
  "蓝宝石": {
+  "de": "Saphir",
   "en": "Sapphire",
+  "es": "Zafiro",
+  "fr": "Saphir",
+  "ja": "サファイア",
+  "ko": "사파이어",
+  "pt-BR": "Safira",
+  "ru": "Сапфир",
   "zh-Hant": "藍寶石"
  },
  "蓝宝石执照": {
+  "de": "Saphirlizenz",
   "en": "Sapphire Licence",
+  "es": "Licencia Zafiro",
+  "fr": "Licence de saphir",
+  "ja": "サファイアライセンス",
+  "ko": "사파이어 면허증",
+  "pt-BR": "Licença de Safira",
+  "ru": "Сапфировая лицензия",
   "zh-Hant": "藍寶石執照"
  },
  "蓝方石": {
+  "de": "Hauyn",
   "en": "Hauyne",
+  "es": "Haüyna",
+  "fr": "Haüyne",
+  "ja": "アウイン",
+  "ko": "하우인",
+  "pt-BR": "Hauína",
+  "ru": "Гаюин",
   "zh-Hant": "藍方石"
  },
  "蓝玻璃块": {
+  "de": "Blaues Glasstück",
   "en": "Blue Cullet",
+  "es": "Bloque de vidrio azul",
+  "fr": "Bloc de verre bleu",
+  "ja": "青いガラス片",
+  "ko": "푸른 유리 덩어리",
+  "pt-BR": "Bloco de Vidro Azul",
+  "ru": "Кусок синего стекла",
   "zh-Hant": "藍玻璃塊"
  },
  "蓝珊瑚": {
+  "de": "Blaue Koralle",
   "en": "Blue Coral",
+  "es": "Coral azul",
+  "fr": "Corail bleu",
+  "ja": "青サンゴ",
+  "ko": "푸른 산호",
+  "pt-BR": "Coral Azul",
+  "ru": "Голубой коралл",
   "zh-Hant": "藍珊瑚"
  },
  "蓝硼铝镁钙石": {
+  "de": "Serendibit",
   "en": "Serendibite",
+  "es": "Serendibita",
+  "fr": "Sérendibite",
+  "ja": "セレンディバイト",
+  "ko": "블루 그란디디어라이트",
+  "pt-BR": "Serendibita",
+  "ru": "Серендибит",
   "zh-Hant": "藍硼鋁鎂鈣石"
  },
  "蓝钻石": {
+  "de": "Blauer Diamant",
   "en": "Blue Diamond",
+  "es": "Diamante azul",
+  "fr": "Diamant bleu",
+  "ja": "ブルーダイヤモンド",
+  "ko": "블루 다이아몬드",
+  "pt-BR": "Diamante Azul",
+  "ru": "Голубой алмаз",
   "zh-Hant": "藍鑽石"
  },
  "蓝锆石": {
+  "de": "Blauer Zirkon",
   "en": "Blue Zircon",
+  "es": "Circón azul",
+  "fr": "Zircon bleu",
+  "ja": "ブルージルコン",
+  "ko": "블루 지르콘",
+  "pt-BR": "Zircão Azul",
+  "ru": "Голубой циркон",
   "zh-Hant": "藍鋯石"
  },
  "蓝锥石": {
+  "de": "Benitoit",
   "en": "Benitoite",
+  "es": "Benitoíta",
+  "fr": "Bénitoïte",
+  "ja": "ベニトアイト",
+  "ko": "베니토아이트",
+  "pt-BR": "Benitoíta",
+  "ru": "Бенитоит",
   "zh-Hant": "藍錐石"
  },
  "蓝食色者": {
+  "de": "Blauer Farbenfresser",
   "en": "Blue Chromophage",
+  "es": "Cromófago azul",
+  "fr": "Dévoreur de bleu",
+  "ja": "青の色喰い",
+  "ko": "푸른 식색자",
+  "pt-BR": "Cromófago Azul",
+  "ru": "Синий цветоед",
   "zh-Hant": "藍食色者"
  },
  "蛇纹岩": {
+  "de": "Serpentinit",
   "en": "Serpentinite",
+  "es": "Serpentinita",
+  "fr": "Serpentinite",
+  "ja": "蛇紋岩",
+  "ko": "사문암",
+  "pt-BR": "Serpentinito",
+  "ru": "Серпентинит",
   "zh-Hant": "蛇紋岩"
  },
  "蜕壳岩": {
+  "de": "Häutungsstein",
   "en": "Moultstone",
+  "es": "Roca de muda",
+  "fr": "Roche de mue",
+  "ja": "抜け殻岩",
+  "ko": "탈피암",
+  "pt-BR": "Pedra de Muda",
+  "ru": "Камень линьки",
   "zh-Hant": "蛻殼岩"
  },
  "血珀": {
+  "de": "Blutbernstein",
   "en": "Blood Amber",
+  "es": "Ámbar de sangre",
+  "fr": "Ambre sanguin",
+  "ja": "血琥珀",
+  "ko": "혈호박",
+  "pt-BR": "Âmbar de Sangue",
+  "ru": "Кровавый янтарь",
   "zh-Hant": "血珀"
  },
  "识宫青": {
+  "de": "Organizismus-Blau",
   "en": "Shrine Teal",
+  "es": "Azul verdoso del Órgano Consciente",
+  "fr": "Bleu-vert du Culte",
+  "ja": "識宮の青",
+  "ko": "식궁청",
+  "pt-BR": "Azul do Sensório",
+  "ru": "Бирюзовый Органознания",
   "zh-Hant": "識宮青"
  },
  "賣書的放貸人": {
   "zh-Hant": "賣書的放貸人"
  },
  "贵族黄玉": {
+  "de": "Edeltopas",
   "en": "Imperial Topaz",
+  "es": "Topacio imperial",
+  "fr": "Topaze impériale",
+  "ja": "インペリアルトパーズ",
+  "ko": "임페리얼 토파즈",
+  "pt-BR": "Topázio Imperial",
+  "ru": "Императорский топаз",
   "zh-Hant": "貴族黃玉"
  },
  "通气管样本中间人": {
+  "de": "Probenhändler des Schnorchelprojekts",
   "en": "Snorkel Sample Broker",
+  "es": "Intermediario de muestras del Proyecto Esnórquel",
+  "fr": "Intermédiaire en échantillons du projet Tuba",
+  "ja": "シュノーケル計画の試料仲買人",
+  "ko": "통기관 계획 표본 중개인",
+  "pt-BR": "Intermediário de amostras do Projeto Tubo de Respiração",
+  "ru": "Посредник по образцам проекта «Шноркель»",
   "zh-Hant": "通氣管樣本中間人"
  },
  "通氣管樣本中間人": {
   "zh-Hant": "通氣管樣本中間人"
  },
  "金执照": {
+  "de": "Goldlizenz",
   "en": "Gold Licence",
+  "es": "Licencia Oro",
+  "fr": "Licence d'or",
+  "ja": "金ライセンス",
+  "ko": "금 면허",
+  "pt-BR": "Licença de Ouro",
+  "ru": "Золотая лицензия",
   "zh-Hant": "金執照"
  },
  "金红石": {
+  "de": "Rutil",
   "en": "Rutile",
+  "es": "Rutilo",
+  "fr": "Rutile",
+  "ja": "金紅石",
+  "ko": "금홍석",
+  "pt-BR": "Rutilo",
+  "ru": "Рутил",
   "zh-Hant": "金紅石"
  },
  "金绿宝石": {
+  "de": "Chrysoberyll",
   "en": "Chrysoberyl",
+  "es": "Crisoberilo",
+  "fr": "chrysobéryl",
+  "ja": "クリソベリル",
+  "ko": "금록석",
+  "pt-BR": "Crisoberilo",
+  "ru": "Хризоберилл",
   "zh-Hant": "金綠寶石"
  },
  "金色锆石": {
+  "de": "Goldener Zirkon",
   "en": "Golden Zircon",
+  "es": "Circón dorado",
+  "fr": "Zircon doré",
+  "ja": "ゴールデンジルコン",
+  "ko": "황금색 지르콘",
+  "pt-BR": "Zircão Dourado",
+  "ru": "Золотистый циркон",
   "zh-Hant": "金色鋯石"
  },
  "鉱石買取商": {
   "zh-Hant": "鉱石買取商"
  },
  "钴尖晶石": {
+  "de": "Kobaltspinell",
   "en": "Cobalt Spinel",
+  "es": "Espinela de cobalto",
+  "fr": "Spinelle au cobalt",
+  "ja": "コバルトスピネル",
+  "ko": "코발트 스피넬",
+  "pt-BR": "Espinélio de Cobalto",
+  "ru": "Кобальтовая шпинель",
   "zh-Hant": "鈷尖晶石"
  },
  "钻石": {
+  "de": "Diamant",
   "en": "Diamond",
+  "es": "Diamante",
+  "fr": "Diamant",
+  "ja": "ダイヤモンド",
+  "ko": "다이아몬드",
+  "pt-BR": "Diamante",
+  "ru": "Алмаз",
   "zh-Hant": "鑽石"
  },
  "钻石执照": {
+  "de": "Diamantlizenz",
   "en": "Diamond Licence",
+  "es": "Licencia de Diamante",
+  "fr": "Licence de diamant",
+  "ja": "ダイヤモンドライセンス",
+  "ko": "다이아몬드 면허증",
+  "pt-BR": "Licença de Diamante",
+  "ru": "Алмазная лицензия",
   "zh-Hant": "鑽石執照"
  },
  "铂金": {
+  "de": "Platin",
   "en": "Platinum",
+  "es": "Platino",
+  "fr": "Platine",
+  "ja": "プラチナ",
+  "ko": "백금",
+  "pt-BR": "Platina",
+  "ru": "Платина",
   "zh-Hant": "鉑金"
  },
  "铅王泪": {
+  "de": "Träne des Bleikönigs",
   "en": "Lead King's Tear",
+  "es": "Lágrima del Rey de Plomo",
+  "fr": "Larme du roi de plomb",
+  "ja": "鉛王の涙",
+  "ko": "납왕의 눈물",
+  "pt-BR": "Lágrima do Rei de Chumbo",
+  "ru": "Слеза Свинцового короля",
   "zh-Hant": "鉛王淚"
  },
  "铍镁晶石": {
+  "de": "Musgravit",
   "en": "Musgravite",
+  "es": "Musgravita",
+  "fr": "Musgravite",
+  "ja": "マスグラバイト",
+  "ko": "베릴로나이트",
+  "pt-BR": "Musgravita",
+  "ru": "Мусгравит",
   "zh-Hant": "鈹鎂晶石"
  },
  "铜执照": {
+  "de": "Kupferlizenz",
   "en": "Copper Licence",
+  "es": "Licencia de Cobre",
+  "fr": "Licence de cuivre",
+  "ja": "銅ライセンス",
+  "ko": "동 면허증",
+  "pt-BR": "Licença de Cobre",
+  "ru": "Медная лицензия",
   "zh-Hant": "銅執照"
  },
  "铬透辉石": {
+  "de": "Chromdiopsid",
   "en": "Chrome Diopside",
+  "es": "Diópsido de cromo",
+  "fr": "Diopside chromifère",
+  "ja": "クロムダイオプサイド",
+  "ko": "크롬 투휘석",
+  "pt-BR": "Diopsídio de Cromo",
+  "ru": "Хромдиопсид",
   "zh-Hant": "鉻透輝石"
  },
  "银执照": {
+  "de": "Silberlizenz",
   "en": "Silver Licence",
+  "es": "Licencia Plata",
+  "fr": "Licence d'argent",
+  "ja": "銀ライセンス",
+  "ko": "은 면허증",
+  "pt-BR": "Licença de Prata",
+  "ru": "Серебряная лицензия",
   "zh-Hant": "銀執照"
  },
  "锰铝榴石": {
+  "de": "Spessartin",
   "en": "Spessartine",
+  "es": "Espesartina",
+  "fr": "Spessartine",
+  "ja": "スペサルティンガーネット",
+  "ko": "스페사르틴",
+  "pt-BR": "Espessartita",
+  "ru": "Спессартин",
   "zh-Hant": "錳鋁榴石"
  },
  "雄黄": {
+  "de": "Realgar",
   "en": "Realgar",
+  "es": "Rejalgar",
+  "fr": "Réalgar",
+  "ja": "鶏冠石",
+  "ko": "웅황",
+  "pt-BR": "Realgar",
+  "ru": "Реальгар",
   "zh-Hant": "雄黃"
  },
  "集市商人": {
+  "de": "Markthändler",
   "en": "Terracotta Trader",
+  "es": "Comerciante del mercado",
+  "fr": "Marchand du bazar",
+  "ja": "市場の商人",
+  "ko": "장터 상인",
+  "pt-BR": "Comerciante do Mercado Terracota",
+  "ru": "Рыночный торговец",
   "zh-Hant": "集市商人"
  },
  "霓蓝碧玺": {
+  "de": "Neonblauer Turmalin",
   "en": "Neon-blue Tourmaline",
+  "es": "Turmalina azul neón",
+  "fr": "Tourmaline bleu néon",
+  "ja": "ネオンブルートルマリン",
+  "ko": "네온 블루 투르말린",
+  "pt-BR": "Turmalina Azul-Neon",
+  "ru": "Неоново-синий турмалин",
   "zh-Hant": "霓藍碧璽"
  },
  "青金石": {
+  "de": "Lapislazuli",
   "en": "Lapis Lazuli",
+  "es": "Lapislázuli",
+  "fr": "Lapis-lazuli",
+  "ja": "ラピスラズリ",
+  "ko": "청금석",
+  "pt-BR": "Lápis-Lazúli",
+  "ru": "Лазурит",
   "zh-Hant": "青金石"
  },
  "页岩": {
+  "de": "Schiefer",
   "en": "Shale",
+  "es": "Lutita",
+  "fr": "Schiste",
+  "ja": "頁岩",
+  "ko": "셰일",
+  "pt-BR": "Folhelho",
+  "ru": "Сланец",
   "zh-Hant": "頁岩"
  },
  "香水大师": {
+  "de": "Meisterparfümeur",
   "en": "Master Perfumer",
+  "es": "Maestro perfumista",
+  "fr": "Maître parfumeur",
+  "ja": "調香の名匠",
+  "ko": "조향의 대가",
+  "pt-BR": "Mestre Perfumista",
+  "ru": "Мастер-парфюмер",
   "zh-Hant": "香水大師"
  },
  "香水大師": {
   "zh-Hant": "香水大師"
  },
  "鳞粉结晶": {
+  "de": "Schuppenstaubkristall",
   "en": "Mothscale Crystal",
+  "es": "Cristal de polvo de escamas",
+  "fr": "Cristaux de poudre d’écailles",
+  "ja": "鱗粉の結晶",
+  "ko": "날개 가루 결정",
+  "pt-BR": "Cristal do Pó das Escamas",
+  "ru": "Кристалл чешуйчатой пыльцы",
   "zh-Hant": "鱗粉結晶"
  },
  "鸽血红宝石": {
+  "de": "Taubenblutrubin",
   "en": "Pigeon’s Blood Ruby",
+  "es": "Rubí sangre de pichón",
+  "fr": "Rubis sang de pigeon",
+  "ja": "ピジョンブラッドルビー",
+  "ko": "피전 블러드 루비",
+  "pt-BR": "Rubi Sangue de Pombo",
+  "ru": "Рубин цвета голубиной крови",
   "zh-Hant": "鴿血紅寶石"
  },
  "黄水晶": {
+  "de": "Citrin",
   "en": "Citrine",
+  "es": "Citrino",
+  "fr": "Citrine",
+  "ja": "シトリン",
+  "ko": "황수정",
+  "pt-BR": "Citrino",
+  "ru": "Цитрин",
   "zh-Hant": "黃水晶"
  },
  "黄玉": {
+  "de": "Topas",
   "en": "Topaz",
+  "es": "Topacio",
+  "fr": "Topaze",
+  "ja": "トパーズ",
+  "ko": "황옥",
+  "pt-BR": "Topázio",
+  "ru": "Топаз",
   "zh-Hant": "黃玉"
  },
  "黄玻璃块": {
+  "de": "Gelbes Glasstück",
   "en": "Yellow Cullet",
+  "es": "Bloque de vidrio amarillo",
+  "fr": "Bloc de verre jaune",
+  "ja": "黄色いガラス片",
+  "ko": "노란 유리 덩어리",
+  "pt-BR": "Bloco de Vidro Amarelo",
+  "ru": "Кусок жёлтого стекла",
   "zh-Hant": "黃玻璃塊"
  },
  "黄铁矿": {
+  "de": "Pyrit",
   "en": "Pyrite",
+  "es": "Pirita",
+  "fr": "Pyrite",
+  "ja": "黄鉄鉱",
+  "ko": "황철석",
+  "pt-BR": "Pirita",
+  "ru": "Пирит",
   "zh-Hant": "黃鐵礦"
  },
  "黑曜石": {
+  "de": "Obsidian",
   "en": "Obsidian",
+  "es": "Obsidiana",
+  "fr": "Obsidienne",
+  "ja": "黒曜石",
+  "ko": "흑요석",
+  "pt-BR": "Obsidiana",
+  "ru": "Обсидиан",
   "zh-Hant": "黑曜石"
  },
  "黑玉": {
+  "de": "Gagat",
   "en": "Jet",
+  "es": "Azabache",
+  "fr": "Jais",
+  "ja": "ジェット",
+  "ko": "흑옥",
+  "pt-BR": "Azeviche",
+  "ru": "Гагат",
   "zh-Hant": "黑玉"
  },
  "黑石": {
+  "de": "Schwarzstein",
   "en": "Blackstone",
+  "es": "Piedra negra",
+  "fr": "Pierre noire",
+  "ja": "黒石",
+  "ko": "흑석",
+  "pt-BR": "Pedra Negra",
+  "ru": "Чёрный камень",
   "zh-Hant": "黑石"
  }
 }

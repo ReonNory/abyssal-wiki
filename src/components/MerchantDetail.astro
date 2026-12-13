@@ -42,13 +42,13 @@ function attrLabel(zh: string): string {
 
 // 梅森货架里消耗品/图纸的分组名（数据里的 group 字段是中文）
 const SUPPLY_GROUP: Record<string, Record<string, string>> = {
-	锯条: { en: 'Saw blades', 'zh-Hant': '鋸條' },
-	燃料罐: { en: 'Fuel canisters', 'zh-Hant': '燃料罐' },
-	透照仪核心: { en: 'Fluoroscope cores', 'zh-Hant': '透照儀核心' },
-	液罐: { en: 'Liquid canisters', 'zh-Hant': '液罐' },
-	修补脂罐: { en: 'Repair grease canisters', 'zh-Hant': '修補脂罐' },
-	腐化穿刺: { en: 'Corruption piercing', 'zh-Hant': '腐化穿刺' },
-	炸药: { en: 'Explosives', 'zh-Hant': '炸藥' },
+	锯条: { en: 'Saw blades', 'zh-Hant': '鋸條', ja: 'のこ刃', ko: '톱날', de: 'Sägeblätter', fr: 'Lames de scie', es: 'Hojas de sierra', ru: 'Полотна', 'pt-BR': 'Lâminas de serra' },
+	燃料罐: { en: 'Fuel canisters', 'zh-Hant': '燃料罐', ja: '燃料缶', ko: '연료통', de: 'Kraftstoffkanister', fr: 'Réservoirs', es: 'Depósitos de combustible', ru: 'Топливные канистры', 'pt-BR': 'Recipientes de combustível' },
+	透照仪核心: { en: 'Fluoroscope cores', 'zh-Hant': '透照儀核心', ja: '透視器コア', ko: '투과기 코어', de: 'Fluoroskopkerne', fr: 'Cœurs de fluoroscope', es: 'Núcleos de fluoroscopio', ru: 'Ядра флюороскопа', 'pt-BR': 'Núcleos de fluoroscópio' },
+	液罐: { en: 'Liquid canisters', 'zh-Hant': '液罐', ja: '液缶', ko: '액체통', de: 'Flüssigkeitskanister', fr: 'Réservoirs de liquide', es: 'Depósitos de líquido', ru: 'Канистры с жидкостью', 'pt-BR': 'Recipientes de líquido' },
+	修补脂罐: { en: 'Repair grease canisters', 'zh-Hant': '修補脂罐', ja: '補修グリース缶', ko: '수리 그리스통', de: 'Reparaturfettkanister', fr: 'Réservoirs de graisse', es: 'Depósitos de grasa', ru: 'Канистры ремонтной смазки', 'pt-BR': 'Recipientes de graxa' },
+	腐化穿刺: { en: 'Corruption piercing', 'zh-Hant': '腐化穿刺', ja: '腐化穿刺', ko: '부패 천자', de: 'Verfallsdurchstich', fr: 'Perçage de corruption', es: 'Perforación de corrupción', ru: 'Прокол скверны', 'pt-BR': 'Perfuração de corrupção' },
+	炸药: { en: 'Explosives', 'zh-Hant': '炸藥', ja: '爆薬', ko: '폭약', de: 'Sprengstoffe', fr: 'Explosifs', es: 'Explosivos', ru: 'Взрывчатка', 'pt-BR': 'Explosivos' },
 };
 function supplyGroupLabel(zh: string): string {
 	if (locale === 'zh-CN' || !zh) return zh;
@@ -171,6 +171,32 @@ const UI: Record<string, {
 		specialNote: 'The tea merchant brings these occasionally, each with its own trigger.',
 		none: 'No effect',
 	},
+	ja: {
+		back: '← 貨源一覧',
+		summary: (n, t) => `${n} 種の鉱物・${t} 段階のライセンス`,
+		tierCol: 'ライセンス',
+		oreCol: '鉱物',
+		note: 'データは鉱物表の入手経路に基づきます。同じ鉱物が複数の段階で売られることがあり、段階ごとに分けて表示します。',
+		empty: 'まだ記録がありません。',
+		groups: { 原矿商人: '原石商人', 杂货商: '雑貨商', 委托人: '依頼人', 收购商: '買い取り業者', 其他客人: 'その他の客' },
+		supplies: '取り扱い',
+		suppliesTool: '道具',
+		suppliesConsumable: '消耗品',
+		suppliesBlueprint: '設計図',
+		suppliesBook: '書物',
+		readConfirm: '本当に読みますか？',
+		yes: 'はい',
+		no: 'いいえ',
+		close: '閉じる',
+		noBody: 'この本の本文はまだ収録されていません。',
+		na: '未確認',
+		price: '価格はすべて「標準」難易度のものです。開始時に三つの難易度から選べ、物品の購入価格は ゆとり ×80% / 標準 ×100% / 逼迫 ×150% になります。原石の購入と協会の会費には別の倍率がかかります。',
+		normal: '常時',
+		special: '特殊品',
+		normalNote: 'ライセンスの段階が上がると、茶商が扱う種類も少しずつ増えます。',
+		specialNote: '茶商がときどき持ち込む品で、発生条件はそれぞれ異なります。',
+		none: '効果なし',
+	},
 	'zh-Hant': {
 		back: '← 全部貨源',
 		summary: (n, t) => `供應 ${n} 種礦物 · ${t} 檔執照`,
@@ -218,23 +244,13 @@ for (const v of Object.values(licColors as any)) {
 }
 const licOf = (cn?: string | null) => (cn ? LIC_BY_CN[cn] : undefined);
 
-// 执照名（铜执照…）按语言显示；颜色和图标仍按中文名查。
-// 短名映射表里「铜执照」对应的正好是短名（Copper / 銅）——和矿物页共用一份数据。
-const LIC_SHORT: Record<string, Record<string, string>> = {
-	铜执照: { en: 'Copper', 'zh-Hant': '銅' },
-	银执照: { en: 'Silver', 'zh-Hant': '銀' },
-	金执照: { en: 'Gold', 'zh-Hant': '金' },
-	水晶执照: { en: 'Crystal', 'zh-Hant': '水晶' },
-	祖母绿执照: { en: 'Emerald', 'zh-Hant': '祖母綠' },
-	蓝宝石执照: { en: 'Sapphire', 'zh-Hant': '藍寶石' },
-	红宝石执照: { en: 'Ruby', 'zh-Hant': '紅寶石' },
-	钻石执照: { en: 'Diamond', 'zh-Hant': '鑽石' },
-	大师执照: { en: 'Master', 'zh-Hant': '大師' },
-};
+// 执照短名的非中文写法：直接复用 minerals-values.json 里的执照数据（9 语言齐）。
+// 颜色和图标仍按中文名查。
+import minValues from '../data/minerals-values.json';
 function licLabel(cn?: string | null): string {
 	if (!cn) return '';
 	if (locale === 'zh-CN') return cn;
-	return LIC_SHORT[cn]?.[locale] ?? cn;
+	return (minValues as Record<string, Record<string, string>>)[cn]?.[locale] ?? cn;
 }
 
 // 商人的供应清单
