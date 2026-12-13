@@ -376,17 +376,23 @@ const PAINTINGS = [
 		display: block;
 		width: 100%;
 		height: auto;
+		/* Starlight 会给内容里的非首个 img 加 margin-top: 16px，两张叠一起时会错开 */
+		margin: 0;
 		/* 挂在墙上的画是房间里受光的那一面，比墙亮才成立。
 		   墙纸本身已经压过一层 50~66% 的黑，所以这里往上提而不是往下压 */
 		filter: saturate(0.94) brightness(1.12) contrast(1.03);
 	}
 	/* 高觉知（污染）版盖在正常版上，默认全透明。
-	   两版图的宽高比不一定一样（星星正常版 488×370、扭曲版 1400×957），所以用 cover 填满 */
+	   两版图的宽高比不一定一样（星星正常版 488×370、扭曲版 1400×957），所以用 cover 填满。
+	   ⚠️ 宽高必须显式算出来：img 是替换元素，`inset: 7px` + `width: auto` 时它会用自己的
+	   固有尺寸而不是被拉伸（2026-12-13 踩过，结果就是切换后四张画都错位） */
 	.wall-painting .painting-twisted {
 		position: absolute;
-		inset: 7px;
-		width: auto;
-		height: auto;
+		top: 7px;
+		left: 7px;
+		width: calc(100% - 14px);
+		height: calc(100% - 14px);
+		margin: 0;
 		object-fit: cover;
 		opacity: 0;
 		transition: opacity 0.8s ease;
