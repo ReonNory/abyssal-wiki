@@ -1,0 +1,103 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import data from '../data/codex.json';
+
+interface Props { locale: string }
+const { locale } = Astro.props;
+
+const LEDE: Record<string, string> = {
+	'zh-CN': '游戏内图鉴「珠宝匠常识」的两节内容，按界面顺序排列。',
+	en: 'The two sections of the in-game codex, in on-screen order.',
+	'zh-Hant': '遊戲內圖鑑「珠寶匠常識」的兩節內容，按介面順序排列。',
+	ja: 'ゲーム内図鑑「宝石職人の基礎知識」の 2 節を、画面の順序で掲載。',
+	ko: '게임 내 도감 「보석 세공사의 상식」 두 절을 화면 순서대로 수록했습니다.',
+	de: 'Die beiden Abschnitte des Spielkodex „Grundwissen für Juweliere“, in Bildschirmreihenfolge.',
+	fr: 'Les deux sections du codex du jeu « Savoirs du lapidaire », dans l’ordre à l’écran.',
+	es: 'Las dos secciones del códice del juego « Nociones de lapidaria », en el orden de pantalla.',
+	ru: 'Две главы игрового кодекса «Основы ремесла огранщика» в порядке, как в игре.',
+	'pt-BR': 'As duas seções do códice do jogo «Conhecimentos do Lapidário», na ordem exibida.',
+};
+
+const TOC: Record<string, [string, string]> = {
+	// [矿物属性, 其他知识]
+	'zh-CN': ['矿物属性', '其他知识'],
+	en: ['Mineral properties', 'Miscellanea'],
+	'zh-Hant': ['礦物屬性', '其他知識'],
+	ja: ['鉱物の属性', 'その他の知識'],
+	ko: ['광물 속성', '기타 지식'],
+	de: ['Mineraleigenschaften', 'Sonstiges'],
+	fr: ['Propriétés minérales', 'Divers'],
+	es: ['Propiedades del mineral', 'Miscelánea'],
+	ru: ['Свойства минералов', 'Прочее'],
+	'pt-BR': ['Propriedades do mineral', 'Diversos'],
+};
+
+const title = data.bookTitle as Record<string, string>;
+const pageTitle = title[locale === 'zh-CN' ? 'zh' : locale] ?? title['zh'];
+const lede = LEDE[locale] ?? LEDE['zh-CN'];
+const toc = TOC[locale] ?? TOC['zh-CN'];
+
+const t = (m: Record<string, string>) => m[locale] ?? m['zh'] ?? '';
+
+// 游戏原文里的 *强调* 标记：转义后渲染成 <em>
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const fmt = (s: string) => esc(s).replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
+
+const sections = data.sections as any[];
+---
+
+<StarlightPage frontmatter={{ title: pageTitle, description: lede }}>
+	<p class="lede">{lede}</p>
+
+	{sections.map((s, si) => (
+		<section class="section" id={s.id}>
+			<h2>{toc[si] ?? t(s.label)}</h2>
+			<div class="entries">
+				{s.items.map((it: any) => (
+					<div class="entry">
+						<h3>{t(it.title)}</h3>
+						<p class="desc" set:html={fmt(t(it.desc))} />
+					</div>
+				))}
+			</div>
+		</section>
+	))}
+</StarlightPage>
+
+<style>
+	.lede {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		margin-block: 0 1.5rem;
+		max-width: 48rem;
+	}
+	.section { margin-block: 2rem; scroll-margin-top: 5rem; }
+	.section h2 {
+		font-size: 1.2rem;
+		margin-block: 0 1rem;
+		padding-bottom: 0.4rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+	}
+	.entries { display: grid; gap: 1.15rem; }
+	.entry {
+		border-left: 2px solid var(--sl-color-gray-6);
+		padding-left: 0.9rem;
+	}
+	.entry h3 {
+		margin: 0 0 0.3rem;
+		font-size: var(--sl-text-base);
+		font-weight: 700;
+	}
+	.desc {
+		margin: 0;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+		line-height: 1.7;
+		white-space: pre-line;
+		max-width: 52rem;
+	}
+	.desc :global(em) {
+		font-style: normal;
+		color: var(--sl-color-text-accent);
+	}
+</style>

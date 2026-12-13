@@ -1,0 +1,685 @@
+{
+ "langs": [
+  "en",
+  "zh-Hant",
+  "ja",
+  "ko",
+  "de",
+  "fr",
+  "es",
+  "ru",
+  "pt-BR"
+ ],
+ "bookTitle": {
+  "zh": "珠宝匠常识",
+  "en": "Lapidary's Lore",
+  "zh-Hant": "珠寶匠常識",
+  "ja": "宝石職人の基礎知識",
+  "ko": "보석 세공사의 상식",
+  "de": "Grundwissen für Juweliere",
+  "fr": "Savoirs du lapidaire",
+  "es": "Nociones de lapidaria",
+  "ru": "Основы ремесла огранщика",
+  "pt-BR": "Conhecimentos do Lapidário"
+ },
+ "sections": [
+  {
+   "id": "mineral",
+   "label": {
+    "zh": "矿物属性",
+    "en": "Mineral Properties",
+    "zh-Hant": "礦物屬性",
+    "ja": "鉱物の特性",
+    "ko": "광물 속성",
+    "de": "Mineraleigenschaften",
+    "fr": "Propriétés du minéral",
+    "es": "Propiedades del Mineral",
+    "ru": "Свойства минералов",
+    "pt-BR": "Propriedades dos Minerais"
+   },
+   "items": [
+    {
+     "title": {
+      "zh": "宝石等级",
+      "en": "Gem Grade",
+      "zh-Hant": "寶石等級",
+      "ja": "宝石レベル",
+      "ko": "보석 레벨",
+      "de": "Edelsteinstufe",
+      "fr": "Niveau de gemme",
+      "es": "Nivel de gema",
+      "ru": "Уровень самоцвета",
+      "pt-BR": "Grau da Gema"
+     },
+     "desc": {
+      "zh": "珠宝协会为了分类便利，为每种宝石都设定了宝石等级，通常等级越高，价格也越高。\n如紫水晶的等级较低，钻石的等级较高。\n这是宝石矿物的固有属性，与品质无关。",
+      "en": "The Jewelry Association assigns each kind of gem a Gem Level for classification. Higher levels generally mean higher prices.\nAmethyst, for example, has a low level, while Diamond has a high one.\nThis is an inherent property of the gem mineral and is unrelated to quality.",
+      "zh-Hant": "珠寶協會為了方便分類，替每種寶石設定了寶石等級，通常等級越高，價格也越高。\n例如紫水晶的等級較低，鑽石的等級較高。\n這是寶石礦物的固有屬性，與品質無關。",
+      "ja": "宝石協会は分類のため、宝石の種類ごとに宝石レベルを定めている。一般に、レベルが高いほど価格も高い。\nたとえばアメシストのレベルは低く、ダイヤモンドのレベルは高い。\n宝石レベルは鉱物の種類に固有で、品質とは別の指標だ。",
+      "ko": "보석 협회는 분류를 쉽게 하기 위해 보석 종류마다 등급을 정했습니다. 일반적으로 등급이 높을수록 가격도 높습니다.\n예를 들어 자수정은 등급이 낮고, 다이아몬드는 높습니다.\n등급은 보석 광물의 고유 속성으로, 품질과는 관계가 없습니다.",
+      "de": "Zur leichteren Einteilung weist der Juwelierverband jeder Edelsteinart eine Edelsteinstufe zu. Je höher diese ist, desto höher ist gewöhnlich der Preis.\nAmethyst hat zum Beispiel eine niedrige Stufe, Diamant eine hohe.\nDies ist eine feste Eigenschaft des Edelsteinminerals und unabhängig von seiner Qualität.",
+      "fr": "Pour faciliter le classement, l’Association des Lapidaires attribue un grade à chaque variété de gemme. En règle générale, plus ce grade est élevé, plus le prix augmente.\nL’améthyste a ainsi un grade bas, tandis que le diamant a un grade élevé.\nIl s’agit d’une propriété intrinsèque du minéral, indépendante de sa qualité.",
+      "es": "Para facilitar la clasificación, la Asociación de Joyería asigna un grado a cada variedad de gema. Por lo general, cuanto mayor es el grado, mayor es el precio.\nPor ejemplo, la amatista tiene un grado bajo y el diamante, uno alto.\nEl grado es una propiedad intrínseca del mineral y no depende de su calidad.",
+      "ru": "Для удобства классификации Ассоциация ювелиров присвоила каждому виду самоцветов свой ранг. Обычно чем выше ранг, тем выше цена.\nНапример, у аметиста ранг низкий, а у алмаза — высокий.\nЭто свойство вида минерала и от качества отдельного самоцвета не зависит.",
+      "pt-BR": "Para facilitar a classificação, a Associação de Joalheiros atribui um nível a cada tipo de gema. Em geral, quanto maior o nível, maior o preço.\nA ametista, por exemplo, tem nível baixo, enquanto o diamante tem nível alto.\nEssa é uma propriedade inerente ao mineral e não depende da qualidade."
+     }
+    },
+    {
+     "title": {
+      "zh": "硬度",
+      "en": "Hardness",
+      "zh-Hant": "硬度",
+      "ja": "硬度",
+      "ko": "경도",
+      "de": "Härte",
+      "fr": "Dureté",
+      "es": "Dureza",
+      "ru": "Твёрдость",
+      "pt-BR": "Dureza"
+     },
+     "desc": {
+      "zh": "硬度高的材料对切削作用有抵抗力。使用尖凿，锤子等*硬度处理等级*足够高的工具，才能对矿物造成物理破坏。\n\n需要注意的是，工具的*硬度处理等级*并非越高越好，过高的硬度等级可能导致意外破坏高价值的宝石。",
+      "en": "Hard materials resist cutting. To physically break a mineral, use tools such as a Point Chisel or Hammer with a sufficiently high *Hardness Rating*.\n\nA higher *Hardness Rating* is not always better: an excessively high rating may accidentally destroy valuable gems.",
+      "zh-Hant": "硬度高的材料對切削作用有抵抗力。使用尖鑿、錘子等*硬度處理等級*足夠高的工具，才能對礦物造成物理破壞。\n\n需要注意的是，工具的*硬度處理等級*並非越高越好，過高的硬度等級可能導致意外破壞高價值的寶石。",
+      "ja": "硬度の高い素材ほど削りにくい。鉱物を物理的に壊すには、先の尖ったタガネやハンマーなど、*対応硬度レベル*が十分に高い工具が必要だ。\n\nただし、*対応硬度レベル*が高すぎると、価値の高い宝石までうっかり壊すおそれがある。",
+      "ko": "경도가 높은 재료는 절삭에 잘 견딥니다. 뾰족끌이나 망치처럼 *경도 처리 등급*이 충분히 높은 도구를 사용해야 광물을 물리적으로 파괴할 수 있습니다.\n\n다만 도구의 *경도 처리 등급*은 높다고 무조건 좋은 것은 아닙니다. 경도 처리 등급이 너무 높으면 값비싼 보석까지 실수로 파괴할 수 있습니다.",
+      "de": "Harte Materialien widerstehen schneidender Bearbeitung. Nur Werkzeuge wie Spitzmeißel und Hämmer mit einer ausreichend hohen *Härteverarbeitungsstufe* können Mineralien physisch zerstören.\n\nBeachte jedoch: Eine höhere *Härteverarbeitungsstufe* ist nicht immer besser. Ist sie zu hoch, können wertvolle Edelsteine versehentlich zerstört werden.",
+      "fr": "Les matériaux durs résistent à la coupe. Pour endommager physiquement un minéral, utilisez un ciseau pointu, un marteau ou un autre outil doté d’un *niveau de traitement de la dureté* suffisant.\n\nUn *niveau de traitement de la dureté* plus élevé n’est pas toujours préférable : un niveau trop élevé risque de briser accidentellement des gemmes précieuses.",
+      "es": "Los materiales de gran dureza resisten el corte. Para causar daños físicos al mineral, utiliza herramientas como el cincel puntiagudo o el martillo con un *nivel de procesamiento de dureza* suficiente.\n\nTen en cuenta que un *nivel de procesamiento de dureza* mayor no siempre es mejor: un nivel demasiado alto puede destruir accidentalmente gemas valiosas.",
+      "ru": "Материалы с высокой твёрдостью сопротивляются резке. Чтобы физически разрушить минерал, используйте остроконечное зубило, молоток или другой инструмент с достаточно высоким *уровнем обработки твёрдости*.\n\nНо более высокий *уровень обработки твёрдости* не всегда лучше: слишком мощный инструмент может случайно разрушить ценные самоцветы.",
+      "pt-BR": "Materiais de alta dureza resistem ao corte. Para quebrá-los fisicamente, use ferramentas como ponteiros ou martelos com um *Nível de Dureza* suficiente.\n\nUm *Nível de Dureza* maior nem sempre é melhor: um nível excessivo pode destruir gemas valiosas por acidente."
+     }
+    },
+    {
+     "title": {
+      "zh": "韧度",
+      "en": "Toughness",
+      "zh-Hant": "韌度",
+      "ja": "靭度",
+      "ko": "인성",
+      "de": "Zähigkeit",
+      "fr": "ténacité",
+      "es": "Tenacidad",
+      "ru": "Вязкость",
+      "pt-BR": "Tenacidade"
+     },
+     "desc": {
+      "zh": "韧度高的材料对敲击作用有抵抗力。使用弯凿等*韧度处理等级*足够高的工具，才能对矿物造成物理破坏。\n\n需要注意的是，工具的*韧度处理等级*并非越高越好，过高的韧度等级可能导致意外破坏高价值的宝石。",
+      "en": "Materials with high Toughness resist blows. To break these minerals, use a tool such as a gouge with a sufficiently high *Toughness Rating*.\n\nA higher *Toughness Rating* isn't always better. Set it too high and you may accidentally destroy valuable gems.",
+      "zh-Hant": "韌度高的材料耐敲擊。要破壞這類礦物，需要使用彎鑿等*韌度處理等級*足夠高的工具。\n\n工具的*韌度處理等級*並非越高越好。等級過高，可能會意外破壞高價值的寶石。",
+      "ja": "靭度の高い素材は打撃に強い。こうした鉱物を砕くには、曲がりタガネなど、*靭度処理レベル*が十分に高い道具が必要になる。\n\nただし、道具の*靭度処理レベル*は高ければよいわけではない。高すぎると、価値の高い宝石まで誤って壊すおそれがある。",
+      "ko": "인성이 높은 재료는 타격에 강합니다. 이런 광물을 깨려면 굽은 끌처럼 *인성 처리 등급*이 충분히 높은 도구가 필요합니다.\n\n도구의 *인성 처리 등급*은 높을수록 좋은 것이 아닙니다. 너무 높으면 값비싼 보석까지 실수로 깨뜨릴 수 있습니다.",
+      "de": "Materialien mit hoher Zähigkeit widerstehen Schlägen. Um solche Mineralien zu brechen, brauchst du ein Werkzeug wie einen Rundmeißel mit ausreichend hoher *Zähigkeitsverarbeitungsstufe*.\n\nEine höhere *Zähigkeitsverarbeitungsstufe* ist nicht immer besser. Eine zu hohe Stufe kann versehentlich wertvolle Edelsteine zerstören.",
+      "fr": "Les matériaux tenaces résistent aux chocs. Pour briser ces minéraux, utilisez un outil tel qu’un burin courbe dont le *niveau de traitement de la ténacité* est suffisant.\n\nUn *niveau de traitement de la ténacité* plus élevé n’est pas toujours préférable. S’il est trop élevé, vous risquez de détruire accidentellement des gemmes précieuses.",
+      "es": "Los materiales de gran tenacidad resisten los golpes. Para romper estos minerales necesitas una herramienta, como un cincel curvo, con un *nivel de procesamiento de tenacidad* suficiente.\n\nUn *nivel de procesamiento de tenacidad* más alto no siempre es mejor. Si es demasiado alto, podrías destruir gemas valiosas por accidente.",
+      "ru": "Материалы с высокой вязкостью устойчивы к ударам. Чтобы разрушить такой минерал, нужен инструмент с достаточно высоким *уровнем обработки вязкости*, например изогнутое зубило.\n\nПовышать *уровень обработки вязкости* стоит не всегда. При слишком высоком уровне можно случайно разрушить ценные самоцветы.",
+      "pt-BR": "Materiais de alta tenacidade resistem a golpes. Para quebrar esses minerais, use uma ferramenta como a goiva, com um *Nível de Processamento por Tenacidade* suficientemente alto.\n\nUm *Nível de Processamento por Tenacidade* maior nem sempre é melhor. Se for alto demais, você pode destruir gemas valiosas por acidente."
+     }
+    },
+    {
+     "title": {
+      "zh": "物理破坏效率",
+      "en": "Physical Break Efficiency",
+      "zh-Hant": "物理破壞效率",
+      "ja": "物理破壊効率",
+      "ko": "물리 파괴 효율",
+      "de": "Physische Zerstörungseffizienz",
+      "fr": "efficacité de destruction physique",
+      "es": "Eficiencia de destrucción física",
+      "ru": "Эффективность физического разрушения",
+      "pt-BR": "Eficiência de Ruptura Física"
+     },
+     "desc": {
+      "zh": "矿物的这个数值越高，则物理作用更容易对此矿物造成破坏，数值为0则无法通过物理作用破坏矿物。",
+      "en": "The higher this value of a mineral, the easier it is for physical action to damage it. A value of 0 means it cannot be destroyed by physical action.",
+      "zh-Hant": "礦物的這個數值越高，則物理作用更容易對此礦物造成破壞，數值為0則無法通過物理作用破壞礦物。",
+      "ja": "この値が高い鉱物ほど、物理的な力で壊しやすい。0の場合は、物理的な力では破壊できない。",
+      "ko": "광물의 이 수치가 높을수록 물리 작용에 의해 손상되기 쉬우며, 수치가 0일 경우 물리 작용으로는 광물을 파괴할 수 없다.",
+      "de": "Je höher dieser Wert des Minerals ist, desto leichter kann es durch physikalische Einwirkung zerstört werden. Ein Wert von 0 bedeutet, dass das Mineral nicht durch physikalische Einwirkung zerstört werden kann.",
+      "fr": "Plus cette valeur est élevée pour un minéral, plus il est facile de l'endommager par action physique. Une valeur de 0 signifie qu'il ne peut pas être endommagé physiquement.",
+      "es": "Cuanto más alto sea este valor, más fácilmente se dañará el mineral por medios físicos. Con un valor de 0, no puede dañarse por medios físicos.",
+      "ru": "Чем выше это значение у минерала, тем легче его разрушить физическим воздействием. Если значение равно 0, минерал невозможно разрушить физическим воздействием.",
+      "pt-BR": "Quanto maior este valor, mais facilmente ações físicas danificam o mineral. Um valor de 0 significa que ele não pode ser destruído fisicamente."
+     }
+    },
+    {
+     "title": {
+      "zh": "酸蚀效率",
+      "en": "Etching Efficiency",
+      "zh-Hant": "酸蝕效率",
+      "ja": "酸蝕効率",
+      "ko": "산 부식 효율",
+      "de": "Säureeffizienz",
+      "fr": "Efficacité de l'attaque acide",
+      "es": "Eficiencia de corrosión ácida",
+      "ru": "Эффективность травления кислотой",
+      "pt-BR": "Eficiência de Corrosão Ácida"
+     },
+     "desc": {
+      "zh": "矿物的这个数值越高，则酸蚀作用更容易对此矿物造成破坏，数值为0则无法通过酸蚀作用破坏矿物。",
+      "en": "The higher this value of a mineral, the easier it is for acid erosion to damage it. A value of 0 means it cannot be destroyed by acid erosion.",
+      "zh-Hant": "礦物的這個數值越高，則酸蝕作用更容易對此礦物造成破壞，數值為0則無法通過酸蝕作用破壞礦物。",
+      "ja": "この値が高い鉱物ほど、酸で壊しやすい。0の場合は、酸では破壊できない。",
+      "ko": "이 값이 높을수록 광물이 산에 더 쉽게 손상됩니다. 값이 0이면 산으로는 광물을 파괴할 수 없습니다.",
+      "de": "Je höher dieser Wert, desto leichter lässt sich das Mineral durch Säure zersetzen. Bei einem Wert von 0 lässt es sich durch Säureeinwirkung nicht zerstören.",
+      "fr": "Plus cette valeur est élevée, plus le minéral est vulnérable à l'attaque acide. Une valeur de 0 signifie qu'il ne peut pas être détruit par ce procédé.",
+      "es": "Cuanto más alto sea este valor, más fácilmente dañará el ácido al mineral. Con un valor de 0, el ácido no puede dañarlo.",
+      "ru": "Чем выше это значение у минерала, тем легче кислотное воздействие разрушает его; значение 0 означает, что минерал невозможно разрушить кислотой.",
+      "pt-BR": "Quanto maior este valor, mais facilmente a corrosão ácida danifica o mineral. Um valor de 0 significa que o ácido não pode destruí-lo."
+     }
+    },
+    {
+     "title": {
+      "zh": "单位估价",
+      "en": "Value per Unit",
+      "zh-Hant": "單位估價",
+      "ja": "単位評価額",
+      "ko": "단위당 추정 가치",
+      "de": "Einheitspreis",
+      "fr": "Valeur unitaire estimée",
+      "es": "Valor unitario estimado",
+      "ru": "Оценка за единицу",
+      "pt-BR": "Valor por Unidade"
+     },
+     "desc": {
+      "zh": "该物质的单位估价。\n\n随着高价值矿物的净重增加，矿石的估价会快速增长。",
+      "en": "The estimated value per unit of this material.\n\nA piece of ore's estimated value rises rapidly as the net weight of its high-value minerals increases.",
+      "zh-Hant": "這種物質的單位估價。\n\n高價值礦物的淨重越高，礦石的估價就會快速上升。",
+      "ja": "この物質の単位あたりの推定価格。\n\n鉱石に含まれる高価な鉱物の正味重量が増えるにつれて、鉱石の推定価格は急速に上昇する。",
+      "ko": "이 물질의 단위당 감정가입니다.\n\n광석에 들어 있는 값비싼 광물의 순중량이 늘어날수록 광석의 감정가가 빠르게 올라갑니다.",
+      "de": "Der geschätzte Wert pro Einheit dieses Materials.\n\nMit dem Nettogewicht der wertvollen Mineralien in einem Erzbrocken steigt dessen Schätzwert rasch an.",
+      "fr": "Valeur estimée par unité de cette matière.\n\nLa valeur estimée d’un morceau de minerai augmente rapidement avec le poids net des minéraux précieux qu’il contient.",
+      "es": "Valor estimado por unidad de este material.\n\nEl valor estimado de una mena aumenta rápidamente a medida que crece el peso neto de los minerales valiosos que contiene.",
+      "ru": "Оценочная стоимость единицы этого вещества.\n\nОценочная стоимость куска руды быстро растёт с увеличением чистого веса содержащихся в нём ценных минералов.",
+      "pt-BR": "Valor estimado por unidade deste material.\n\nO valor estimado de um pedaço de minério aumenta rapidamente à medida que cresce o peso líquido dos minerais valiosos que ele contém."
+     }
+    },
+    {
+     "title": {
+      "zh": "透光色",
+      "en": "Transmitted Colour",
+      "zh-Hant": "透光色",
+      "ja": "透過光の色",
+      "ko": "투광색",
+      "de": "Durchlichtfarbe",
+      "fr": "Couleur en lumière transmise",
+      "es": "Color de la luz transmitida",
+      "ru": "Цвет просвета",
+      "pt-BR": "Cor Transmitida"
+     },
+     "desc": {
+      "zh": "矿物在强光照射下，于矿石表面呈现的色彩，可用于鉴别岩石内部的矿物类型。",
+      "en": "The color presented on the surface of an ore under strong light, used to identify the type of minerals inside the rock.",
+      "zh-Hant": "礦物在強光照射下，於礦石表面呈現的色彩，可用於鑑別岩石內部的礦物類型。",
+      "ja": "強い光を当てたときに、鉱石の表面に現れる色。岩石の内部にどのような鉱物があるかを見分ける手がかりになる。",
+      "ko": "광물에 강한 빛을 비췄을 때 광석 표면에 나타나는 색채로, 암석 내부의 광물 유형을 감별하는 데 사용할 수 있다.",
+      "de": "Bei starkem Licht zeigt ein Mineral an der Erzoberfläche seine Farbe. Daran lässt sich erkennen, um welchen Mineraltyp es sich im Gestein handelt.",
+      "fr": "Couleur apparaissant à la surface du minerai sous une lumière intense, utilisée pour identifier le type de minéral à l'intérieur de la roche.",
+      "es": "El color que se aprecia en la superficie de la roca bajo una luz intensa permite identificar los tipos de minerales que contiene.",
+      "ru": "Цвет, проявляющийся на поверхности руды при ярком освещении, используется для определения типа минерала внутри породы.",
+      "pt-BR": "A cor que aparece na superfície do minério sob luz intensa. Pode ajudar a identificar os minerais no interior da rocha."
+     }
+    },
+    {
+     "title": {
+      "zh": "刻面条件",
+      "en": "Faceting Requirements",
+      "zh-Hant": "刻面條件",
+      "ja": "カット条件",
+      "ko": "커팅 조건",
+      "de": "Facettierungsbedingung",
+      "fr": "Conditions de taille",
+      "es": "Requisitos de facetado",
+      "ru": "Условия огранки",
+      "pt-BR": "Requisitos de Lapidação"
+     },
+     "desc": {
+      "zh": "属于水晶、贵晶、刚玉、金刚石类型的矿物，可被用于制成刻面宝石。",
+      "en": "Minerals of the crystal, noble crystal, corundum, and diamond types can be used to make faceted gems.",
+      "zh-Hant": "屬於水晶、貴晶、剛玉、金剛石類型的礦物，可被用於製成刻面寶石。",
+      "ja": "水晶、貴晶、剛玉、金剛石に分類される鉱物は、カット済み宝石に加工できます。",
+      "ko": "수정, 귀정, 강옥, 금강석 유형에 속하는 광물은 패싯 보석으로 가공될 수 있다.",
+      "de": "Mineralien vom Typ Kristall, Edelkristall, Korund oder Diamant lassen sich zu facettierten Edelsteinen verarbeiten.",
+      "fr": "Les minéraux de type cristal, cristal précieux, corindon ou diamant peuvent être utilisés pour fabriquer des gemmes taillées.",
+      "es": "Los minerales de tipo cuarzo, cristal noble, corindón y diamante pueden usarse para fabricar gemas facetadas.",
+      "ru": "Минералы типов кристалл, драгоценный кристалл, корунд и алмаз могут быть использованы для изготовления огранённых драгоценных камней.",
+      "pt-BR": "Minerais dos tipos cristal, cristal nobre, coríndon e diamante podem ser transformados em gemas lapidadas."
+     }
+    },
+    {
+     "title": {
+      "zh": "矿物活化",
+      "en": "Mineral Quickening",
+      "zh-Hant": "礦物活化",
+      "ja": "鉱物の活性化",
+      "ko": "광물 활성화",
+      "de": "Mineralbelebung",
+      "fr": "Activation minérale",
+      "es": "Activación mineral",
+      "ru": "Активация минерала",
+      "pt-BR": "Despertar Mineral"
+     },
+     "desc": {
+      "zh": "某些矿石表面会萦绕奇特的色散纹样，这是矿物活化的表征。\n\n以活化矿物制成的宝石，能强化宝石原本的效用，但也会带来某些负面影响。",
+      "en": "Strange patterns of dispersed colour sometimes swirl over the surface of ore. These are signs of Mineral Quickening.\n\nGems made from quickened minerals have stronger effects than usual, but also bring certain negative effects.",
+      "zh-Hant": "某些礦石表面會縈繞奇特的色散紋樣，這是礦物活化的表徵。\n\n以活化礦物製成的寶石，能強化寶石原本的效用，但也會帶來某些負面影響。",
+      "ja": "一部の鉱石の表面には、光の分散による不思議な模様が揺らめく。鉱物が活性化しているしるしだ。\n\n活性化した鉱物で作った宝石は、本来の効果が強まる一方、何らかの悪影響も生じる。",
+      "ko": "일부 광석 표면에는 기이한 색분산 문양이 감도는데, 이는 광물 활성화의 징후다.\n\n활성화된 광물로 만든 보석은 본래 보석의 효능을 강화하지만, 일정한 부정적 영향도 함께 가져온다.",
+      "de": "Auf manchen Erzen schimmern ungewöhnliche Farbmuster. Sie sind ein Zeichen der Mineralbelebung.\n\nEin Edelstein aus belebtem Mineral wirkt stärker, bringt aber auch gewisse Nachteile mit sich.",
+      "fr": "D'étranges motifs irisés flottent à la surface de certains minerais : c'est le signe d'une activation minérale.\n\nLes gemmes taillées dans des minéraux activés voient leurs effets d'origine renforcés, mais présentent aussi certains effets indésirables.",
+      "es": "En la superficie de algunas menas se arremolinan extraños patrones de dispersión cromática: es una señal de activación mineral.\n\nLas gemas elaboradas con minerales activados ven potenciados sus efectos originales, pero también presentan algunos efectos negativos.",
+      "ru": "На поверхности некоторых кусков руды мерцают необычные радужные узоры. Это признак активации минерала.\n\nСамоцветы из активированных минералов обладают усиленными свойствами, но дают и некоторые отрицательные эффекты.",
+      "pt-BR": "Padrões estranhos de cores dispersas às vezes se movem sobre a superfície do minério. São sinais do Despertar Mineral.\n\nGemas feitas de minerais despertos têm seus efeitos intensificados, mas também trazem certas consequências negativas."
+     }
+    },
+    {
+     "title": {
+      "zh": "材料倍率",
+      "en": "Material Yield Multiplier",
+      "zh-Hant": "材料倍率",
+      "ja": "素材回収倍率",
+      "ko": "재료 배율",
+      "de": "Materialfaktor",
+      "fr": "Multiplicateur de rendement des matériaux",
+      "es": "Multiplicador de materiales",
+      "ru": "Множитель материалов",
+      "pt-BR": "Multiplicador de Rendimento de Material"
+     },
+     "desc": {
+      "zh": "材料倍率表示矿物形成余料后的材料回收效率。倍率越高，收集相同体积的余料时获得的材料越多，1为标准倍率。",
+      "en": "The Material Yield Multiplier indicates how efficiently materials are recovered from mineral fragments. The higher the multiplier, the more materials you obtain from the same volume of fragments. 1 is the standard multiplier.",
+      "zh-Hant": "材料倍率表示礦物形成餘料後的材料回收效率。倍率越高，收集相同體積的餘料時獲得的材料越多，1為標準倍率。",
+      "ja": "素材倍率は、鉱物の端材から素材を回収する効率を示す。倍率が高いほど、同じ体積の端材から多くの素材が得られる。標準は1倍。",
+      "ko": "재료 배율은 광물이 파편이 된 뒤의 재료 회수 효율을 나타냅니다. 배율이 높을수록 같은 부피의 파편에서 더 많은 재료를 얻습니다. 표준 배율은 1입니다.",
+      "de": "Der Materialfaktor gibt an, wie effizient Material aus den Bruchstücken eines Minerals zurückgewonnen wird. Je höher der Faktor, desto mehr Material erhältst du beim Sammeln desselben Volumens an Bruchstücken. 1 ist der Standardfaktor.",
+      "fr": "Le multiplicateur de rendement des matériaux indique le rendement de récupération des fragments issus d'un minéral. Plus il est élevé, plus on obtient de matériaux pour un même volume de fragments. Le multiplicateur de référence est de 1.",
+      "es": "El multiplicador de materiales indica la eficiencia de recuperación de los fragmentos generados por el mineral. Cuanto mayor sea, más materiales se obtienen al recoger el mismo volumen de fragmentos. El valor estándar es 1.",
+      "ru": "Множитель материалов определяет эффективность извлечения материалов из осколков минерала. Чем он выше, тем больше материалов вы получите из одинакового объёма осколков. Стандартное значение — 1.",
+      "pt-BR": "O Multiplicador de Rendimento de Material indica a eficiência da recuperação de materiais a partir de fragmentos minerais. Quanto maior o multiplicador, mais material se obtém do mesmo volume de fragmentos. 1 é o multiplicador padrão."
+     }
+    },
+    {
+     "title": {
+      "zh": "矿物类型",
+      "en": "Mineral Type",
+      "zh-Hant": "礦物類型",
+      "ja": "鉱物の種類",
+      "ko": "광물 유형",
+      "de": "Mineraltyp",
+      "fr": "Type de minéral",
+      "es": "Tipo de mineral",
+      "ru": "Тип минерала",
+      "pt-BR": "Tipo de Mineral"
+     },
+     "desc": {
+      "zh": "矿物类型是矿物所属的大类，例如紫水晶属于水晶类。委托指定矿物类型时，该大类中的矿物均可用于满足这一条件。\n\n各种矿物所属的类型可在图鉴中查阅，也可以使用放大镜观察得知。",
+      "en": "A mineral type is a broad category. Amethyst, for example, belongs to the Crystal group. Any mineral in the specified group can meet that condition in a commission.\n\nCheck the Codex or inspect the mineral with your loupe to find its type.",
+      "zh-Hant": "礦物類型是礦物所屬的大類，例如紫水晶屬於水晶類。委託指定礦物類型時，該大類中的礦物都可滿足這項條件。\n\n各種礦物所屬的類型可在圖鑑中查閱，也可以使用放大鏡觀察得知。",
+      "ja": "鉱物の分類とは、鉱物が属する大まかなグループのことだ。たとえば、アメシストは水晶系に属する。依頼で分類が指定されていれば、その分類の鉱物ならどれでも条件を満たせる。\n\n鉱物の分類は、図鑑で確認するか、ヘッドルーペで調べられる。",
+      "ko": "광물 유형은 광물이 속한 큰 분류를 뜻합니다. 예를 들어 자수정은 수정류에 속합니다. 의뢰에서 광물 유형을 지정하면 해당 분류에 속한 어떤 광물로든 조건을 충족할 수 있습니다.\n\n각 광물의 유형은 도감에서 확인하거나 돋보기로 관찰하여 알아낼 수 있습니다.",
+      "de": "Der Mineraltyp ist die übergeordnete Gruppe eines Minerals. Amethyst gehört zum Beispiel zur Gruppe „Kristall“. Gibt ein Auftrag einen Mineraltyp vor, erfüllt jedes Mineral dieser Gruppe die Bedingung.\n\nDen Typ kannst du im Codex nachschlagen oder mit der Kopflupe bestimmen.",
+      "fr": "Le type de minéral désigne la grande famille à laquelle il appartient. Par exemple, l'améthyste appartient à la famille du cristal. Lorsqu'une commande exige un type de minéral, tout minéral de cette famille peut remplir la condition.\n\nVous pouvez consulter le type d'un minéral dans le codex ou le déterminer à la loupe.",
+      "es": "El tipo de mineral es el grupo general al que pertenece. Por ejemplo, la amatista pertenece al grupo Cristal. Si un encargo especifica un tipo de mineral, cualquier mineral de ese grupo cumple el requisito.\n\nPuedes consultar el tipo de cada mineral en el compendio o averiguarlo observándolo con la lupa.",
+      "ru": "Тип минерала — это его общая категория. Например, аметист относится к типу «Кристалл». Если в поручении указан тип минерала, для выполнения этого условия подойдёт любой минерал этой категории.\n\nТип можно узнать в энциклопедии или определить с помощью лупы.",
+      "pt-BR": "O Tipo de Mineral é a categoria mais ampla à qual um mineral pertence. A ametista, por exemplo, pertence ao grupo dos cristais. Quando uma encomenda exige um tipo, qualquer mineral desse grupo atende à condição.\n\nVocê pode consultar o tipo de cada mineral no catálogo ou identificá-lo com a lupa."
+     }
+    },
+    {
+     "title": {
+      "zh": "崩解",
+      "en": "Disintegration",
+      "zh-Hant": "崩解",
+      "ja": "崩壊",
+      "ko": "붕괴",
+      "de": "Zerfall",
+      "fr": "Désagrégation",
+      "es": "Desintegración",
+      "ru": "Распад",
+      "pt-BR": "Desintegração"
+     },
+     "desc": {
+      "zh": "受热后，矿物内部开裂，损坏度升至至少80%。崩解不会直接移除矿物；冷却后，裂损仍会保留。",
+      "en": "Heat cracks the mineral from within, raising breakage to at least 80%. Disintegration does not remove the mineral outright. Once it cools, the fractures remain.",
+      "zh-Hant": "受熱後，礦物內部開裂，破損度升至至少80%。崩解不會直接移除礦物；冷卻後，裂損仍會保留。",
+      "ja": "加熱すると鉱物の内部にひびが入り、損傷度が80%以上になります。鉱物はその場に残り、冷めてもひびは残ります。",
+      "ko": "가열하면 광물 내부에 균열이 생겨 파손도가 80% 이상으로 올라갑니다. 광물은 그대로 남으며, 식은 뒤에도 균열은 남습니다.",
+      "de": "Hitze lässt das Mineral innen reißen; der Beschädigungsgrad steigt auf mindestens 80 %. Zerfall entfernt das Mineral nicht direkt; die Risse bleiben auch nach dem Abkühlen erhalten.",
+      "fr": "Sous l'effet de la chaleur, le minéral se fissure : sa dégradation atteint au moins 80 %. La désagrégation ne détruit pas directement le minéral ; les fissures subsistent après refroidissement.",
+      "es": "El calor agrieta el mineral y eleva el grado de daño al menos al 80 %. El mineral no desaparece y las grietas siguen al enfriarse.",
+      "ru": "Нагрев раскалывает минерал: степень повреждения растёт минимум до 80%. Минерал не исчезает, а трещины остаются и после остывания.",
+      "pt-BR": "O calor provoca rachaduras no interior do mineral, elevando seus danos a pelo menos 80%. A desintegração não remove o mineral, e as rachaduras permanecem após o resfriamento."
+     }
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "label": {
+    "zh": "其他知识",
+    "en": "Miscellanea",
+    "zh-Hant": "其他知識",
+    "ja": "その他の知識",
+    "ko": "기타 지식",
+    "de": "Weiteres Wissen",
+    "fr": "Autres connaissances",
+    "es": "Otros conocimientos",
+    "ru": "Прочие знания",
+    "pt-BR": "Outros Conhecimentos"
+   },
+   "items": [
+    {
+     "title": {
+      "zh": "商人矿物名录",
+      "en": "Merchants' Mineral Ledger",
+      "zh-Hant": "商人礦物名錄",
+      "ja": "商人の鉱物一覧",
+      "ko": "상인 광물 목록",
+      "de": "Mineralverzeichnis der Händler",
+      "fr": "Catalogue des minéraux du marchand",
+      "es": "Catálogo de minerales del comerciante",
+      "ru": "Каталог минералов торговца",
+      "pt-BR": "Catálogo de Minerais do Comerciante"
+     },
+     "desc": {
+      "zh": "鉴定商人所售矿石中的非岩石矿物，可将其登记至商人矿物名录，之后便可查询该商人可能出售的矿物。\n\n鉴定新矿物和购买原矿均会提升名录进度，进度满时，将揭示绝大多数矿物。\n\n达到相应的执照等级后，方可继续积累进度。\n\n部分偶然出现的伴生矿物不会被记录在矿物名录中。",
+      "en": "Identify non-rock minerals in a merchant's ore to record them in that merchant's Mineral Ledger. The ledger shows which minerals the merchant may sell.\n\nIdentifying new minerals and buying rough ore both fill the ledger. A full ledger reveals most of the merchant's minerals.\n\nYou must reach the required licence tier before you can make further progress.\n\nOccasional associated minerals are left out of the ledger.",
+      "zh-Hant": "鑑定商人所售礦石中的非岩石礦物，可將其登記至商人礦物名錄，之後便可查詢該商人可能出售的礦物。\n\n鑑定新礦物和購買原礦均會提升名錄進度，進度滿時，將揭示絕大多數礦物。\n\n達到相應的執照等級後，方可繼續累積進度。\n\n部分偶然出現的伴生礦物不會被記錄在礦物名錄中。",
+      "ja": "商人が売る鉱石に含まれる、岩石以外の鉱物を鑑定すると、その商人の鉱物目録に登録される。以後、その商人が扱う可能性のある鉱物を確認できる。\n\n新しい鉱物の鑑定や原鉱の購入で目録の調査が進み、完了すると大半の鉱物が判明する。\n\n調査をさらに進めるには、対応する免許レベルに達する必要がある。\n\n偶然混じる一部の随伴鉱物は、目録には載らない。",
+      "ko": "상인이 판매하는 광석에서 암석 이외의 광물을 감정하면 상인 광물 목록에 등록됩니다. 이후 그 상인이 판매할 수 있는 광물을 확인할 수 있습니다.\n\n새 광물을 감정하거나 원광을 구매하면 목록 진행도가 오릅니다. 진행도가 가득 차면 대부분의 광물이 공개됩니다.\n\n해당 면허 등급에 도달해야 진행도를 더 쌓을 수 있습니다.\n\n우연히 섞여 나오는 일부 수반 광물은 목록에 기록되지 않습니다.",
+      "de": "Bestimmst du beim Händler gekauftes Erz, werden seine Mineralien mit Ausnahme von Gestein im Mineralverzeichnis des Händlers erfasst. Dort siehst du, welche Mineralien er möglicherweise anbietet.\n\nSowohl das Bestimmen neuer Mineralien als auch der Kauf von Roherz erhöhen den Fortschritt. Ist die Leiste voll, werden fast alle Mineralien aufgedeckt.\n\nErst nach Erreichen der jeweiligen Lizenzstufe kannst du weiteren Fortschritt sammeln.\n\nManche zufällig vorkommenden Begleitmineralien werden nicht erfasst.",
+      "fr": "Identifiez les minéraux autres que les roches présents dans les minerais vendus par un marchand pour les inscrire à son catalogue. Vous pourrez ensuite consulter les minéraux que ce marchand est susceptible de vendre.\n\nL'identification de nouveaux minéraux et l'achat de minerai brut font progresser le catalogue. Une fois la progression maximale atteinte, la grande majorité des minéraux est révélée.\n\nPour continuer à faire progresser le catalogue, vous devez d'abord atteindre le niveau de licence requis.\n\nCertains minéraux associés qui apparaissent occasionnellement ne sont pas inscrits au catalogue.",
+      "es": "Identificar los minerales que no sean roca en las menas que vende un comerciante permite añadirlos a su catálogo. Después podrás consultar qué minerales puede vender.\n\nIdentificar minerales nuevos y comprar menas hace avanzar el catálogo. Cuando llegas al máximo, revela la gran mayoría de los minerales.\n\nPara seguir avanzando, necesitarás el nivel de licencia correspondiente.\n\nAlgunos minerales asociados que aparecen de forma ocasional no se registran en el catálogo.",
+      "ru": "Определив минералы, не относящиеся к породе, в товаре торговца, вы добавите их в его каталог минералов. Затем в каталоге можно будет посмотреть, какие минералы он может продавать.\n\nОпределение новых минералов и покупка необработанной руды увеличивают прогресс каталога. Когда шкала заполнится, откроется подавляющее большинство минералов.\n\nДля дальнейшего накопления прогресса потребуется соответствующий уровень лицензии.\n\nНекоторые случайные сопутствующие минералы в каталог не заносятся.",
+      "pt-BR": "Identifique minerais além da rocha nos minérios de um comerciante para adicioná-los ao seu Catálogo de Minerais. Assim, você poderá consultar quais minerais ele pode vender.\n\nIdentificar novos minerais e comprar minério bruto fazem o catálogo avançar. Quando o progresso estiver completo, a grande maioria dos minerais será revelada.\n\nÉ preciso alcançar o nível de licença exigido para continuar avançando.\n\nAlguns minerais associados que aparecem apenas ocasionalmente não são incluídos no catálogo."
+     }
+    },
+    {
+     "title": {
+      "zh": "投机性",
+      "en": "Speculation",
+      "zh-Hant": "投機性",
+      "ja": "投機性",
+      "ko": "투기 성향",
+      "de": "Spekulation",
+      "fr": "Spéculation",
+      "es": "Especulación",
+      "ru": "Спекулятивность",
+      "pt-BR": "Variabilidade de Valor"
+     },
+     "desc": {
+      "zh": "投机性越高的商人，带来的矿石的价值差异就越大，需要更加小心谨慎地鉴别矿石。",
+      "en": "The higher a merchant's Speculation, the more widely the value of their ore varies. Take extra care when identifying their ore.",
+      "zh-Hant": "商人越愛投機，帶來的礦石價值差異就越大，鑑別礦石時需要更加謹慎。",
+      "ja": "投機性が高い商人ほど、持ち込む鉱石の価値にばらつきがある。鉱石はいつも以上に慎重に見極めよう。",
+      "ko": "투기 성향이 높은 상인일수록 가져오는 광석의 가치 편차가 커집니다. 광석을 더 신중하게 감별해야 합니다.",
+      "de": "Je spekulativer ein Händler handelt, desto stärker schwankt der Wert seiner Erze. Prüfe sie besonders sorgfältig.",
+      "fr": "Plus un marchand est spéculateur, plus la valeur de ses minerais varie. Il faut donc les examiner avec une prudence accrue.",
+      "es": "Cuanto mayor sea el nivel de especulación de un comerciante, más variará el valor de las menas que trae. Conviene examinarlas con más cuidado.",
+      "ru": "Чем склоннее торговец к спекуляциям, тем сильнее разнится ценность его руды. Оценивайте её особенно внимательно.",
+      "pt-BR": "Quanto maior a Especulação de um comerciante, maior a variação no valor dos minérios que ele traz. Examine-os com cuidado redobrado."
+     }
+    },
+    {
+     "title": {
+      "zh": "声誉",
+      "en": "Reputation",
+      "zh-Hant": "聲譽",
+      "ja": "名声",
+      "ko": "평판",
+      "de": "Ruf",
+      "fr": "Réputation",
+      "es": "Reputación",
+      "ru": "Репутация",
+      "pt-BR": "Reputação"
+     },
+     "desc": {
+      "zh": "完成客人的委托可积累声誉。达到对应的声誉，是申请高级执照的要求之一。",
+      "en": "Complete guests’ commissions to build Reputation. Reaching the required Reputation is one of the conditions for applying for a higher licence.",
+      "zh-Hant": "完成客人的委託可累積聲譽。達到對應聲譽，是申請高級執照的要求之一。",
+      "ja": "客の依頼を達成すると、評判が上がる。所定の評判に達することは、上位の免許を申請する条件の一つだ。",
+      "ko": "손님의 의뢰를 완료하면 평판이 쌓입니다. 요구 평판에 도달하는 것은 상위 면허 신청 조건 중 하나입니다.",
+      "de": "Durch das Erfüllen von Gästeaufträgen sammelst du Ruf. Für höhere Lizenzen ist unter anderem ein entsprechender Ruf erforderlich.",
+      "fr": "Accomplir les commandes des clients accroît votre réputation. Atteindre la réputation requise fait partie des conditions d’obtention des licences supérieures.",
+      "es": "Completar encargos de clientes aumenta tu reputación. Alcanzar la reputación necesaria es uno de los requisitos para solicitar licencias superiores.",
+      "ru": "Выполняя поручения гостей, вы повышаете репутацию. Нужный уровень репутации — одно из условий получения более высокой лицензии.",
+      "pt-BR": "Concluir encomendas de visitantes aumenta sua reputação. Alcançar a reputação exigida é uma das condições para solicitar licenças superiores."
+     }
+    },
+    {
+     "title": {
+      "zh": "店铺吸引力",
+      "en": "Shop Allure",
+      "zh-Hant": "店鋪吸引力",
+      "ja": "店の魅力",
+      "ko": "가게 매력도",
+      "de": "Ladenattraktivität",
+      "fr": "Attrait de la boutique",
+      "es": "Atractivo de la tienda",
+      "ru": "Привлекательность магазина",
+      "pt-BR": "Encanto da Loja"
+     },
+     "desc": {
+      "zh": "位于展示柜的物品能增加店铺的吸引力，吸引力能带来客流与售价加成。达到足够的店铺吸引力等级，是申请高级执照的要求之一。",
+      "en": "Items in display cases increase Shop Allure, which brings more customers and bonuses to sell prices. Reaching a sufficient Shop Allure level is one of the requirements for a higher-tier licence.",
+      "zh-Hant": "展示櫃中的物品能增加店鋪的吸引力，吸引力能帶來客流與售價加成。達到足夠的店鋪吸引力等級，是申請進階執照的要求之一。",
+      "ja": "展示ケースに品物を置くと店の魅力が上がり、来客数と売値にボーナスが付く。店の魅力が所定のレベルに達することは、上位の免許を申請する条件の一つだ。",
+      "ko": "진열장에 놓인 물건은 가게 매력도를 높입니다. 매력도가 높을수록 손님 수와 판매가에 보너스가 붙습니다. 상위 면허를 신청하려면 가게 매력도도 기준을 충족해야 합니다.",
+      "de": "Gegenstände in Vitrinen steigern die Ladenattraktivität. Diese erhöht die Besucherzahl und gewährt einen Verkaufspreisbonus. Eine ausreichend hohe Attraktivitätsstufe ist eine der Voraussetzungen für höhere Lizenzen.",
+      "fr": "Les objets placés en vitrine augmentent l’attrait de la boutique. Cet attrait peut attirer plus de clients et augmenter les prix de vente. Atteindre le niveau d’attrait requis fait partie des conditions pour demander une licence supérieure.",
+      "es": "Los objetos expuestos en las vitrinas aumentan el atractivo de la tienda, que aporta más clientes y bonificaciones de venta. Alcanzar el nivel de atractivo requerido es uno de los requisitos para solicitar licencias superiores.",
+      "ru": "Предметы в витринах повышают привлекательность магазина. Она увеличивает поток гостей и даёт бонус к цене продажи. Нужный уровень привлекательности — одно из условий получения более высокой лицензии.",
+      "pt-BR": "Os itens nas vitrines aumentam o Encanto da Loja, que atrai mais visitantes e concede bônus nos preços de venda. Alcançar o nível exigido de Encanto da Loja é uma das condições para solicitar licenças superiores."
+     }
+    },
+    {
+     "title": {
+      "zh": "宝石利用率",
+      "en": "Gem Yield",
+      "zh-Hant": "寶石利用率",
+      "ja": "宝石の歩留まり",
+      "ko": "보석 활용률",
+      "de": "Edelsteinausbeute",
+      "fr": "Rendement en gemme",
+      "es": "Rendimiento de talla",
+      "ru": "Выход самоцвета",
+      "pt-BR": "Aproveitamento da Gema"
+     },
+     "desc": {
+      "zh": "切割原石时，不同切法的宝石利用率有所不同。利用率表示原石中最终保留为宝石的比例。切割、磨削损耗的部分会作为对应矿物的余料回收。",
+      "en": "Different cutting methods produce different Gem Yields when cutting a raw stone. Yield is the proportion of the raw stone ultimately retained as a gem. Material lost during cutting and grinding is recovered as fragments of the corresponding mineral.",
+      "zh-Hant": "切割原石時，不同切法的寶石利用率有所不同。利用率表示原石中最終保留為寶石的比例。切割、磨削損耗的部分會作為對應礦物的餘料回收。",
+      "ja": "宝石の歩留まりは、原石のうち最終的に宝石として残る割合。カット方法によって異なる。切削や研削で失われた分は、対応する鉱物の端材として回収される。",
+      "ko": "원석을 커팅할 때 활용률은 커팅 방식마다 다릅니다. 활용률은 원석에서 완성된 보석으로 남는 비율입니다. 커팅과 연마로 깎여 나간 부분은 해당 광물의 파편으로 회수됩니다.",
+      "de": "Je nach Schliffart fällt die Edelsteinausbeute beim Schleifen eines Rohsteins unterschiedlich aus. Die Edelsteinausbeute gibt an, welcher Anteil des Rohsteins als Edelstein erhalten bleibt. Beim Schneiden und Schleifen abgetragenes Material wird als Bruchstücke des jeweiligen Minerals zurückgewonnen.",
+      "fr": "Lors de la taille d'une pierre brute, le rendement de taille varie selon la méthode de taille choisie. Il représente la proportion de la pierre brute conservée sous forme de gemme. La matière retirée par découpe ou abrasion est récupérée sous forme de fragments du minéral correspondant.",
+      "es": "Al tallar una piedra en bruto, el rendimiento varía según la talla elegida. Este indica qué proporción de la piedra se conserva como gema. El material retirado al cortar y desbastar se recupera como fragmentos del mineral correspondiente.",
+      "ru": "Выход самоцвета зависит от выбранного вида огранки необработанного камня. Он показывает, какая доля исходного камня останется в готовом самоцвете. Материал, утраченный при резке и шлифовке, собирается как осколки соответствующего минерала.",
+      "pt-BR": "Cada método de corte tem um Aproveitamento da Gema diferente. Esse aproveitamento indica a proporção da pedra bruta que permanece na gema pronta. O material perdido no corte e no desbaste é recuperado como fragmentos do mineral correspondente."
+     }
+    },
+    {
+     "title": {
+      "zh": "切割后重量",
+      "en": "Cut Weight",
+      "zh-Hant": "切割後重量",
+      "ja": "カット後の重量",
+      "ko": "패싯 가공 후 무게",
+      "de": "Gewicht nach dem Schliff",
+      "fr": "Poids après la taille",
+      "es": "Peso tras el corte",
+      "ru": "Вес после огранки",
+      "pt-BR": "Peso após o Corte"
+     },
+     "desc": {
+      "zh": "根据原石与所选切法计算的成品净重。同一块原石采用不同切法，成品重量可能不同；切割过程中的深浅偏差不会改变这一重量。",
+      "en": "The net weight of the finished product, calculated from the raw stone and the selected cutting method. Different cutting methods may yield different finished weights from the same raw stone; variations in cutting depth do not affect this weight.",
+      "zh-Hant": "根據原石與所選切法計算的成品淨重。同一塊原石採用不同切法，成品重量可能不同；切割過程中的深淺偏差不會改變這一重量。",
+      "ja": "原石と選んだカット方法から算出される、仕上がった宝石の正味重量。同じ原石でもカット方法によって重さは変わりうるが、加工中の深さのずれは重量に影響しない。",
+      "ko": "원석과 선택한 커팅 방식으로 계산한 완성품 순중량입니다. 같은 원석이라도 커팅 방식에 따라 완성품의 무게가 달라질 수 있습니다. 커팅 과정에서 깊이가 달라져도 이 무게는 변하지 않습니다.",
+      "de": "Das Nettogewicht des Endprodukts, berechnet anhand des Rohsteins und der gewählten Schliffart. Unterschiedliche Schliffarten können bei demselben Rohstein zu unterschiedlichen Gewichten führen. Abweichungen in der Schnitttiefe während des Schleifens ändern dieses Gewicht nicht.",
+      "fr": "Poids net de la gemme obtenue, calculé à partir de la pierre brute et de la méthode de taille choisie. Une même pierre brute peut donner des gemmes de poids différents selon la méthode ; les écarts de profondeur au cours de la taille ne modifient pas ce poids.",
+      "es": "Peso neto final calculado a partir de la piedra en bruto y la talla elegida. Una misma piedra puede dar pesos distintos según la talla; las variaciones de profundidad durante el facetado no alteran este peso.",
+      "ru": "Вес готового самоцвета, рассчитанный по исходному камню и выбранной огранке. Разные виды огранки одного камня могут давать разный вес. Отклонения глубины реза при обработке этот вес не меняют.",
+      "pt-BR": "O peso líquido da peça pronta, calculado a partir da pedra bruta e do método de corte escolhido. Métodos diferentes podem resultar em pesos diferentes para a mesma pedra; variações na profundidade durante o corte não alteram esse peso."
+     }
+    },
+    {
+     "title": {
+      "zh": "饰品宝石价值",
+      "en": "Jewellery Gem Value",
+      "zh-Hant": "飾品寶石價值",
+      "ja": "装飾品の宝石価値",
+      "ko": "장식품 보석 가치",
+      "de": "Edelsteinwert des Schmuckstücks",
+      "fr": "Valeur des gemmes du bijou",
+      "es": "Valor de las gemas en la joya",
+      "ru": "Ценность самоцветов в украшении",
+      "pt-BR": "Valor das Gemas na Joia"
+     },
+     "desc": {
+      "zh": "饰品中价值最高的一颗宝石按原价计入。其他宝石的总价值不超过它的50%时，也按原价计入；超过后，超出部分的增值逐渐减弱，堆入越多，增值越少。\n\n这只影响宝石在饰品中的计价，不会降低宝石本身的价值，也不改变主石的属性效果。仿制宝石不计入价值。\n\n制作界面和背包显示基础价值，不受角色估价属性或客人偏好影响。",
+      "en": "The most valuable gem in a piece of jewellery counts at its full value. The other gems also count at full value as long as their combined value does not exceed 50% of that gem's value. Beyond this threshold, the excess adds progressively less value: the more you add, the less each addition is worth.\n\nThis only affects how gems are valued within jewellery. It does not reduce the gems' own value or change the Main Stone's attribute effects. Paste Gems add no value.\n\nThe crafting interface and inventory display Base Value, unaffected by the character's valuation attribute or Customer Preference.",
+      "zh-Hant": "飾品中價值最高的一顆寶石以原價計入。其他寶石的總價值不超過它的50%時，也以原價計入；超過後，超出部分的增值逐漸減弱，放入越多，增值越少。\n\n這只影響寶石在飾品中的計價，不會降低寶石本身的價值，也不改變主石的屬性效果。仿製寶石不計入價值。\n\n製作介面和背包顯示基礎價值，不受角色估價屬性或客人偏好影響。",
+      "ja": "装飾品の中で最も価値の高い宝石は、価値の全額が計上されます。ほかの宝石も、合計価値がその宝石の50%以下なら全額が計上されます。50%を超えた分は、宝石を足すほど評価額に反映されにくくなります。\n\nこの計算は装飾品に組み込んだときの評価額に適用されます。宝石自体の価値と主石の属性効果はそのままです。模造宝石は計上しません。\n\n製作画面と所持品には基礎価値が表示されます。キャラクターの査定能力や来客の好みは反映されません。",
+      "ko": "장식품에서 가장 가치가 높은 보석 하나는 본래 가치 전액이 반영됩니다. 나머지 보석의 총가치도 그 보석 가치의 50%를 넘지 않으면 전액 반영됩니다. 이를 넘으면 초과분이 더하는 가치가 점차 줄어들며, 많이 넣을수록 추가되는 가치는 적어집니다.\n\n이는 장식품 안에서 보석의 가격을 산정하는 방식에만 영향을 줍니다. 보석 자체의 가치나 메인 보석의 속성 효과는 바뀌지 않습니다. 모조 보석은 가치에 포함되지 않습니다.\n\n제작 화면과 가방에는 기본 가치가 표시되며, 캐릭터의 감정 속성이나 손님 선호의 영향을 받지 않습니다.",
+      "de": "Der wertvollste Edelstein eines Schmuckstücks wird mit seinem vollen Wert angerechnet. Die übrigen Edelsteine ebenfalls, solange ihr Gesamtwert höchstens 50 % seines Werts beträgt. Darüber hinaus nimmt der zusätzliche Wert des überschüssigen Anteils allmählich ab: Je mehr du hinzufügst, desto geringer der Zuwachs.\n\nDies betrifft die Wertberechnung der Edelsteine im Schmuckstück. Ihr eigener Wert und die Attributeffekte des Hauptsteins bleiben gleich. Edelsteinimitationen zählen nicht zum Wert.\n\nHerstellungsansicht und Inventar zeigen den Basiswert an, unabhängig vom Schätzvermögen der Figur und von den Gästevorlieben.",
+      "fr": "La gemme de plus grande valeur d'un bijou est comptabilisée à sa pleine valeur. Les autres gemmes le sont également tant que leur valeur cumulée ne dépasse pas 50 % de celle de cette gemme. Au-delà de ce seuil, la part excédentaire apporte un gain de valeur de plus en plus faible : plus on ajoute de gemmes, moins le gain supplémentaire est important.\n\nCela n'affecte que le calcul de la valeur des gemmes dans le bijou, sans réduire leur valeur propre ni modifier les effets de la pierre principale sur les attributs. Les gemmes d'imitation n'entrent pas dans ce calcul.\n\nL'interface de fabrication et l'inventaire affichent la valeur de base, indépendamment de l'attribut d'estimation du personnage et des préférences des clients.",
+      "es": "La gema más valiosa de la joya se cuenta a su valor íntegro. Las demás también se cuentan a su valor íntegro mientras su valor total no supere el 50% del de esa gema; a partir de ahí, el valor añadido del exceso disminuye progresivamente: cuantas más añadas, menos aportarán.\n\nEsto solo afecta a cómo se calcula el precio de las gemas en la joya. No reduce el valor de las gemas ni altera los efectos de atributos de la gema principal. Las gemas de imitación no aportan valor.\n\nLa interfaz de fabricación y la mochila muestran el valor básico, sin los efectos de los atributos de tasación del personaje ni de las preferencias del cliente.",
+      "ru": "Самый дорогой самоцвет в украшении учитывается по полной стоимости. Если общая стоимость остальных самоцветов не превышает 50% от его стоимости, они тоже учитываются полностью. При превышении этого порога вклад избыточной части постепенно уменьшается: чем больше камней вы добавляете, тем меньше прирост стоимости.\n\nЭто влияет только на оценку самоцветов в составе украшения. Стоимость самих камней не снижается, а эффекты главного камня не меняются. Имитации самоцветов в стоимость не включаются.\n\nВ окне изготовления и инвентаре показана базовая стоимость. На неё не влияют навык оценки персонажа и предпочтения гостя.",
+      "pt-BR": "A gema mais valiosa de uma joia conta por seu valor integral. As demais também contam integralmente enquanto a soma de seus valores não ultrapassar 50% do valor dessa gema. Acima desse limite, o excedente acrescenta cada vez menos valor: quanto mais gemas você coloca, menor é o ganho de cada uma.\n\nIsso afeta apenas a avaliação das gemas dentro da joia. Não reduz o valor das gemas em si nem altera os efeitos da pedra principal. Gemas de imitação não acrescentam valor.\n\nA interface de fabricação e o inventário exibem o valor-base, sem influência do atributo de avaliação do personagem ou das preferências dos visitantes."
+     }
+    },
+    {
+     "title": {
+      "zh": "行程变数",
+      "en": "Schedule Uncertainty",
+      "zh-Hant": "行程變數",
+      "ja": "予約客が来ない場合",
+      "ko": "일정 변수",
+      "de": "Unwägbarkeiten der Reise",
+      "fr": "Aléas des visites",
+      "es": "Imprevistos de la visita",
+      "ru": "Изменения в планах гостей",
+      "pt-BR": "Imprevistos de Agenda"
+     },
+     "desc": {
+      "zh": "通过电话约定的客人，第二天不一定都能前来。矿石商人常要外出收货，委托人也难免临时有事。",
+      "en": "Guests you arrange to meet by telephone may not all be able to come the next day. Ore Merchants often have to travel to collect stock, and Clients sometimes have other matters come up.",
+      "zh-Hant": "透過電話預約的客人，第二天不一定都能前來。礦石商人常要外出收貨，委託人也難免臨時有事。",
+      "ja": "電話で来店を約束した客も、翌日に全員が来られるとは限らない。鉱石商人は仕入れで出かけることが多く、依頼人にも急用が入ることがある。",
+      "ko": "전화로 방문을 약속한 손님이 다음 날 모두 찾아오는 것은 아닙니다. 광석 상인은 물건을 매입하러 나가는 일이 잦고, 의뢰인 역시 갑자기 사정이 생길 수 있습니다.",
+      "de": "Nicht alle telefonisch bestellten Gäste können am nächsten Tag kommen. Erzhändler müssen oft Ware beschaffen, und auch Auftraggebern kann etwas dazwischenkommen.",
+      "fr": "Les clients avec qui vous prenez rendez-vous par téléphone ne pourront pas forcément tous venir le lendemain. Les marchands de minerai doivent souvent partir s’approvisionner, et les commanditaires peuvent avoir des imprévus.",
+      "es": "No todos los clientes con cita concertada por teléfono podrán venir al día siguiente. Los comerciantes de menas suelen salir a buscar mercancía y a los clientes de los encargos también les pueden surgir imprevistos.",
+      "ru": "Не все гости, с которыми вы договорились по телефону, смогут прийти на следующий день. Торговцы рудой часто уезжают за товаром, да и у заказчиков порой возникают неотложные дела.",
+      "pt-BR": "Nem todos os visitantes agendados por telefone conseguem vir no dia seguinte. Os comerciantes de minério precisam viajar para buscar mercadorias, e os clientes também podem ter imprevistos."
+     }
+    },
+    {
+     "title": {
+      "zh": "进货渠道",
+      "en": "Supply Channels",
+      "zh-Hant": "進貨管道",
+      "ja": "仕入れルート",
+      "ko": "공급 경로",
+      "de": "Bezugsquellen",
+      "fr": "Filière d’approvisionnement",
+      "es": "Canales de suministro",
+      "ru": "Каналы поставок",
+      "pt-BR": "Canais de Fornecimento"
+     },
+     "desc": {
+      "zh": "你的执照等级提升后，矿石商人往往能带来新渠道的矿石，这种矿石有更高级矿物。\n老渠道的矿石则会提升丰度。",
+      "en": "As your Licence Tier rises, Ore Merchants can often bring ore from new sources, containing higher-tier minerals.\nOre from established sources has greater mineral abundance.",
+      "zh-Hant": "你的執照等級提升後，礦石商人往往能帶來新管道的礦石，這些礦石含有更高級的礦物。\n舊管道的礦石則會提升豐度。",
+      "ja": "免許レベルが上がると、鉱石商人は新たな仕入れ先の鉱石を持ってくることがある。その鉱石には、より上位の鉱物が含まれる。\n従来の仕入れ先の鉱石も、鉱物の含有量が増える。",
+      "ko": "면허 등급이 오르면 광석 상인이 새 공급처의 광석을 가져올 수 있습니다. 여기에는 더 높은 등급의 광물이 들어 있습니다.\n기존 공급처의 광석은 광물 함량이 높아집니다.",
+      "de": "Mit steigender Lizenzstufe können Erzhändler oft Erz aus neuen Bezugsquellen anbieten, das höherwertige Mineralien enthält.\nErz aus bisherigen Bezugsquellen wird mineralreicher.",
+      "fr": "À mesure que votre niveau de licence augmente, les marchands de minerai peuvent vous proposer de nouvelles filières d'approvisionnement, avec des minerais contenant des minéraux de niveau supérieur.\nLes minerais des anciennes filières deviennent quant à eux plus riches.",
+      "es": "Al subir de licencia, los comerciantes de menas suelen traer menas de nuevos canales de suministro que contienen minerales de mayor nivel.\nLas menas de los canales anteriores tienen una mayor riqueza mineral.",
+      "ru": "Когда уровень вашей лицензии повышается, торговцы часто привозят руду из новых источников с более ценными минералами.\nВ руде из прежних источников повышается содержание минералов.",
+      "pt-BR": "Conforme seu nível de licença aumenta, os comerciantes costumam trazer minérios de novas fontes, com minerais de nível superior.\nOs minérios das fontes antigas passam a ter maior abundância mineral."
+     }
+    },
+    {
+     "title": {
+      "zh": "预估价值",
+      "en": "Estimated Value",
+      "zh-Hant": "預估價值",
+      "ja": "推定価値",
+      "ko": "예상 가치",
+      "de": "Geschätzter Wert",
+      "fr": "Valeur estimée",
+      "es": "Valor estimado",
+      "ru": "Оценочная стоимость",
+      "pt-BR": "Valor Estimado"
+     },
+     "desc": {
+      "zh": "切割宝石的预估价值，按默认切割分数100分计算。实际切割分数更高时成品价值更高，更低时更低。\n\n这里显示宝石本身的价值，不含角色的售价加成。",
+      "en": "The Estimated Value of a cut gem, calculated using a default cutting score of 100. A higher actual cutting score increases the finished gem's value; a lower score reduces it.\n\nThis shows the value of the gem itself, excluding your character's sell price bonus.",
+      "zh-Hant": "切割寶石的預估價值，以預設切割分數100分計算。實際切割分數更高時，成品價值更高；更低時則更低。\n\n這裡顯示寶石本身的價值，不含角色的售價加成。",
+      "ja": "表示される推定価値は、カットスコアが基準の100点だった場合の値です。実際のスコアが100点を上回れば完成品の価値は推定より高くなり、下回れば低くなります。\n\nこの値は宝石そのものの価値で、キャラクターの売値ボーナスは含みません。",
+      "ko": "기본 커팅 점수 100점을 기준으로 계산한 보석의 추정 가치입니다. 실제 커팅 점수가 높으면 완성품의 가치가 올라가고, 낮으면 내려갑니다.\n\n여기에는 보석 자체의 가치가 표시되며, 캐릭터의 판매 가격 보너스는 포함되지 않습니다.",
+      "de": "Geschätzter Wert des geschliffenen Edelsteins bei 100 Schliffpunkten. Mehr Punkte erhöhen den Wert des fertigen Edelsteins, weniger senken ihn.\n\nDer angezeigte Wert enthält keinen Verkaufspreisbonus des Charakters.",
+      "fr": "Valeur estimée de la gemme taillée, calculée avec un score de taille par défaut de 100. Un score réel plus élevé augmente la valeur du résultat ; un score plus faible la diminue.\n\nLa valeur affichée est celle de la gemme seule, sans le bonus de prix de vente du personnage.",
+      "es": "Valor estimado de la gema tallada, calculado con una puntuación de facetado de 100. Si la puntuación real es mayor, la gema valdrá más. Si es menor, valdrá menos.\n\nEs el valor de la gema en sí, sin las bonificaciones de venta del personaje.",
+      "ru": "Оценочная стоимость огранённого самоцвета при стандартном результате в 100 очков. Чем выше фактический результат огранки, тем дороже готовый самоцвет, чем ниже — тем дешевле.\n\nБонус персонажа к цене продажи не учитывается.",
+      "pt-BR": "O valor estimado da gema lapidada, calculado com uma pontuação de corte padrão de 100. Uma pontuação real maior aumenta o valor da gema pronta; uma menor o reduz.\n\nEste é o valor da gema em si, sem o bônus de preço de venda do personagem."
+     }
+    },
+    {
+     "title": {
+      "zh": "切法形状",
+      "en": "Cut Shape",
+      "zh-Hant": "切法形狀",
+      "ja": "カットの形状",
+      "ko": "컷 형태",
+      "de": "Schliffform",
+      "fr": "Forme de taille",
+      "es": "Forma de la talla",
+      "ru": "Форма огранки",
+      "pt-BR": "Formato do Corte"
+     },
+     "desc": {
+      "zh": "切法按形状分为圆形、方形和异形。\n初始的点切法、台面切割法和老式单切法都属于方形。",
+      "en": "Cutting methods are grouped by shape: round, square, and fancy.\nThe initial Point Cut, Table Cut and Old Single Cut are all square cuts.",
+      "zh-Hant": "切法按形狀分為圓形、方形和異形。\n初始的點切法、台面切割法和老式單切法都屬於方形。",
+      "ja": "カット方法は形状によって、円形・角形・その他に分かれる。\n初めから使えるポイントカット、テーブルカット、オールドシングルカットは、いずれも角形だ。",
+      "ko": "커팅 방식은 형태에 따라 원형, 사각형 계열, 비정형으로 나뉩니다.\n처음 사용할 수 있는 포인트 컷, 테이블 컷, 올드 싱글 컷은 모두 사각형 계열입니다.",
+      "de": "Schliffarten werden nach ihrer Form in runde, quadratische und Sonderformen eingeteilt.\nDie anfänglichen Schliffarten Punktschliff, Tafelschliff und Alter Einfachschliff gehören alle zu den quadratischen Formen.",
+      "fr": "Les méthodes de taille sont classées par forme : ronde, carrée ou fantaisie.\nLes trois tailles initiales — taille en pointe, taille en table et taille simple ancienne — sont toutes de forme carrée.",
+      "es": "Las tallas se clasifican por su forma en redondas, cuadradas y de fantasía. \nLas tallas iniciales (talla en punta, talla tabla y talla simple antigua) son todas cuadradas.",
+      "ru": "По форме огранки делятся на круглые, квадратные и фигурные.\nНачальные виды — Точечная огранка, Столовая огранка и Старая одинарная огранка — относятся к квадратным.",
+      "pt-BR": "Os métodos de corte são divididos em redondos, quadrados e fantasia.\nOs cortes iniciais — corte em ponta, corte em mesa e corte simples antigo — são todos quadrados."
+     }
+    },
+    {
+     "title": {
+      "zh": "宝石能力",
+      "en": "Gem Effects",
+      "zh-Hant": "寶石能力",
+      "ja": "宝石の効果",
+      "ko": "보석 능력",
+      "de": "Edelstein-Fähigkeit",
+      "fr": "Effets des gemmes",
+      "es": "Efectos de la gema",
+      "ru": "Способности драгоценного камня",
+      "pt-BR": "Efeitos da Gema"
+     },
+     "desc": {
+      "zh": "宝石能力强度与影响宝石价值的因素有关，如品质、大小、切法等。",
+      "en": "The strength of a gem's effects depends on factors that also affect its value, such as quality, size, and cut.",
+      "zh-Hant": "寶石能力強度與影響寶石價值的因素有關，如品質、大小、切法等。",
+      "ja": "宝石の効果の強さは、品質、大きさ、カット方法など、宝石の価値を左右する要素によって変わる。",
+      "ko": "보석 능력의 강도는 품질, 크기, 커팅 방식처럼 보석의 가치에 영향을 주는 요소에 따라 달라집니다.",
+      "de": "Die Stärke einer Edelstein-Fähigkeit hängt mit Faktoren zusammen, die auch den Wert des Edelsteins beeinflussen, etwa Qualität, Größe und Schliff.",
+      "fr": "La puissance des effets des gemmes dépend des facteurs qui influencent leur valeur, notamment la qualité, les dimensions et la méthode de taille.",
+      "es": "La intensidad de los efectos de una gema se ve influida por factores que también afectan a su valor, como la calidad, el tamaño y la talla.",
+      "ru": "Сила способностей драгоценного камня связана с факторами, влияющими и на его стоимость: качеством, размером, огранкой и другими.",
+      "pt-BR": "A força dos efeitos de uma gema depende de fatores que também influenciam seu valor, como qualidade, tamanho e corte."
+     }
+    }
+   ]
+  }
+ ]
+}

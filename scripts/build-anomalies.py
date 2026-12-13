@@ -41,28 +41,23 @@ def texts(guid):
 
 
 # (group, codex序号, 名称GUID, 描述GUID)
+# 只收图鉴里实际登记的 7 项。尖刺 / 地桩 / 电流三条虽在资产或本地化里存在，
+# 但 RowName 是 OB_ 前缀或不进图鉴表，游戏里不会出现，2026-12-13 用户确认删掉。
 SPEC = [
     ('附着', 4, '677C844E465C51B350D946BA043B7CBF', 'F976FE9A4D8AA3693F7F068E3045866F'),  # 矿石杜鹃
     ('附着', 5, 'AD952ADE4C26335F930A508BA1B543C0', 'FF67DFD2439213D5862253A72D9F68E3'),  # 矿石伞菌
-    ('附着', 6, 'B89619BC45927B465FF4958F908785F6', '974DF52C4182693FF7E7BB9DB698D769'),  # 地下河藤壶
+    ('附着', 6, 'B89619BC45927B465FF4958F908785F6', '8BD60FF04425564546A961884E1A9A36'),  # 地下河藤壶（图鉴引用的是「湖水」版描述）
     ('附着', 7, '0E9CD5D16AC4486599D6BC98DBEAEEC7', '14BD476782EA4E7DBAEB67564F9851F2'),  # 封印桩
     ('器官', 1, '4FB9E0E140EF184A3A932083867DCC65', '55C0DE114BA8932DA2E0FC9AC15CC38B'),  # 眼
     ('器官', 2, '235BB2C144DCC648CAEA398E892ABA5C', 'C661DEAF48C873DDF8202D8AEEB0B1BD'),  # 心脏
     ('赘生', 3, '0C27F91148ACD0453ADB399B53664A03', '213F1472474F0E82C5E0159D63D59402'),  # 放电赘生物
-    ('赘生', None, '2C1A025C435876F9BC7C62B936B50DA4', 'F510408B467D027692AC42989E4FE62E'),  # 尖刺赘生物
-    ('赘生', None, '8B4AABBF465D34E3F4D51FA8DFABFB0B', 'C88FCE82455B04A81D617A92FBDF833F'),  # 地桩赘生物
-    ('赘生', None, 'F4F49B8643903069381DEDA861C08688', None),                              # 电流赘生物
 ]
-
-old = json.load(open(OUT, encoding='utf-8'))
-old_by_zh = {it['zh']: it for it in old['items']}
 
 items = []
 for group, codex, ng, dg in SPEC:
     n = texts(ng)
     d = texts(dg)
     zh = n.get('zh') or '?'
-    prev = old_by_zh.get(zh)
 
     item = {
         'zh': zh,
@@ -71,17 +66,10 @@ for group, codex, ng, dg in SPEC:
     }
     if not item['names']:
         raise SystemExit(f'缺少 {zh} 的名称翻译')
-    if prev and prev.get('descZh'):
-        # 已有条目的名称与描述保持原样（已核对过的内容不动）
-        item['names'] = prev['names']
-        item['en'] = prev['en']
-        item['descZh'] = prev['descZh']
-        item['descs'] = prev.get('descs', {})
-    else:
-        item['descZh'] = d.get('zh', '')
-        item['descs'] = {L: d[L] for L in LANGS if L in d}
-        if dg and not item['descZh']:
-            raise SystemExit(f'缺少 {zh} 的描述原文')
+    item['descZh'] = d.get('zh', '')
+    item['descs'] = {L: d[L] for L in LANGS if L in d}
+    if dg and not item['descZh']:
+        raise SystemExit(f'缺少 {zh} 的描述原文')
 
     item['group'] = group
     item['codex'] = codex

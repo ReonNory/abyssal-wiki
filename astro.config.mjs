@@ -70,9 +70,24 @@ export default defineConfig({
 					].join('\n'),
 				},
 			],
-			// 侧边栏：机制概览置顶，矿物展开为分类
+			// 侧边栏：珠宝匠常识置顶（复刻游戏内图鉴的两节），矿物展开为分类
 			sidebar: [
-				{ slug: 'start-here' },
+				{
+					label: '珠宝匠常识',
+					translations: { en: "Lapidary's Lore" },
+					items: [
+						{
+							label: '矿物属性',
+							translations: { en: 'Mineral properties' },
+							link: '/start-here#mineral',
+						},
+						{
+							label: '其他知识',
+							translations: { en: 'Miscellanea' },
+							link: '/start-here#other',
+						},
+					],
+				},
 				{
 					label: '矿物',
 					translations: { en: 'Minerals' },

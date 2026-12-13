@@ -77,25 +77,25 @@
    "names": {
     "en": "Underriver Barnacle",
     "zh-Hant": "地下河藤壺",
-    "ja": "地下河フジツボ",
+    "ja": "地下河川のフジツボ",
     "ko": "지하 하천 따개비",
-    "de": "Unterirdische Seepocke",
+    "de": "Unterirdische Flussseepocke",
     "fr": "Balane de rivière souterraine",
-    "es": "Percebe de río subterráneo",
-    "ru": "Усоногий рак подземной реки",
+    "es": "Bálano del río subterráneo",
+    "ru": "Речной усоногий рак",
     "pt-BR": "Craca do Rio Subterrâneo"
    },
-   "descZh": "长期浸泡在地下河水中的矿石容易附着这种藤壶，质地异常坚硬，建议先用锤子将其敲松，再以钳子拔除。",
+   "descZh": "长期浸泡在地下湖水中的矿石容易附着这种藤壶，质地坚硬，容易磨损金属工具。",
    "descs": {
-    "en": "Ores long soaked in underground river water are prone to this barnacle attachment. It is exceptionally hard; it is recommended to first loosen it with a hammer, then remove it with pliers.",
-    "zh-Hant": "長期浸泡在地下河水中的礦石容易附著這種藤壺，質地異常堅硬，建議先用錘子將其敲鬆，再以鉗子拔除。",
-    "ja": "長期間地下河水に浸かった鉱石にはこのフジツボが付着しやすく、非常に硬いため、まずハンマーで叩いて緩めてから、ペンチで引き抜くことを推奨する。",
-    "ko": "오랫동안 지하 하천 물에 잠긴 광석에는 이런 따개비가 붙기 쉬우며, 질감이 비정상적으로 단단하므로 망치로 먼저 두드려 느슨하게 한 후 집게로 제거하는 것이 좋습니다.",
-    "de": "Erze, die lange in unterirdischem Flusswasser getränkt sind, neigen dazu, diese Seepocken anzuziehen. Sie sind außergewöhnlich hart. Es wird empfohlen, sie zuerst mit einem Hammer zu lockern und dann mit einer Zange zu entfernen.",
-    "fr": "Les minerais longtemps immergés dans les eaux souterraines des rivières ont tendance à se couvrir de ces balanes, d'une dureté exceptionnelle. Il est recommandé de les desserrer d'abord avec un marteau, puis de les retirer avec une pince.",
-    "es": "Los minerales sumergidos durante mucho tiempo en el agua del río subterráneo tienden a adherirse a estos percebes, que son excepcionalmente duros. Se recomienda aflojarlos primero con un martillo y luego extraerlos con unas pinzas.",
-    "ru": "Руда, долгое время погружённая в подземную реку, легко обрастает этими усоногими рачками. Они чрезвычайно твёрдые, поэтому рекомендуется сначала разрыхлить их молотком, а затем удалить плоскогубцами.",
-    "pt-BR": "Essas cracas costumam se fixar em minérios que passam muito tempo submersos em rios subterrâneos. São excepcionalmente duras; recomenda-se soltá-las com um martelo antes de arrancá-las com um alicate."
+    "en": "Ore long soaked in underground lake water tends to attract these barnacles. They are hard and easily wear down metal tools.",
+    "zh-Hant": "長期浸泡在地下湖水中的礦石容易附著這種藤壺，質地堅硬，容易磨損金屬工具。",
+    "ja": "地下の湖水に長く浸かっていた鉱石に付きやすいフジツボ。殻が硬く、金属製の工具を摩耗させやすい。",
+    "ko": "지하 호수에 장기간 잠겨 있던 광석에는 이런 따개비가 잘 달라붙는다. 단단해서 금속 도구를 쉽게 마모시킨다.",
+    "de": "Diese Seepocken setzen sich leicht an Erz fest, das lange in unterirdischen Seen lag. Sie sind hart und nutzen Metallwerkzeuge schnell ab.",
+    "fr": "Ces balanes s'accrochent volontiers aux minerais longtemps immergés dans les lacs souterrains. Leur dureté entraîne une usure rapide des outils métalliques.",
+    "es": "Estos bálanos suelen adherirse a las menas que han pasado mucho tiempo sumergidas en lagos subterráneos. Su dureza desgasta las herramientas metálicas.",
+    "ru": "На руде, долгое время пролежавшей в подземных озёрах, часто селятся эти усоногие рачки. Они твёрды и быстро изнашивают металлические инструменты.",
+    "pt-BR": "Minérios que passam muito tempo submersos em lagos subterrâneos costumam atrair estas cracas. São duras e desgastam facilmente as ferramentas de metal."
    },
    "group": "附着",
    "codex": 6,
@@ -219,86 +219,6 @@
    },
    "group": "赘生",
    "codex": 3,
-   "confirmed": true
-  },
-  {
-   "zh": "尖刺赘生物",
-   "en": "Spined Excrescence",
-   "names": {
-    "en": "Spined Excrescence",
-    "zh-Hant": "尖刺贅生物",
-    "ja": "棘状増殖物",
-    "ko": "가시 증식물",
-    "de": "Stachelwucherung",
-    "fr": "Excroissance épineuse",
-    "es": "Excrecencia espinosa",
-    "ru": "Шипастый нарост",
-    "pt-BR": "Excrescência Espinhosa"
-   },
-   "descZh": "尖刺状的矿石赘生物，使用物理性工具进行处理时，易降低工具耐久。",
-   "descs": {
-    "en": "A spike-shaped ore overgrowth. Using physical tools to handle it tends to reduce tool durability.",
-    "zh-Hant": "尖刺狀的礦石贅生物，使用物理性工具進行處理時，易降低工具耐久。",
-    "ja": "尖った形状の鉱石増殖物。物理的な工具で処理すると、工具の耐久度が低下しやすい。",
-    "ko": "가시 모양의 광석 증식물로, 물리적 도구로 처리할 경우 도구 내구도가 쉽게 감소한다.",
-    "de": "Stachelartige Erzwucherung, bei Verarbeitung mit physischen Werkzeugen verringert sich deren Haltbarkeit.",
-    "fr": "Excroissance minérale en forme de pique, l'utilisation d'outils physiques pour la traiter réduit facilement leur durabilité.",
-    "es": "Excrecencia mineral con púas; al manipularla con herramientas físicas, reduce fácilmente la durabilidad de estas.",
-    "ru": "Шиповидный рудный нарост, при обработке физическими инструментами снижает их прочность.",
-    "pt-BR": "Uma excrescência do minério em forma de espinho. Tratá-la com ferramentas físicas costuma consumir mais durabilidade."
-   },
-   "group": "赘生",
-   "codex": null,
-   "confirmed": true
-  },
-  {
-   "zh": "地桩赘生物",
-   "en": "Stake Excrescence",
-   "names": {
-    "en": "Stake Excrescence",
-    "zh-Hant": "地樁贅生物",
-    "ja": "地杭の増生物",
-    "ko": "말뚝 증식체",
-    "de": "Pfahlwucherung",
-    "fr": "Excroissance de piquet",
-    "es": "Excrecencia de estaca",
-    "ru": "Нарост земного столпа",
-    "pt-BR": "Excrescência em Estaca"
-   },
-   "descZh": "坚固的矿石赘生物，通常处于休眠状态。",
-   "descs": {
-    "en": "A sturdy ore overgrowth, usually in a dormant state.",
-    "zh-Hant": "堅固的礦石贅生物，通常處於休眠狀態。",
-    "ja": "頑丈な鉱石増殖物。通常は休眠状態にある。",
-    "ko": "견고한 광석 증식체로, 일반적으로 휴면 상태에 있다.",
-    "de": "Eine feste Erzwucherung, die meist in einem Ruhezustand verharrt.",
-    "fr": "Excroissance minérale solide, généralement en état de dormance.",
-    "es": "Excrecencia mineral sólida, generalmente en estado latente.",
-    "ru": "Прочный рудный нарост, обычно находящийся в спящем состоянии.",
-    "pt-BR": "Uma excrescência resistente do minério, geralmente adormecida."
-   },
-   "group": "赘生",
-   "codex": null,
-   "confirmed": true
-  },
-  {
-   "zh": "电流赘生物",
-   "en": "Galvanic Excrescence",
-   "names": {
-    "en": "Galvanic Excrescence",
-    "zh-Hant": "電流贅生物",
-    "ja": "電流増殖物",
-    "ko": "전류 증식체",
-    "de": "Stromauswuchs",
-    "fr": "Excroissance électrique",
-    "es": "Excrecencia eléctrica",
-    "ru": "Электрический нарост",
-    "pt-BR": "Excrescência Galvânica"
-   },
-   "descZh": "",
-   "descs": {},
-   "group": "赘生",
-   "codex": null,
    "confirmed": true
   }
  ]

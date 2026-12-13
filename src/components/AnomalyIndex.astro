@@ -4,95 +4,72 @@ import data from '../data/anomalies.json';
 
 interface Props { locale: string }
 const { locale } = Astro.props;
-const LANGS = data.langs as string[];
 
 const UI: Record<string, {
 	title: string;
 	lede: string;
-	cols: [string, string];
 	note: string;
-	notInCodex: string;
 	codexPrefix: string;
 }> = {
 	'zh-CN': {
 		title: '矿石异象',
 		lede: '矿石表面有时会长出或附着一些不属于矿物本身的东西。它们会影响矿石的品质，或需要先用工具处理掉。',
-		cols: ['名称', '描述'],
 		codexPrefix: '图鉴 #',
-		notInCodex: '图鉴未收录',
-		note: '图鉴「矿石异象」共 7 项，依次为：眼、心脏、放电赘生物、矿石杜鹃、矿石伞菌、地下河藤壶、封印桩。标「图鉴未收录」的条目在游戏文本与资源里确实存在，但图鉴表不登记它们。',
+		note: '图鉴「矿石异象」共 7 项，依次为：眼、心脏、放电赘生物、矿石杜鹃、矿石伞菌、地下河藤壶、封印桩。',
 	},
 	en: {
 		title: 'Ore anomalies',
 		lede: 'Ore surfaces sometimes grow or attract things that are not part of the mineral itself. They affect quality, or have to be cleared with tools first.',
-		cols: ['Name', 'Description'],
 		codexPrefix: 'Codex #',
-		notInCodex: 'Not in codex',
-		note: 'The in-game codex lists exactly seven ore anomalies: Eye, Heart, Discharging Excrescence, Ore Azalea, Ore Agaric, Underriver Barnacle, Seal Stake. Entries marked “not in codex” do exist in the game text and assets, but the codex table does not register them.',
+		note: 'The in-game codex lists seven ore anomalies: Eye, Heart, Discharging Excrescence, Ore Azalea, Ore Agaric, Underriver Barnacle, Seal Stake.',
 	},
 	'zh-Hant': {
 		title: '礦石異象',
 		lede: '礦石表面有時會長出或附著一些不屬於礦物本身的東西。它們會影響礦石品質，或需要先用工具處理掉。',
-		cols: ['名稱', '描述'],
 		codexPrefix: '圖鑑 #',
-		notInCodex: '圖鑑未收錄',
-		note: '圖鑑「礦石異象」共 7 項，依次為：眼、心臟、放電贅生物、礦石杜鵑、礦石傘菌、地下河藤壺、封印樁。標「圖鑑未收錄」的條目在遊戲文本與資源裡確實存在，但圖鑑表不登記它們。',
+		note: '圖鑑「礦石異象」共 7 項，依次為：眼、心臟、放電贅生物、礦石杜鵑、礦石傘菌、地下河藤壺、封印樁。',
 	},
 	ja: {
 		title: '鉱石の異象',
 		lede: '鉱石の表面には、鉱物そのものではないものが生えたり付着したりすることがあります。品質に影響するか、道具で先に処理する必要があります。',
-		cols: ['名称', '説明'],
 		codexPrefix: '図鑑 #',
-		notInCodex: '図鑑未収録',
-		note: '図鑑の「鉱石の異象」は全 7 項目で、順に 目、心臓、放電増殖物、鉱石ツツジ、鉱石キノコ、地下河フジツボ、封印の杭です。「図鑑未収録」の項目はゲーム内テキストとアセットには存在しますが、図鑑テーブルには登録されていません。',
+		note: '図鑑の「鉱石の異象」は全 7 項目で、順に 目、心臓、放電増殖物、鉱石ツツジ、鉱石キノコ、地下河フジツボ、封印の杭です。',
 	},
 	ko: {
 		title: '광석 이상',
 		lede: '광석 표면에는 광물 자체가 아닌 것들이 자라거나 붙어 있을 때가 있습니다. 품질에 영향을 주거나 도구로 먼저 처리해야 합니다.',
-		cols: ['이름', '설명'],
 		codexPrefix: '도감 #',
-		notInCodex: '도감 미수록',
-		note: '도감의 「광석 이상」은 총 7개 항목이며, 순서는 눈, 심장, 방전 증식체, 광석 진달래, 광석 갓버섯, 지하 하천 따개비, 봉인 말뚝입니다. 「도감 미수록」 항목은 게임 텍스트와 자산에는 존재하지만 도감 표에는 등록되지 않습니다.',
+		note: '도감의 「광석 이상」은 총 7개 항목이며, 순서는 눈, 심장, 방전 증식체, 광석 진달래, 광석 갓버섯, 지하 하천 따개비, 봉인 말뚝입니다.',
 	},
 	de: {
 		title: 'Erzanomalien',
 		lede: 'Auf Erzoberflächen wachsen oder haften manchmal Dinge, die nicht zum Mineral selbst gehören. Sie beeinflussen die Qualität oder müssen zuerst mit Werkzeug entfernt werden.',
-		cols: ['Name', 'Beschreibung'],
 		codexPrefix: 'Kodex #',
-		notInCodex: 'Nicht im Kodex',
-		note: 'Der Kodex führt genau sieben Erzanomalien: Auge, Herz, Entladende Wucherung, Erzazalee, Erzpilz, Unterirdische Seepocke, Siegelpfahl. Mit „Nicht im Kodex“ markierte Einträge existieren zwar in Spieltext und Assets, werden aber nicht in der Kodex-Tabelle geführt.',
+		note: 'Der Kodex führt genau sieben Erzanomalien: Auge, Herz, Entladende Wucherung, Erzazalee, Erzpilz, Unterirdische Seepocke, Siegelpfahl.',
 	},
 	fr: {
 		title: 'Anomalies du minerai',
 		lede: 'La surface du minerai porte parfois des choses qui ne font pas partie du minéral. Elles affectent la qualité ou doivent d’abord être retirées avec un outil.',
-		cols: ['Nom', 'Description'],
 		codexPrefix: 'Codex #',
-		notInCodex: 'Absent du codex',
-		note: 'Le codex recense exactement sept anomalies du minerai : Œil, Cœur, Excroissance électrique, Azalée du minerai, Agaric minéral, Balane de rivière souterraine, Pieu de scellement. Les entrées « Absent du codex » existent bien dans les textes et ressources du jeu, mais ne figurent pas dans la table du codex.',
+		note: 'Le codex recense exactement sept anomalies du minerai : Œil, Cœur, Excroissance électrique, Azalée du minerai, Agaric minéral, Balane de rivière souterraine, Pieu de scellement.',
 	},
 	es: {
 		title: 'Anomalías del mineral',
 		lede: 'La superficie del mineral a veces cría o atrae cosas que no forman parte del mineral. Afectan a la calidad o hay que retirarlas antes con una herramienta.',
-		cols: ['Nombre', 'Descripción'],
 		codexPrefix: 'Códice #',
-		notInCodex: 'Sin registro',
-		note: 'El códice recoge exactamente siete anomalías del mineral: Ojo, Corazón, Excrecencia electroactiva, Azalea mineral, Hongo de mena, Percebe de río subterráneo, Estaca de sellado. Las entradas «Sin registro» existen en los textos y recursos del juego, pero no están en la tabla del códice.',
+		note: 'El códice recoge exactamente siete anomalías del mineral: Ojo, Corazón, Excrecencia electroactiva, Azalea mineral, Hongo de mena, Percebe de río subterráneo, Estaca de sellado.',
 	},
 	ru: {
 		title: 'Аномалии руды',
 		lede: 'На поверхности руды иногда растёт или держится то, что не относится к самому минералу. Это влияет на качество или требует предварительной обработки инструментом.',
-		cols: ['Название', 'Описание'],
 		codexPrefix: 'Кодекс #',
-		notInCodex: 'Нет в кодексе',
-		note: 'В кодексе ровно семь аномалий руды: Глаз, Сердце, Разрядный нарост, Рудная азалия, Рудный шляпочный гриб, Усоногий рак подземной реки, Запечатывающий штырь. Записи с пометкой «Нет в кодексе» есть в текстах и ресурсах игры, но в таблицу кодекса не внесены.',
+		note: 'В кодексе ровно семь аномалий руды: Глаз, Сердце, Разрядный нарост, Рудная азалия, Рудный шляпочный гриб, Усоногий рак подземной реки, Запечатывающий штырь.',
 	},
 	'pt-BR': {
 		title: 'Anomalias do minério',
 		lede: 'A superfície do minério às vezes cria ou atrai coisas que não fazem parte do mineral. Elas afetam a qualidade ou precisam ser removidas antes com uma ferramenta.',
-		cols: ['Nome', 'Descrição'],
 		codexPrefix: 'Códice #',
-		notInCodex: 'Fora do códice',
-		note: 'O códice lista exatamente sete anomalias do minério: Olho, Coração, Excrescência Elétrica, Azaleia do Minério, Agárico do Minério, Craca do Rio Subterrâneo, Estaca de Selamento. As entradas marcadas como «Fora do códice» existem nos textos e recursos do jogo, mas não constam na tabela do códice.',
+		note: 'O códice lista exatamente sete anomalias do minério: Olho, Coração, Excrescência Elétrica, Azaleia do Minério, Agárico do Minério, Craca do Rio Subterrâneo, Estaca de Selamento.',
 	},
 };
 
@@ -135,11 +112,9 @@ const groups = ['附着', '器官', '赘生'].filter((g) => items.some((it) => i
 						<div class="anomaly-head">
 							<h3>{loc(it, 'names')}</h3>
 							<span class="en">{it.en}</span>
-							{it.codex
-								? <span class="codex">{ui.codexPrefix}{it.codex}</span>
-								: <span class="badge">{ui.notInCodex}</span>}
+							<span class="codex">{ui.codexPrefix}{it.codex}</span>
 						</div>
-						{loc(it, 'descs') && <p class="desc">{loc(it, 'descs')}</p>}
+						<p class="desc">{loc(it, 'descs')}</p>
 					</article>
 				))}
 			</div>
@@ -193,13 +168,6 @@ const groups = ['附着', '器官', '赘生'].filter((g) => items.some((it) => i
 		background: var(--sl-color-gray-6);
 		color: var(--sl-color-gray-2);
 		letter-spacing: 0.02em;
-	}
-	.badge {
-		font-size: 0.66rem;
-		padding: 0.05em 0.45em;
-		border-radius: 0.25em;
-		background: #b8912a33;
-		color: #e0b64a;
 	}
 	.desc {
 		margin: 0;
