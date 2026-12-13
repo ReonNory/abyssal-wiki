@@ -2,42 +2,8 @@
 title: "朱紅館書架"
 description: "地淵珠寶匠的資料整理站 —— 礦物、賭石、刻面與遺物數據。"
 template: splash
-hero:
-  tagline: "凡以手剝離寰茵之皮殼者，必以身承受歷史之餘震。"
-  actions:
-    - text: 礦物
-      link: minerals
-      icon: right-arrow
-    - text: 珠寶匠常識
-      link: start-here
-      icon: external
-      variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import ShelfHome from '../../../components/ShelfHome.astro';
 
-## 資料頁
-
-<CardGrid stagger>
-	<Card title="礦物" icon="add-document">
-		156 種礦物的等級、硬度、韌度、單價、刻面效果、取得途徑與溫度變化。
-	</Card>
-	<Card title="賭石與貨源" icon="rocket">
-		賭石所在執照、貨源類型、三種狀態與石皮機制。
-	</Card>
-	<Card title="刻面加工" icon="setting">
-		16 種切法的增益、評分公式、利用率矩陣與礦石形狀。
-	</Card>
-	<Card title="礦物獵人" icon="star">
-		14 條線索對照與 103 條常規名錄。
-	</Card>
-	<Card title="遺物" icon="open-book">
-		23 件遺物的加成數值與作用屬性。
-	</Card>
-	<Card title="礦物屬性" icon="list-format">
-		寶石等級、硬度、韌度、刻面條件等 12 條。 [查看](lapidary/mineral)
-	</Card>
-	<Card title="其他知識" icon="open-book">
-		商人礦物名錄、聲譽、進貨渠道等 12 條。 [查看](lapidary/other)
-	</Card>
-</CardGrid>
+<ShelfHome locale="zh-Hant" />

@@ -2,42 +2,8 @@
 title: "朱紅館本棚"
 description: "アビサル・ラピダリーの資料まとめ —— 鉱物、賭け石、ファセット、遺物のデータ。"
 template: splash
-hero:
-  tagline: "その手でカンユインの皮殻を剥ぐ者は、必ずやその身に歴史の余震を受けん。"
-  actions:
-    - text: 鉱物
-      link: minerals
-      icon: right-arrow
-    - text: 宝石職人の基礎知識
-      link: start-here
-      icon: external
-      variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import ShelfHome from '../../../components/ShelfHome.astro';
 
-## データページ
-
-<CardGrid stagger>
-	<Card title="鉱物" icon="add-document">
-		全 156 種の等級・硬度・靭度・単価・ファセット効果・入手経路・温度変化。
-	</Card>
-	<Card title="賭け石と入手先" icon="rocket">
-		賭け石のライセンス、品の種類、三つの状態、石皮の仕組み。
-	</Card>
-	<Card title="ファセット加工" icon="setting">
-		16 種のカットのゲイン、評価式、利用率マトリクス、鉱石形状。
-	</Card>
-	<Card title="鉱物ハンター" icon="star">
-		14 件の手がかり対応表と通常目録 103 件。
-	</Card>
-	<Card title="遺物" icon="open-book">
-		23 件の遺物のボーナス値と効果属性。
-	</Card>
-	<Card title="鉱物の属性" icon="list-format">
-		宝石レベル、硬度、靭度、カット条件など 12 項目。 [見る](lapidary/mineral)
-	</Card>
-	<Card title="その他の知識" icon="open-book">
-		商人目録、名声、仕入れルートなど 12 項目。 [見る](lapidary/other)
-	</Card>
-</CardGrid>
+<ShelfHome locale="ja" />

@@ -29,6 +29,12 @@ const SIDEBAR_ICON_CSS = MINERAL_CATEGORIES.map((c) => {
 const ICON_VARS_CSS = `:root{--icon-document:url("${SITE_BASE || ''}/icons/document.png");` +
 	`--icon-codex:url("${SITE_BASE || ''}/icons/codex.png");}`;
 
+// 首页书架的背景图。CSS 里手写 url('/xxx') 不会自动带 base 前缀（线上会 404），
+// 所以在这里统一拼好，组件通过 var(--bg-*) 引用。
+const BG_VARS_CSS =
+	`:root{--bg-wallpaper:url("${SITE_BASE || ''}/bg/wallpaper.jpg");` +
+	`--bg-shelfwood:url("${SITE_BASE || ''}/books/shelf-wood.jpg");}`;
+
 export default defineConfig({
 	...(SITE_URL ? { site: SITE_URL } : {}),
 	...(SITE_BASE ? { base: SITE_BASE } : {}),
@@ -105,6 +111,11 @@ export default defineConfig({
 					// 图标 URL 变量（带 base 前缀），供 custom.css 使用
 					tag: 'style',
 					content: ICON_VARS_CSS,
+				},
+				{
+					// 首页书架背景图 URL 变量（带 base 前缀），供 ShelfHome.astro 使用
+					tag: 'style',
+					content: BG_VARS_CSS,
 				},
 				{
 					// 关掉 Ctrl+K / Cmd+K 唤起搜索弹窗的快捷键（用户 2026-12-13 要求）。

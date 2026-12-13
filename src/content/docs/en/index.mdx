@@ -2,39 +2,8 @@
 title: Vermilion House Bookshelf
 description: Data archive for Abyssal Lapidary — minerals, ore sources, faceting and relics.
 template: splash
-hero:
-  tagline: Whoever peels the skin of Vasternity with their hands shall bear the aftershocks of history with their body.
-  actions:
-    - text: Minerals
-      link: minerals
-      icon: right-arrow
-    - text: Lapidary's Lore
-      link: start-here
-      icon: external
-      variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import ShelfHome from '../../../components/ShelfHome.astro';
 
-## Data pages
-
-<CardGrid stagger>
-	<Card title="Minerals" icon="add-document">
-		156 minerals with grade, hardness, toughness, unit price, facet effect, sources and temperature changes. [View](minerals)
-	</Card>
-	<Card title="Faceting" icon="setting">
-		16 cut types with their gains, the scoring formula, and the utilization matrix. [View](faceting)
-	</Card>
-	<Card title="Mineral hunter" icon="star">
-		14 special clues with answers, plus 103 regular catalogue entries. [View](hunts)
-	</Card>
-	<Card title="Relics" icon="open-book">
-		23 relics with their bonus values and affected attributes. [View](relics)
-	</Card>
-	<Card title="Mineral properties" icon="list-format">
-		Gem grade, hardness, toughness, faceting requirements and 9 more. [View](lapidary/mineral)
-	</Card>
-	<Card title="Miscellanea" icon="open-book">
-		Merchant ledger, reputation, supply channels and 9 more. [View](lapidary/other)
-	</Card>
-</CardGrid>
+<ShelfHome locale="en" />

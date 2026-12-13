@@ -2,42 +2,8 @@
 title: "주홍관 책장"
 description: "지연 보석장인의 자료 정리 —— 광물, 도박 원석, 면 가공, 유물 데이터."
 template: splash
-hero:
-  tagline: "손으로 환인의 껍질을 벗기는 자는 반드시 몸으로 역사의 여진을 견뎌야 한다."
-  actions:
-    - text: 광물
-      link: minerals
-      icon: right-arrow
-    - text: 보석 세공사의 상식
-      link: start-here
-      icon: external
-      variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import ShelfHome from '../../../components/ShelfHome.astro';
 
-## 데이터 페이지
-
-<CardGrid stagger>
-	<Card title="광물" icon="add-document">
-		156종 광물의 등급, 경도, 인성, 단가, 면 효과, 입수 경로, 온도 변화.
-	</Card>
-	<Card title="도박 원석과 입수처" icon="rocket">
-		도박 원석의 면허, 입수처 유형, 세 가지 상태, 석피 구조.
-	</Card>
-	<Card title="면 가공" icon="setting">
-		16종 컷의 이득, 점수 공식, 활용률 매트릭스, 광석 형태.
-	</Card>
-	<Card title="광물 사냥꾼" icon="star">
-		단서 대조 14건과 일반 목록 103건.
-	</Card>
-	<Card title="유물" icon="open-book">
-		23건 유물의 보너스 수치와 적용 능력치.
-	</Card>
-	<Card title="광물 속성" icon="list-format">
-		보석 등급, 경도, 인성, 커팅 조건 등 12개 항목. [보기](lapidary/mineral)
-	</Card>
-	<Card title="기타 지식" icon="open-book">
-		상인 광물 목록, 명성, 입고 경로 등 12개 항목. [보기](lapidary/other)
-	</Card>
-</CardGrid>
+<ShelfHome locale="ko" />

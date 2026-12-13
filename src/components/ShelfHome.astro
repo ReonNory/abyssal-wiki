@@ -1,14 +1,17 @@
 ---
 // 首页书架：背景是游戏里的深红墙纸（T_Wallpaper_CMask 的花纹），
 // 每个栏目是一本立着的书，书脊上竖排写分类名。
+//
+// 十条语言共用同一套书的尺寸（h/w/贴图），只有书名按语言换。
+// 竖排书脊的空间很窄，所以字号按「书名长度」自动收缩，见下面的 fitFontSize()。
 interface Props {
 	locale?: string;
 }
 
 const { locale = 'zh-CN' } = Astro.props;
 
-interface Book {
-	title: string;
+interface Shape {
+	key: string;
 	href: string;
 	h: number; // 书脊高度，故意参差
 	w: number; // 书脊厚度
@@ -16,48 +19,227 @@ interface Book {
 	dark: number; // 背景暗层不透明度，值越大越暗（也用来区分复用的贴图）
 }
 
-const BOOKS: Record<string, Book[]> = {
-	'zh-CN': [
-		{ title: '珠宝匠常识', href: '/lapidary/mineral', h: 246, w: 58, spine: 'spine-c', dark: 0.3 },
-		{ title: '矿物', href: '/minerals', h: 228, w: 52, spine: 'spine-d', dark: 0.3 },
-		{ title: '矿石异象', href: '/anomalies', h: 208, w: 46, spine: 'spine-b', dark: 0.3 },
-		{ title: '遗物', href: '/relics', h: 232, w: 44, spine: 'spine-a', dark: 0.3 },
-		{ title: '货源', href: '/merchants', h: 196, w: 54, spine: 'spine-e', dark: 0.3 },
-		{ title: '刻面加工', href: '/faceting', h: 220, w: 48, spine: 'spine-f', dark: 0.26 },
-		{ title: '矿物猎人', href: '/hunts', h: 200, w: 50, spine: 'spine-b', dark: 0.38 },
-		{ title: '成就', href: '/achievements', h: 216, w: 42, spine: 'spine-c', dark: 0.23 },
-	],
+// 书的高度/厚度与语言无关，按中文版的排列固定下来
+const SHAPES: Shape[] = [
+	{ key: 'lore', href: '/lapidary/mineral', h: 246, w: 58, spine: 'spine-c', dark: 0.3 },
+	{ key: 'minerals', href: '/minerals', h: 228, w: 52, spine: 'spine-d', dark: 0.3 },
+	{ key: 'anomalies', href: '/anomalies', h: 208, w: 46, spine: 'spine-b', dark: 0.3 },
+	{ key: 'relics', href: '/relics', h: 232, w: 44, spine: 'spine-a', dark: 0.3 },
+	{ key: 'sources', href: '/merchants', h: 196, w: 54, spine: 'spine-e', dark: 0.3 },
+	{ key: 'faceting', href: '/faceting', h: 220, w: 48, spine: 'spine-f', dark: 0.26 },
+	{ key: 'hunts', href: '/hunts', h: 200, w: 50, spine: 'spine-b', dark: 0.38 },
+	{ key: 'achievements', href: '/achievements', h: 216, w: 42, spine: 'spine-c', dark: 0.23 },
+];
+
+// 栏目名：一律取游戏本地化里的官方译名，和侧边栏保持一致
+const LABELS: Record<string, Record<string, string>> = {
+	'zh-CN': {
+		lore: '珠宝匠常识',
+		minerals: '矿物',
+		anomalies: '矿石异象',
+		relics: '遗物',
+		sources: '货源',
+		faceting: '刻面加工',
+		hunts: '矿物猎人',
+		achievements: '成就',
+	},
+	en: {
+		lore: "Lapidary's Lore",
+		minerals: 'Minerals',
+		anomalies: 'Ore Anomalies',
+		relics: 'Relics',
+		sources: 'Sources',
+		faceting: 'Faceting',
+		hunts: 'Mineral Hunter',
+		achievements: 'Achievements',
+	},
+	'zh-Hant': {
+		lore: '珠寶匠常識',
+		minerals: '礦物',
+		anomalies: '礦石異象',
+		relics: '遺物',
+		sources: '貨源',
+		faceting: '刻面加工',
+		hunts: '礦物獵人',
+		achievements: '成就',
+	},
+	ja: {
+		lore: '宝石職人の基礎知識',
+		minerals: '鉱物',
+		anomalies: '鉱石の異象',
+		relics: '遺物',
+		sources: '仕入れ先',
+		faceting: '宝石カット',
+		hunts: '鉱物ハンター',
+		achievements: '実績',
+	},
+	ko: {
+		lore: '보석 세공사의 상식',
+		minerals: '광물',
+		anomalies: '광석 이상',
+		relics: '유물',
+		sources: '공급처',
+		faceting: '패싯 가공',
+		hunts: '광물 사냥꾼',
+		achievements: '도전 과제',
+	},
+	de: {
+		lore: 'Grundwissen für Juweliere',
+		minerals: 'Mineralien',
+		anomalies: 'Erzanomalien',
+		relics: 'Relikte',
+		sources: 'Bezugsquellen',
+		faceting: 'Facettenschliff',
+		hunts: 'Mineralienjäger',
+		achievements: 'Erfolge',
+	},
+	fr: {
+		lore: 'Savoirs du lapidaire',
+		minerals: 'Minéraux',
+		anomalies: 'Anomalies du minerai',
+		relics: 'Reliques',
+		sources: 'Approvisionnement',
+		faceting: 'Taille',
+		hunts: 'Chasseur de minéraux',
+		achievements: 'Succès',
+	},
+	es: {
+		lore: 'Nociones de lapidaria',
+		minerals: 'Minerales',
+		anomalies: 'Anomalías de las menas',
+		relics: 'Reliquias',
+		sources: 'Suministro',
+		faceting: 'Facetado',
+		hunts: 'Cazador de minerales',
+		achievements: 'Logros',
+	},
+	ru: {
+		lore: 'Основы ремесла огранщика',
+		minerals: 'Минералы',
+		anomalies: 'Рудные аномалии',
+		relics: 'Реликвии',
+		sources: 'Поставка',
+		faceting: 'Огранка',
+		hunts: 'Охотник за минералами',
+		achievements: 'Достижения',
+	},
+	'pt-BR': {
+		lore: 'Conhecimentos do Lapidário',
+		minerals: 'Minerais',
+		anomalies: 'Anomalias do Minério',
+		relics: 'Relíquias',
+		sources: 'Fornecimento',
+		faceting: 'Lapidação',
+		hunts: 'Caçador de Minerais',
+		achievements: 'Conquistas',
+	},
 };
 
-const books = BOOKS[locale] ?? BOOKS['zh-CN'];
-
-const TITLE: Record<string, string> = {
-	'zh-CN': '朱红馆书架',
-	en: 'Vermilion House Bookshelf',
+// 首页大标题与那句引言（引言取自游戏的「珠宝匠常识」开篇）
+const HEAD: Record<string, { title: string; tagline: string }> = {
+	'zh-CN': {
+		title: '朱红馆书架',
+		tagline: '凡以手剥离寰茵之皮壳者，必以身承受历史之余震。',
+	},
+	en: {
+		title: 'Vermilion House Bookshelf',
+		tagline:
+			'Whoever peels the skin of Vasternity with their hands shall bear the aftershocks of history with their body.',
+	},
+	'zh-Hant': {
+		title: '朱紅館書架',
+		tagline: '凡以手剝離寰茵之皮殼者，必以身承受歷史之餘震。',
+	},
+	ja: {
+		title: '朱紅館本棚',
+		tagline: 'その手でカンユインの皮殻を剥ぐ者は、必ずやその身に歴史の余震を受けん。',
+	},
+	ko: {
+		title: '주홍관 책장',
+		tagline: '손으로 환인의 껍질을 벗기는 자는 반드시 몸으로 역사의 여진을 견뎌야 한다.',
+	},
+	de: {
+		title: 'Purpurgemach-Bücherregal',
+		tagline:
+			'Wer Vasternity mit eigenen Händen die Schale abzieht, muss die Nachbeben der Geschichte am eigenen Leib ertragen.',
+	},
+	fr: {
+		title: 'Bibliothèque de la Maison Écarlate',
+		tagline:
+			'Quiconque arrache de ses mains l’écorce de Vasternité devra subir dans sa chair les répliques de l’histoire.',
+	},
+	es: {
+		title: 'Estantería de la Mansión Escarlata',
+		tagline:
+			'Quien desprenda con sus propias manos la corteza de Vasternidad soportará en su propia carne las réplicas de la historia.',
+	},
+	ru: {
+		title: 'Книжная полка Алого павильона',
+		tagline:
+			'Кто своими руками сдирает оболочку Хуаньинь, тот испытает на себе отголоски истории.',
+	},
+	'pt-BR': {
+		title: 'Estante da Casa Vermelha',
+		tagline: 'Quem arrancar com as mãos a pele de Vasternity suportará no corpo os tremores da história.',
+	},
 };
-const SUB: Record<string, string> = {
-	'zh-CN': '凡以手剥离寰茵之皮壳者，必以身承受历史之余震。',
-	en: 'Whoever peels the skin of Vasternity with their hands shall bear the aftershocks of history with their body.',
-};
 
-const title = TITLE[locale] ?? TITLE['zh-CN'];
-const sub = SUB[locale] ?? SUB['zh-CN'];
+const labels = LABELS[locale] ?? LABELS['zh-CN'];
+const head = HEAD[locale] ?? HEAD['zh-CN'];
+
+// 竖排时每个字符沿竖轴占的宽度（em，已含字距）：
+// 方块字直立，一字 1em + 0.14em 字距；拉丁/西里尔字母侧躺，平均 0.62~0.67em——
+// 这两个数是浏览器里量出来的（2026-12-13 实测，含 0.05em 字距），不是猜的。
+const CJK_RE =
+	/[\u2E80-\u2FFF\u3000-\u30FF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF\uFF00-\uFFEF\uAC00-\uD7AF]/;
+
+function isCjkText(text: string): boolean {
+	return CJK_RE.test(text);
+}
+
+function textUnits(text: string): number {
+	let u = 0;
+	for (const ch of text) {
+		if (CJK_RE.test(ch)) u += 1.14;
+		else if (ch === ' ') u += 0.32;
+		else u += 0.67; // 西里尔字母比拉丁宽，按宽的那一套算，宁可字小一点
+	}
+	return u;
+}
+
+// 书脊可用高度 = 书脊高度 - 上下内边距 - 两条金色压条及其间隙。
+// 最后夹在 9~19px 之间：长书名自动缩，短书名保持原尺寸。
+function fitFontSize(title: string, h: number): number {
+	const avail = h - 34;
+	return Math.max(9, Math.min(19, (avail / textUnits(title)) * 0.98));
+}
+
+const books = SHAPES.map((s) => {
+	const title = labels[s.key] ?? s.key;
+	return {
+		...s,
+		title,
+		fs: Math.round(fitFontSize(title, s.h) * 10) / 10,
+		cjk: isCjkText(title),
+	};
+});
+
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <div class="shelf-home">
 	<header class="shelf-head">
-		<h1>{title}</h1>
-		<p class="tagline">{sub}</p>
+		<h1>{head.title}</h1>
+		<p class="tagline">{head.tagline}</p>
 	</header>
 
 	<div class="shelf">
 		<div class="books">
 			{books.map((b) => (
 				<a
-					class="book"
+					class:list={['book', b.cjk && 'book--cjk']}
 					href={`${BASE}${b.href}/`}
-					style={`--h:${b.h}px;--w:${b.w}px;--spine:url('${BASE}/books/${b.spine}.jpg');--dark:${b.dark}`}
+					style={`--h:${b.h}px;--w:${b.w}px;--fs:${b.fs}px;--spine:url('${BASE}/books/${b.spine}.jpg');--dark:${b.dark}`}
 					title={b.title}
 				>
 					<span class="book-cap"></span>
@@ -108,7 +290,8 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		gap: 6px;
 		padding-inline: 1.5rem;
 	}
-	/* 书架横板：游戏里的木质贴图（T_Wall_Panel_D_01）+ 上亮下暗做出圆边 */
+	/* 书架横板：游戏里的木质贴图（T_Wall_Panel_D_01）+ 上亮下暗做出圆边。
+	   图片地址由 --bg-shelfwood 变量给出（astro.config.mjs 里拼了 base 前缀） */
 	.board {
 		height: 26px;
 		border-radius: 3px;
@@ -120,7 +303,7 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 				rgba(0, 0, 0, 0.35) 62%,
 				rgba(0, 0, 0, 0.72) 100%
 			),
-			url('/books/shelf-wood.jpg');
+			var(--bg-shelfwood);
 		background-size: 100% 100%, 340px auto;
 		background-repeat: no-repeat, repeat-x;
 		box-shadow:
@@ -141,8 +324,10 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		padding: 0.55rem 0;
 		border-radius: 3px 3px 2px 2px;
 		text-decoration: none;
+		/* 书脊竖排：方块字直立（upright），拉丁/西里尔字母侧躺（mixed 的默认行为），
+		   这样同一行外文占的竖轴长度只有中文的一半左右 */
 		writing-mode: vertical-rl;
-		text-orientation: upright;
+		text-orientation: mixed;
 		transition: transform 0.18s ease, filter 0.18s ease;
 		background-image: var(--spine);
 		background-size: cover;
@@ -173,17 +358,16 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 	}
 	.book-title {
 		color: #f8eeda;
-		font-size: 1.2rem;
+		font-size: var(--fs, 19px);
 		font-weight: 700;
-		letter-spacing: 0.14em;
+		/* 侧躺的外文字母不需要那么大的字距，留小一点能多塞字 */
+		letter-spacing: 0.05em;
 		text-shadow:
 			0 2px 6px rgba(0, 0, 0, 0.95),
 			0 0 14px rgba(0, 0, 0, 0.75);
 	}
-	.book-lede {
-		color: rgba(240, 223, 196, 0.55);
-		font-size: 0.66rem;
-		letter-spacing: 0.08em;
+	.book--cjk .book-title {
+		letter-spacing: 0.14em;
 	}
 	/* 书脊上下的金色压条 */
 	.book-cap {
@@ -193,32 +377,33 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		opacity: 0.75;
 	}
 
-
 	@media (max-width: 720px) {
 		.books {
 			gap: 4px;
 		}
+		/* 窄屏把整排书等比缩小（各本的高矮差保留），
+		   字号也跟着缩同样的比例，否则长书名会顶出书脊 */
 		.book {
-			--h: 190px !important;
+			height: calc(var(--h) * 0.78);
 			width: 38px;
 		}
 		.book-title {
-			font-size: 0.85rem;
-			letter-spacing: 0.1em;
+			font-size: calc(var(--fs, 19px) * 0.78);
 		}
-		.book-lede {
-			display: none;
+		.book--cjk .book-title {
+			letter-spacing: 0.1em;
 		}
 	}
 </style>
 
 <style is:global>
-	/* 首页整页铺游戏里的墙纸，压暗一点让书更突出 */
+	/* 首页整页铺游戏里的墙纸，压暗一点让书更突出。
+	   图片地址由 --bg-wallpaper 变量给出（astro.config.mjs 里拼了 base 前缀） */
 	body:has(.shelf-home) {
 		background-color: #0a0203;
 		background-image:
 			linear-gradient(rgba(9, 2, 3, 0.5), rgba(9, 2, 3, 0.66)),
-			url('/bg/wallpaper.jpg');
+			var(--bg-wallpaper);
 		background-size: auto, 680px;
 		background-repeat: repeat, repeat;
 		background-attachment: fixed, fixed;

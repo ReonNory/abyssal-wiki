@@ -2,42 +2,8 @@
 title: "Purpurgemach-Bücherregal"
 description: "Datensammlung zu Abyssal Lapidary — Minerale, Risikoerz, Schliff und Relikte."
 template: splash
-hero:
-  tagline: "Wer Vasternity mit eigenen Händen die Schale abzieht, muss die Nachbeben der Geschichte am eigenen Leib ertragen."
-  actions:
-    - text: Mineralien
-      link: minerals
-      icon: right-arrow
-    - text: Grundwissen für Juweliere
-      link: start-here
-      icon: external
-      variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import ShelfHome from '../../../components/ShelfHome.astro';
 
-## Datenseiten
-
-<CardGrid stagger>
-	<Card title="Mineralien" icon="add-document">
-		156 Minerale mit Stufe, Härte, Zähigkeit, Preis, Schliffeffekt, Bezug und Temperatur.
-	</Card>
-	<Card title="Risikoerz und Quellen" icon="rocket">
-		Lizenzstufe, Quellentypen, drei Zustände und die Steinhaut.
-	</Card>
-	<Card title="Facettenschliff" icon="setting">
-		Gewinne der 16 Schliffe, Bewertungsformel, Ausbeutematrix und Erzformen.
-	</Card>
-	<Card title="Mineralienjäger" icon="star">
-		14 Hinweis-Zuordnungen und 103 Katalogeinträge.
-	</Card>
-	<Card title="Relikte" icon="open-book">
-		Bonuswerte und betroffene Attribute von 23 Relikten.
-	</Card>
-	<Card title="Mineraleigenschaften" icon="list-format">
-		Edelsteinstufe, Härte, Zähigkeit, Schleifbedingungen und 9 weitere. [Ansehen](lapidary/mineral)
-	</Card>
-	<Card title="Sonstiges" icon="open-book">
-		Händlerverzeichnis, Ansehen, Bezugswege und 9 weitere. [Ansehen](lapidary/other)
-	</Card>
-</CardGrid>
+<ShelfHome locale="de" />
