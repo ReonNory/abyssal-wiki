@@ -63,6 +63,10 @@ export default defineConfig({
 				'pt-BR': { label: 'Português (BR)', lang: 'pt-BR' },
 			},
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/ReonNory' }],
+			// 覆盖页脚：加一行「数据对应游戏版本」标注（见 src/components/Footer.astro）
+			components: {
+				Footer: './src/components/Footer.astro',
+			},
 			// 关掉右侧「本页内容」目录栏，标题已经够明确
 			tableOfContents: false,
 			// 字体：思源宋体（Source Han Serif），子集化后的 woff2 放在 public/fonts/

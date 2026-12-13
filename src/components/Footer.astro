@@ -1,0 +1,73 @@
+---
+import EditLink from 'virtual:starlight/components/EditLink';
+import LastUpdated from 'virtual:starlight/components/LastUpdated';
+import Pagination from 'virtual:starlight/components/Pagination';
+import site from '../data/site-info.json';
+
+// 页脚的数据版本标注：公开站要让访客一眼看出数据是不是当前游戏版本。
+// 版本号改在 src/data/site-info.json，这里只负责显示。
+const V = site.gameVersion;
+const D = site.calibratedAt;
+
+const TEXT: Record<string, string> = {
+	'zh-CN': `数据对应游戏版本 ${V} · 最近校准 ${D}`,
+	en: `Data for game version ${V} · last calibrated ${D}`,
+	'zh-Hant': `資料對應遊戲版本 ${V} · 最近校準 ${D}`,
+	ja: `データはゲーム版 ${V} に対応 · 最終校正 ${D}`,
+	ko: `게임 버전 ${V} 기준 데이터 · 최근 보정 ${D}`,
+	de: `Daten für Spielversion ${V} · zuletzt abgeglichen am ${D}`,
+	fr: `Données pour la version ${V} du jeu · dernière vérification ${D}`,
+	es: `Datos para la versión ${V} del juego · última revisión ${D}`,
+	ru: `Данные для версии игры ${V} · сверено ${D}`,
+	'pt-BR': `Dados para a versão ${V} do jogo · última revisão ${D}`,
+};
+
+const locale: string = Astro.locals.starlightRoute?.locale ?? 'zh-CN';
+const text = TEXT[locale] ?? TEXT['zh-CN'];
+---
+
+<footer class="sl-flex">
+	<p class="site-version">{text}</p>
+	<div class="meta sl-flex">
+		<EditLink />
+		<LastUpdated />
+	</div>
+	<Pagination />
+
+	<a class="kudos" href="https://starlight.astro.build">Built with Starlight</a>
+</footer>
+
+<style>
+	/* 沿用 Starlight 默认页脚的排版，只多插一行版本信息 */
+	@layer starlight.core {
+		footer {
+			flex-direction: column;
+			gap: 1.5rem;
+		}
+		.site-version {
+			margin: 3rem 0 0;
+			font-size: var(--sl-text-xs);
+			color: var(--sl-color-gray-3);
+		}
+		.meta {
+			gap: 0.75rem 3rem;
+			justify-content: space-between;
+			flex-wrap: wrap;
+			margin-top: 0;
+			font-size: var(--sl-text-sm);
+			color: var(--sl-color-gray-3);
+		}
+		.meta > :global(p:only-child) {
+			margin-inline-start: auto;
+		}
+		.kudos {
+			margin: 1.5rem auto;
+			font-size: var(--sl-text-xs);
+			text-decoration: none;
+			color: var(--sl-color-gray-3);
+		}
+		.kudos:hover {
+			color: var(--sl-color-white);
+		}
+	}
+</style>
