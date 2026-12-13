@@ -25,6 +25,14 @@ export default defineConfig({
 				// 中文放在根路径，页面地址不带 /zh-cn 前缀
 				root: { label: '简体中文', lang: 'zh-CN' },
 				en: { label: 'English', lang: 'en' },
+				'zh-Hant': { label: '繁體中文', lang: 'zh-Hant' },
+				ja: { label: '日本語', lang: 'ja' },
+				ko: { label: '한국어', lang: 'ko' },
+				de: { label: 'Deutsch', lang: 'de' },
+				fr: { label: 'Français', lang: 'fr' },
+				es: { label: 'Español', lang: 'es' },
+				ru: { label: 'Русский', lang: 'ru' },
+				'pt-BR': { label: 'Português (BR)', lang: 'pt-BR' },
 			},
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/ReonNory' }],
 			sidebar: [
@@ -37,7 +45,6 @@ export default defineConfig({
 						{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
 						{ label: '矿物猎人', translations: { en: 'Mineral hunter' }, link: '/hunts' },
 						{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
-						{ label: '术语对照', translations: { en: 'Terminology' }, link: '/terms' },
 						{ slug: 'start-here' },
 						{ slug: 'changelog' },
 					],
