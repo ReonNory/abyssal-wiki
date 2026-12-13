@@ -17,8 +17,19 @@ export default defineConfig({
 	...(SITE_BASE ? { base: SITE_BASE } : {}),
 	integrations: [
 		starlight({
-			// 站点名按语言区分；改成你的游戏名
-			title: { 'zh-CN': '游戏 Wiki', en: 'Game Wiki' },
+			// 站点名。「朱红馆」是游戏内主角店铺的官方译名（取自游戏本地化）
+			title: {
+				'zh-CN': '朱红馆书架',
+				en: 'Vermilion House Bookshelf',
+				'zh-Hant': '朱紅館書架',
+				ja: '朱紅館本棚',
+				ko: '주홍관 책장',
+				de: 'Purpurgemach-Bücherregal',
+				fr: 'Bibliothèque de la Maison Écarlate',
+				es: 'Estantería de la Mansión Escarlata',
+				ru: 'Книжная полка Алого павильона',
+				'pt-BR': 'Estante da Casa Vermelha',
+			},
 			description: '游戏资料与攻略百科',
 			defaultLocale: 'root',
 			locales: {
