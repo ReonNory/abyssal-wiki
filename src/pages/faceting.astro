@@ -30,6 +30,14 @@ const maxUtil = Math.max(...util.flat().map((c: any) => c.v));
 		评分再乘一个 0.1 ~ 2.0 的系数。<strong>70 分是基准</strong>。
 	</p>
 
+	<h2>不可切割的条件</h2>
+	<ul class="limit-list">
+		<li><strong>杂质率 &gt; 5%</strong></li>
+		<li><strong>腐化率 &gt; 10%</strong></li>
+		<li><strong>重量 &gt; 300 g</strong> —— 无法打磨。这是重量限制，不是刻面效果本身</li>
+		<li>重量或利用率为 0</li>
+	</ul>
+
 	<h2>评分系数</h2>
 	<div class="formula-box">
 		<div class="formula-line"><span class="f-label">70 分以下</span><code>系数 = 0.1 + 0.9 × 分数 / 70</code></div>
@@ -185,6 +193,16 @@ const maxUtil = Math.max(...util.flat().map((c: any) => c.v));
 	.small { font-size: var(--sl-text-xs); }
 	.center { text-align: center; }
 	.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+	.limit-list {
+		margin-block: 0.75rem 1.5rem;
+		padding-inline-start: 1.25rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.limit-list li {
+		margin-block: 0.25rem;
+	}
 
 	.formula-box {
 		border: 1px solid var(--sl-color-gray-6);

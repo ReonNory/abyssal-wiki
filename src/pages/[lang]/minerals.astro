@@ -1,0 +1,16 @@
+---
+import MineralIndex from '../../components/MineralIndex.astro';
+import { mineralsUI, type LocaleKey } from '../../i18n/minerals';
+
+export function getStaticPaths() {
+	const langs: LocaleKey[] = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+	return langs.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as LocaleKey;
+if (!mineralsUI[lang]) {
+	throw new Error(`Unknown locale: ${lang}`);
+}
+---
+
+<MineralIndex locale={lang} />

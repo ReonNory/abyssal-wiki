@@ -1,0 +1,2687 @@
+{
+ "langs": [
+  "en",
+  "zh-Hant",
+  "ja",
+  "ko",
+  "de",
+  "fr",
+  "es",
+  "ru",
+  "pt-BR"
+ ],
+ "categories": {
+  "刚玉": {
+   "en": "Corundum",
+   "zh-Hant": "剛玉",
+   "ja": "剛玉",
+   "ko": "강옥",
+   "de": "Korund",
+   "fr": "Corindon",
+   "es": "Corindón",
+   "ru": "Корунд",
+   "pt-BR": "Coríndon"
+  },
+  "岩石": {
+   "en": "Rock",
+   "zh-Hant": "岩石",
+   "ja": "岩石",
+   "ko": "암석",
+   "de": "Gestein",
+   "fr": "Roche",
+   "es": "Roca",
+   "ru": "Порода",
+   "pt-BR": "Rocha"
+  },
+  "废料": {
+   "en": "Scrap",
+   "zh-Hant": "廢料",
+   "ja": "廃材",
+   "ko": "폐자재",
+   "de": "Altmaterial",
+   "fr": "Débris",
+   "es": "Desechos",
+   "ru": "Отходы",
+   "pt-BR": "Resíduos"
+  },
+  "异质": {
+   "en": "Otherness",
+   "zh-Hant": "異質",
+   "ja": "異質",
+   "ko": "이질",
+   "de": "Andersartigkeit",
+   "fr": "Altérité",
+   "es": "Otredad",
+   "ru": "Инородное вещество",
+   "pt-BR": "Alteridade"
+  },
+  "水晶": {
+   "en": "Crystal",
+   "zh-Hant": "水晶",
+   "ja": "水晶",
+   "ko": "수정",
+   "de": "Quarz",
+   "fr": "Cristal",
+   "es": "Cuarzo",
+   "ru": "Кристалл",
+   "pt-BR": "Cristal"
+  },
+  "生体组织": {
+   "en": "Living Tissue",
+   "zh-Hant": "生體組織",
+   "ja": "生体組織",
+   "ko": "생체 조직",
+   "de": "Biologisches Gewebe",
+   "fr": "Tissus organiques",
+   "es": "Tejido orgánico",
+   "ru": "Биологическая ткань",
+   "pt-BR": "Tecido Vivo"
+  },
+  "类玉宝石": {
+   "en": "Jadelike Gems",
+   "zh-Hant": "類玉寶石",
+   "ja": "ヒスイ系の宝石",
+   "ko": "유사옥 보석",
+   "de": "Jadeähnlicher Edelstein",
+   "fr": "Gemme de type jade",
+   "es": "Gema similar al jade",
+   "ru": "Нефритоподобный драгоценный камень",
+   "pt-BR": "Gemas Semelhantes ao Jade"
+  },
+  "贱金属": {
+   "en": "Base Metals",
+   "zh-Hant": "賤金屬",
+   "ja": "卑金属",
+   "ko": "비귀금속",
+   "de": "Unedles Metall",
+   "fr": "Métaux communs",
+   "es": "Metal base",
+   "ru": "Неблагородные металлы",
+   "pt-BR": "Metais Comuns"
+  },
+  "贵晶": {
+   "en": "Noble Crystal",
+   "zh-Hant": "貴晶",
+   "ja": "貴晶",
+   "ko": "귀정",
+   "de": "Edelkristall",
+   "fr": "Cristal précieux",
+   "es": "Cristal noble",
+   "ru": "Драгоценный кристалл",
+   "pt-BR": "Cristal Nobre"
+  },
+  "贵金属": {
+   "en": "Precious Metals",
+   "zh-Hant": "貴金屬",
+   "ja": "貴金属",
+   "ko": "귀금속",
+   "de": "Edelmetall",
+   "fr": "Métaux précieux",
+   "es": "Metal precioso",
+   "ru": "Благородные металлы",
+   "pt-BR": "Metais Preciosos"
+  },
+  "金刚石": {
+   "en": "Diamond",
+   "zh-Hant": "金剛石",
+   "ja": "金剛石",
+   "ko": "다이아몬드",
+   "de": "Diamant",
+   "fr": "Diamant",
+   "es": "Diamante",
+   "ru": "Алмаз",
+   "pt-BR": "Diamante"
+  }
+ },
+ "effects": {
+  "全局售价": {
+   "en": "Overall Sale Price",
+   "zh-Hant": "全局售價",
+   "ja": "全商品の売値",
+   "ko": "전체 판매가",
+   "de": "Globaler Verkaufspreis",
+   "fr": "Prix de vente global",
+   "es": "Precio de venta global",
+   "ru": "Общий модификатор цен продажи",
+   "pt-BR": "Preço Geral de Venda"
+  },
+  "全局购买价格；全局售价": {
+   "en": "Overall Buying Price；Overall Sale Price",
+   "zh-Hant": "全局購買價格；全局售價",
+   "ja": "全商品の買値；全商品の売値",
+   "ko": "전체 구매 가격；전체 판매가",
+   "de": "Globaler Kaufpreis；Globaler Verkaufspreis",
+   "fr": "Prix d'achat global；Prix de vente global",
+   "es": "Precio de compra global；Precio de venta global",
+   "ru": "Общий модификатор цен покупки；Общий модификатор цен продажи",
+   "pt-BR": "Preço Geral de Compra；Preço Geral de Venda"
+  },
+  "刻面完成加分": {
+   "en": "Facet Completion Score Bonus",
+   "zh-Hant": "刻面完成加分",
+   "ja": "カット完了ボーナス",
+   "ko": "패싯 완성 보너스 점수",
+   "de": "Bonus für abgeschlossene Facettierung",
+   "fr": "Bonus de fin de facettage",
+   "es": "Bonificación por completar el facetado",
+   "ru": "Бонус за завершение огранки",
+   "pt-BR": "Bônus de Pontuação por Faceta Concluída"
+  },
+  "刻面宝石售价": {
+   "en": "Faceted Gem Sell Price",
+   "zh-Hant": "刻面寶石售價",
+   "ja": "カット済み宝石の売値",
+   "ko": "패싯 보석 판매가",
+   "de": "Verkaufspreis facettierter Edelsteine",
+   "fr": "Prix de vente des gemmes taillées",
+   "es": "Precio de venta de gemas facetadas",
+   "ru": "Цена продажи огранённых самоцветов",
+   "pt-BR": "Preço de Venda de Gemas Lapidadas"
+  },
+  "刻面宝石售价；矿石售价": {
+   "en": "Faceted Gem Sell Price；Ore Sell Price",
+   "zh-Hant": "刻面寶石售價；礦石售價",
+   "ja": "カット済み宝石の売値；鉱石の売値",
+   "ko": "패싯 보석 판매가；광석 판매가",
+   "de": "Verkaufspreis facettierter Edelsteine；Erzverkaufspreis",
+   "fr": "Prix de vente des gemmes taillées；Prix de vente du minerai",
+   "es": "Precio de venta de gemas facetadas；Precio de venta de minerales",
+   "ru": "Цена продажи огранённых самоцветов；Цена продажи руды",
+   "pt-BR": "Preço de Venda de Gemas Lapidadas；Preço de Venda de Minério"
+  },
+  "加工耗时": {
+   "en": "Processing Time",
+   "zh-Hant": "加工耗時",
+   "ja": "加工時間",
+   "ko": "가공 소요 시간",
+   "de": "Bearbeitungsdauer",
+   "fr": "Temps de traitement",
+   "es": "Tiempo de procesamiento",
+   "ru": "Время обработки",
+   "pt-BR": "Tempo de Processamento"
+  },
+  "听觉丧失": {
+   "en": "Hearing Loss",
+   "zh-Hant": "聽覺喪失",
+   "ja": "聴覚喪失",
+   "ko": "청각 상실",
+   "de": "Gehörverlust",
+   "fr": "Perte d’audition",
+   "es": "Pérdida de audición",
+   "ru": "Потеря слуха",
+   "pt-BR": "Perda de Audição"
+  },
+  "嗜好品效果": {
+   "en": "Indulgence Effect",
+   "zh-Hant": "嗜好品效果",
+   "ja": "嗜好品の効果",
+   "ko": "기호품 효과",
+   "de": "Genussmittel-Effekt",
+   "fr": "Effet des produits d'agrément",
+   "es": "Efecto de los artículos de disfrute",
+   "ru": "Эффект товаров для удовольствия",
+   "pt-BR": "Efeito dos Prazeres"
+  },
+  "完成委托获取声誉": {
+   "en": "Reputation from Completing Commissions",
+   "zh-Hant": "完成委託獲取聲譽",
+   "ja": "依頼完了時の名声獲得量",
+   "ko": "의뢰 완료 시 획득 평판",
+   "de": "Ruf durch Auftragsabschluss",
+   "fr": "Réputation gagnée en honorant des commandes",
+   "es": "Reputación obtenida al completar encargos",
+   "ru": "Репутация за выполнение поручения",
+   "pt-BR": "Reputação por Concluir Encomendas"
+  },
+  "完成委托获得金钱": {
+   "en": "Money from Completing Commissions",
+   "zh-Hant": "完成委託獲得金錢",
+   "ja": "依頼完了時の獲得金額",
+   "ko": "의뢰 완료 시 획득 금액",
+   "de": "Geld durch Auftragsabschluss",
+   "fr": "Argent gagné en honorant des commandes",
+   "es": "Dinero obtenido al completar encargos",
+   "ru": "Деньги за выполнение поручения",
+   "pt-BR": "Dinheiro por Concluir Encomendas"
+  },
+  "宝石切割出界或失误时的分数": {
+   "en": "Faceting Score for Misses or Out-of-Window Cuts",
+   "zh-Hant": "寶石切割出界或失誤時的分數",
+   "ja": "カット判定が範囲外、またはミスのときのスコア",
+   "ko": "보석 패싯 가공 범위 이탈 또는 실수 시 점수",
+   "de": "Punkte bei einem Fehlschnitt oder einem Schnitt außerhalb der Kontur",
+   "fr": "Score en cas de taille hors limites ou manquée",
+   "es": "Puntuación por una pasada de faceta fallida o fuera del límite",
+   "ru": "Очки при выходе за границу или ошибке огранки",
+   "pt-BR": "Pontuação por corte fora dos limites ou incorreto"
+  },
+  "工具类购买价格": {
+   "en": "Tool Purchase Price",
+   "zh-Hant": "工具類購買價格",
+   "ja": "工具の購入価格",
+   "ko": "도구류 구매 가격",
+   "de": "Kaufpreis für Werkzeuge",
+   "fr": "Prix d'achat des outils",
+   "es": "Precio de compra de herramientas",
+   "ru": "Цена покупки инструментов",
+   "pt-BR": "Preço de Compra de Ferramentas"
+  },
+  "工具耐久节约概率": {
+   "en": "Tool durability saving chance",
+   "zh-Hant": "工具耐久節約機率",
+   "ja": "工具の耐久度を消費しない確率",
+   "ko": "도구 내구도 절약 확률",
+   "de": "Chance, Werkzeughaltbarkeit zu sparen",
+   "fr": "Probabilité de préserver la durabilité des outils",
+   "es": "Probabilidad de no consumir durabilidad de la herramienta",
+   "ru": "Вероятность экономии прочности инструмента",
+   "pt-BR": "Chance de poupar durabilidade das ferramentas"
+  },
+  "心流积累效率": {
+   "en": "Flow Gain Efficiency",
+   "zh-Hant": "心流累積效率",
+   "ja": "フローゲージの蓄積効率",
+   "ko": "몰입 축적 효율",
+   "de": "Effizienz des Flow-Aufbaus",
+   "fr": "Vitesse d’accumulation du flow",
+   "es": "Velocidad de carga del estado de flujo",
+   "ru": "Эффективность накопления потока",
+   "pt-BR": "Eficiência de Acúmulo de Fluxo"
+  },
+  "拍卖会售出物品价值": {
+   "en": "Value of items sold at auction",
+   "zh-Hant": "拍賣會售出物品價值",
+   "ja": "オークションの売却額",
+   "ko": "경매 판매 금액",
+   "de": "Auktionserlös",
+   "fr": "Valeur des objets vendus aux enchères",
+   "es": "Valor de los objetos vendidos en subastas",
+   "ru": "Ценность проданных на аукционе предметов",
+   "pt-BR": "Valor dos itens vendidos no leilão"
+  },
+  "拍卖会拍下物品消耗金钱": {
+   "en": "Money spent on auction purchases",
+   "zh-Hant": "拍賣會拍下物品消耗金錢",
+   "ja": "オークションの落札費用",
+   "ko": "경매 낙찰 비용",
+   "de": "Kosten für ersteigerte Lose",
+   "fr": "Argent dépensé pour acheter des objets aux enchères",
+   "es": "Importe pagado por los lotes adjudicados en subasta",
+   "ru": "Стоимость покупки предметов на аукционе",
+   "pt-BR": "Dinheiro gasto em compras no leilão"
+  },
+  "收集任何矿物碎块的材料获得量": {
+   "en": "Material Gain from Collecting Any Mineral Fragments",
+   "zh-Hant": "收集任何礦物碎塊的材料獲得量",
+   "ja": "鉱物の破片を集めたときの素材獲得量",
+   "ko": "모든 광물 조각 수집 시 재료 획득량",
+   "de": "Materialausbeute aus Mineralfragmenten",
+   "fr": "Quantité de matériaux obtenus en collectant des fragments de minéraux",
+   "es": "Cantidad de material obtenido al recoger fragmentos de cualquier mineral",
+   "ru": "Количество получаемых материалов при сборе любых фрагментов минералов",
+   "pt-BR": "Materiais obtidos ao coletar qualquer fragmento mineral"
+  },
+  "收集贵金属碎块的材料获得量": {
+   "en": "Material Gain from Collecting Precious Metal Fragments",
+   "zh-Hant": "收集貴金屬碎塊的材料獲得量",
+   "ja": "貴金属の破片を集めたときの素材獲得量",
+   "ko": "귀금속 조각 수집 시 재료 획득량",
+   "de": "Materialausbeute aus Edelmetallfragmenten",
+   "fr": "Quantité de matériaux obtenus en collectant des fragments de métaux précieux",
+   "es": "Cantidad de material obtenido al recoger fragmentos de metal precioso",
+   "ru": "Количество получаемых материалов при сборе фрагментов драгоценных металлов",
+   "pt-BR": "Materiais obtidos ao coletar fragmentos de metais preciosos"
+  },
+  "无法打磨": {
+   "en": "Cannot be polished",
+   "zh-Hant": "無法打磨",
+   "ja": "研磨不可",
+   "ko": "연마 불가",
+   "de": "Nicht polierbar",
+   "fr": "Non polissable",
+   "es": "No se puede pulir",
+   "ru": "Не полируется",
+   "pt-BR": "Não pode ser polido"
+  },
+  "消耗品使用节约概率": {
+   "en": "Chance to Save Consumables on Use",
+   "zh-Hant": "節省消耗品的機率",
+   "ja": "使用時に消耗品が減らない確率",
+   "ko": "소모품 절약 확률",
+   "de": "Chance, Verbrauchsmaterial zu sparen",
+   "fr": "Chance d’économiser des consommables",
+   "es": "Ahorro de consumibles",
+   "ru": "Вероятность сберечь расходный материал",
+   "pt-BR": "Chance de Poupar Consumíveis no Uso"
+  },
+  "矿石售价": {
+   "en": "Ore Sell Price",
+   "zh-Hant": "礦石售價",
+   "ja": "鉱石の売値",
+   "ko": "광석 판매가",
+   "de": "Erzverkaufspreis",
+   "fr": "Prix de vente du minerai",
+   "es": "Precio de venta de minerales",
+   "ru": "Цена продажи руды",
+   "pt-BR": "Preço de Venda de Minério"
+  },
+  "矿石工具使用速度": {
+   "en": "Ore Tool Use Speed",
+   "zh-Hant": "礦石工具使用速度",
+   "ja": "鉱石加工工具の使用速度",
+   "ko": "광석 도구 사용 속도",
+   "de": "Arbeitstempo (Erzwerkzeuge)",
+   "fr": "Vitesse d'utilisation des outils de traitement du minerai",
+   "es": "Velocidad de trabajo de las herramientas de procesamiento de menas",
+   "ru": "Скорость использования инструмента для руды",
+   "pt-BR": "Velocidade de Uso das Ferramentas de Minério"
+  },
+  "矿石工具加工范围": {
+   "en": "Ore Tool Processing Range",
+   "zh-Hant": "礦石工具加工範圍",
+   "ja": "鉱石加工工具の作用範囲",
+   "ko": "광석 도구 가공 범위",
+   "de": "Wirkungsbereich (Erzwerkzeuge)",
+   "fr": "Zone d'action des outils de traitement du minerai",
+   "es": "Alcance de las herramientas de procesamiento de menas",
+   "ru": "Диапазон обработки руды инструментом",
+   "pt-BR": "Alcance de Trabalho das Ferramentas de Minério"
+  },
+  "矿石购买价格": {
+   "en": "Ore Buying Price",
+   "zh-Hant": "礦石購買價格",
+   "ja": "鉱石の購入価格",
+   "ko": "광석 구매 가격",
+   "de": "Erzkaufpreis",
+   "fr": "Prix d'achat du minerai",
+   "es": "Precio de compra de minerales",
+   "ru": "Цена покупки руды",
+   "pt-BR": "Preço de Compra de Minério"
+  },
+  "矿石鉴定速度": {
+   "en": "Ore Appraisal Speed",
+   "zh-Hant": "礦石鑑定速度",
+   "ja": "鉱石の鑑定速度",
+   "ko": "광석 감정 속도",
+   "de": "Geschwindigkeit der Erzbestimmung",
+   "fr": "Vitesse d’identification du minerai",
+   "es": "Velocidad de identificación de menas",
+   "ru": "Скорость оценки руды",
+   "pt-BR": "Velocidade de Avaliação de Minério"
+  },
+  "破坏效率": {
+   "en": "Break Efficiency",
+   "zh-Hant": "破壞效率",
+   "ja": "破壊効率",
+   "ko": "파괴 효율",
+   "de": "Zerstörungseffizienz",
+   "fr": "Efficacité de destruction",
+   "es": "Eficiencia de destrucción",
+   "ru": "Эффективность разрушения",
+   "pt-BR": "Eficiência de Quebra"
+  },
+  "经验获取速度": {
+   "en": "Experience Gain Rate",
+   "zh-Hant": "經驗獲取速度",
+   "ja": "経験値獲得速度",
+   "ko": "경험치 획득 속도",
+   "de": "Erfahrungsgewinn",
+   "fr": "Vitesse d'acquisition d'expérience",
+   "es": "Velocidad de obtención de experiencia",
+   "ru": "Скорость получения опыта",
+   "pt-BR": "Taxa de Ganho de Experiência"
+  },
+  "综合破坏效率；觉知上限": {
+   "en": "Overall Break Efficiency；Max Awareness",
+   "zh-Hant": "綜合破壞效率；覺知上限",
+   "ja": "総合破壊効率；覚知上限",
+   "ko": "종합 파괴 효율；최대 각성도",
+   "de": "Gesamtzerstörungseffizienz；Maximales Bewusstsein",
+   "fr": "Efficacité globale de destruction；Conscience maximale",
+   "es": "Eficiencia de destrucción combinada；Límite de conciencia",
+   "ru": "Общая эффективность разрушения；Макс. уровень осознания",
+   "pt-BR": "Eficiência Geral de Quebra；Consciência Máxima"
+  },
+  "视觉丧失": {
+   "en": "Sight Loss",
+   "zh-Hant": "視覺喪失",
+   "ja": "視覚喪失",
+   "ko": "시각 상실",
+   "de": "Sehverlust",
+   "fr": "Perte de la vue",
+   "es": "Pérdida de visión",
+   "ru": "Потеря зрения",
+   "pt-BR": "Perda de Visão"
+  },
+  "觉知上限": {
+   "en": "Max Awareness",
+   "zh-Hant": "覺知上限",
+   "ja": "覚知上限",
+   "ko": "최대 각성도",
+   "de": "Maximales Bewusstsein",
+   "fr": "Conscience maximale",
+   "es": "Límite de conciencia",
+   "ru": "Макс. уровень осознания",
+   "pt-BR": "Consciência Máxima"
+  },
+  "觉知污染抗性": {
+   "en": "Awareness Taint Resistance",
+   "zh-Hant": "覺知污染抗性",
+   "ja": "覚知汚染耐性",
+   "ko": "각성도 오염 저항",
+   "de": "Resistenz gegen Bewusstseinsbelastung",
+   "fr": "Résistance à la contamination de la Conscience",
+   "es": "Resistencia a la contaminación de Conciencia",
+   "ru": "Сопротивление загрязнению осознания",
+   "pt-BR": "Resistência à Contaminação da Consciência"
+  },
+  "食色": {
+   "en": "Chromophagy",
+   "zh-Hant": "食色",
+   "ja": "色喰い",
+   "ko": "식색",
+   "de": "Farbenfraß",
+   "fr": "Chromophagie",
+   "es": "Cromofagia",
+   "ru": "Цветоядность",
+   "pt-BR": "Cromofagia"
+  },
+  "饰品售价": {
+   "en": "Jewellery Sale Price",
+   "zh-Hant": "飾品售價",
+   "ja": "アクセサリーの売値",
+   "ko": "장식품 판매가",
+   "de": "Schmuckverkaufspreis",
+   "fr": "Prix de vente des bijoux",
+   "es": "Precio de venta de joyas",
+   "ru": "Цена продажи украшений",
+   "pt-BR": "Preço de Venda de Joias"
+  }
+ },
+ "minerals": [
+  {
+   "zh": "尖晶石",
+   "names": {
+    "en": "Spinel",
+    "zh-Hant": "尖晶石",
+    "ja": "スピネル",
+    "ko": "스피넬",
+    "de": "Spinell",
+    "fr": "Spinelle",
+    "es": "Espinela",
+    "ru": "Шпинель",
+    "pt-BR": "Espinélio"
+   }
+  },
+  {
+   "zh": "蓝锆石",
+   "names": {
+    "en": "Blue Zircon",
+    "zh-Hant": "藍鋯石",
+    "ja": "ブルージルコン",
+    "ko": "블루 지르콘",
+    "de": "Blauer Zirkon",
+    "fr": "Zircon bleu",
+    "es": "Circón azul",
+    "ru": "Голубой циркон",
+    "pt-BR": "Zircão Azul"
+   }
+  },
+  {
+   "zh": "雄黄",
+   "names": {
+    "en": "Realgar",
+    "zh-Hant": "雄黃",
+    "ja": "鶏冠石",
+    "ko": "웅황",
+    "de": "Realgar",
+    "fr": "Réalgar",
+    "es": "Rejalgar",
+    "ru": "Реальгар",
+    "pt-BR": "Realgar"
+   }
+  },
+  {
+   "zh": "金色锆石",
+   "names": {
+    "en": "Golden Zircon",
+    "zh-Hant": "金色鋯石",
+    "ja": "ゴールデンジルコン",
+    "ko": "황금색 지르콘",
+    "de": "Goldener Zirkon",
+    "fr": "Zircon doré",
+    "es": "Circón dorado",
+    "ru": "Золотистый циркон",
+    "pt-BR": "Zircão Dourado"
+   }
+  },
+  {
+   "zh": "朱砂",
+   "names": {
+    "en": "Cinnabar",
+    "zh-Hant": "硃砂",
+    "ja": "辰砂",
+    "ko": "주사",
+    "de": "Zinnober",
+    "fr": "Cinabre",
+    "es": "Cinabrio",
+    "ru": "Киноварь",
+    "pt-BR": "Cinábrio"
+   }
+  },
+  {
+   "zh": "金红石",
+   "names": {
+    "en": "Rutile",
+    "zh-Hant": "金紅石",
+    "ja": "金紅石",
+    "ko": "금홍석",
+    "de": "Rutil",
+    "fr": "Rutile",
+    "es": "Rutilo",
+    "ru": "Рутил",
+    "pt-BR": "Rutilo"
+   }
+  },
+  {
+   "zh": "绿碧玺",
+   "names": {
+    "en": "Verdelite",
+    "zh-Hant": "綠碧璽",
+    "ja": "グリーントルマリン",
+    "ko": "녹색 전기석",
+    "de": "Grüner Turmalin",
+    "fr": "Tourmaline verte",
+    "es": "Turmalina verde",
+    "ru": "Зелёный турмалин",
+    "pt-BR": "Verdelita"
+   }
+  },
+  {
+   "zh": "橄榄石",
+   "names": {
+    "en": "Peridot",
+    "zh-Hant": "橄欖石",
+    "ja": "橄欖石",
+    "ko": "감람석",
+    "de": "Olivin",
+    "fr": "Olivine",
+    "es": "Peridoto",
+    "ru": "Оливин",
+    "pt-BR": "Peridoto"
+   }
+  },
+  {
+   "zh": "黄玉",
+   "names": {
+    "en": "Topaz",
+    "zh-Hant": "黃玉",
+    "ja": "トパーズ",
+    "ko": "황옥",
+    "de": "Topas",
+    "fr": "Topaze",
+    "es": "Topacio",
+    "ru": "Топаз",
+    "pt-BR": "Topázio"
+   }
+  },
+  {
+   "zh": "石榴石",
+   "names": {
+    "en": "Garnet",
+    "zh-Hant": "石榴石",
+    "ja": "ガーネット",
+    "ko": "석류석",
+    "de": "Granat",
+    "fr": "Grenat",
+    "es": "Granate",
+    "ru": "Гранат",
+    "pt-BR": "Granada"
+   }
+  },
+  {
+   "zh": "暮蓝石",
+   "names": {
+    "en": "Duskstone",
+    "zh-Hant": "暮藍石",
+    "ja": "暮藍石",
+    "ko": "황혼석",
+    "de": "Dämmerblaustein",
+    "fr": "Pierre du crépuscule",
+    "es": "Piedra crepuscular",
+    "ru": "Сумеречный камень",
+    "pt-BR": "Pedra do Crepúsculo"
+   }
+  },
+  {
+   "zh": "海蓝宝石",
+   "names": {
+    "en": "Aquamarine",
+    "zh-Hant": "海藍寶石",
+    "ja": "アクアマリン",
+    "ko": "아쿠아마린",
+    "de": "Aquamarin",
+    "fr": "Aigue-marine",
+    "es": "Aguamarina",
+    "ru": "Аквамарин",
+    "pt-BR": "Água-Marinha"
+   }
+  },
+  {
+   "zh": "摩根石",
+   "names": {
+    "en": "Morganite",
+    "zh-Hant": "摩根石",
+    "ja": "モルガナイト",
+    "ko": "모거나이트",
+    "de": "Morganit",
+    "fr": "Morganite",
+    "es": "Morganita",
+    "ru": "Морганит",
+    "pt-BR": "Morganita"
+   }
+  },
+  {
+   "zh": "方柱石",
+   "names": {
+    "en": "Scapolite",
+    "zh-Hant": "方柱石",
+    "ja": "スキャポライト",
+    "ko": "스캐폴라이트",
+    "de": "Skapolith",
+    "fr": "Scapolite",
+    "es": "Escapolita",
+    "ru": "Скаполит",
+    "pt-BR": "Escapolita"
+   }
+  },
+  {
+   "zh": "紫牙乌",
+   "names": {
+    "en": "Rhodolite",
+    "zh-Hant": "紫牙烏",
+    "ja": "ロードライトガーネット",
+    "ko": "로돌라이트",
+    "de": "Rhodolith",
+    "fr": "Rhodolite",
+    "es": "Granate rodolita",
+    "ru": "Альмандин",
+    "pt-BR": "Rodolita"
+   }
+  },
+  {
+   "zh": "玫红碧玺",
+   "names": {
+    "en": "Rose-Pink Tourmaline",
+    "zh-Hant": "玫紅碧璽",
+    "ja": "ローズピンクトルマリン",
+    "ko": "장밋빛 전기석",
+    "de": "Rosenroter Turmalin",
+    "fr": "Tourmaline rose vif",
+    "es": "Turmalina rosa intenso",
+    "ru": "Малиновый турмалин",
+    "pt-BR": "Turmalina Rosa-Intenso"
+   }
+  },
+  {
+   "zh": "锰铝榴石",
+   "names": {
+    "en": "Spessartine",
+    "zh-Hant": "錳鋁榴石",
+    "ja": "スペサルティンガーネット",
+    "ko": "스페사르틴",
+    "de": "Spessartin",
+    "fr": "Spessartine",
+    "es": "Espesartina",
+    "ru": "Спессартин",
+    "pt-BR": "Espessartita"
+   }
+  },
+  {
+   "zh": "铬透辉石",
+   "names": {
+    "en": "Chrome Diopside",
+    "zh-Hant": "鉻透輝石",
+    "ja": "クロムダイオプサイド",
+    "ko": "크롬 투휘석",
+    "de": "Chromdiopsid",
+    "fr": "Diopside chromifère",
+    "es": "Diópsido de cromo",
+    "ru": "Хромдиопсид",
+    "pt-BR": "Diopsídio de Cromo"
+   }
+  },
+  {
+   "zh": "祖母绿",
+   "names": {
+    "en": "Emerald",
+    "zh-Hant": "祖母綠",
+    "ja": "エメラルド",
+    "ko": "에메랄드",
+    "de": "Smaragd",
+    "fr": "Émeraude",
+    "es": "Esmeralda",
+    "ru": "Изумруд",
+    "pt-BR": "Esmeralda"
+   }
+  },
+  {
+   "zh": "金绿宝石",
+   "names": {
+    "en": "Chrysoberyl",
+    "zh-Hant": "金綠寶石",
+    "ja": "クリソベリル",
+    "ko": "금록석",
+    "de": "Chrysoberyll",
+    "fr": "chrysobéryl",
+    "es": "Crisoberilo",
+    "ru": "Хризоберилл",
+    "pt-BR": "Crisoberilo"
+   }
+  },
+  {
+   "zh": "磷叶石",
+   "names": {
+    "en": "Phosphophyllite",
+    "zh-Hant": "磷葉石",
+    "ja": "フォスフォフィライト",
+    "ko": "포스포필라이트",
+    "de": "Phosphophyllit",
+    "fr": "Phosphophyllite",
+    "es": "Fosfofilita",
+    "ru": "Фосфофиллит",
+    "pt-BR": "Fosfofilita"
+   }
+  },
+  {
+   "zh": "蓝锥石",
+   "names": {
+    "en": "Benitoite",
+    "zh-Hant": "藍錐石",
+    "ja": "ベニトアイト",
+    "ko": "베니토아이트",
+    "de": "Benitoit",
+    "fr": "Bénitoïte",
+    "es": "Benitoíta",
+    "ru": "Бенитоит",
+    "pt-BR": "Benitoíta"
+   }
+  },
+  {
+   "zh": "红色绿柱石",
+   "names": {
+    "en": "Red Beryl",
+    "zh-Hant": "紅色綠柱石",
+    "ja": "レッドベリル",
+    "ko": "레드 베릴",
+    "de": "Roter Beryll",
+    "fr": "Béryl rouge",
+    "es": "Berilo rojo",
+    "ru": "Красный берилл",
+    "pt-BR": "Berilo Vermelho"
+   }
+  },
+  {
+   "zh": "霓蓝碧玺",
+   "names": {
+    "en": "Neon-blue Tourmaline",
+    "zh-Hant": "霓藍碧璽",
+    "ja": "ネオンブルートルマリン",
+    "ko": "네온 블루 투르말린",
+    "de": "Neonblauer Turmalin",
+    "fr": "Tourmaline bleu néon",
+    "es": "Turmalina azul neón",
+    "ru": "Неоново-синий турмалин",
+    "pt-BR": "Turmalina Azul-Neon"
+   }
+  },
+  {
+   "zh": "开尔文石",
+   "names": {
+    "en": "Kelvinite",
+    "zh-Hant": "開爾文石",
+    "ja": "ケルビン石",
+    "ko": "켈빈석",
+    "de": "Kelvinit",
+    "fr": "Kelvinite",
+    "es": "Kelvinita",
+    "ru": "Кельвинит",
+    "pt-BR": "Kelvinita"
+   }
+  },
+  {
+   "zh": "贵族黄玉",
+   "names": {
+    "en": "Imperial Topaz",
+    "zh-Hant": "貴族黃玉",
+    "ja": "インペリアルトパーズ",
+    "ko": "임페리얼 토파즈",
+    "de": "Edeltopas",
+    "fr": "Topaze impériale",
+    "es": "Topacio imperial",
+    "ru": "Императорский топаз",
+    "pt-BR": "Topázio Imperial"
+   }
+  },
+  {
+   "zh": "告解石",
+   "names": {
+    "en": "Shrift Stone",
+    "zh-Hant": "告解石",
+    "ja": "告解石",
+    "ko": "고해석",
+    "de": "Beichtstein",
+    "fr": "Pierre de confession",
+    "es": "Piedra de confesión",
+    "ru": "Камень исповеди",
+    "pt-BR": "Pedra da Confissão"
+   }
+  },
+  {
+   "zh": "俯首石",
+   "names": {
+    "en": "Kneeling Stone",
+    "zh-Hant": "俯首石",
+    "ja": "服従の石",
+    "ko": "고개 숙이는 돌",
+    "de": "Demutsstein",
+    "fr": "Pierre de soumission",
+    "es": "Piedra de sumisión",
+    "ru": "Камень преклонения",
+    "pt-BR": "Pedra da Submissão"
+   }
+  },
+  {
+   "zh": "翠榴石",
+   "names": {
+    "en": "Demantoid",
+    "zh-Hant": "翠榴石",
+    "ja": "デマントイドガーネット",
+    "ko": "데만토이드",
+    "de": "Demantoid",
+    "fr": "Démantoïde",
+    "es": "Demantoide",
+    "ru": "Демантоид",
+    "pt-BR": "Demantoide"
+   }
+  },
+  {
+   "zh": "钴尖晶石",
+   "names": {
+    "en": "Cobalt Spinel",
+    "zh-Hant": "鈷尖晶石",
+    "ja": "コバルトスピネル",
+    "ko": "코발트 스피넬",
+    "de": "Kobaltspinell",
+    "fr": "Spinelle au cobalt",
+    "es": "Espinela de cobalto",
+    "ru": "Кобальтовая шпинель",
+    "pt-BR": "Espinélio de Cobalto"
+   }
+  },
+  {
+   "zh": "蓝方石",
+   "names": {
+    "en": "Hauyne",
+    "zh-Hant": "藍方石",
+    "ja": "アウイン",
+    "ko": "하우인",
+    "de": "Hauyn",
+    "fr": "Haüyne",
+    "es": "Haüyna",
+    "ru": "Гаюин",
+    "pt-BR": "Hauína"
+   }
+  },
+  {
+   "zh": "识宫青",
+   "names": {
+    "en": "Shrine Teal",
+    "zh-Hant": "識宮青",
+    "ja": "識宮の青",
+    "ko": "식궁청",
+    "de": "Organizismus-Blau",
+    "fr": "Bleu-vert du Culte",
+    "es": "Azul verdoso del Órgano Consciente",
+    "ru": "Бирюзовый Органознания",
+    "pt-BR": "Azul do Sensório"
+   }
+  },
+  {
+   "zh": "斋戒石",
+   "names": {
+    "en": "Lenten Stone",
+    "zh-Hant": "齋戒石",
+    "ja": "斎戒の石",
+    "ko": "금식석",
+    "de": "Fastenstein",
+    "fr": "Pierre de jeûne",
+    "es": "Piedra del ayuno",
+    "ru": "Постный камень",
+    "pt-BR": "Pedra do Jejum"
+   }
+  },
+  {
+   "zh": "塔菲石",
+   "names": {
+    "en": "Taaffeite",
+    "zh-Hant": "塔菲石",
+    "ja": "ターフェアイト",
+    "ko": "태퍼이트",
+    "de": "Taaffeit",
+    "fr": "Taafféite",
+    "es": "Taaffeíta",
+    "ru": "Тааффеит",
+    "pt-BR": "Taaffeíta"
+   }
+  },
+  {
+   "zh": "硅硼镁铝矿",
+   "names": {
+    "en": "Grandidierite",
+    "zh-Hant": "矽硼鎂鋁礦",
+    "ja": "グランディディエライト",
+    "ko": "그란디디어라이트",
+    "de": "Grandidierit",
+    "fr": "Grandidiérite",
+    "es": "Kornerupina",
+    "ru": "Грандидьерит",
+    "pt-BR": "Grandidierita"
+   }
+  },
+  {
+   "zh": "铍镁晶石",
+   "names": {
+    "en": "Musgravite",
+    "zh-Hant": "鈹鎂晶石",
+    "ja": "マスグラバイト",
+    "ko": "베릴로나이트",
+    "de": "Musgravit",
+    "fr": "Musgravite",
+    "es": "Musgravita",
+    "ru": "Мусгравит",
+    "pt-BR": "Musgravita"
+   }
+  },
+  {
+   "zh": "硼铝石",
+   "names": {
+    "en": "Jeremejevite",
+    "zh-Hant": "硼鋁石",
+    "ja": "エレメージェバイト",
+    "ko": "제레메예바이트",
+    "de": "Jeremejewit",
+    "fr": "Jéréméjevite",
+    "es": "Jeremejevita",
+    "ru": "Еремеевит",
+    "pt-BR": "Jeremejevita"
+   }
+  },
+  {
+   "zh": "水硅钾锂石",
+   "names": {
+    "en": "Poudretteite",
+    "zh-Hant": "水矽鉀鋰石",
+    "ja": "プードレッタイト",
+    "ko": "푸드레타이트",
+    "de": "Poudretteit",
+    "fr": "Poudrettéite",
+    "es": "Poudretteíta",
+    "ru": "Сугилит",
+    "pt-BR": "Poudretteíta"
+   }
+  },
+  {
+   "zh": "第三城鎏晶",
+   "names": {
+    "en": "Third City Gilt",
+    "zh-Hant": "第三城鎏晶",
+    "ja": "第三都市の金彩晶",
+    "ko": "제3도시 금빛 수정",
+    "de": "Vergoldeter Kristall der Dritten Stadt",
+    "fr": "Cristal doré de la Troisième Cité",
+    "es": "Cristal dorado de la Tercera Ciudad",
+    "ru": "Позолоченный кристалл Третьего города",
+    "pt-BR": "Cristal Dourado da Terceira Cidade"
+   }
+  },
+  {
+   "zh": "铅王泪",
+   "names": {
+    "en": "Lead King's Tear",
+    "zh-Hant": "鉛王淚",
+    "ja": "鉛王の涙",
+    "ko": "납왕의 눈물",
+    "de": "Träne des Bleikönigs",
+    "fr": "Larme du roi de plomb",
+    "es": "Lágrima del Rey de Plomo",
+    "ru": "Слеза Свинцового короля",
+    "pt-BR": "Lágrima do Rei de Chumbo"
+   }
+  },
+  {
+   "zh": "硼铝钙锆石",
+   "names": {
+    "en": "Painite",
+    "zh-Hant": "硼鋁鈣鋯石",
+    "ja": "ペイナイト",
+    "ko": "페이나이트",
+    "de": "Painit",
+    "fr": "Painite",
+    "es": "Painita",
+    "ru": "Пейнит",
+    "pt-BR": "Painita"
+   }
+  },
+  {
+   "zh": "蓝硼铝镁钙石",
+   "names": {
+    "en": "Serendibite",
+    "zh-Hant": "藍硼鋁鎂鈣石",
+    "ja": "セレンディバイト",
+    "ko": "블루 그란디디어라이트",
+    "de": "Serendibit",
+    "fr": "Sérendibite",
+    "es": "Serendibita",
+    "ru": "Серендибит",
+    "pt-BR": "Serendibita"
+   }
+  },
+  {
+   "zh": "紫水晶",
+   "names": {
+    "en": "Amethyst",
+    "zh-Hant": "紫水晶",
+    "ja": "アメジスト",
+    "ko": "자수정",
+    "de": "Amethyst",
+    "fr": "Améthyste",
+    "es": "Amatista",
+    "ru": "Аметист",
+    "pt-BR": "Ametista"
+   }
+  },
+  {
+   "zh": "黄水晶",
+   "names": {
+    "en": "Citrine",
+    "zh-Hant": "黃水晶",
+    "ja": "シトリン",
+    "ko": "황수정",
+    "de": "Citrin",
+    "fr": "Citrine",
+    "es": "Citrino",
+    "ru": "Цитрин",
+    "pt-BR": "Citrino"
+   }
+  },
+  {
+   "zh": "萤石",
+   "names": {
+    "en": "Fluorite",
+    "zh-Hant": "螢石",
+    "ja": "蛍石",
+    "ko": "형석",
+    "de": "Fluorit",
+    "fr": "Fluorite",
+    "es": "Fluorita",
+    "ru": "Флюорит",
+    "pt-BR": "Fluorita"
+   }
+  },
+  {
+   "zh": "烟晶",
+   "names": {
+    "en": "Smoky Quartz",
+    "zh-Hant": "煙晶",
+    "ja": "スモーキークォーツ",
+    "ko": "연수정",
+    "de": "Rauchquarz",
+    "fr": "Quartz fumé",
+    "es": "Cristal Ahumado",
+    "ru": "Дымчатый кварц",
+    "pt-BR": "Quartzo Fumê"
+   }
+  },
+  {
+   "zh": "磷灰石",
+   "names": {
+    "en": "Apatite",
+    "zh-Hant": "磷灰石",
+    "ja": "アパタイト",
+    "ko": "인회석",
+    "de": "Apatit",
+    "fr": "Apatite",
+    "es": "Apatito",
+    "ru": "Апатит",
+    "pt-BR": "Apatita"
+   }
+  },
+  {
+   "zh": "白水晶",
+   "names": {
+    "en": "Rock Crystal",
+    "zh-Hant": "白水晶",
+    "ja": "無色水晶",
+    "ko": "백수정",
+    "de": "Bergkristall",
+    "fr": "Cristal de roche",
+    "es": "Cristal de roca",
+    "ru": "Горный хрусталь",
+    "pt-BR": "Cristal de Rocha"
+   }
+  },
+  {
+   "zh": "丰饶晶母·紫水晶",
+   "names": {
+    "en": "Amethyst Broodstone",
+    "zh-Hant": "豐饒晶母·紫水晶",
+    "ja": "豊穣晶母・アメジスト",
+    "ko": "풍요의 수정 모체·자수정",
+    "de": "Amethyst-Brutstein",
+    "fr": "Matrice cristalline d’abondance · Améthyste",
+    "es": "Cristal madre de la abundancia · Amatista",
+    "ru": "Плодородный материнский кристалл · Аметист",
+    "pt-BR": "Cristal-Mãe Fértil: Ametista"
+   }
+  },
+  {
+   "zh": "丰饶晶母·黄水晶",
+   "names": {
+    "en": "Citrine Broodstone",
+    "zh-Hant": "豐饒晶母·黃水晶",
+    "ja": "豊穣晶母・シトリン",
+    "ko": "풍요의 수정 모체·황수정",
+    "de": "Citrin-Brutstein",
+    "fr": "Matrice cristalline d’abondance · Citrine",
+    "es": "Cristal madre de la abundancia · Citrino",
+    "ru": "Плодородный материнский кристалл · Цитрин",
+    "pt-BR": "Cristal-Mãe Fértil: Citrino"
+   }
+  },
+  {
+   "zh": "闪电水晶",
+   "names": {
+    "en": "Lightning Crystal",
+    "zh-Hant": "閃電水晶",
+    "ja": "稲妻水晶",
+    "ko": "번개 수정",
+    "de": "Blitzquarz",
+    "fr": "Cristal de foudre",
+    "es": "Cuarzo de rayos",
+    "ru": "Молниевый кварц",
+    "pt-BR": "Cristal de Relâmpago"
+   }
+  },
+  {
+   "zh": "腐化之母",
+   "names": {
+    "en": "Mother of Corruption",
+    "zh-Hant": "腐化之母",
+    "ja": "腐化の母",
+    "ko": "부패의 어머니",
+    "de": "Mutter der Verderbnis",
+    "fr": "Mère de la corruption",
+    "es": "Madre de la corrupción",
+    "ru": "Мать порчи",
+    "pt-BR": "Mãe da Corrupção"
+   }
+  },
+  {
+   "zh": "硅铍石",
+   "names": {
+    "en": "Phenakite",
+    "zh-Hant": "矽鈹石",
+    "ja": "フェナカイト",
+    "ko": "페나카이트",
+    "de": "Phenakit",
+    "fr": "Phénakite",
+    "es": "Fenaquita",
+    "ru": "Фенакит",
+    "pt-BR": "Fenaquita"
+   }
+  },
+  {
+   "zh": "褪金石",
+   "names": {
+    "en": "Degilding Stone",
+    "zh-Hant": "褪金石",
+    "ja": "退金石",
+    "ko": "탈금석",
+    "de": "Entgoldungsstein",
+    "fr": "Pierre de dédorure",
+    "es": "Piedra desdoradora",
+    "ru": "Камень обеззолочивания",
+    "pt-BR": "Pedra Desdourante"
+   }
+  },
+  {
+   "zh": "析晶石",
+   "names": {
+    "en": "Crystallising Stone",
+    "zh-Hant": "析晶石",
+    "ja": "晶析石",
+    "ko": "정출석",
+    "de": "Kristallisationsstein",
+    "fr": "Pierre de cristallisation",
+    "es": "Piedra cristalizadora",
+    "ru": "Кристаллизующий камень",
+    "pt-BR": "Pedra de Cristalização"
+   }
+  },
+  {
+   "zh": "丰饶晶母·白水晶",
+   "names": {
+    "en": "Rock-Crystal Broodstone",
+    "zh-Hant": "豐饒晶母·白水晶",
+    "ja": "豊穣晶母・白水晶",
+    "ko": "풍요의 수정 모체·백수정",
+    "de": "Bergkristall-Brutstein",
+    "fr": "Matrice cristalline d’abondance · Cristal de roche",
+    "es": "Cristal madre de la abundancia · Cristal de roca",
+    "ru": "Плодородный материнский кристалл · горный хрусталь",
+    "pt-BR": "Cristal-Mãe Fértil: Cristal de Rocha"
+   }
+  },
+  {
+   "zh": "天穹水晶",
+   "names": {
+    "en": "Firmament Crystal",
+    "zh-Hant": "天穹水晶",
+    "ja": "天穹水晶",
+    "ko": "천궁 수정",
+    "de": "Himmelskristall",
+    "fr": "Cristal de la voûte céleste",
+    "es": "Cuarzo del firmamento",
+    "ru": "Кристалл небосвода",
+    "pt-BR": "Cristal do Firmamento"
+   }
+  },
+  {
+   "zh": "蛰金",
+   "names": {
+    "en": "Dormant Gold",
+    "zh-Hant": "蟄金",
+    "ja": "眠り金",
+    "ko": "잠든 금",
+    "de": "Schlummergold",
+    "fr": "Or dormant",
+    "es": "Oro durmiente",
+    "ru": "Дремлющее золото",
+    "pt-BR": "Ouro Dormente"
+   }
+  },
+  {
+   "zh": "眩光晶",
+   "names": {
+    "en": "Dazzlite",
+    "zh-Hant": "眩光晶",
+    "ja": "閃光晶",
+    "ko": "눈부심 수정",
+    "de": "Blendkristall",
+    "fr": "Cristal d’éblouissement",
+    "es": "Cristal deslumbrante",
+    "ru": "Ослепляющий кристалл",
+    "pt-BR": "Cristal Ofuscante"
+   }
+  },
+  {
+   "zh": "点金石",
+   "names": {
+    "en": "Transmuting Stone",
+    "zh-Hant": "點金石",
+    "ja": "錬金石",
+    "ko": "연금석",
+    "de": "Transmutationsstein",
+    "fr": "Pierre de transmutation",
+    "es": "Piedra transmutadora",
+    "ru": "Трансмутационный камень",
+    "pt-BR": "Pedra Transmutadora"
+   }
+  },
+  {
+   "zh": "金之梦",
+   "names": {
+    "en": "Gold's Dream",
+    "zh-Hant": "金之夢",
+    "ja": "金の夢",
+    "ko": "금의 꿈",
+    "de": "Goldtraum",
+    "fr": "Rêve d'or",
+    "es": "Sueño del oro",
+    "ru": "Сон золота",
+    "pt-BR": "Sonho do Ouro"
+   }
+  },
+  {
+   "zh": "星腔水晶",
+   "names": {
+    "en": "Starhollow Crystal",
+    "zh-Hant": "星腔水晶",
+    "ja": "星腔水晶",
+    "ko": "별 공동 수정",
+    "de": "Sternhöhlenkristall",
+    "fr": "Cristal de cavité stellaire",
+    "es": "Cuarzo de cavidad estelar",
+    "ru": "Кристалл звёздной полости",
+    "pt-BR": "Cristal da Cavidade Estelar"
+   }
+  },
+  {
+   "zh": "模仿者",
+   "names": {
+    "en": "Mimic",
+    "zh-Hant": "模仿者",
+    "ja": "模倣者",
+    "ko": "모방자",
+    "de": "Nachahmer",
+    "fr": "Imitateur",
+    "es": "Imitador",
+    "ru": "Подражатель",
+    "pt-BR": "Imitador"
+   }
+  },
+  {
+   "zh": "弥石",
+   "names": {
+    "en": "Mending Stone",
+    "zh-Hant": "彌石",
+    "ja": "修復石",
+    "ko": "복원석",
+    "de": "Reparaturstein",
+    "fr": "Pierre réparatrice",
+    "es": "Piedra reparadora",
+    "ru": "Камень восстановления",
+    "pt-BR": "Pedra Reparadora"
+   }
+  },
+  {
+   "zh": "跛行者舍利",
+   "names": {
+    "en": "Limper's Sarira",
+    "zh-Hant": "跛行者舍利",
+    "ja": "跛行者の舎利",
+    "ko": "절름발이의 사리",
+    "de": "Sarira der Hinkenden",
+    "fr": "Relique des Boiteux",
+    "es": "Reliquia del cojo",
+    "ru": "Шэли хромоногого",
+    "pt-BR": "Sarira do Manco"
+   }
+  },
+  {
+   "zh": "饕餮",
+   "names": {
+    "en": "Glutton",
+    "zh-Hant": "饕餮",
+    "ja": "饕餮（とうてつ）",
+    "ko": "대식가",
+    "de": "Nimmersatt",
+    "fr": "Glouton",
+    "es": "Glotón",
+    "ru": "Обжора",
+    "pt-BR": "Glutão"
+   }
+  },
+  {
+   "zh": "钻石",
+   "names": {
+    "en": "Diamond",
+    "zh-Hant": "鑽石",
+    "ja": "ダイヤモンド",
+    "ko": "다이아몬드",
+    "de": "Diamant",
+    "fr": "Diamant",
+    "es": "Diamante",
+    "ru": "Алмаз",
+    "pt-BR": "Diamante"
+   }
+  },
+  {
+   "zh": "蓝钻石",
+   "names": {
+    "en": "Blue Diamond",
+    "zh-Hant": "藍鑽石",
+    "ja": "ブルーダイヤモンド",
+    "ko": "블루 다이아몬드",
+    "de": "Blauer Diamant",
+    "fr": "Diamant bleu",
+    "es": "Diamante azul",
+    "ru": "Голубой алмаз",
+    "pt-BR": "Diamante Azul"
+   }
+  },
+  {
+   "zh": "粉色钻石",
+   "names": {
+    "en": "Pink Diamond",
+    "zh-Hant": "粉色鑽石",
+    "ja": "ピンクダイヤモンド",
+    "ko": "핑크 다이아몬드",
+    "de": "Rosa Diamant",
+    "fr": "Diamant rose",
+    "es": "Diamante rosa",
+    "ru": "Розовый алмаз",
+    "pt-BR": "Diamante Rosa"
+   }
+  },
+  {
+   "zh": "绿钻石",
+   "names": {
+    "en": "Green Diamond",
+    "zh-Hant": "綠鑽石",
+    "ja": "グリーンダイヤモンド",
+    "ko": "그린 다이아몬드",
+    "de": "Grüner Diamant",
+    "fr": "Diamant vert",
+    "es": "Diamante verde",
+    "ru": "Зелёный алмаз",
+    "pt-BR": "Diamante Verde"
+   }
+  },
+  {
+   "zh": "回归景",
+   "names": {
+    "en": "Nostalgite",
+    "zh-Hant": "回歸景",
+    "ja": "回帰の景",
+    "ko": "귀환의 풍경",
+    "de": "Nostalgit",
+    "fr": "Nostalgite",
+    "es": "Nostalgita",
+    "ru": "Ностальгит",
+    "pt-BR": "Nostalgita"
+   }
+  },
+  {
+   "zh": "橙钻石",
+   "names": {
+    "en": "Orange Diamond",
+    "zh-Hant": "橙鑽石",
+    "ja": "オレンジダイヤモンド",
+    "ko": "오렌지 다이아몬드",
+    "de": "Orangefarbener Diamant",
+    "fr": "Diamant orange",
+    "es": "Diamante naranja",
+    "ru": "Оранжевый алмаз",
+    "pt-BR": "Diamante Laranja"
+   }
+  },
+  {
+   "zh": "红钻石",
+   "names": {
+    "en": "Red Diamond",
+    "zh-Hant": "紅鑽石",
+    "ja": "レッドダイヤモンド",
+    "ko": "레드 다이아몬드",
+    "de": "Roter Diamant",
+    "fr": "Diamant rouge",
+    "es": "Diamante rojo",
+    "ru": "Красный алмаз",
+    "pt-BR": "Diamante Vermelho"
+   }
+  },
+  {
+   "zh": "红回归景",
+   "names": {
+    "en": "Red Nostalgite",
+    "zh-Hant": "紅回歸景",
+    "ja": "赤い回帰の景",
+    "ko": "붉은 귀환의 풍경",
+    "de": "Roter Nostalgit",
+    "fr": "Nostalgite rouge",
+    "es": "Nostalgita roja",
+    "ru": "Красный ностальгит",
+    "pt-BR": "Nostalgita Vermelha"
+   }
+  },
+  {
+   "zh": "蓝回归景",
+   "names": {
+    "en": "Blue Nostalgite",
+    "zh-Hant": "藍回歸景",
+    "ja": "青い回帰の景",
+    "ko": "푸른 귀환의 풍경",
+    "de": "Blauer Nostalgit",
+    "fr": "Nostalgite bleue",
+    "es": "Nostalgita azul",
+    "ru": "Синий ностальгит",
+    "pt-BR": "Nostalgita Azul"
+   }
+  },
+  {
+   "zh": "粉回归景",
+   "names": {
+    "en": "Pink Nostalgite",
+    "zh-Hant": "粉回歸景",
+    "ja": "桃色の回帰の景",
+    "ko": "분홍 귀환의 풍경",
+    "de": "Rosa Nostalgit",
+    "fr": "Nostalgite rose",
+    "es": "Nostalgita rosa",
+    "ru": "Розовый ностальгит",
+    "pt-BR": "Nostalgita Rosa"
+   }
+  },
+  {
+   "zh": "静默石",
+   "names": {
+    "en": "Hushstone",
+    "zh-Hant": "靜默石",
+    "ja": "サイレンスストーン",
+    "ko": "침묵석",
+    "de": "Stiller Stein",
+    "fr": "Pierre du silence",
+    "es": "Piedra del silencio",
+    "ru": "Камень тишины",
+    "pt-BR": "Pedra do Silêncio"
+   }
+  },
+  {
+   "zh": "绿食色者",
+   "names": {
+    "en": "Green Chromophage",
+    "zh-Hant": "綠食色者",
+    "ja": "緑の色喰い",
+    "ko": "녹색 식색자",
+    "de": "Grüner Farbenfresser",
+    "fr": "Dévoreur de vert",
+    "es": "Cromófago verde",
+    "ru": "Зелёный цветоед",
+    "pt-BR": "Cromófago Verde"
+   }
+  },
+  {
+   "zh": "红宝石",
+   "names": {
+    "en": "Ruby",
+    "zh-Hant": "紅寶石",
+    "ja": "ルビー",
+    "ko": "루비",
+    "de": "Rubin",
+    "fr": "Rubis",
+    "es": "Rubí",
+    "ru": "Рубин",
+    "pt-BR": "Rubi"
+   }
+  },
+  {
+   "zh": "蓝宝石",
+   "names": {
+    "en": "Sapphire",
+    "zh-Hant": "藍寶石",
+    "ja": "サファイア",
+    "ko": "사파이어",
+    "de": "Saphir",
+    "fr": "Saphir",
+    "es": "Zafiro",
+    "ru": "Сапфир",
+    "pt-BR": "Safira"
+   }
+  },
+  {
+   "zh": "蓝食色者",
+   "names": {
+    "en": "Blue Chromophage",
+    "zh-Hant": "藍食色者",
+    "ja": "青の色喰い",
+    "ko": "푸른 식색자",
+    "de": "Blauer Farbenfresser",
+    "fr": "Dévoreur de bleu",
+    "es": "Cromófago azul",
+    "ru": "Синий цветоед",
+    "pt-BR": "Cromófago Azul"
+   }
+  },
+  {
+   "zh": "盲者烛",
+   "names": {
+    "en": "Blindman's Candle",
+    "zh-Hant": "盲者燭",
+    "ja": "盲人のろうそく",
+    "ko": "맹인의 촛불",
+    "de": "Kerze des Blinden",
+    "fr": "Bougie de l’aveugle",
+    "es": "Vela del ciego",
+    "ru": "Свеча слепца",
+    "pt-BR": "Vela do Cego"
+   }
+  },
+  {
+   "zh": "红食色者",
+   "names": {
+    "en": "Red Chromophage",
+    "zh-Hant": "紅食色者",
+    "ja": "赤の色喰い",
+    "ko": "붉은 식색자",
+    "de": "Roter Farbenfresser",
+    "fr": "Dévoreur de rouge",
+    "es": "Cromófago rojo",
+    "ru": "Красный цветоед",
+    "pt-BR": "Cromófago Vermelho"
+   }
+  },
+  {
+   "zh": "帕帕拉恰",
+   "names": {
+    "en": "Padparadscha",
+    "zh-Hant": "帕帕拉恰",
+    "ja": "パパラチア",
+    "ko": "파파라차",
+    "de": "Padparadscha",
+    "fr": "Padparadscha",
+    "es": "Padparadscha",
+    "ru": "Падпараджа",
+    "pt-BR": "Padparadscha"
+   }
+  },
+  {
+   "zh": "鸽血红宝石",
+   "names": {
+    "en": "Pigeon’s Blood Ruby",
+    "zh-Hant": "鴿血紅寶石",
+    "ja": "ピジョンブラッドルビー",
+    "ko": "피전 블러드 루비",
+    "de": "Taubenblutrubin",
+    "fr": "Rubis sang de pigeon",
+    "es": "Rubí sangre de pichón",
+    "ru": "Рубин цвета голубиной крови",
+    "pt-BR": "Rubi Sangue de Pombo"
+   }
+  },
+  {
+   "zh": "矢车菊蓝宝石",
+   "names": {
+    "en": "Cornflower Sapphire",
+    "zh-Hant": "矢車菊藍寶石",
+    "ja": "コーンフラワーブルーサファイア",
+    "ko": "콘플라워 블루 사파이어",
+    "de": "Kornblumenblauer Saphir",
+    "fr": "Saphir bleu bleuet",
+    "es": "Zafiro azul aciano",
+    "ru": "Васильковый сапфир",
+    "pt-BR": "Safira Azul-Centáurea"
+   }
+  },
+  {
+   "zh": "一滴朱红",
+   "names": {
+    "en": "Vermilion Drop",
+    "zh-Hant": "一滴朱紅",
+    "ja": "朱のひとしずく",
+    "ko": "주홍 한 방울",
+    "de": "Ein Tropfen Zinnoberrot",
+    "fr": "Goutte de vermillon",
+    "es": "Gota de bermellón",
+    "ru": "Капля алого",
+    "pt-BR": "Gota de Vermelhão"
+   }
+  },
+  {
+   "zh": "断代刚玉",
+   "names": {
+    "en": "Pre-Epoch Corundum",
+    "zh-Hant": "斷代剛玉",
+    "ja": "断代剛玉",
+    "ko": "단절 강옥",
+    "de": "Epochenkorund",
+    "fr": "Corindon des ères révolues",
+    "es": "Corindón anterior a la Ruptura",
+    "ru": "Корунд ушедшей эпохи",
+    "pt-BR": "Coríndon Pré-Ruptura"
+   }
+  },
+  {
+   "zh": "绿松石",
+   "names": {
+    "en": "Turquoise",
+    "zh-Hant": "綠松石",
+    "ja": "ターコイズ",
+    "ko": "터키석",
+    "de": "Türkis",
+    "fr": "Turquoise",
+    "es": "Turquesa",
+    "ru": "Бирюза",
+    "pt-BR": "Turquesa"
+   }
+  },
+  {
+   "zh": "青金石",
+   "names": {
+    "en": "Lapis Lazuli",
+    "zh-Hant": "青金石",
+    "ja": "ラピスラズリ",
+    "ko": "청금석",
+    "de": "Lapislazuli",
+    "fr": "Lapis-lazuli",
+    "es": "Lapislázuli",
+    "ru": "Лазурит",
+    "pt-BR": "Lápis-Lazúli"
+   }
+  },
+  {
+   "zh": "玛瑙",
+   "names": {
+    "en": "Agate",
+    "zh-Hant": "瑪瑙",
+    "ja": "メノウ",
+    "ko": "마노",
+    "de": "Achat",
+    "fr": "Agate",
+    "es": "Ágata",
+    "ru": "Агат",
+    "pt-BR": "Ágata"
+   }
+  },
+  {
+   "zh": "翡翠",
+   "names": {
+    "en": "Jadeite",
+    "zh-Hant": "翡翠",
+    "ja": "翡翠",
+    "ko": "비취",
+    "de": "Jade",
+    "fr": "Jadéite",
+    "es": "Jade",
+    "ru": "Жадеит",
+    "pt-BR": "Jadeíta"
+   }
+  },
+  {
+   "zh": "红翡",
+   "names": {
+    "en": "Red Jadeite",
+    "zh-Hant": "紅翡",
+    "ja": "赤ヒスイ",
+    "ko": "붉은 비취",
+    "de": "Roter Jadeit",
+    "fr": "Jadéite rouge",
+    "es": "Jadeíta roja",
+    "ru": "Красный жадеит",
+    "pt-BR": "Jadeíta Vermelha"
+   }
+  },
+  {
+   "zh": "白玉",
+   "names": {
+    "en": "White Jade",
+    "zh-Hant": "白玉",
+    "ja": "白玉",
+    "ko": "백옥",
+    "de": "Weiße Jade",
+    "fr": "Jade blanc",
+    "es": "Jade blanco",
+    "ru": "Белый нефрит",
+    "pt-BR": "Jade Branco"
+   }
+  },
+  {
+   "zh": "深渊之喉",
+   "names": {
+    "en": "Abyssmaw",
+    "zh-Hant": "深淵之喉",
+    "ja": "深淵の喉",
+    "ko": "어비스모",
+    "de": "Abgrundschlund",
+    "fr": "Abyssmaw",
+    "es": "Garganta del Abismo",
+    "ru": "Пасть Бездны",
+    "pt-BR": "Abyssmaw"
+   }
+  },
+  {
+   "zh": "焦油晶",
+   "names": {
+    "en": "Tarsugar",
+    "zh-Hant": "焦油晶",
+    "ja": "タール晶",
+    "ko": "타르 결정",
+    "de": "Teerkristall",
+    "fr": "Cristal de goudron",
+    "es": "Cristal de alquitrán",
+    "ru": "Смоляной кристалл",
+    "pt-BR": "Cristal de Alcatrão"
+   }
+  },
+  {
+   "zh": "地蜡",
+   "names": {
+    "en": "Ozokerite",
+    "zh-Hant": "地蠟",
+    "ja": "地蝋",
+    "ko": "지랍",
+    "de": "Ozokerit",
+    "fr": "Ozokérite",
+    "es": "Ozoquerita",
+    "ru": "Озокерит",
+    "pt-BR": "Ozocerita"
+   }
+  },
+  {
+   "zh": "黑玉",
+   "names": {
+    "en": "Jet",
+    "zh-Hant": "黑玉",
+    "ja": "ジェット",
+    "ko": "흑옥",
+    "de": "Gagat",
+    "fr": "Jais",
+    "es": "Azabache",
+    "ru": "Гагат",
+    "pt-BR": "Azeviche"
+   }
+  },
+  {
+   "zh": "科巴脂",
+   "names": {
+    "en": "Copal",
+    "zh-Hant": "柯巴脂",
+    "ja": "コーパル樹脂",
+    "ko": "코팔",
+    "de": "Kopal",
+    "fr": "Copal",
+    "es": "Copal",
+    "ru": "Кобский жир",
+    "pt-BR": "Copal"
+   }
+  },
+  {
+   "zh": "火珊瑚",
+   "names": {
+    "en": "Fire Coral",
+    "zh-Hant": "火珊瑚",
+    "ja": "火サンゴ",
+    "ko": "불 산호",
+    "de": "Feuerkoralle",
+    "fr": "Corail de feu",
+    "es": "Coral de Fuego",
+    "ru": "Огненный коралл",
+    "pt-BR": "Coral de Fogo"
+   }
+  },
+  {
+   "zh": "水兽香",
+   "names": {
+    "en": "Waterbeast Musk",
+    "zh-Hant": "水獸香",
+    "ja": "水獣の麝香",
+    "ko": "물짐승 사향",
+    "de": "Wasserbestienmoschus",
+    "fr": "Musc de bête aquatique",
+    "es": "Almizcle de bestia acuática",
+    "ru": "Мускус водяного зверя",
+    "pt-BR": "Almíscar de Fera Aquática"
+   }
+  },
+  {
+   "zh": "蓝珊瑚",
+   "names": {
+    "en": "Blue Coral",
+    "zh-Hant": "藍珊瑚",
+    "ja": "青サンゴ",
+    "ko": "푸른 산호",
+    "de": "Blaue Koralle",
+    "fr": "Corail bleu",
+    "es": "Coral azul",
+    "ru": "Голубой коралл",
+    "pt-BR": "Coral Azul"
+   }
+  },
+  {
+   "zh": "鳞粉结晶",
+   "names": {
+    "en": "Mothscale Crystal",
+    "zh-Hant": "鱗粉結晶",
+    "ja": "鱗粉の結晶",
+    "ko": "날개 가루 결정",
+    "de": "Schuppenstaubkristall",
+    "fr": "Cristaux de poudre d’écailles",
+    "es": "Cristal de polvo de escamas",
+    "ru": "Кристалл чешуйчатой пыльцы",
+    "pt-BR": "Cristal do Pó das Escamas"
+   }
+  },
+  {
+   "zh": "血珀",
+   "names": {
+    "en": "Blood Amber",
+    "zh-Hant": "血珀",
+    "ja": "血琥珀",
+    "ko": "혈호박",
+    "de": "Blutbernstein",
+    "fr": "Ambre sanguin",
+    "es": "Ámbar de sangre",
+    "ru": "Кровавый янтарь",
+    "pt-BR": "Âmbar de Sangue"
+   }
+  },
+  {
+   "zh": "第二城琥珀",
+   "names": {
+    "en": "Second-City Amber",
+    "zh-Hant": "第二城琥珀",
+    "ja": "第二都市の琥珀",
+    "ko": "제2도시 호박",
+    "de": "Zweitstadtbernstein",
+    "fr": "Ambre de la Deuxième Cité",
+    "es": "Ámbar de la Segunda Ciudad",
+    "ru": "Янтарь Второго города",
+    "pt-BR": "Âmbar da Segunda Cidade"
+   }
+  },
+  {
+   "zh": "寰茵之息",
+   "names": {
+    "en": "Breath of Vasternity",
+    "zh-Hant": "寰茵之息",
+    "ja": "カンユインの息吹",
+    "ko": "환인의 숨결",
+    "de": "Vasternitys Atem",
+    "fr": "Souffle de Vasternité",
+    "es": "Aliento de Vasternidad",
+    "ru": "Дыхание Хуаньиня",
+    "pt-BR": "Sopro de Vasternity"
+   }
+  },
+  {
+   "zh": "腐泥",
+   "names": {
+    "en": "Sapropel",
+    "zh-Hant": "腐泥",
+    "ja": "腐泥",
+    "ko": "부식토",
+    "de": "Faulschlamm",
+    "fr": "Vase putride",
+    "es": "Lodo de descomposición",
+    "ru": "Сапропель",
+    "pt-BR": "Sapropel"
+   }
+  },
+  {
+   "zh": "自然金",
+   "names": {
+    "en": "Native Gold",
+    "zh-Hant": "自然金",
+    "ja": "自然金",
+    "ko": "자연금",
+    "de": "Gediegen Gold",
+    "fr": "Or natif",
+    "es": "Oro Nativo",
+    "ru": "Самородное золото",
+    "pt-BR": "Ouro Nativo"
+   }
+  },
+  {
+   "zh": "自然银",
+   "names": {
+    "en": "Native Silver",
+    "zh-Hant": "自然銀",
+    "ja": "自然銀",
+    "ko": "자연은",
+    "de": "Gediegenes Silber",
+    "fr": "Argent natif",
+    "es": "Plata nativa",
+    "ru": "Самородное серебро",
+    "pt-BR": "Prata Nativa"
+   }
+  },
+  {
+   "zh": "铂金",
+   "names": {
+    "en": "Platinum",
+    "zh-Hant": "鉑金",
+    "ja": "プラチナ",
+    "ko": "백금",
+    "de": "Platin",
+    "fr": "Platine",
+    "es": "Platino",
+    "ru": "Платина",
+    "pt-BR": "Platina"
+   }
+  },
+  {
+   "zh": "第三城合金",
+   "names": {
+    "en": "Third-City Alloy",
+    "zh-Hant": "第三城合金",
+    "ja": "第三都市の合金",
+    "ko": "제3도시 합금",
+    "de": "Drittstadtlegierung",
+    "fr": "Alliage de la Troisième Cité",
+    "es": "Aleación de la Tercera Ciudad",
+    "ru": "Сплав Третьего города",
+    "pt-BR": "Liga da Terceira Cidade"
+   }
+  },
+  {
+   "zh": "神秘铸钢",
+   "names": {
+    "en": "Arcane Steel",
+    "zh-Hant": "神秘鑄鋼",
+    "ja": "神秘鋳鋼",
+    "ko": "신비한 주강",
+    "de": "Mystischer Gussstahl",
+    "fr": "Acier coulé mystérieux",
+    "es": "Acero Forjado Misterioso",
+    "ru": "Таинственная литая сталь",
+    "pt-BR": "Aço Arcano"
+   }
+  },
+  {
+   "zh": "黄铁矿",
+   "names": {
+    "en": "Pyrite",
+    "zh-Hant": "黃鐵礦",
+    "ja": "黄鉄鉱",
+    "ko": "황철석",
+    "de": "Pyrit",
+    "fr": "Pyrite",
+    "es": "Pirita",
+    "ru": "Пирит",
+    "pt-BR": "Pirita"
+   }
+  },
+  {
+   "zh": "孔雀石",
+   "names": {
+    "en": "Malachite",
+    "zh-Hant": "孔雀石",
+    "ja": "孔雀石",
+    "ko": "공작석",
+    "de": "Malachit",
+    "fr": "Malachite",
+    "es": "Malaquita",
+    "ru": "Малахит",
+    "pt-BR": "Malaquita"
+   }
+  },
+  {
+   "zh": "穹顶金属",
+   "names": {
+    "en": "Domefall Metal",
+    "zh-Hant": "穹頂金屬",
+    "ja": "ドームの金属",
+    "ko": "돔 낙하 금속",
+    "de": "Kuppelmetall",
+    "fr": "Métal de la voûte",
+    "es": "Metal de la cúpula",
+    "ru": "Металл павшего купола",
+    "pt-BR": "Metal da Cúpula"
+   }
+  },
+  {
+   "zh": "磁铁矿",
+   "names": {
+    "en": "Magnetite",
+    "zh-Hant": "磁鐵礦",
+    "ja": "磁鉄鉱",
+    "ko": "자철석",
+    "de": "Magnetit",
+    "fr": "Magnétite",
+    "es": "Magnetita",
+    "ru": "Магнетит",
+    "pt-BR": "Magnetita"
+   }
+  },
+  {
+   "zh": "胎铁",
+   "names": {
+    "en": "Unborn Iron",
+    "zh-Hant": "胎鐵",
+    "ja": "胎鉄",
+    "ko": "태철",
+    "de": "Ungeborenes Eisen",
+    "fr": "Fer embryonnaire",
+    "es": "Hierro fetal",
+    "ru": "Утробное железо",
+    "pt-BR": "Ferro Embrionário"
+   }
+  },
+  {
+   "zh": "砂岩",
+   "names": {
+    "en": "Sandstone",
+    "zh-Hant": "砂岩",
+    "ja": "砂岩",
+    "ko": "사암",
+    "de": "Sandstein",
+    "fr": "Grès",
+    "es": "Arenisca",
+    "ru": "Песчаник",
+    "pt-BR": "Arenito"
+   }
+  },
+  {
+   "zh": "页岩",
+   "names": {
+    "en": "Shale",
+    "zh-Hant": "頁岩",
+    "ja": "頁岩",
+    "ko": "셰일",
+    "de": "Schiefer",
+    "fr": "Schiste",
+    "es": "Lutita",
+    "ru": "Сланец",
+    "pt-BR": "Folhelho"
+   }
+  },
+  {
+   "zh": "大理石",
+   "names": {
+    "en": "Marble",
+    "zh-Hant": "大理石",
+    "ja": "大理石",
+    "ko": "대리석",
+    "de": "Marmor",
+    "fr": "Marbre",
+    "es": "Mármol",
+    "ru": "Мрамор",
+    "pt-BR": "Mármore"
+   }
+  },
+  {
+   "zh": "玄武岩",
+   "names": {
+    "en": "Basalt",
+    "zh-Hant": "玄武岩",
+    "ja": "玄武岩",
+    "ko": "현무암",
+    "de": "Basalt",
+    "fr": "Basalte",
+    "es": "Basalto",
+    "ru": "Базальт",
+    "pt-BR": "Basalto"
+   }
+  },
+  {
+   "zh": "花岗岩",
+   "names": {
+    "en": "Granite",
+    "zh-Hant": "花崗岩",
+    "ja": "花崗岩",
+    "ko": "화강암",
+    "de": "Granit",
+    "fr": "Granit",
+    "es": "Granito",
+    "ru": "Гранит",
+    "pt-BR": "Granito"
+   }
+  },
+  {
+   "zh": "壑岩",
+   "names": {
+    "en": "Chasmstone",
+    "zh-Hant": "壑岩",
+    "ja": "壑岩",
+    "ko": "협곡암",
+    "de": "Ripplit",
+    "fr": "Ripplite",
+    "es": "Roca del Cañón",
+    "ru": "Хэянь",
+    "pt-BR": "Pedra do Abismo"
+   }
+  },
+  {
+   "zh": "浪花石",
+   "names": {
+    "en": "Spumestone",
+    "zh-Hant": "浪花石",
+    "ja": "浪花石",
+    "ko": "물결석",
+    "de": "Wellenstein",
+    "fr": "Pierre des vagues",
+    "es": "Piedra de Espuma",
+    "ru": "Волновой камень",
+    "pt-BR": "Pedra de Espuma"
+   }
+  },
+  {
+   "zh": "珊瑚岩",
+   "names": {
+    "en": "Coral Rock",
+    "zh-Hant": "珊瑚岩",
+    "ja": "サンゴ岩",
+    "ko": "산호암",
+    "de": "Korallenfels",
+    "fr": "Roche de corail",
+    "es": "Roca de Coral",
+    "ru": "Коралловая порода",
+    "pt-BR": "Rocha de Coral"
+   }
+  },
+  {
+   "zh": "冻土",
+   "names": {
+    "en": "Permafrost",
+    "zh-Hant": "凍土",
+    "ja": "凍土",
+    "ko": "동토",
+    "de": "Permafrost",
+    "fr": "Sol gelé",
+    "es": "Suelo Helado",
+    "ru": "Мерзлая почва",
+    "pt-BR": "Solo Congelado"
+   }
+  },
+  {
+   "zh": "坚冰",
+   "names": {
+    "en": "Hard Ice",
+    "zh-Hant": "堅冰",
+    "ja": "硬い氷",
+    "ko": "단단한 얼음",
+    "de": "Festes Eis",
+    "fr": "Glace compacte",
+    "es": "Hielo sólido",
+    "ru": "Прочный лёд",
+    "pt-BR": "Gelo Duro"
+   }
+  },
+  {
+   "zh": "黑曜石",
+   "names": {
+    "en": "Obsidian",
+    "zh-Hant": "黑曜石",
+    "ja": "黒曜石",
+    "ko": "흑요석",
+    "de": "Obsidian",
+    "fr": "Obsidienne",
+    "es": "Obsidiana",
+    "ru": "Обсидиан",
+    "pt-BR": "Obsidiana"
+   }
+  },
+  {
+   "zh": "石灰岩",
+   "names": {
+    "en": "Limestone",
+    "zh-Hant": "石灰岩",
+    "ja": "石灰岩",
+    "ko": "석회암",
+    "de": "Kalkstein",
+    "fr": "Calcaire",
+    "es": "Caliza",
+    "ru": "известняк",
+    "pt-BR": "Calcário"
+   }
+  },
+  {
+   "zh": "错时岩",
+   "names": {
+    "en": "Anachronite",
+    "zh-Hant": "錯時岩",
+    "ja": "時ずれ岩",
+    "ko": "시간이 어긋난 암석",
+    "de": "Zeitversatzgestein",
+    "fr": "Roche anachronique",
+    "es": "Roca anacrónica",
+    "ru": "Камень несовпадения времён",
+    "pt-BR": "Anacronita"
+   }
+  },
+  {
+   "zh": "动石",
+   "names": {
+    "en": "Quickstone",
+    "zh-Hant": "動石",
+    "ja": "動石",
+    "ko": "움직이는 돌",
+    "de": "Bewegter Stein",
+    "fr": "Pierre mouvante",
+    "es": "Piedra móvil",
+    "ru": "Живой камень",
+    "pt-BR": "Pedra Inquieta"
+   }
+  },
+  {
+   "zh": "石英岩",
+   "names": {
+    "en": "Quartzite",
+    "zh-Hant": "石英岩",
+    "ja": "珪岩",
+    "ko": "규암",
+    "de": "Quarzit",
+    "fr": "Quartzite",
+    "es": "Cuarcita",
+    "ru": "Кварцит",
+    "pt-BR": "Quartzito"
+   }
+  },
+  {
+   "zh": "片麻岩",
+   "names": {
+    "en": "Gneiss",
+    "zh-Hant": "片麻岩",
+    "ja": "片麻岩",
+    "ko": "편마암",
+    "de": "Gneis",
+    "fr": "Gneiss",
+    "es": "Gneis",
+    "ru": "Гнейс",
+    "pt-BR": "Gnaisse"
+   }
+  },
+  {
+   "zh": "橄榄岩",
+   "names": {
+    "en": "Peridotite",
+    "zh-Hant": "橄欖岩",
+    "ja": "かんらん岩",
+    "ko": "감람암",
+    "de": "Peridotit",
+    "fr": "Péridotite",
+    "es": "Peridotita",
+    "ru": "Перидотит",
+    "pt-BR": "Peridotito"
+   }
+  },
+  {
+   "zh": "刚玉岩",
+   "names": {
+    "en": "Corundum Rock",
+    "zh-Hant": "剛玉岩",
+    "ja": "コランダム岩",
+    "ko": "강옥암",
+    "de": "Korundgestein",
+    "fr": "Roche de corindon",
+    "es": "Roca de corindón",
+    "ru": "Корундовая порода",
+    "pt-BR": "Rocha de Coríndon"
+   }
+  },
+  {
+   "zh": "蛇纹岩",
+   "names": {
+    "en": "Serpentinite",
+    "zh-Hant": "蛇紋岩",
+    "ja": "蛇紋岩",
+    "ko": "사문암",
+    "de": "Serpentinit",
+    "fr": "Serpentinite",
+    "es": "Serpentinita",
+    "ru": "Серпентинит",
+    "pt-BR": "Serpentinito"
+   }
+  },
+  {
+   "zh": "星之垢",
+   "names": {
+    "en": "Stardross",
+    "zh-Hant": "星之垢",
+    "ja": "星の垢",
+    "ko": "별의 때",
+    "de": "Sternenkruste",
+    "fr": "Crasse d’étoile",
+    "es": "Costra estelar",
+    "ru": "Звёздный шлак",
+    "pt-BR": "Escória Estelar"
+   }
+  },
+  {
+   "zh": "蜕壳岩",
+   "names": {
+    "en": "Moultstone",
+    "zh-Hant": "蛻殼岩",
+    "ja": "抜け殻岩",
+    "ko": "탈피암",
+    "de": "Häutungsstein",
+    "fr": "Roche de mue",
+    "es": "Roca de muda",
+    "ru": "Камень линьки",
+    "pt-BR": "Pedra de Muda"
+   }
+  },
+  {
+   "zh": "解冻土",
+   "names": {
+    "en": "Thawed Soil",
+    "zh-Hant": "解凍土",
+    "ja": "解凍土",
+    "ko": "해동토",
+    "de": "Aufgetaute Erde",
+    "fr": "Sol dégelé",
+    "es": "Tierra descongelada",
+    "ru": "Оттаявшая почва",
+    "pt-BR": "Solo Descongelado"
+   }
+  },
+  {
+   "zh": "奇怪的肉",
+   "names": {
+    "en": "Peculiar Flesh",
+    "zh-Hant": "奇怪的肉",
+    "ja": "奇妙な肉",
+    "ko": "이상한 고기",
+    "de": "Seltsames Fleisch",
+    "fr": "Chair étrange",
+    "es": "carne extraña",
+    "ru": "странное мясо",
+    "pt-BR": "Carne Estranha"
+   }
+  },
+  {
+   "zh": "流形残余",
+   "names": {
+    "en": "Manifold Remnant",
+    "zh-Hant": "流形殘餘",
+    "ja": "多様体残渣",
+    "ko": "다양체 잔재",
+    "de": "Mannigfaltigkeitsrest",
+    "fr": "Résidu de variété",
+    "es": "Residuo de Flujo",
+    "ru": "Остаточное многообразие",
+    "pt-BR": "Remanescente de Variedade"
+   }
+  },
+  {
+   "zh": "原生质",
+   "names": {
+    "en": "Protoplasm",
+    "zh-Hant": "原生質",
+    "ja": "原形質",
+    "ko": "원형질",
+    "de": "Protoplasma",
+    "fr": "Protoplasme",
+    "es": "Protoplasma",
+    "ru": "Протоплазма",
+    "pt-BR": "Protoplasma"
+   }
+  },
+  {
+   "zh": "黑石",
+   "names": {
+    "en": "Blackstone",
+    "zh-Hant": "黑石",
+    "ja": "黒石",
+    "ko": "흑석",
+    "de": "Schwarzstein",
+    "fr": "Pierre noire",
+    "es": "Piedra negra",
+    "ru": "Чёрный камень",
+    "pt-BR": "Pedra Negra"
+   }
+  },
+  {
+   "zh": "苍青骨骼",
+   "names": {
+    "en": "Glaucous Bone",
+    "zh-Hant": "蒼青骨骼",
+    "ja": "蒼い骨格",
+    "ko": "창청색 뼈",
+    "de": "Blassblaue Knochen",
+    "fr": "Os céruléens",
+    "es": "Hueso azul verdoso",
+    "ru": "Лазурные кости",
+    "pt-BR": "Ossatura Azul-Pálida"
+   }
+  },
+  {
+   "zh": "寰茵之皮",
+   "names": {
+    "en": "Vasternity Hide",
+    "zh-Hant": "寰茵之皮",
+    "ja": "カンユインの皮",
+    "ko": "환인의 가죽",
+    "de": "Vasternity-Haut",
+    "fr": "Peau de Vasternité",
+    "es": "Piel de Vasternidad",
+    "ru": "Шкура Хуаньиня",
+    "pt-BR": "Pele de Vasternity"
+   }
+  },
+  {
+   "zh": "灰白骨骼",
+   "names": {
+    "en": "Ashen Bone",
+    "zh-Hant": "灰白骨骼",
+    "ja": "灰白色の骨格",
+    "ko": "회백색 뼈",
+    "de": "Grauweiße Knochen",
+    "fr": "Os gris pâle",
+    "es": "Hueso gris blanquecino",
+    "ru": "Серовато-белая кость",
+    "pt-BR": "Ossatura Acinzentada"
+   }
+  },
+  {
+   "zh": "增生物",
+   "names": {
+    "en": "Accretion",
+    "zh-Hant": "增生物",
+    "ja": "増生石",
+    "ko": "증식물",
+    "de": "Wucherung",
+    "fr": "Excroissance",
+    "es": "Excrecencia",
+    "ru": "Нарост",
+    "pt-BR": "Acreção"
+   }
+  },
+  {
+   "zh": "坚硬增生物",
+   "names": {
+    "en": "Hard Accretion",
+    "zh-Hant": "堅硬增生物",
+    "ja": "硬質の増生石",
+    "ko": "단단한 증식체",
+    "de": "Gehärteter Auswuchs",
+    "fr": "Excroissance dure",
+    "es": "Excrecencia dura",
+    "ru": "Твёрдый нарост",
+    "pt-BR": "Acreção Dura"
+   }
+  },
+  {
+   "zh": "致密增生物",
+   "names": {
+    "en": "Dense Accretion",
+    "zh-Hant": "緻密增生物",
+    "ja": "緻密な増生石",
+    "ko": "치밀한 증식물",
+    "de": "Dichte Wucherung",
+    "fr": "Excroissance dense",
+    "es": "Excrecencia densa",
+    "ru": "Плотный нарост",
+    "pt-BR": "Acreção Densa"
+   }
+  },
+  {
+   "zh": "绿玻璃块",
+   "names": {
+    "en": "Green Cullet",
+    "zh-Hant": "綠玻璃塊",
+    "ja": "緑のガラスの塊",
+    "ko": "녹색 유리 덩어리",
+    "de": "Grüner Glasblock",
+    "fr": "Bloc de verre vert",
+    "es": "Trozo de vidrio verde",
+    "ru": "Кусок зелёного стекла",
+    "pt-BR": "Bloco de Vidro Verde"
+   }
+  },
+  {
+   "zh": "棕玻璃块",
+   "names": {
+    "en": "Brown Cullet",
+    "zh-Hant": "棕玻璃塊",
+    "ja": "茶色のガラスの塊",
+    "ko": "갈색 유리 덩어리",
+    "de": "Brauner Glasblock",
+    "fr": "Bloc de verre brun",
+    "es": "Bloque de vidrio marrón",
+    "ru": "Кусок коричневого стекла",
+    "pt-BR": "Bloco de Vidro Marrom"
+   }
+  },
+  {
+   "zh": "紫玻璃块",
+   "names": {
+    "en": "Purple Cullet",
+    "zh-Hant": "紫玻璃塊",
+    "ja": "紫のガラスの塊",
+    "ko": "보라색 유리 덩어리",
+    "de": "Violettes Glasstück",
+    "fr": "Bloc de verre violet",
+    "es": "Bloque de vidrio violeta",
+    "ru": "Кусок фиолетового стекла",
+    "pt-BR": "Bloco de Vidro Roxo"
+   }
+  },
+  {
+   "zh": "红玻璃块",
+   "names": {
+    "en": "Red Cullet",
+    "zh-Hant": "紅玻璃塊",
+    "ja": "赤いガラスの塊",
+    "ko": "붉은 유리 덩어리",
+    "de": "Roter Glasblock",
+    "fr": "Bloc de verre rouge",
+    "es": "Trozo de vidrio rojo",
+    "ru": "Кусок красного стекла",
+    "pt-BR": "Bloco de Vidro Vermelho"
+   }
+  },
+  {
+   "zh": "蓝玻璃块",
+   "names": {
+    "en": "Blue Cullet",
+    "zh-Hant": "藍玻璃塊",
+    "ja": "青いガラス片",
+    "ko": "푸른 유리 덩어리",
+    "de": "Blaues Glasstück",
+    "fr": "Bloc de verre bleu",
+    "es": "Bloque de vidrio azul",
+    "ru": "Кусок синего стекла",
+    "pt-BR": "Bloco de Vidro Azul"
+   }
+  },
+  {
+   "zh": "黄玻璃块",
+   "names": {
+    "en": "Yellow Cullet",
+    "zh-Hant": "黃玻璃塊",
+    "ja": "黄色いガラス片",
+    "ko": "노란 유리 덩어리",
+    "de": "Gelbes Glasstück",
+    "fr": "Bloc de verre jaune",
+    "es": "Bloque de vidrio amarillo",
+    "ru": "Кусок жёлтого стекла",
+    "pt-BR": "Bloco de Vidro Amarelo"
+   }
+  },
+  {
+   "zh": "白玻璃块",
+   "names": {
+    "en": "White Glass Block",
+    "zh-Hant": "白玻璃塊",
+    "ja": "白いガラスの塊",
+    "ko": "흰 유리 덩어리",
+    "de": "Weißer Glasblock",
+    "fr": "Bloc de verre blanc",
+    "es": "Bloque de vidrio blanco",
+    "ru": "Кусок белого стекла",
+    "pt-BR": "Bloco de Vidro Branco"
+   }
+  }
+ ]
+}

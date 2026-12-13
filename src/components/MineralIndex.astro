@@ -1,0 +1,341 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import minerals from '../data/minerals.json';
+import i18n from '../data/minerals-i18n.json';
+import { mineralsUI, type LocaleKey } from '../i18n/minerals';
+
+interface Props {
+	locale: LocaleKey;
+}
+
+const { locale } = Astro.props;
+const ui = mineralsUI[locale];
+
+// 「无法打磨」不是刻面效果，而是矿石重量超过 300g 导致的不可切割状态。
+// 表里不把它当效果展示，改用页脚说明。
+const POLISH_NOTE: Record<string, string> = {
+	'zh-CN': '效果列显示「—」表示该矿无法打磨——原因是矿石重量超过 300 g，与刻面效果无关。',
+	en: 'An em dash in the effect column means the ore cannot be polished: its weight exceeds 300 g. This is not a facet effect.',
+	'zh-Hant': '效果欄顯示「—」表示該礦無法打磨——原因是礦石重量超過 300 g，與刻面效果無關。',
+	ja: '効果欄の「—」は研磨不可を意味します。原因は鉱石の重量が 300 g を超えていることで、ファセット効果とは関係ありません。',
+	ko: '효과 열의 —는 연마 불가를 뜻합니다. 원인은 광석 무게가 300 g을 초과하는 것이며 면 효과와는 무관합니다.',
+	de: 'Ein Gedankenstrich in der Effektspalte bedeutet „nicht polierbar“ — das Erz wiegt über 300 g. Das ist kein Schliffeffekt.',
+	fr: 'Un tiret dans la colonne effet signifie « non polissable » : le minerai pèse plus de 300 g. Ce n’est pas un effet de taille.',
+	es: 'Un guion en la columna de efecto significa que no se puede pulir: el mineral pesa más de 300 g. No es un efecto de facetado.',
+	ru: 'Прочерк в столбце эффекта означает, что минерал не полируется: его вес превышает 300 г. Это не эффект огранки.',
+	'pt-BR': 'Um travessão na coluna de efeito significa que não pode ser polido: o minério pesa mais de 300 g. Não é um efeito de lapidação.',
+};
+
+const CATEGORY_ORDER = [
+	'贵晶', '水晶', '金刚石', '刚玉', '类玉宝石',
+	'生体组织', '贵金属', '贱金属', '岩石', '异质', '废料',
+];
+
+// 名称/效果/类别的多语言名。中文直接用原值。
+const nameByZh = new Map<string, Record<string, string>>();
+for (const r of i18n.minerals as any[]) nameByZh.set(r.zh, r.names);
+
+function localName(zh: string): string {
+	if (locale === 'zh-CN') return zh;
+	return nameByZh.get(zh)?.[locale] ?? zh;
+}
+
+function localEffect(zh: string): string {
+	if (!zh) return '';
+	if (locale === 'zh-CN') return zh;
+	return (i18n.effects as any)[zh]?.[locale] ?? zh;
+}
+
+function localCategory(zh: string): string {
+	if (locale === 'zh-CN') return zh;
+	return (i18n.categories as any)[zh]?.[locale] ?? zh;
+}
+
+const grouped = new Map<string, typeof minerals>();
+for (const m of minerals) {
+	if (!grouped.has(m.category)) grouped.set(m.category, []);
+	grouped.get(m.category)!.push(m);
+}
+const categories = CATEGORY_ORDER.filter((c) => grouped.has(c));
+
+const LICENSE_ORDER = ['铜执照', '银执照', '金执照', '水晶执照', '祖母绿执照', '蓝宝石执照', '红宝石执照', '钻石执照', '大师执照'];
+
+// 执照短名也从本地化取（去掉“执照/ license”这类后缀的部分保持原样）
+const LIC_KEY = {
+	'铜执照': 'LicCopper',
+	'银执照': 'LicSilver',
+	'金执照': 'LicGold',
+} as Record<string, string>;
+
+function licenseShort(l: string) {
+	return l.replace('执照', '');
+}
+
+function searchText(m: (typeof minerals)[number]) {
+	const src = Object.values(m.sources).flat().join(' ');
+	return [
+		m.name, m.nameEn, localName(m.name), localCategory(m.category),
+		localEffect(m.effect), m.color, src,
+		m.special.join(' '), m.commission.join(' '), m.tempChanges.join(' '),
+	].join(' ').toLowerCase();
+}
+---
+
+<StarlightPage frontmatter={{ title: ui.title, description: ui.lead }}>
+	<p class="lede">{ui.lead}</p>
+
+	<div class="mineral-toolbar">
+		<input id="mineral-search" type="search" placeholder={ui.searchPlaceholder} aria-label={ui.searchPlaceholder} />
+		<select id="mineral-category" aria-label={ui.allCategories}>
+			<option value="">{ui.allCategories}（{minerals.length}）</option>
+			{categories.map((c) => (
+				<option value={c}>{localCategory(c)}（{grouped.get(c)!.length}）</option>
+			))}
+		</select>
+		<span id="mineral-count" class="mineral-count"></span>
+	</div>
+
+	<div class="mineral-table-wrap">
+		<table class="mineral-table">
+			<thead>
+				<tr>
+					<th class="sticky-col">{ui.cols.name}</th>
+					<th>{ui.cols.en}</th>
+					<th class="center">{ui.cols.grade}</th>
+					<th class="center" title={ui.cols.hard}>{ui.cols.hard}</th>
+					<th class="center" title={ui.cols.tough}>{ui.cols.tough}</th>
+					<th class="num">{ui.cols.price}</th>
+					<th>{ui.cols.color}</th>
+					<th>{ui.cols.effect}</th>
+					<th>{ui.cols.temp}</th>
+					<th>{ui.cols.sources}</th>
+				</tr>
+			</thead>
+			{categories.map((cat) => (
+				<tbody data-group={cat}>
+					<tr class="group-row">
+						<th colspan="10">
+							<span class="group-name">{localCategory(cat)}</span>
+							<span class="group-count">{grouped.get(cat)!.length} {ui.count}</span>
+							{ui.catNote[cat] && <span class="group-note">{ui.catNote[cat]}</span>}
+						</th>
+					</tr>
+					{grouped.get(cat)!.map((m) => (
+						<tr data-category={cat} data-search={searchText(m)}>
+							<td class="sticky-col name-cell">{localName(m.name)}</td>
+							<td class="en-cell">{m.nameEn}</td>
+							<td class="center">{m.grade.replace(' 级', '')}</td>
+							<td class="center num">{m.hardness}</td>
+							<td class="center num">{m.toughness}</td>
+							<td class="num">{m.unitPrice}</td>
+							<td class="color-cell">{m.color}</td>
+							<td class="effect-cell">{m.effect === '无法打磨' ? '—' : localEffect(m.effect)}</td>
+							<td class="temp-cell">
+								{m.tempChanges.map((t) => <div>{t}</div>)}
+							</td>
+							<td class="src-cell">
+								{LICENSE_ORDER.filter((l) => m.sources[l]).map((l) => (
+									<div>
+										<span class={`lic lic-${licenseShort(l)}`}>{licenseShort(l)}</span>
+										{m.sources[l].join('、')}
+									</div>
+								))}
+								{m.special.map((s) => <div class="special">{s}</div>)}
+								{m.commission.map((s) => <div class="commission">{s}</div>)}
+							</td>
+						</tr>
+					))}
+				</tbody>
+			))}
+		</table>
+		<p id="mineral-empty" class="mineral-empty" hidden>{ui.empty}</p>
+	</div>
+
+	<p class="source-note">{ui.note}</p>
+	<p class="source-note polish-note">{POLISH_NOTE[locale] ?? POLISH_NOTE['zh-CN']}</p>
+</StarlightPage>
+
+<style>
+	.lede {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		margin-block: 0 1rem;
+	}
+	.mineral-toolbar {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.75rem;
+		align-items: center;
+		margin-block: 1rem;
+	}
+	.mineral-toolbar input,
+	.mineral-toolbar select {
+		padding: 0.45rem 0.7rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.4rem;
+		background: var(--sl-color-bg-nav);
+		color: var(--sl-color-white);
+		font-size: var(--sl-text-sm);
+	}
+	.mineral-toolbar input {
+		min-width: 15rem;
+		flex: 1 1 15rem;
+	}
+	.mineral-count {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+		white-space: nowrap;
+	}
+	.mineral-table-wrap {
+		overflow-x: auto;
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+	}
+	.mineral-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.8rem;
+		line-height: 1.4;
+	}
+	.mineral-table th {
+		background: var(--sl-color-bg-nav);
+		text-align: left;
+		padding: 0.5rem 0.55rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		white-space: nowrap;
+		font-weight: 600;
+	}
+	.mineral-table thead th {
+		position: sticky;
+		top: 0;
+		z-index: 2;
+	}
+	.mineral-table td {
+		padding: 0.4rem 0.55rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		vertical-align: top;
+	}
+	.sticky-col {
+		position: sticky;
+		left: 0;
+		z-index: 1;
+		background: var(--sl-color-bg);
+		box-shadow: inset -1px 0 0 var(--sl-color-gray-6);
+	}
+	thead .sticky-col {
+		z-index: 3;
+		background: var(--sl-color-bg-nav);
+	}
+	tbody tr:hover .sticky-col {
+		background: var(--sl-color-gray-6);
+	}
+	.group-row th {
+		background: var(--sl-color-gray-6);
+		padding: 0.4rem 0.6rem;
+		border-block: 1px solid var(--sl-color-gray-5);
+		position: static;
+	}
+	.group-name {
+		font-weight: 700;
+		color: var(--sl-color-white);
+		margin-inline-end: 0.5rem;
+	}
+	.group-count {
+		color: var(--sl-color-gray-3);
+		font-weight: 400;
+		font-size: 0.85em;
+		margin-inline-end: 0.75rem;
+	}
+	.group-note {
+		color: var(--sl-color-gray-3);
+		font-weight: 400;
+		font-size: 0.85em;
+	}
+	.name-cell {
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	.en-cell {
+		color: var(--sl-color-gray-3);
+		font-size: 0.75rem;
+		white-space: nowrap;
+	}
+	.center { text-align: center; }
+	.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+	.color-cell { white-space: nowrap; }
+	.effect-cell { min-width: 7.5rem; }
+	.temp-cell {
+		min-width: 9rem;
+		color: var(--sl-color-gray-2);
+		font-size: 0.75rem;
+	}
+	.src-cell {
+		min-width: 12rem;
+		font-size: 0.75rem;
+		color: var(--sl-color-gray-2);
+	}
+	.src-cell div + div { margin-top: 0.1rem; }
+	.lic {
+		display: inline-block;
+		padding: 0 0.35em;
+		margin-inline-end: 0.35em;
+		border-radius: 0.25em;
+		font-size: 0.85em;
+		font-weight: 600;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-gray-1);
+		white-space: nowrap;
+	}
+	.lic-铜 { background: #8a5a3b33; color: #c98a5f; }
+	.lic-银 { background: #9aa3ad33; color: #c3ccd6; }
+	.lic-金 { background: #b8912a33; color: #e0b64a; }
+	.lic-水晶 { background: #6fb3d633; color: #8fd0f0; }
+	.lic-祖母绿 { background: #2f9e6b33; color: #5fd39a; }
+	.lic-蓝宝石 { background: #3b62c033; color: #7ba0f0; }
+	.lic-红宝石 { background: #c03b4a33; color: #f0808c; }
+	.lic-钻石 { background: #b9d6e033; color: #dff3fa; }
+	.lic-大师 { background: #a06fd633; color: #c9a3f0; }
+	.special { color: var(--sl-color-accent-high); }
+	.commission { color: var(--sl-color-gray-3); }
+	.mineral-empty {
+		padding: 1rem;
+		color: var(--sl-color-gray-3);
+	}
+	.source-note {
+		margin-top: 1.5rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+</style>
+
+<script>
+	const input = document.getElementById('mineral-search') as HTMLInputElement | null;
+	const select = document.getElementById('mineral-category') as HTMLSelectElement | null;
+	const countEl = document.getElementById('mineral-count');
+	const emptyEl = document.getElementById('mineral-empty');
+	const rows = Array.from(document.querySelectorAll<HTMLTableRowElement>('.mineral-table tbody tr[data-category]'));
+	const groups = Array.from(document.querySelectorAll<HTMLTableSectionElement>('tbody[data-group]'));
+
+	function apply() {
+		const q = (input?.value ?? '').trim().toLowerCase();
+		const cat = select?.value ?? '';
+		let visible = 0;
+		for (const row of rows) {
+			const hay = row.dataset.search ?? '';
+			const match = (!q || hay.includes(q)) && (!cat || row.dataset.category === cat);
+			row.hidden = !match;
+			if (match) visible++;
+		}
+		for (const body of groups) {
+			const g = body.dataset.group ?? '';
+			body.hidden = !rows.some((r) => r.dataset.category === g && !r.hidden);
+		}
+		if (countEl) countEl.textContent = `${visible} / ${rows.length}`;
+		if (emptyEl) emptyEl.hidden = visible !== 0;
+	}
+	input?.addEventListener('input', apply);
+	select?.addEventListener('change', apply);
+	apply();
+</script>
