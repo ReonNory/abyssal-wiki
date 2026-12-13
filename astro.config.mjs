@@ -164,6 +164,7 @@ export default defineConfig({
 					],
 				},
 				{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
+				{ label: '成就', translations: { en: 'Achievements' }, link: '/achievements' },
 				{ slug: 'changelog' },
 			],
 		}),
