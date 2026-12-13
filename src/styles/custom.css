@@ -33,3 +33,26 @@ samp {
 .num {
 	font-variant-numeric: tabular-nums;
 }
+
+/* 顶部搜索按钮：把「Ctrl K」换成回车（折角箭头）图标。
+   字体里没有 ↵ / ⏎ 这两个字形（思源宋体 CN 子集），所以用 SVG 遮罩画，
+   颜色跟随文字。快捷键本身在 astro.config.mjs 里被拦截掉了。 */
+button[data-open-modal] > kbd {
+	display: none;
+}
+@media (min-width: 50rem) {
+	button[data-open-modal]::after {
+		content: '';
+		width: 1.05em;
+		height: 1.05em;
+		margin-inline-start: auto;
+		background-color: currentColor;
+		opacity: 0.55;
+		-webkit-mask: var(--enter-icon) center / contain no-repeat;
+		mask: var(--enter-icon) center / contain no-repeat;
+	}
+}
+
+:root {
+	--enter-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 5v6a3 3 0 0 1-3 3H6'/%3E%3Cpath d='M10 9l-4 4 4 4'/%3E%3C/svg%3E");
+}

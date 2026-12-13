@@ -87,6 +87,12 @@ export default defineConfig({
 					tag: 'style',
 					content: SIDEBAR_ICON_CSS,
 				},
+				{
+					// 关掉 Ctrl+K / Cmd+K 唤起搜索弹窗的快捷键（用户 2026-12-13 要求）。
+					// 在捕获阶段拦下，早于 Starlight 自己的监听。
+					tag: 'script',
+					content: `document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&(e.key==='k'||e.key==='K')){e.preventDefault();e.stopImmediatePropagation();}},true);`,
+				},
 			],
 			// 侧边栏：珠宝匠常识（复刻游戏内图鉴，两节各自独立成页），矿物展开为分类
 			sidebar: [
