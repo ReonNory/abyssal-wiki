@@ -1,0 +1,209 @@
+[
+ {
+  "name": "万向节",
+  "en": "Relic_UniversalJoint",
+  "effect": "+15%",
+  "effectAttr": "矿石售价",
+  "effectValue": 1.15,
+  "hasEffectValue": true,
+  "desc": "由三重嵌套金属环构成的装置。学者推测，它可能是古代观测设备或导航仪器的一部分。"
+ },
+ {
+  "name": "人形陶偶",
+  "en": "Relic_ClayFigure",
+  "effect": "+6%",
+  "effectAttr": "委托完成奖金",
+  "effectValue": 1.06,
+  "hasEffectValue": true,
+  "desc": "外形似孩童般的陶质偶像，质地粗糙，表面残留少量烧制痕迹。据信出自红陶文明早期，用作某种祭祀或炼金仪式。虽然没有明确用途，但仍被部分收藏家视为不祥之物。"
+ },
+ {
+  "name": "信鼠脚环",
+  "en": "Relic_信鼠脚环",
+  "effect": "+1 天",
+  "effectAttr": "限时委托额外期限",
+  "effectValue": 1.0,
+  "hasEffectValue": true,
+  "desc": "用于标记信鼠的黄铜环，内侧刻着某个城市区段的编号，如今也模糊不清。\\n\\n信鼠是法顿霍姆百年前最为主流的通讯手段，如今只有极少数人还会训练信鼠。"
+ },
+ {
+  "name": "图腾·恸哭",
+  "en": "Relic_图腾恸哭",
+  "effect": "+30%",
+  "effectAttr": "破坏效率",
+  "effectValue": 1.3,
+  "hasEffectValue": true,
+  "desc": "形似月牙的黑石图腾。它所寄生的结构将变得尤为脆弱。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，肉体的崩解是一种殊胜的消融。"
+ },
+ {
+  "name": "图腾·纯洁",
+  "en": "Relic_图腾纯洁",
+  "effect": "+25%",
+  "effectAttr": "觉知污染抗性",
+  "effectValue": 0.25,
+  "hasEffectValue": true,
+  "desc": "头部裂作两半的人形图腾，能抑制矿石中腐化的传播。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，头颅的统治是一种绝望的暴政。"
+ },
+ {
+  "name": "嬗变核心",
+  "en": "Relic_嬗变核心",
+  "effect": "+15%",
+  "effectAttr": "全局售价",
+  "effectValue": 1.15,
+  "hasEffectValue": true,
+  "desc": "这种球体被认为是某种自动嬗变装置的核心，距今至少2000年，上一次断代灾害之前。\\n\\n球体由铅合金制成，重量异常。"
+ },
+ {
+  "name": "巨大的寰椎",
+  "en": "Relic_寰椎",
+  "effect": "特殊/无属性",
+  "effectAttr": "",
+  "effectValue": 0.0,
+  "hasEffectValue": false,
+  "desc": "有着热烈心跳的巨大类人生物寰椎，似乎在呼唤着什么。"
+ },
+ {
+  "name": "引擎部件",
+  "en": "Relic_引擎部件",
+  "effect": "+22%",
+  "effectAttr": "矿石工具使用速度",
+  "effectValue": 1.22,
+  "hasEffectValue": true,
+  "desc": "被蓝白色辐光烧蚀的陶瓷与金属混合部件，似乎是古代的引擎维护部件。"
+ },
+ {
+  "name": "心脏",
+  "en": "Relic_心脏",
+  "effect": "+35%",
+  "effectAttr": "工具耐久节约概率",
+  "effectValue": 0.35,
+  "hasEffectValue": true,
+  "desc": "“真正永恒、仁慈阴影、无边黑潭、万父之母，万母之父。”"
+ },
+ {
+  "name": "战争利刃",
+  "en": "Relic_ArrowHead",
+  "effect": "+7%",
+  "effectAttr": "矿石售价",
+  "effectValue": 1.07,
+  "hasEffectValue": true,
+  "desc": "是灭绝动物的利齿，还是人造武器的尖端，学界至今未能得出定论。"
+ },
+ {
+  "name": "标识物·I",
+  "en": "Relic_标识物1",
+  "effect": "+50%",
+  "effectAttr": "矿石鉴定速度",
+  "effectValue": 1.5,
+  "hasEffectValue": true,
+  "desc": "大图书馆向城市外投放的第一代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体为铁合金铸造，以抵御岩层的挤压。"
+ },
+ {
+  "name": "标识物·II",
+  "en": "Relic_标识物2",
+  "effect": "+100%",
+  "effectAttr": "矿石鉴定速度",
+  "effectValue": 2.0,
+  "hasEffectValue": true,
+  "desc": "大图书馆向城市外投放的第二代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n岩层活动愈发剧烈，故较第一代重点提升了结构强度，以提高回收率。"
+ },
+ {
+  "name": "标识物·III",
+  "en": "Relic_标识物3",
+  "effect": "+200%",
+  "effectAttr": "矿石鉴定速度",
+  "effectValue": 3.0,
+  "hasEffectValue": true,
+  "desc": "大图书馆向城市外投放的第三代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体结构再度加强，并增设了水汽与震动的测量机构。"
+ },
+ {
+  "name": "猫的头骨",
+  "en": "Relic_猫的头骨",
+  "effect": "+16%",
+  "effectAttr": "遗物售价",
+  "effectValue": 1.16,
+  "hasEffectValue": true,
+  "desc": "在法顿霍姆的无数种历史中，都有猫的存在。"
+ },
+ {
+  "name": "老旧的戒环",
+  "en": "Relic_老旧的戒环",
+  "effect": "+11%",
+  "effectAttr": "饰品售价",
+  "effectValue": 1.11,
+  "hasEffectValue": true,
+  "desc": "来自另一个时代的珠宝匠造物。"
+ },
+ {
+  "name": "蜕变蛹室",
+  "en": "Relic_蛹室",
+  "effect": "+22%",
+  "effectAttr": "消耗品使用节约概率",
+  "effectValue": 0.22,
+  "hasEffectValue": true,
+  "desc": "已经矿化的飞蛾蛹室，表面有一道深深的裂纹。"
+ },
+ {
+  "name": "角质护符·仁慈",
+  "en": "Relic_角质护符_仁慈",
+  "effect": "+22%",
+  "effectAttr": "工具耐久节约概率",
+  "effectValue": 0.22,
+  "hasEffectValue": true,
+  "desc": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“仁慈”。"
+ },
+ {
+  "name": "角质护符·消融",
+  "en": "Relic_角质护符_消融",
+  "effect": "+18%",
+  "effectAttr": "矿石工具加工范围",
+  "effectValue": 1.18,
+  "hasEffectValue": true,
+  "desc": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“消融”。"
+ },
+ {
+  "name": "角质护符·黑潭",
+  "en": "Relic_角质护符_黑潭",
+  "effect": "-25%",
+  "effectAttr": "加工耗时",
+  "effectValue": 0.75,
+  "hasEffectValue": true,
+  "desc": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“黑潭”。"
+ },
+ {
+  "name": "锈蚀的钥匙",
+  "en": "Relic_锈蚀的钥匙",
+  "effect": "+13%",
+  "effectAttr": "刻面宝石售价",
+  "effectValue": 1.13,
+  "hasEffectValue": true,
+  "desc": "从未有人找到与这类遗物相配的锁，不过这似乎并不影响它们的收藏价值。"
+ },
+ {
+  "name": "陶片",
+  "en": "Relic_陶片",
+  "effect": "+1 天",
+  "effectAttr": "矿潮与矿荒预报天数",
+  "effectValue": 1.0,
+  "hasEffectValue": true,
+  "desc": "陶器的残片，制成时间离我们并不久远。"
+ },
+ {
+  "name": "青铜铃铛",
+  "en": "Relic_钟",
+  "effect": "+9%",
+  "effectAttr": "矿石售价",
+  "effectValue": 1.09,
+  "hasEffectValue": true,
+  "desc": "钟形的小铃铛，发声的球体被泥浆糊住。"
+ },
+ {
+  "name": "齿轮",
+  "en": "Relic_齿轮",
+  "effect": "+3%",
+  "effectAttr": "矿石售价",
+  "effectValue": 1.03,
+  "hasEffectValue": true,
+  "desc": "形状完好的齿轮状金属部件。"
+ }
+]

@@ -1,0 +1,1641 @@
+{
+ "basePrices": [
+  600,
+  1200,
+  2200,
+  3800,
+  6000,
+  9000,
+  13000,
+  18000,
+  25000
+ ],
+ "specials": [
+  {
+   "clue": "能吞噬颜色的矿物",
+   "name": "红食色者",
+   "en": "RedChromavore",
+   "price": 15000,
+   "license": 6,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 4,
+   "note": ""
+  },
+  {
+   "clue": "会长出晶体的矿物",
+   "name": "丰饶晶母·紫水晶",
+   "en": "AmethystBroodstone",
+   "price": 6200,
+   "license": 4,
+   "guaranteed": true,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 8,
+   "note": ""
+  },
+  {
+   "clue": "会侵染旁边矿石的矿物",
+   "name": "腐化之母",
+   "en": "MotherOfCorruption",
+   "price": 92000,
+   "license": 6,
+   "guaranteed": false,
+   "repeatable": false,
+   "onceOnly": true,
+   "weight": 1.0,
+   "cooldownDays": 8,
+   "note": "腐化之母仅一次"
+  },
+  {
+   "clue": "会吞掉声音的矿物",
+   "name": "静默石",
+   "en": "HushStone",
+   "price": 3000,
+   "license": 4,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 4,
+   "note": ""
+  },
+  {
+   "clue": "挑食的、吞食颜色的矿物",
+   "name": "绿食色者",
+   "en": "GreenChromavore",
+   "price": 4200,
+   "license": 4,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 4,
+   "note": ""
+  },
+  {
+   "clue": "会让岩石结晶的矿物",
+   "name": "丰饶晶母·黄水晶",
+   "en": "CitrineBroodstone",
+   "price": 12000,
+   "license": 5,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 8,
+   "note": ""
+  },
+  {
+   "clue": "让明眼人目盲的矿物",
+   "name": "盲者烛",
+   "en": "BlindMansCandle",
+   "price": 8400,
+   "license": 5,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 4,
+   "note": ""
+  },
+  {
+   "clue": "能把贱金属变成金子的矿物",
+   "name": "点金石",
+   "en": "Touchstone",
+   "price": 60000,
+   "license": 6,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 8,
+   "note": ""
+  },
+  {
+   "clue": "会让贵金属褪色的矿物",
+   "name": "褪金石",
+   "en": "FadingGoldStone",
+   "price": 11000,
+   "license": 5,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 8,
+   "note": ""
+  },
+  {
+   "clue": "能把玻璃变成宝石的矿物",
+   "name": "析晶石",
+   "en": "CrystallizationStone",
+   "price": 18000,
+   "license": 5,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 8,
+   "note": ""
+  },
+  {
+   "clue": "会吞食邻近宝石的矿物",
+   "name": "饕餮",
+   "en": "Taotie",
+   "price": 138000,
+   "license": 8,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 9,
+   "note": ""
+  },
+  {
+   "clue": "能修补邻近矿石的矿物",
+   "name": "弥石",
+   "en": "MendingStone",
+   "price": 54000,
+   "license": 7,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 9,
+   "note": ""
+  },
+  {
+   "clue": "让时间难以辨认的岩石",
+   "name": "错时岩",
+   "en": "HourBane",
+   "price": 10000,
+   "license": 6,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 4,
+   "note": ""
+  },
+  {
+   "clue": "受压会迸发强光的矿物",
+   "name": "眩光晶",
+   "en": "Glarespar",
+   "price": 24000,
+   "license": 7,
+   "guaranteed": false,
+   "repeatable": true,
+   "onceOnly": false,
+   "weight": 1.0,
+   "cooldownDays": 5,
+   "note": ""
+  }
+ ],
+ "minerals": [
+  {
+   "name": "紫水晶",
+   "en": "Amethyst",
+   "cat": "水晶",
+   "lv": "1级",
+   "license": 1,
+   "basePrice": 600,
+   "qualityPrices": [
+    720,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "萤石",
+   "en": "Fluorite",
+   "cat": "水晶",
+   "lv": "1级",
+   "license": 1,
+   "basePrice": 600,
+   "qualityPrices": [
+    720,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "黄水晶",
+   "en": "Citrine",
+   "cat": "水晶",
+   "lv": "1级",
+   "license": 1,
+   "basePrice": 600,
+   "qualityPrices": [
+    720,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "尖晶石",
+   "en": "Spinel",
+   "cat": "贵晶",
+   "lv": "1级",
+   "license": 1,
+   "basePrice": 600,
+   "qualityPrices": [
+    720,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "蓝锆石",
+   "en": "BlueZircon",
+   "cat": "贵晶",
+   "lv": "1级",
+   "license": 1,
+   "basePrice": 600,
+   "qualityPrices": [
+    720,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "金色锆石",
+   "en": "GoldenZircon",
+   "cat": "贵晶",
+   "lv": "1级",
+   "license": 1,
+   "basePrice": 600,
+   "qualityPrices": [
+    720,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "雄黄",
+   "en": "Realgar",
+   "cat": "贵晶",
+   "lv": "1级",
+   "license": 1,
+   "basePrice": 600,
+   "qualityPrices": [
+    720,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "烟晶",
+   "en": "SmokyQuartz",
+   "cat": "水晶",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "磷灰石",
+   "en": "Apatite",
+   "cat": "水晶",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "地蜡",
+   "en": "Ozokerite",
+   "cat": "生体组织",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "焦油晶",
+   "en": "Pitchsugar",
+   "cat": "生体组织",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "绿松石",
+   "en": "Turquoise",
+   "cat": "类玉宝石",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "青金石",
+   "en": "Lapis",
+   "cat": "类玉宝石",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "朱砂",
+   "en": "Cinnabar",
+   "cat": "贵晶",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "橄榄石",
+   "en": "Olivine",
+   "cat": "贵晶",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "绿碧玺",
+   "en": "GreenTourmaline",
+   "cat": "贵晶",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "金红石",
+   "en": "Rutile",
+   "cat": "贵晶",
+   "lv": "2级",
+   "license": 2,
+   "basePrice": 1200,
+   "qualityPrices": [
+    1440,
+    null,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "绿食色者",
+   "en": "GreenChromavore",
+   "cat": "刚玉",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "静默石",
+   "en": "HushStone",
+   "cat": "刚玉",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "白水晶",
+   "en": "RockCrystal",
+   "cat": "水晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "科巴脂",
+   "en": "Copal",
+   "cat": "生体组织",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "黑玉",
+   "en": "Jet",
+   "cat": "生体组织",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "玛瑙",
+   "en": "Agate",
+   "cat": "类玉宝石",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "摩根石",
+   "en": "Morganite",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "方柱石",
+   "en": "Scapolite",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "暮蓝石",
+   "en": "Tanzanite",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "海蓝宝石",
+   "en": "Aquamarine",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "玫红碧玺",
+   "en": "PinkTourmaline",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "石榴石",
+   "en": "RedGarnet",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "紫牙乌",
+   "en": "Rhodolite",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "铬透辉石",
+   "en": "ChromeDiopside",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "锰铝榴石",
+   "en": "Spessartine",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "黄玉",
+   "en": "Topaz",
+   "cat": "贵晶",
+   "lv": "3级",
+   "license": 3,
+   "basePrice": 2200,
+   "qualityPrices": [
+    2640,
+    3300,
+    null
+   ],
+   "cooldownDays": 3
+  },
+  {
+   "name": "红宝石",
+   "en": "Ruby",
+   "cat": "刚玉",
+   "lv": "4级",
+   "license": 4,
+   "basePrice": 3800,
+   "qualityPrices": [
+    4560,
+    5700,
+    null
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "蓝宝石",
+   "en": "Sapphire",
+   "cat": "刚玉",
+   "lv": "4级",
+   "license": 4,
+   "basePrice": 3800,
+   "qualityPrices": [
+    4560,
+    5700,
+    null
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "丰饶晶母·紫水晶",
+   "en": "AmethystBroodstone",
+   "cat": "水晶",
+   "lv": "4级",
+   "license": 4,
+   "basePrice": 3800,
+   "qualityPrices": [
+    4560,
+    5700,
+    null
+   ],
+   "cooldownDays": 8
+  },
+  {
+   "name": "丰饶晶母·黄水晶",
+   "en": "CitrineBroodstone",
+   "cat": "水晶",
+   "lv": "4级",
+   "license": 4,
+   "basePrice": 3800,
+   "qualityPrices": [
+    4560,
+    5700,
+    null
+   ],
+   "cooldownDays": 8
+  },
+  {
+   "name": "闪电水晶",
+   "en": "Boltglass",
+   "cat": "水晶",
+   "lv": "4级",
+   "license": 4,
+   "basePrice": 3800,
+   "qualityPrices": [
+    4560,
+    5700,
+    null
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "红翡",
+   "en": "RedJadeite",
+   "cat": "类玉宝石",
+   "lv": "4级",
+   "license": 4,
+   "basePrice": 3800,
+   "qualityPrices": [
+    4560,
+    5700,
+    null
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "翡翠",
+   "en": "Jade",
+   "cat": "类玉宝石",
+   "lv": "4级",
+   "license": 4,
+   "basePrice": 3800,
+   "qualityPrices": [
+    4560,
+    5700,
+    null
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "祖母绿",
+   "en": "Emerald",
+   "cat": "贵晶",
+   "lv": "4级",
+   "license": 4,
+   "basePrice": 3800,
+   "qualityPrices": [
+    4560,
+    5700,
+    null
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "金绿宝石",
+   "en": "Chrysoberyl",
+   "cat": "贵晶",
+   "lv": "4级",
+   "license": 4,
+   "basePrice": 3800,
+   "qualityPrices": [
+    4560,
+    5700,
+    null
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "盲者烛",
+   "en": "BlindMansCandle",
+   "cat": "刚玉",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "蓝食色者",
+   "en": "BlueChromavore",
+   "cat": "刚玉",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "析晶石",
+   "en": "CrystallizationStone",
+   "cat": "水晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 8
+  },
+  {
+   "name": "硅铍石",
+   "en": "Phenakite",
+   "cat": "水晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "腐化之母",
+   "en": "MotherOfCorruption",
+   "cat": "水晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 8
+  },
+  {
+   "name": "褪金石",
+   "en": "FadingGoldStone",
+   "cat": "水晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 8
+  },
+  {
+   "name": "水兽香",
+   "en": "WaterbeastMusk",
+   "cat": "生体组织",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "火珊瑚",
+   "en": "FireCoral",
+   "cat": "生体组织",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "蓝珊瑚",
+   "en": "BlueCoral",
+   "cat": "生体组织",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "白玉",
+   "en": "WhiteJade",
+   "cat": "类玉宝石",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "开尔文石",
+   "en": "Kelvinite",
+   "cat": "贵晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "磷叶石",
+   "en": "Phosphophyllite",
+   "cat": "贵晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "红色绿柱石",
+   "en": "RedBeryl",
+   "cat": "贵晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "蓝锥石",
+   "en": "BlueBenitoite",
+   "cat": "贵晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "贵族黄玉",
+   "en": "ImperialTopaz",
+   "cat": "贵晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "霓蓝碧玺",
+   "en": "ParaibaTourmaline",
+   "cat": "贵晶",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "钻石",
+   "en": "Diamond",
+   "cat": "金刚石",
+   "lv": "5级",
+   "license": 5,
+   "basePrice": 6000,
+   "qualityPrices": [
+    7200,
+    9000,
+    12000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "红食色者",
+   "en": "RedChromavore",
+   "cat": "刚玉",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "丰饶晶母·白水晶",
+   "en": "RockCrystalBroodstone",
+   "cat": "水晶",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 8
+  },
+  {
+   "name": "天穹水晶",
+   "en": "Firmamentspar",
+   "cat": "水晶",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "蛰金",
+   "en": "DormantGold",
+   "cat": "水晶",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "血珀",
+   "en": "Bloodamber",
+   "cat": "生体组织",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "鳞粉结晶",
+   "en": "Scalespar",
+   "cat": "生体组织",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "俯首石",
+   "en": "Thrallstone",
+   "cat": "贵晶",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "告解石",
+   "en": "Shrivestone",
+   "cat": "贵晶",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "翠榴石",
+   "en": "Demantoid",
+   "cat": "贵晶",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "蓝方石",
+   "en": "Hauyne",
+   "cat": "贵晶",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "识宫青",
+   "en": "Shrineteal",
+   "cat": "贵晶",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "钴尖晶石",
+   "en": "CobaltSpinel",
+   "cat": "贵晶",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "粉色钻石",
+   "en": "PinkDiamond",
+   "cat": "金刚石",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "蓝钻石",
+   "en": "BlueDiamond",
+   "cat": "金刚石",
+   "lv": "6级",
+   "license": 6,
+   "basePrice": 9000,
+   "qualityPrices": [
+    10800,
+    13500,
+    18000
+   ],
+   "cooldownDays": 4
+  },
+  {
+   "name": "点金石",
+   "en": "Touchstone",
+   "cat": "水晶",
+   "lv": "7级",
+   "license": 7,
+   "basePrice": 13000,
+   "qualityPrices": [
+    15600,
+    19500,
+    26000
+   ],
+   "cooldownDays": 9
+  },
+  {
+   "name": "眩光晶",
+   "en": "Glarespar",
+   "cat": "水晶",
+   "lv": "7级",
+   "license": 7,
+   "basePrice": 13000,
+   "qualityPrices": [
+    15600,
+    19500,
+    26000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "金之梦",
+   "en": "DreamOfGold",
+   "cat": "水晶",
+   "lv": "7级",
+   "license": 7,
+   "basePrice": 13000,
+   "qualityPrices": [
+    15600,
+    19500,
+    26000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "第二城琥珀",
+   "en": "SecondCityAmber",
+   "cat": "生体组织",
+   "lv": "7级",
+   "license": 7,
+   "basePrice": 13000,
+   "qualityPrices": [
+    15600,
+    19500,
+    26000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "塔菲石",
+   "en": "Taaffeite",
+   "cat": "贵晶",
+   "lv": "7级",
+   "license": 7,
+   "basePrice": 13000,
+   "qualityPrices": [
+    15600,
+    19500,
+    26000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "斋戒石",
+   "en": "Savorbane",
+   "cat": "贵晶",
+   "lv": "7级",
+   "license": 7,
+   "basePrice": 13000,
+   "qualityPrices": [
+    15600,
+    19500,
+    26000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "硅硼镁铝矿",
+   "en": "Grandidierite",
+   "cat": "贵晶",
+   "lv": "7级",
+   "license": 7,
+   "basePrice": 13000,
+   "qualityPrices": [
+    15600,
+    19500,
+    26000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "铍镁晶石",
+   "en": "Musgravite",
+   "cat": "贵晶",
+   "lv": "7级",
+   "license": 7,
+   "basePrice": 13000,
+   "qualityPrices": [
+    15600,
+    19500,
+    26000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "绿钻石",
+   "en": "GreenDiamond",
+   "cat": "金刚石",
+   "lv": "7级",
+   "license": 7,
+   "basePrice": 13000,
+   "qualityPrices": [
+    15600,
+    19500,
+    26000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "帕帕拉恰",
+   "en": "Padparadscha",
+   "cat": "刚玉",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "矢车菊蓝宝石",
+   "en": "CornflowerSapphire",
+   "cat": "刚玉",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "鸽血红宝石",
+   "en": "PigeonBloodRuby",
+   "cat": "刚玉",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "弥石",
+   "en": "MendingStone",
+   "cat": "水晶",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 9
+  },
+  {
+   "name": "星腔水晶",
+   "en": "Starhollow",
+   "cat": "水晶",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "模仿者",
+   "en": "MimicStone",
+   "cat": "水晶",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "深渊之喉",
+   "en": "Abyssmaw",
+   "cat": "类玉宝石",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "水硅钾锂石",
+   "en": "Poudretteite",
+   "cat": "贵晶",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "硼铝石",
+   "en": "Jeremejevite",
+   "cat": "贵晶",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "第三城鎏晶",
+   "en": "ThirdCityGilt",
+   "cat": "贵晶",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "回归景",
+   "en": "Returnscape",
+   "cat": "金刚石",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "橙钻石",
+   "en": "OrangeDiamond",
+   "cat": "金刚石",
+   "lv": "8级",
+   "license": 8,
+   "basePrice": 18000,
+   "qualityPrices": [
+    21600,
+    27000,
+    36000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "一滴朱红",
+   "en": "DropOfVermilion",
+   "cat": "刚玉",
+   "lv": "9级",
+   "license": 9,
+   "basePrice": 25000,
+   "qualityPrices": [
+    30000,
+    37500,
+    50000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "跛行者舍利",
+   "en": "LimperRelic",
+   "cat": "水晶",
+   "lv": "9级",
+   "license": 9,
+   "basePrice": 25000,
+   "qualityPrices": [
+    30000,
+    37500,
+    50000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "饕餮",
+   "en": "Taotie",
+   "cat": "水晶",
+   "lv": "9级",
+   "license": 9,
+   "basePrice": 25000,
+   "qualityPrices": [
+    30000,
+    37500,
+    50000
+   ],
+   "cooldownDays": 9
+  },
+  {
+   "name": "寰茵之息",
+   "en": "BreathOfHuanyin",
+   "cat": "生体组织",
+   "lv": "10级",
+   "license": 9,
+   "basePrice": 25000,
+   "qualityPrices": [
+    30000,
+    37500,
+    50000
+   ],
+   "cooldownDays": 9
+  },
+  {
+   "name": "铅王泪",
+   "en": "LeadenKingsTear",
+   "cat": "贵晶",
+   "lv": "9级",
+   "license": 9,
+   "basePrice": 25000,
+   "qualityPrices": [
+    30000,
+    37500,
+    50000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "粉回归景",
+   "en": "PinkReturnscape",
+   "cat": "金刚石",
+   "lv": "9级",
+   "license": 9,
+   "basePrice": 25000,
+   "qualityPrices": [
+    30000,
+    37500,
+    50000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "红回归景",
+   "en": "RedReturnscape",
+   "cat": "金刚石",
+   "lv": "9级",
+   "license": 9,
+   "basePrice": 25000,
+   "qualityPrices": [
+    30000,
+    37500,
+    50000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "红钻石",
+   "en": "RedDiamond",
+   "cat": "金刚石",
+   "lv": "9级",
+   "license": 9,
+   "basePrice": 25000,
+   "qualityPrices": [
+    30000,
+    37500,
+    50000
+   ],
+   "cooldownDays": 5
+  },
+  {
+   "name": "蓝回归景",
+   "en": "BlueReturnscape",
+   "cat": "金刚石",
+   "lv": "9级",
+   "license": 9,
+   "basePrice": 25000,
+   "qualityPrices": [
+    30000,
+    37500,
+    50000
+   ],
+   "cooldownDays": 5
+  }
+ ]
+}

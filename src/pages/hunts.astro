@@ -1,74 +1,54 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import data from '../data/from-tool.json';
+import hunter from '../data/hunter-deep.json';
 
-const hints = data.clueHints;
+const specials = hunter.specials;
+const canonical = hunter.minerals;
 
-// 线索原文 -> 推测答案。标注 guess 的是按矿物效果描述反推的，未经游戏内验证。
-const ANSWER_MAP: Record<string, { mineral: string; guess: boolean; note?: string }> = {
-	'能吞噬颜色的矿物': { mineral: '色食者系列', guess: true, note: '红／蓝／绿食色者，具体是哪一种看描述侧重' },
-	'会长出晶体的矿物': { mineral: '析晶石', guess: true },
-	'会侵染旁边矿石的矿物': { mineral: '腐化之母', guess: true, note: '「侵染」对应腐化传播' },
-	'腐化之母仅一次': { mineral: '腐化之母', guess: false, note: '谜面直接点名' },
-	'会吞掉声音的矿物': { mineral: '静默石', guess: true },
-	'挑食的、吞食颜色的矿物': { mineral: '食色者系列', guess: true, note: '「挑食」暗示只吃特定颜色' },
-	'会让岩石结晶的矿物': { mineral: '析晶石', guess: true, note: '与「会长出晶体」区分点尚不明确' },
-	'让明眼人目盲的矿物': { mineral: '识宫青', guess: true, note: '也可能对应盲者烛' },
-	'能把贱金属变成金子的矿物': { mineral: '点金石', guess: true },
-	'会让贵金属褪色的矿物': { mineral: '褪金石', guess: true },
-	'能把玻璃变成宝石的矿物': { mineral: '模仿者', guess: true },
-	'会吞食邻近宝石的矿物': { mineral: '饕餮', guess: true },
-	'能修补邻近矿石的矿物': { mineral: '弥石', guess: true },
-	'让时间难以辨认的岩石': { mineral: '错时岩', guess: true },
-	'受压会迸发强光的矿物': { mineral: '眩光晶', guess: true },
-};
+const LIC = ['—', '铜', '银', '金', '水晶', '祖母绿', '蓝宝石', '红宝石', '钻石', '大师'];
+function licName(n: number) {
+	return LIC[n] ?? String(n);
+}
 
-const rows = hints.map((h: string) => ({
-	hint: h,
-	answer: ANSWER_MAP[h] ?? { mineral: '待补', guess: true },
-}));
-
-const confirmed = rows.filter((r: any) => !r.answer.guess).length;
+const minPrice = Math.min(...specials.map((s: any) => s.price));
+const maxPrice = Math.max(...specials.map((s: any) => s.price));
 ---
 
-<StarlightPage frontmatter={{ title: '矿物猎人线索', description: '矿物猎人的特殊线索谜面与对应矿物。' }}>
+<StarlightPage frontmatter={{ title: '矿物猎人', description: '特殊线索对照表、下单规则与常规名录。' }}>
 	<p class="lede">
-		矿物猎人会放出<strong>线索</strong>而不直接告诉你矿石名字，你得靠描述的矿物特性来猜。
-		共 {hints.length} 条，猜对才能下单。
+		矿物猎人给的是<strong>谜面</strong>，不直接报矿名。共 {specials.length} 条特殊线索，
+		加 {canonical.length} 条常规名录。猜对了才值得下单——谜面描述的是矿物的特性，不是外观。
 	</p>
 
-	<div class="stat-row">
-		<div class="stat">
-			<span class="stat-num">{hints.length}</span>
-			<span class="stat-label">特殊线索</span>
-		</div>
-		<div class="stat">
-			<span class="stat-num">{confirmed}</span>
-			<span class="stat-label">谜面已确认答案</span>
-		</div>
-		<div class="stat">
-			<span class="stat-num">{hints.length - confirmed}</span>
-			<span class="stat-label">推测答案，待游戏内验证</span>
-		</div>
-	</div>
-
-	<h2>线索对照</h2>
-	<p class="dim small">点开每一条看推测答案。标「推测」的还没有在游戏里核实过——猜错了会白花钱，建议先当参考。</p>
+	<h2>特殊线索对照</h2>
+	<p class="dim small">
+		以下为完整对照，数据来自社区查询工具内置表。价格区间 {minPrice.toLocaleString()} ~ {maxPrice.toLocaleString()}。
+	</p>
 
 	<div class="clue-list">
-		{rows.map((r: any, i: number) => (
+		{specials.map((s: any, i: number) => (
 			<details class="clue-item">
 				<summary>
 					<span class="clue-index">{String(i + 1).padStart(2, '0')}</span>
-					<span class="clue-hint">{r.hint}</span>
-					<span class={`clue-badge ${r.answer.guess ? 'guess' : 'confirmed'}`}>
-						{r.answer.guess ? '推测' : '已知'}
+					<span class="clue-hint">{s.clue}</span>
+					<span class="clue-price">{s.price.toLocaleString()}</span>
+					<span class={`clue-badge ${s.onceOnly ? 'once' : s.guaranteed ? 'guaranteed' : 'normal'}`}>
+						{s.onceOnly ? '仅一次' : s.guaranteed ? '保底' : '非保底'}
 					</span>
 				</summary>
 				<div class="clue-answer">
-					<span class="answer-label">对应矿物</span>
-					<span class="answer-name">{r.answer.mineral}</span>
-					{r.answer.note && <p class="answer-note">{r.answer.note}</p>}
+					<div class="answer-main">
+						<span class="answer-name">{s.name}</span>
+						<span class="answer-en">{s.en}</span>
+					</div>
+					<div class="answer-meta">
+						<span><b>执照</b> {licName(s.license)}</span>
+						<span><b>价格</b> {s.price.toLocaleString()}</span>
+						<span><b>冷却</b> {s.cooldownDays} 天</span>
+						<span><b>重量</b> {s.weight} g</span>
+						<span><b>可重复</b> {s.repeatable ? '是' : '否'}</span>
+					</div>
+					{s.note && <p class="answer-note">备注：{s.note}</p>}
 				</div>
 			</details>
 		))}
@@ -77,29 +57,67 @@ const confirmed = rows.filter((r: any) => !r.answer.guess).length;
 	<h2>下单规则</h2>
 	<div class="rule-grid">
 		<div class="rule-card">
-			<div class="rule-title">两种名录</div>
-			<p><strong>常规名录</strong>按执照列出可订购矿物、基础价与品质价；<strong>特殊线索</strong>是 14 条随机线索。</p>
-			<p class="dim">状态列只显示下单后的冷却时间。</p>
-		</div>
-		<div class="rule-card">
-			<div class="rule-title">冷却</div>
-			<p>按执照依次为 <strong>3 / 3 / 3 / 4 / 4 / 4 / 5 / 5 / 5 天</strong>。</p>
-			<p class="dim">与仓储联动的矿物额外 +4 天。</p>
+			<div class="rule-title">基础价递增</div>
+			<p>基础价按执照从 <strong>600</strong> 起，逐档到 <strong>25,000</strong>。</p>
+			<p class="dim">600 / 1200 / 2200 / 3800 / 6000 / 9000 / 13000 / 18000 / 25000</p>
 		</div>
 		<div class="rule-card">
 			<div class="rule-title">品质价</div>
 			<p>普通 <strong>+20%</strong>、优良 <strong>+50%</strong>、卓越 <strong>+100%</strong>。</p>
-			<p class="dim">未达到品质门槛时不给该档报价。</p>
+			<p class="dim">未达门槛的档位不给报价，显示为「—」。</p>
 		</div>
 		<div class="rule-card">
-			<div class="rule-title">保底</div>
-			<p>线索分「保底出现」与「非保底」。部分标注仅一次或不可重复。</p>
-			<p class="dim">保底不等于一定出你要的那颗，只是这条线索会稳定刷出。</p>
+			<div class="rule-title">冷却</div>
+			<p>常规名录按执照 <strong>3/3/3/4/4/4/5/5/5 天</strong>。</p>
+			<p class="dim">特殊线索的冷却单独设定，多在 4–9 天。</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">保底与次数</div>
+			<p><strong>保底</strong>指这条线索稳定刷出，不代表一定出你要的品质。</p>
+			<p class="dim">标「仅一次」的拿到后就再也刷不出来。</p>
 		</div>
 	</div>
 
+	<h2>常规名录（{canonical.length} 条）</h2>
+	<p class="dim small">按执照分组。品质价三档依次为普通 / 优良 / 卓越，「—」表示该档不开放。</p>
+
+	<div class="canon-wrap">
+		<table class="canon-table">
+			<thead>
+				<tr>
+					<th>矿物</th>
+					<th>英文名</th>
+					<th>类别</th>
+					<th>等级</th>
+					<th>执照</th>
+					<th>基础价</th>
+					<th>普通</th>
+					<th>优良</th>
+					<th>卓越</th>
+					<th>冷却</th>
+				</tr>
+			</thead>
+			<tbody>
+				{canonical.map((m: any) => (
+					<tr>
+						<td class="name-cell">{m.name}</td>
+						<td class="en-cell">{m.en}</td>
+						<td class="dim-cell">{m.cat}</td>
+						<td class="center">{m.lv}</td>
+						<td class="center">{licName(m.license)}</td>
+						<td class="num">{m.basePrice.toLocaleString()}</td>
+						<td class="num">{m.qualityPrices[0]?.toLocaleString() ?? '—'}</td>
+						<td class="num">{m.qualityPrices[1]?.toLocaleString() ?? '—'}</td>
+						<td class="num">{m.qualityPrices[2]?.toLocaleString() ?? '—'}</td>
+						<td class="num">{m.cooldownDays} 天</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</div>
+
 	<p class="source-note">
-		线索谜面来自社区查询工具的字符串表（2026-12-10）。除「腐化之母仅一次」外，其余答案均按矿物效果描述反推，请以游戏内实际对接结果为准。
+		数据来自社区查询工具内置的猎人数据表。线索与答案的对应关系为程序内硬编码，可信度高；具体到某一局的刷新结果仍以游戏内为准。
 	</p>
 </StarlightPage>
 
@@ -116,31 +134,6 @@ const confirmed = rows.filter((r: any) => !r.answer.guess).length;
 	.small {
 		font-size: var(--sl-text-xs);
 	}
-	.stat-row {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 1.5rem;
-		margin-block: 1rem 1.5rem;
-		padding: 0.9rem 1.1rem;
-		border: 1px solid var(--sl-color-gray-6);
-		border-radius: 0.5rem;
-		background: var(--sl-color-bg-nav);
-	}
-	.stat {
-		display: flex;
-		flex-direction: column;
-	}
-	.stat-num {
-		font-size: 1.6rem;
-		font-weight: 700;
-		color: var(--sl-color-white);
-		line-height: 1.1;
-	}
-	.stat-label {
-		font-size: var(--sl-text-xs);
-		color: var(--sl-color-gray-3);
-	}
-
 	.clue-list {
 		display: flex;
 		flex-direction: column;
@@ -175,44 +168,69 @@ const confirmed = rows.filter((r: any) => !r.answer.guess).length;
 		flex: 1;
 		font-size: var(--sl-text-sm);
 	}
+	.clue-price {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+		font-variant-numeric: tabular-nums;
+	}
 	.clue-badge {
 		font-size: 0.7rem;
 		padding: 0.1em 0.5em;
 		border-radius: 0.25em;
 		white-space: nowrap;
 	}
-	.clue-badge.guess {
-		background: #b8912a33;
-		color: #e0b64a;
+	.clue-badge.once {
+		background: #c03b4a33;
+		color: #f0808c;
 	}
-	.clue-badge.confirmed {
+	.clue-badge.guaranteed {
 		background: #2f9e6b33;
 		color: #5fd39a;
 	}
-	.clue-answer {
-		padding: 0.2rem 0.8rem 0.7rem 2.4rem;
-		font-size: var(--sl-text-sm);
-	}
-	.answer-label {
+	.clue-badge.normal {
+		background: var(--sl-color-gray-6);
 		color: var(--sl-color-gray-3);
-		font-size: var(--sl-text-xs);
-		margin-inline-end: 0.5rem;
+	}
+	.clue-answer {
+		padding: 0.2rem 0.8rem 0.75rem 2.4rem;
+	}
+	.answer-main {
+		display: flex;
+		align-items: baseline;
+		gap: 0.6rem;
 	}
 	.answer-name {
+		font-size: var(--sl-text-lg);
 		font-weight: 700;
 		color: var(--sl-color-accent-high);
 	}
-	.answer-note {
-		margin-block: 0.35rem 0;
-		color: var(--sl-color-gray-3);
+	.answer-en {
 		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.answer-meta {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem 1.1rem;
+		margin-block: 0.4rem 0;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-2);
+	}
+	.answer-meta b {
+		color: var(--sl-color-gray-3);
+		font-weight: 400;
+	}
+	.answer-note {
+		margin-block: 0.4rem 0;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
 	}
 
 	.rule-grid {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
 		gap: 0.9rem;
-		margin-block: 0.75rem;
+		margin-block: 0.75rem 1.5rem;
 	}
 	.rule-card {
 		border: 1px solid var(--sl-color-gray-6);
@@ -227,6 +245,56 @@ const confirmed = rows.filter((r: any) => !r.answer.guess).length;
 	.rule-title {
 		font-weight: 700;
 		color: var(--sl-color-white);
+	}
+
+	.canon-wrap {
+		overflow-x: auto;
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+	}
+	.canon-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.78rem;
+		line-height: 1.4;
+	}
+	.canon-table th {
+		background: var(--sl-color-bg-nav);
+		text-align: left;
+		padding: 0.5rem 0.55rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		white-space: nowrap;
+		position: sticky;
+		top: 0;
+	}
+	.canon-table td {
+		padding: 0.35rem 0.55rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		vertical-align: top;
+	}
+	.canon-table tbody tr:hover {
+		background: var(--sl-color-gray-6);
+	}
+	.name-cell {
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	.en-cell {
+		color: var(--sl-color-gray-3);
+		font-size: 0.75rem;
+		white-space: nowrap;
+	}
+	.dim-cell {
+		color: var(--sl-color-gray-3);
+		white-space: nowrap;
+	}
+	.center {
+		text-align: center;
+	}
+	.num {
+		text-align: right;
+		font-variant-numeric: tabular-nums;
+		white-space: nowrap;
 	}
 	.source-note {
 		margin-top: 2rem;

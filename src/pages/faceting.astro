@@ -1,122 +1,176 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import data from '../data/from-tool.json';
+import f from '../data/faceting-deep.json';
 
-const cuts = data.cuts;
-const effects = data.effects;
+const cuts = f.cuts;
+const tiers = f.tiers;
+const util = f.util;
+const stageNames = f.stages;
+const stageCosts = f.stageCosts;
 
-// 与刻面直接相关的那批效果
-const FACET_KEYS = ['完美切割连击加分', '宝石切割所需时间', '宝石切割出界或失误时的分数', '刻面完成加分', '心流', '心流积累效率', '心流连击数', '起手心流', '心流自动切割', '加工精确度', '破坏效率', '失误率', '加工耗时', '硬度等级', '韧度等级', '综合破坏效率'];
-const facetEffects = effects.filter((e: { zh: string }) => FACET_KEYS.includes(e.zh));
+// 每个体素档各切法的利用率排名（取前 3）
+const bestByTier = tiers.map((t: any, ti: number) => {
+	const arr = cuts.map((c: any, ci: number) => ({
+		cn: c.cn,
+		cls: c.cls,
+		gain: c.gain,
+		v: util[ci]?.[ti]?.v ?? 0,
+		m: util[ci]?.[ti]?.m ?? false,
+	}));
+	arr.sort((a: any, b: any) => b.v - a.v);
+	return { ...t, top: arr.slice(0, 3) };
+});
 
-const priceEffects = effects.filter((e: { zh: string }) => e.zh.includes('售价') || e.zh.includes('价格'));
-const otherEffects = effects.filter((e: { zh: string }) =>
-	!FACET_KEYS.includes(e.zh) && !e.zh.includes('售价') && !e.zh.includes('价格')
-);
+const maxUtil = Math.max(...util.flat().map((c: any) => c.v));
 ---
 
-<StarlightPage frontmatter={{ title: '刻面加工', description: '切法一览、评分规则、品质档位与刻面相关的加成效果。' }}>
+<StarlightPage frontmatter={{ title: '刻面加工', description: '切法增益、评分公式、品质倍率与矿石利用率矩阵。' }}>
 	<p class="lede">
-		刻面是把原石变成成品的唯一手段。决定收益的不是「切不切」，而是<strong>切得好不好</strong>——
-		分数低于基准线会打折，高于基准线最高约两倍。
+		决定收益的不是「切不切」，是<strong>切得好不好</strong>。刻法增益（Gain）和矿石利用率共同决定切后价，
+		评分再乘一个 0.1 ~ 2.0 的系数。<strong>70 分是基准</strong>。
 	</p>
 
-	<h2>评分是怎么算的</h2>
-
-	<div class="rule-grid">
-		<div class="rule-card">
-			<div class="rule-title">基准线</div>
-			<p><strong>70 分</strong>是基准。低于 70 分按比例打折，高于 70 分最高约 <strong>2 倍</strong>。</p>
-			<p class="dim">分界分数（break-even）会告诉你「切了也不如直卖」的分界点在哪。</p>
-		</div>
-		<div class="rule-card">
-			<div class="rule-title">硬性限制</div>
-			<p>杂质率 <strong>&gt; 5%</strong> 或腐化率 <strong>&gt; 10%</strong> 时<strong>不能切</strong>。</p>
-			<p class="dim">重量或利用率为 0 也不能切。</p>
-		</div>
-		<div class="rule-card">
-			<div class="rule-title">哪些加成会抵消</div>
-			<p>单价、品质、活化、纯度（杂质 ≤ 5%）在<strong>原矿价和切后价两边同乘</strong>，只改变金额，不改变「该不该切」的结论。</p>
-			<p class="dim">全局售价同时作用于两边时也会约掉。只有矿石售价 / 刻面宝石售价<strong>单独作用于一边</strong>时，才会改变结论。</p>
-		</div>
-		<div class="rule-card">
-			<div class="rule-title">输入参数</div>
-			<p>矿石大小（g）、单价、杂质率、破损率、腐化率、是否活化、品质、最高利用率、切法。</p>
-			<p class="dim">默认：10g / 杂质 0% / 利用率 50 或 70。</p>
-		</div>
+	<h2>评分系数</h2>
+	<div class="formula-box">
+		<div class="formula-line"><span class="f-label">70 分以下</span><code>系数 = 0.1 + 0.9 × 分数 / 70</code></div>
+		<div class="formula-line"><span class="f-label">70 分以上</span><code>0 → 1 的 Hermite 曲线，终点 2.0，末端斜率 0.01437 × 80.1</code></div>
+		<div class="formula-line"><span class="f-label">分数范围</span><code>0 ~ 150.1</code></div>
+	</div>
+	<div class="score-table">
+		<div><span>0 分</span><b>0.10</b></div>
+		<div><span>35 分</span><b>0.55</b></div>
+		<div><span>70 分</span><b>1.00</b></div>
+		<div><span>100 分</span><b>≈1.53</b></div>
+		<div><span>150 分</span><b>≈2.00</b></div>
 	</div>
 
-	<h2>品质档位</h2>
-	<div class="quality-row">
-		<span class="q q-0">粗劣</span>
-		<span class="q q-1">普通 <b>+20%</b></span>
-		<span class="q q-2">优良 <b>+50%</b></span>
-		<span class="q q-3">卓越 <b>+100%</b></span>
-		<span class="q q-4">完美</span>
-		<span class="q q-5">绝品</span>
-	</div>
-	<p class="dim small">前四档的售价倍率已确认，完美 / 绝品两档的倍率尚未验证。</p>
+	<h2>价格公式</h2>
+	<details open>
+		<summary>展开公式（含各系数）</summary>
+		<div class="formula-box">
+			<div class="formula-line">
+				<span class="f-label">原矿价</span>
+				<code>单价 × 重量<sup>1.3</sup> × 纯度<sup>3</sup> × (1−破损)<sup>3</sup> × (1−腐化)<sup>0.7</sup> × 品质倍率 × 活化 × (1+矿石售价)</code>
+			</div>
+			<div class="formula-line">
+				<span class="f-label">切后价</span>
+				<code>2 × 单价 × (重量×利用率)<sup>1.2</sup> × 纯度<sup>3</sup> × (1−破损)<sup>0.7</sup> × (1+刻面增益) × 活化 × 品质倍率 × (1+刻面宝石售价)</code>
+			</div>
+			<div class="formula-line">
+				<span class="f-label">最终售价</span>
+				<code>切后价 × 评分系数</code>
+			</div>
+		</div>
+		<ul class="note-list">
+			<li><strong>纯度</strong> = 1 − 杂质率。</li>
+			<li><strong>活化</strong>：活化状态取 2，否则取 1。</li>
+			<li>破损在原矿价里是<strong>三次方</strong>，在切后价里只有 <strong>0.7 次方</strong>——破损对「直接卖原矿」的打击更狠。</li>
+			<li>腐化只出现在原矿价里（0.7 次方），切后价不受腐化影响（腐化 &gt; 10% 直接禁止切割）。</li>
+			<li><strong>分界分数</strong>：让切后价追平原矿价所需的分数，程序用二分法求。若原矿/切后 ≤ 0.1 则「任意分数都赚」，≥ 2 则「切了不如直卖」。</li>
+		</ul>
+	</details>
 
-	<h2>切法一览（{cuts.length} 种）</h2>
-	<p class="dim small">
-		范围：初始 ~ 拓展Ⅱ。圆形玫瑰切与椭圆玫瑰切已下放到拓展Ⅱ，拓展Ⅲ及以上不收录。
-	</p>
-	<table class="cut-table">
+	<h2>品质倍率</h2>
+	<table class="mini-table">
 		<thead>
-			<tr>
-				<th>#</th>
-				<th>切法</th>
-				<th>英文名</th>
-			</tr>
+			<tr><th>品质</th><th>刻面计算倍率</th></tr>
 		</thead>
 		<tbody>
-			{cuts.map((c: { zh: string; en: string }, i: number) => (
+			<tr><td>粗劣</td><td class="num">×0.8</td></tr>
+			<tr><td>普通</td><td class="num">×1.0</td></tr>
+			<tr><td>优良</td><td class="num">×1.3</td></tr>
+			<tr><td>卓越</td><td class="num">×1.8</td></tr>
+			<tr><td>完美</td><td class="num">×2.5</td></tr>
+			<tr><td>绝品</td><td class="num">×6.0</td></tr>
+		</tbody>
+	</table>
+	<p class="warn">
+		注意：这是<strong>刻面计算</strong>用的倍率，和矿物猎人下单的「品质价」（普通 +20% / 优良 +50% / 卓越 +100%）<strong>不是一回事</strong>，别混用。
+	</p>
+
+	<h2>切法（{cuts.length} 种，含增益）</h2>
+	<p class="dim small">Gain 直接进切后价公式的 (1+增益) 项。解锁阶段：{stageNames.map((s: string, i: number) => `${s}（${stageCosts[i]}）`).join(' / ')}。</p>
+	<table class="cut-table">
+		<thead>
+			<tr><th>切法</th><th>类别</th><th>增益</th><th>解锁阶段</th><th>标识</th></tr>
+		</thead>
+		<tbody>
+			{cuts.map((c: any) => (
 				<tr>
-					<td class="num">{i + 1}</td>
-					<td class="cut-zh">{c.zh}</td>
-					<td class="cut-en">{c.en}</td>
+					<td class="cut-zh">{c.cn}</td>
+					<td class="center">{c.cls}</td>
+					<td class="num gain">+{Math.round(c.gain * 100)}%</td>
+					<td class="center">{stageNames[c.stage] ?? c.stage}</td>
+					<td class="short-cell">{c.short}</td>
 				</tr>
 			))}
 		</tbody>
 	</table>
 
-	<h2>刻面相关效果</h2>
-	<p class="dim small">这些效果出现在矿物、遗物或饰品上时，会直接影响刻面过程或评分。</p>
-	<div class="effect-grid">
-		{facetEffects.map((e: { zh: string; en: string }) => (
-			<div class="effect-item">
-				<span class="effect-zh">{e.zh}</span>
-				<span class="effect-en">{e.en}</span>
+	<h2>利用率矩阵</h2>
+	<p class="dim small">
+		每种切法在每种矿石体素档上的利用率（%）。<span class="m-on">高亮</span> = 形状匹配（M=true）。
+		最高 {maxUtil.toFixed(2)}%。表格可横向滚动，体素档列固定。
+	</p>
+	<div class="matrix-wrap">
+		<table class="matrix">
+			<thead>
+				<tr>
+					<th class="sticky-first">体素档</th>
+					{cuts.map((c: any) => <th class="vhead" title={`${c.cn}　增益 +${Math.round(c.gain * 100)}%`}>{c.cn.replace('切法', '').replace('切割法', '')}</th>)}
+				</tr>
+			</thead>
+			<tbody>
+				{tiers.map((t: any, ti: number) => (
+					<tr>
+						<td class="sticky-first tier-cell">{t.label}</td>
+						{cuts.map((c: any, ci: number) => {
+							const cell = util[ci]?.[ti];
+							return <td class={`num ${cell?.m ? 'm-on' : ''}`}>{cell ? cell.v.toFixed(1) : '—'}</td>;
+						})}
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</div>
+
+	<h2>每个体素档的最佳切法</h2>
+	<p class="dim small">利用率最高的前三名。注意增益高的切法（玫瑰切 +100%）利用率未必高，要综合看。</p>
+	<div class="best-grid">
+		{bestByTier.map((b: any) => (
+			<div class="best-card">
+				<div class="best-tier">{b.label}</div>
+				<ol class="best-list">
+					{b.top.map((t: any) => (
+						<li>
+							<span class="best-name">{t.cn}</span>
+							<span class="best-v">{t.v.toFixed(1)}%</span>
+							<span class="best-gain">+{Math.round(t.gain * 100)}%</span>
+						</li>
+					))}
+				</ol>
 			</div>
 		))}
 	</div>
 
-	<h2>价格类效果</h2>
-	<p class="dim small">判断「该不该切」时，只有<strong>单边生效</strong>的价格加成才会改变结论。</p>
-	<div class="effect-grid">
-		{priceEffects.map((e: { zh: string; en: string }) => (
-			<div class="effect-item">
-				<span class="effect-zh">{e.zh}</span>
-				<span class="effect-en">{e.en}</span>
-			</div>
-		))}
-	</div>
-
-	<h2>其余效果</h2>
-	<details>
-		<summary>展开全部 {otherEffects.length} 项</summary>
-		<div class="effect-grid">
-			{otherEffects.map((e: { zh: string; en: string }) => (
-				<div class="effect-item">
-					<span class="effect-zh">{e.zh}</span>
-					<span class="effect-en">{e.en}</span>
+	<h2>矿石形状</h2>
+	<p class="dim small">每种矿物在游戏里的实际矿石形态（重量 + 形状）。切法的利用率按这个形状查上面的矩阵。</p>
+	<div class="shape-grid">
+		{f.mineralsShape.map((m: any) => (
+			<div class="shape-card">
+				<div class="shape-name">{m.cn} <span class="shape-en">{m.en}</span></div>
+				<div class="shape-ores">
+					{m.ores.map((o: any) => (
+						<span class="ore-chip">{o.g}g · {o.shape}</span>
+					))}
 				</div>
-			))}
-		</div>
-	</details>
+			</div>
+		))}
+	</div>
 
 	<p class="source-note">
-		切法数据版本：2026-12-07。整理自社区查询工具的字符串表，可能不完整；游戏内实际数值以刻面台显示为准。
+		数据来自社区查询工具反编译后的内置表（切法 16 种 / 体素档 30 档 / 29 种矿物形状）。
+		这是该工具收录的范围，游戏内可能还有更多切法。
 	</p>
 </StarlightPage>
 
@@ -124,119 +178,235 @@ const otherEffects = effects.filter((e: { zh: string }) =>
 	.lede {
 		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-sm);
-		margin-block: 0 1.5rem;
-		max-width: 46rem;
+		margin-block: 0 1.25rem;
+		max-width: 48rem;
 	}
-	.dim {
-		color: var(--sl-color-gray-3);
-	}
-	.small {
-		font-size: var(--sl-text-xs);
-	}
-	.rule-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-		gap: 0.9rem;
-		margin-block: 1rem 1.5rem;
-	}
-	.rule-card {
+	.dim { color: var(--sl-color-gray-3); }
+	.small { font-size: var(--sl-text-xs); }
+	.center { text-align: center; }
+	.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+	.formula-box {
 		border: 1px solid var(--sl-color-gray-6);
 		border-radius: 0.5rem;
-		padding: 0.85rem 1rem;
 		background: var(--sl-color-bg-nav);
+		padding: 0.75rem 1rem;
+		margin-block: 0.75rem;
+		overflow-x: auto;
 	}
-	.rule-card p {
-		margin-block: 0.35rem 0;
-		font-size: var(--sl-text-sm);
+	.formula-line {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 0.75rem;
+		align-items: baseline;
+		padding-block: 0.3rem;
 	}
-	.rule-title {
-		font-weight: 700;
-		color: var(--sl-color-white);
-		margin-bottom: 0.25rem;
+	.f-label {
+		min-width: 5rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
 	}
-
-	.quality-row {
+	.formula-line code {
+		font-size: 0.78rem;
+		background: transparent;
+		padding: 0;
+	}
+	.score-table {
 		display: flex;
 		flex-wrap: wrap;
 		gap: 0.5rem;
-		margin-block: 0.75rem;
+		margin-block: 0.5rem 1rem;
 	}
-	.q {
-		padding: 0.3rem 0.7rem;
+	.score-table div {
+		display: flex;
+		flex-direction: column;
+		padding: 0.4rem 0.75rem;
+		border: 1px solid var(--sl-color-gray-6);
 		border-radius: 0.35rem;
-		font-size: var(--sl-text-sm);
-		background: var(--sl-color-gray-6);
+		background: var(--sl-color-bg-nav);
+		font-size: var(--sl-text-xs);
 	}
-	.q b {
+	.score-table b {
+		font-size: var(--sl-text-base);
 		color: var(--sl-color-accent-high);
+		font-variant-numeric: tabular-nums;
 	}
-	.q-0 { opacity: 0.7; }
-	.q-1 { border: 1px solid #9aa3ad66; }
-	.q-2 { border: 1px solid #6fb3d666; }
-	.q-3 { border: 1px solid #b8912a66; }
-	.q-4 { border: 1px solid #a06fd666; }
-	.q-5 { border: 1px solid #e0b64a; }
+	.note-list {
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.note-list li { margin-block: 0.25rem; }
+
+	.mini-table {
+		border-collapse: collapse;
+		font-size: var(--sl-text-sm);
+		margin-block: 0.5rem;
+	}
+	.mini-table th, .mini-table td {
+		padding: 0.3rem 0.9rem 0.3rem 0.5rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		text-align: left;
+	}
+	.mini-table th {
+		background: var(--sl-color-bg-nav);
+		font-size: var(--sl-text-xs);
+	}
+	.warn {
+		margin-block: 0.5rem 1rem;
+		padding: 0.6rem 0.9rem;
+		border-left: 3px solid #b8912a;
+		background: #b8912a14;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
 
 	.cut-table {
 		width: 100%;
 		border-collapse: collapse;
 		font-size: var(--sl-text-sm);
-		margin-block: 0.75rem;
+		margin-block: 0.5rem 1.5rem;
 	}
 	.cut-table th {
 		text-align: left;
-		padding: 0.45rem 0.6rem;
+		padding: 0.45rem 0.55rem;
 		border-bottom: 1px solid var(--sl-color-gray-5);
 		background: var(--sl-color-bg-nav);
 		white-space: nowrap;
+		font-size: var(--sl-text-xs);
 	}
 	.cut-table td {
-		padding: 0.35rem 0.6rem;
+		padding: 0.35rem 0.55rem;
 		border-bottom: 1px solid var(--sl-color-gray-6);
 	}
-	.cut-table tbody tr:hover {
-		background: var(--sl-color-gray-6);
-	}
-	.num {
+	.cut-table tbody tr:hover { background: var(--sl-color-gray-6); }
+	.cut-zh { font-weight: 600; white-space: nowrap; }
+	.gain { color: #5fd39a; font-weight: 700; }
+	.short-cell {
 		color: var(--sl-color-gray-3);
-		font-variant-numeric: tabular-nums;
-		width: 3rem;
-	}
-	.cut-zh {
-		font-weight: 600;
+		font-size: 0.72rem;
 		white-space: nowrap;
 	}
-	.cut-en {
-		color: var(--sl-color-gray-3);
-		font-size: var(--sl-text-xs);
+
+	.matrix-wrap {
+		overflow-x: auto;
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		max-height: 40rem;
+	}
+	.matrix {
+		border-collapse: collapse;
+		font-size: 0.7rem;
+	}
+	.matrix th, .matrix td {
+		padding: 0.2rem 0.35rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		white-space: nowrap;
+	}
+	.matrix thead th {
+		position: sticky;
+		top: 0;
+		background: var(--sl-color-bg-nav);
+		z-index: 2;
+		font-weight: 600;
+	}
+	.matrix .vhead {
+		writing-mode: vertical-rl;
+		text-orientation: mixed;
+		height: 8rem;
+		font-size: 0.68rem;
+	}
+	.sticky-first {
+		position: sticky;
+		left: 0;
+		z-index: 1;
+		background: var(--sl-color-bg);
+		box-shadow: inset -1px 0 0 var(--sl-color-gray-6);
+	}
+	.matrix thead .sticky-first {
+		z-index: 3;
+		background: var(--sl-color-bg-nav);
+	}
+	.tier-cell {
+		font-size: 0.7rem;
+		font-weight: 600;
+		color: var(--sl-color-gray-2);
+	}
+	.m-on {
+		background: #2f9e6b26;
+		color: #8ee0b8;
 	}
 
-	.effect-grid {
+	.best-grid {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
-		gap: 0.4rem 1rem;
+		gap: 0.6rem;
 		margin-block: 0.75rem;
 	}
-	.effect-item {
-		display: flex;
-		flex-direction: column;
-		padding: 0.35rem 0.6rem;
-		border-left: 2px solid var(--sl-color-gray-5);
+	.best-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		padding: 0.5rem 0.7rem;
+		background: var(--sl-color-bg-nav);
 	}
-	.effect-zh {
-		font-size: var(--sl-text-sm);
-	}
-	.effect-en {
+	.best-tier {
 		font-size: var(--sl-text-xs);
-		color: var(--sl-color-gray-3);
+		font-weight: 700;
+		color: var(--sl-color-white);
+		margin-bottom: 0.3rem;
 	}
-	details {
+	.best-list {
+		margin: 0;
+		padding-inline-start: 1.1rem;
+		font-size: var(--sl-text-xs);
+	}
+	.best-list li {
+		margin-block: 0.15rem;
+	}
+	.best-name { color: var(--sl-color-gray-2); }
+	.best-v {
+		margin-inline-start: 0.4rem;
+		font-variant-numeric: tabular-nums;
+		color: #8fd0f0;
+	}
+	.best-gain {
+		margin-inline-start: 0.4rem;
+		color: #5fd39a;
+		font-size: 0.72rem;
+	}
+
+	.shape-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+		gap: 0.6rem;
 		margin-block: 0.75rem;
 	}
-	summary {
-		cursor: pointer;
-		color: var(--sl-color-accent-high);
+	.shape-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		padding: 0.5rem 0.7rem;
+	}
+	.shape-name {
 		font-size: var(--sl-text-sm);
+		font-weight: 600;
+		margin-bottom: 0.3rem;
+	}
+	.shape-en {
+		font-size: 0.7rem;
+		color: var(--sl-color-gray-3);
+		font-weight: 400;
+	}
+	.shape-ores {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.25rem;
+	}
+	.ore-chip {
+		font-size: 0.68rem;
+		padding: 0.05rem 0.4rem;
+		border-radius: 0.25rem;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-gray-2);
+		white-space: nowrap;
 	}
 	.source-note {
 		margin-top: 2rem;

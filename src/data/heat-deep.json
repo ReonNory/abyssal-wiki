@@ -1,0 +1,932 @@
+{
+ "SandStone": [
+  {
+   "tempF": 650.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Shale": [
+  {
+   "tempF": 600.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Marble": [
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Basalt": [
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "物理效率变为 1"
+   ]
+  }
+ ],
+ "Granite": [
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "物理效率变为 0.8"
+   ]
+  },
+  {
+   "tempF": 1400.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Ripplite": [
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "硬度变为 3"
+   ]
+  },
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Seastone": [
+  {
+   "tempF": 750.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  }
+ ],
+ "Coral": [
+  {
+   "tempF": 600.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "FrostRock": [
+  {
+   "tempF": 250.0,
+   "effects": [
+    "转化为 解冻土"
+   ]
+  }
+ ],
+ "FirmIce": [
+  {
+   "tempF": 200.0,
+   "effects": [
+    "硬度变为 2"
+   ]
+  },
+  {
+   "tempF": 500.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "FleshRock": [
+  {
+   "tempF": 200.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 600.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "ForgedMetal": [
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "硬度变为 3"
+   ]
+  }
+ ],
+ "Gold": [
+  {
+   "tempF": 1050.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  }
+ ],
+ "Silver": [
+  {
+   "tempF": 1050.0,
+   "effects": [
+    "硬度变为 2"
+   ]
+  }
+ ],
+ "Pyrite": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Malachite": [
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Cinnabar": [
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "Amethyst": [
+  {
+   "tempF": 850.0,
+   "effects": [
+    "转化为 黄水晶"
+   ]
+  }
+ ],
+ "Topaz": [
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "硬度变为 6",
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1600.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Emerald": [
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Turquoise": [
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Agate": [
+  {
+   "tempF": 1050.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "SmokyQuartz": [
+  {
+   "tempF": 950.0,
+   "effects": [
+    "转化为 黄水晶"
+   ]
+  }
+ ],
+ "Obsidian": [
+  {
+   "tempF": 1050.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Lapis": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Olivine": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  }
+ ],
+ "ManifoldResidue": [
+  {
+   "tempF": 800.0,
+   "effects": [
+    "韧性变为 2",
+    "物理效率变为 0.7"
+   ]
+  },
+  {
+   "tempF": 1400.0,
+   "effects": [
+    "转化为 页岩"
+   ]
+  }
+ ],
+ "HushStone": [
+  {
+   "tempF": 1050.0,
+   "effects": [
+    "韧性变为 2"
+   ]
+  },
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Limestone": [
+  {
+   "tempF": 800.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Phosphophyllite": [
+  {
+   "tempF": 900.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Abyssmaw": [
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "韧性变为 4"
+   ]
+  },
+  {
+   "tempF": 1550.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Glarespar": [
+  {
+   "tempF": 1550.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Quickstone": [
+  {
+   "tempF": 800.0,
+   "effects": [
+    "韧性变为 2"
+   ]
+  },
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "转化为 页岩"
+   ]
+  }
+ ],
+ "LeadenKingsTear": [
+  {
+   "tempF": 1400.0,
+   "effects": [
+    "韧性变为 6"
+   ]
+  }
+ ],
+ "Shrivestone": [
+  {
+   "tempF": 1050.0,
+   "effects": [
+    "韧性变为 4"
+   ]
+  }
+ ],
+ "Thrallstone": [
+  {
+   "tempF": 1050.0,
+   "effects": [
+    "韧性变为 4"
+   ]
+  }
+ ],
+ "Savorbane": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "韧性变为 5"
+   ]
+  }
+ ],
+ "Realgar": [
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "WaterbeastMusk": [
+  {
+   "tempF": 250.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 650.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "Scalespar": [
+  {
+   "tempF": 750.0,
+   "effects": [
+    "崩解"
+   ]
+  },
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "Bloodamber": [
+  {
+   "tempF": 400.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "Pitchsugar": [
+  {
+   "tempF": 300.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 900.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "Jet": [
+  {
+   "tempF": 650.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1100.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "Ozokerite": [
+  {
+   "tempF": 160.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 850.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "Copal": [
+  {
+   "tempF": 250.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 850.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "BlueCoral": [
+  {
+   "tempF": 900.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Boltglass": [
+  {
+   "tempF": 1400.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Firmamentspar": [
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "SecondCityAmber": [
+  {
+   "tempF": 500.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "LimperRelic": [
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Aquamarine": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "硬度变为 3"
+   ]
+  }
+ ],
+ "Fluorite": [
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Morganite": [
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "硬度变为 4"
+   ]
+  }
+ ],
+ "Apatite": [
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Scapolite": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "WhiteJade": [
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "韧性变为 3"
+   ]
+  },
+  {
+   "tempF": 1550.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "RedJadeite": [
+  {
+   "tempF": 1050.0,
+   "effects": [
+    "韧性变为 3"
+   ]
+  },
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Quartzite": [
+  {
+   "tempF": 1050.0,
+   "effects": [
+    "物理效率变为 0.85"
+   ]
+  },
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Gneiss": [
+  {
+   "tempF": 800.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Peridotite": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "硬度变为 3"
+   ]
+  },
+  {
+   "tempF": 1550.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Corundumite": [
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "硬度变为 5",
+    "物理效率变为 0.45"
+   ]
+  }
+ ],
+ "Serpentinite": [
+  {
+   "tempF": 750.0,
+   "effects": [
+    "韧性变为 1"
+   ]
+  },
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Pallidbone": [
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "StarDross": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "韧性变为 4"
+   ]
+  },
+  {
+   "tempF": 1550.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Protoplasm": [
+  {
+   "tempF": 600.0,
+   "effects": [
+    "韧性变为 3",
+    "物理效率变为 0.6"
+   ]
+  },
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "Blackstone": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "韧性变为 3"
+   ]
+  }
+ ],
+ "Azurebone": [
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Rotmud": [
+  {
+   "tempF": 350.0,
+   "effects": [
+    "分解"
+   ]
+  }
+ ],
+ "Moltstone": [
+  {
+   "tempF": 800.0,
+   "effects": [
+    "韧性变为 2"
+   ]
+  },
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "VasternityHide": [
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "硬度变为 5"
+   ]
+  }
+ ],
+ "Stonebloom": [
+  {
+   "tempF": 650.0,
+   "effects": [
+    "物理效率变为 0.8"
+   ]
+  },
+  {
+   "tempF": 1150.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "HardenedStonebloom": [
+  {
+   "tempF": 800.0,
+   "effects": [
+    "硬度变为 3",
+    "物理效率变为 0.6"
+   ]
+  },
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "DenseStonebloom": [
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "硬度变为 4",
+    "物理效率变为 0.5"
+   ]
+  },
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "GreenGlassChunk": [
+  {
+   "tempF": 900.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "BrownGlassChunk": [
+  {
+   "tempF": 900.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "PurpleGlassChunk": [
+  {
+   "tempF": 900.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "RedGlassChunk": [
+  {
+   "tempF": 900.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "BlueGlassChunk": [
+  {
+   "tempF": 900.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "YellowGlassChunk": [
+  {
+   "tempF": 900.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Platinum": [
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "韧性变为 2"
+   ]
+  }
+ ],
+ "ThirdCityAlloy": [
+  {
+   "tempF": 1300.0,
+   "effects": [
+    "硬度变为 4"
+   ]
+  }
+ ],
+ "Magnetite": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "硬度变为 3"
+   ]
+  }
+ ],
+ "Wombiron": [
+  {
+   "tempF": 1000.0,
+   "effects": [
+    "韧性变为 3"
+   ]
+  },
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "ChromeDiopside": [
+  {
+   "tempF": 1400.0,
+   "effects": [
+    "硬度变为 5"
+   ]
+  }
+ ],
+ "Demantoid": [
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Hauyne": [
+  {
+   "tempF": 1200.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Poudretteite": [
+  {
+   "tempF": 1450.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "Starhollow": [
+  {
+   "tempF": 1550.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "ThawedSoil": [
+  {
+   "tempF": 650.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ],
+ "WhiteGlassChunk": [
+  {
+   "tempF": 900.0,
+   "effects": [
+    "崩解"
+   ]
+  }
+ ]
+}
