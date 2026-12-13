@@ -162,7 +162,13 @@ const TIER_COL: Record<string, string> = {
 
 	{forge && (
 		<section class="forge">
-			<h2>{forge.title}</h2>
+			<h2 class="forge-title">
+				{forge.title}
+				<span
+					class="forge-icon"
+					style={`--icon:url('${BASE}/icons/facet-table.png')`}
+					aria-hidden="true"></span>
+			</h2>
 			<p class="dim small">{forge.desc}</p>
 
 			<h3>{forge.cuts.title}</h3>
@@ -474,6 +480,22 @@ const TIER_COL: Record<string, string> = {
 	/* ── 宝石刻面台（三条升级线）── */
 	.forge { margin-block: 2rem 2.5rem; }
 	.forge h2 { margin-block: 0 0.35rem; }
+	/* 刻面台标题后面挂游戏里的设备线稿（T_HouseUpgrade_刻面机_白线透明），
+	   白色线条做 mask、用 currentColor 上色，跟着主题走 */
+	.forge-title {
+		display: flex;
+		align-items: center;
+		gap: 0.55rem;
+	}
+	.forge-icon {
+		display: inline-block;
+		width: 1.35em;
+		height: 1.35em;
+		background-color: var(--sl-color-text-accent);
+		-webkit-mask: var(--icon) center / contain no-repeat;
+		mask: var(--icon) center / contain no-repeat;
+		opacity: 0.9;
+	}
 	.forge h3 {
 		margin-block: 1.8rem 0.3rem;
 		font-size: 1.05rem;
