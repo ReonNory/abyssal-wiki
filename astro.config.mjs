@@ -93,7 +93,14 @@ export default defineConfig({
 				{ label: '赌石与货源', translations: { en: 'Ore sources' }, link: '/ores' },
 				{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
 				{ label: '矿物猎人', translations: { en: 'Mineral hunter' }, link: '/hunts' },
-				{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
+				{
+					label: '异物',
+					translations: { en: 'Anomalies' },
+					items: [
+						{ label: '矿石异象', translations: { en: 'Ore anomalies' }, link: '/minerals#cat-异质' },
+						{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
+					],
+				},
 				{ slug: 'changelog' },
 			],
 		}),
