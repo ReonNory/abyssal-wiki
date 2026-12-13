@@ -1,0 +1,50 @@
+---
+// 分类页的标题头：大字标题 + 游戏里的图标。
+// 矿物分类页（MineralIndex）自绘的那一套还带数量和备注，结构不同，没有共用这个组件。
+//
+// 注意：Starlight 自动生成的 h1 和组件内容不在同一个容器里，没法靠 CSS 并排，
+// 所以这里自绘 h1，并在 MineralIndex.astro 的全局样式块里把自动 h1 藏掉
+// （规则是 body:has(.cat-header)，对所有用这个头的页面生效）。
+interface Props {
+	title: string;
+	/** public/icons 下的文件名，不带扩展名（oddities / relic …） */
+	icon: string;
+}
+
+const { title, icon } = Astro.props;
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<header class="cat-header">
+	<h1 class="cat-title">{title}</h1>
+	<img class="cat-icon" src={`${BASE}/icons/${icon}.png`} alt="" width="52" height="52" />
+</header>
+
+<style>
+	.cat-header {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.9rem;
+		margin-block: 0 1.25rem;
+		padding-bottom: 0.7rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+	}
+	/* Starlight 会给元素加 margin-top，会把图标顶偏 */
+	.cat-header > * {
+		margin-block: 0;
+	}
+	.cat-title {
+		margin: 0;
+		font-size: 2.6rem;
+		font-weight: 700;
+		line-height: 1.15;
+		color: var(--sl-color-white);
+	}
+	.cat-icon {
+		width: 52px;
+		height: 52px;
+		object-fit: contain;
+		opacity: 0.92;
+	}
+</style>

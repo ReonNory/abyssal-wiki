@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import CategoryHeader from './CategoryHeader.astro';
 import data from '../data/anomalies.json';
 
 interface Props { locale: string }
@@ -101,6 +102,7 @@ const groups = ['附着', '器官', '赘生'].filter((g) => items.some((it) => i
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
+	<CategoryHeader title={ui.title} icon="oddities" />
 	<p class="lede">{ui.lede}</p>
 
 	{groups.map((g) => (

@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import CategoryHeader from './CategoryHeader.astro';
 import relics from '../data/relics-deep.json';
 import i18n from '../data/relics-i18n.json';
 import { relicsUI, type LocaleKey } from '../i18n/relics';
@@ -66,6 +67,7 @@ const sortedGroups = [...groups.entries()]
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede(relics.length) }}>
+	<CategoryHeader title={ui.title} icon="relic" />
 	<p class="lede">{ui.lede(relics.length)}</p>
 
 	<h2>{ui.sectionTitle}</h2>

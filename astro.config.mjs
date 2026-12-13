@@ -13,12 +13,23 @@ import { MINERAL_CATEGORIES } from './src/data/mineral-categories.js';
 const SITE_URL = process.env.SITE_URL;
 const SITE_BASE = process.env.SITE_BASE;
 
-// 侧边栏矿物分类的小图标：Starlight 的侧边栏项不支持插图，
-// 只能按 href 后缀匹配加 ::after。URL 必须带上 base 前缀，所以在这里拼 CSS。
-const SIDEBAR_ICON_CSS = MINERAL_CATEGORIES.map((c) => {
-	const url = `${SITE_BASE || ''}/icons/minerals/${c.slug}.png`;
+// 侧边栏的图标：Starlight 的侧边栏项不支持插图，只能按 href 后缀匹配加 ::after。
+// URL 必须带上 base 前缀，所以在这里拼 CSS。
+// 矿物 11 个大类来自 MINERAL_CATEGORIES；矿石异象和遗物是两个单独条目，
+// 图标素材同样是游戏 UIMisc/Texture 里解的（见 scripts/extract-ui-icon.py）。
+const SIDEBAR_ICONS = [
+	...MINERAL_CATEGORIES.map((c) => ({
+		href: `/minerals/${c.slug}`,
+		icon: `/icons/minerals/${c.slug}.png`,
+	})),
+	{ href: '/anomalies', icon: '/icons/oddities.png' },
+	{ href: '/relics', icon: '/icons/relic.png' },
+];
+
+const SIDEBAR_ICON_CSS = SIDEBAR_ICONS.map(({ href, icon }) => {
+	const url = `${SITE_BASE || ''}${icon}`;
 	return (
-		`nav a[href$="/minerals/${c.slug}"]::after{` +
+		`nav a[href$="${href}"]::after{` +
 		`content:"";display:inline-block;width:13px;height:13px;` +
 		`margin-inline-start:.45em;vertical-align:-2px;opacity:.8;` +
 		`background:url("${url}") center/contain no-repeat}`

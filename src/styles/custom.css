@@ -171,6 +171,14 @@ button[data-open-modal] > kbd {
 	opacity: 0.9;
 }
 
+/* 分类页（矿物分类 / 矿石异象 / 遗物）用自绘的 .cat-title 和图标，
+   这里把 Starlight 自动生成的 h1 藏掉，免得出现两个标题。
+   这条规则原来写在 MineralIndex.astro 的 <style is:global> 里——但那个样式块只随组件
+   一起打包，其他页面借不到，所以挪到全站样式表。 */
+body:has(.cat-header) .sl-container > h1:not(.cat-title) {
+	display: none;
+}
+
 /* 语言选择器前面那个图标：Starlight 自带的是「文/A」的翻译符号，
    换成游戏里的星球图标（T_Icon_World，解包见 scripts/extract-world-icon.py）。
    做法和站名后那个书图标一致：白色剪影用 mask 上色，跟随 currentColor。 */

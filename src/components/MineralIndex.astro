@@ -202,10 +202,8 @@ function searchText(m: (typeof minerals)[number]) {
 	body:has(.mineral-page) {
 		--sl-content-width: 118rem;
 	}
-	/* 分类页用自绘的 .cat-title，把 Starlight 自动生成的 h1 藏掉，避免出现两个标题 */
-	body:has(.cat-header) .sl-container > h1:not(.cat-title) {
-		display: none;
-	}
+	/* 「隐藏 Starlight 自动 h1」那条规则挪到 src/styles/custom.css 了——
+	   写在这个组件的全局样式块里，只有矿物页能拿到，矿石异象和遗物页借不到 */
 </style>
 
 <style>
