@@ -41,6 +41,16 @@ def split_lines(text):
     return [p.strip() for p in re.split(r"[\r\n]+", text) if p.strip()]
 
 
+# 表格里用的是旧称呼，游戏本地化里叫「玉石商人」（与 build-merchants.py 的 ALIAS 保持一致）
+ALIAS = {"玉石与颜料商人": "玉石商人"}
+
+
+def alias(s):
+    for k, v in ALIAS.items():
+        s = s.replace(k, v)
+    return s
+
+
 for ws in wb.worksheets:
     current_category = ""
     for row in ws.iter_rows(values_only=True):
@@ -56,7 +66,7 @@ for ws in wb.worksheets:
         for offset, lic in enumerate(LICENSE_COLS):
             vals = split_lines(cell(row, 8 + offset))
             if vals:
-                sources[lic] = vals
+                sources[lic] = [alias(v) for v in vals]
 
         records.append({
             "sheet": ws.title,
@@ -70,8 +80,8 @@ for ws in wb.worksheets:
             "color": cell(row, 6),
             "effect": cell(row, 7),
             "sources": sources,
-            "special": split_lines(cell(row, 17)),
-            "commission": split_lines(cell(row, 18)),
+            "special": [alias(v) for v in split_lines(cell(row, 17))],
+            "commission": [alias(v) for v in split_lines(cell(row, 18))],
             "tempChanges": split_lines(cell(row, 19)),
         })
 
