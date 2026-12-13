@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import CategoryHeader from './CategoryHeader.astro';
 import data from '../data/codex.json';
 
 interface Props {
@@ -69,6 +70,9 @@ const pageTitle = section
 
 <StarlightPage frontmatter={{ title: pageTitle, description: lede }}>
 	<div class="codex-page">
+		{/* 单节模式（/lapidary/mineral、/lapidary/other）自绘标题 + 显微镜图标，
+		    和矿物分类页、矿石异象、遗物保持一致的头部 */}
+		{section && <CategoryHeader title={pageTitle} icon="microscope" />}
 		<p class="lede">{lede}</p>
 
 		{sections.map((s, si) => (

@@ -22,6 +22,9 @@ const SIDEBAR_ICONS = [
 		href: `/minerals/${c.slug}`,
 		icon: `/icons/minerals/${c.slug}.png`,
 	})),
+	// 珠宝匠常识下面两节用同一个显微镜图标（游戏图鉴里这本书就是这么标的）
+	{ href: '/lapidary/mineral', icon: '/icons/microscope.png' },
+	{ href: '/lapidary/other', icon: '/icons/microscope.png' },
 	{ href: '/anomalies', icon: '/icons/oddities.png' },
 	{ href: '/relics', icon: '/icons/relic.png' },
 ];
