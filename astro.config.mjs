@@ -94,7 +94,7 @@ export default defineConfig({
 					label: '异物',
 					translations: { en: 'Anomalies' },
 					items: [
-						{ label: '矿石异象', translations: { en: 'Ore anomalies' }, link: '/minerals#cat-异质' },
+						{ label: '矿石异象', translations: { en: 'Ore anomalies' }, link: '/anomalies' },
 						{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
 					],
 				},

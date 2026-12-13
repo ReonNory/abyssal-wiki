@@ -1,0 +1,12 @@
+---
+import AnomalyIndex from '../../components/AnomalyIndex.astro';
+
+export function getStaticPaths() {
+	const langs = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+	return langs.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as string;
+---
+
+<AnomalyIndex locale={lang} />

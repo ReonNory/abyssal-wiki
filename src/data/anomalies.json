@@ -1,0 +1,179 @@
+{
+ "langs": [
+  "en",
+  "zh-Hant",
+  "ja",
+  "ko",
+  "de",
+  "fr",
+  "es",
+  "ru",
+  "pt-BR"
+ ],
+ "items": [
+  {
+   "zh": "矿石杜鹃",
+   "en": "Ore Azalea",
+   "names": {
+    "en": "Ore Azalea",
+    "zh-Hant": "礦石杜鵑",
+    "ja": "鉱石ツツジ",
+    "ko": "광석 진달래",
+    "de": "Erzazalee",
+    "fr": "Azalée du minerai",
+    "es": "Azalea mineral",
+    "ru": "Рудная азалия",
+    "pt-BR": "Azaleia do Minério"
+   },
+   "group": "表面附着",
+   "confirmed": true,
+   "descZh": "敏感的花朵，受到刺激时释放致人发狂的花粉，需要小心处理。生长有杜鹃的矿石，通常有更高的品质。",
+   "descs": {
+    "en": "Sensitive flowers that release madness-inducing pollen when stimulated. Handle with care. Ore with azaleas growing on it is usually of higher quality.",
+    "zh-Hant": "敏感的花朵，受到刺激時釋放致人發狂的花粉，需要小心處理。生長有杜鵑的礦石，通常有更高的品質。",
+    "ja": "ツツジは刺激を受けると、人を狂わせる花粉を放つ。取り扱いには注意が必要だ。ツツジの生えた鉱石は、通常より品質が高い。",
+    "ko": "예민한 꽃으로, 자극을 받으면 사람을 미치게 만드는 꽃가루를 내뿜어 조심스럽게 다루어야 한다. 진달래가 자라난 광석은 대개 품질이 더 높다.",
+    "de": "Empfindliche Blüten. Bei Reizung setzen sie Pollen frei, der in den Wahnsinn treibt. Mit Vorsicht behandeln. Erz mit Rhododendren hat meist eine höhere Qualität.",
+    "fr": "Ces fleurs sensibles libèrent un pollen qui rend fou lorsqu’on les stimule. Il faut les manipuler avec précaution. Les minerais sur lesquels poussent ces azalées sont généralement de meilleure qualité.",
+    "es": "Flor sensible que libera un polen enloquecedor cuando se la estimula. Debe manipularse con cuidado. Las menas donde crecen estas azaleas suelen ser de mayor calidad.",
+    "ru": "Чувствительный цветок, при раздражении выделяет сводящую с ума пыльцу, требует осторожного обращения. Руда, на которой растёт рододендрон, обычно более высокого качества.",
+    "pt-BR": "Flores sensíveis que liberam um pólen capaz de causar loucura quando estimuladas. Exigem cuidado. Minérios com azaleias costumam ter qualidade mais alta."
+   }
+  },
+  {
+   "zh": "矿石伞菌",
+   "en": "Ore Agaric",
+   "names": {
+    "en": "Ore Agaric",
+    "zh-Hant": "礦石傘菌",
+    "ja": "鉱石キノコ",
+    "ko": "광석 갓버섯",
+    "de": "Erzpilz",
+    "fr": "Agaric minéral",
+    "es": "Hongo de mena",
+    "ru": "Рудный шляпочный гриб",
+    "pt-BR": "Agárico do Minério"
+   },
+   "group": "表面附着",
+   "confirmed": true,
+   "descZh": "受到刺激时释放令人不悦的孢子，需要小心处理。生长有伞菌的矿石，通常有更高的品质。",
+   "descs": {
+    "en": "Releases unpleasant spores when stimulated; handle with care. Ore with agaric growth usually has higher quality.",
+    "zh-Hant": "受到刺激時釋放令人不悅的孢子，需要小心處理。生長有傘菌的礦石，通常有更高的品質。",
+    "ja": "刺激を受けると不快な胞子を放つ。取り扱いには注意が必要だ。このキノコの生えた鉱石は、通常より品質が高い。",
+    "ko": "자극을 받으면 불쾌한 포자를 방출하므로 조심히 다뤄야 한다. 버섯이 자란 광석은 일반적으로 더 높은 품질을 가진다.",
+    "de": "Setzt bei Reizung unangenehme Sporen frei und muss vorsichtig behandelt werden. Mit Hutpilzen bewachsenes Erz hat meist eine höhere Qualität.",
+    "fr": "Libère des spores désagréables lorsqu'il est stimulé ; à manipuler avec précaution. Les minerais sur lesquels poussent des champignons à chapeau sont généralement de meilleure qualité.",
+    "es": "Cuando se lo estimula, libera esporas desagradables. Hay que tratarlo con cuidado. Las menas donde crecen estos hongos con sombrero suelen ser de mayor calidad.",
+    "ru": "При стимуляции выделяет неприятные споры, требует осторожного обращения. Руда, на которой растут грибы, обычно более высокого качества.",
+    "pt-BR": "Libera esporos desagradáveis quando estimulado; exige cuidado. Minérios com agáricos costumam ter qualidade mais alta."
+   }
+  },
+  {
+   "zh": "地下河藤壶",
+   "en": "Underriver Barnacle",
+   "names": {
+    "en": "Underriver Barnacle",
+    "zh-Hant": "地下河藤壺",
+    "ja": "地下河フジツボ",
+    "ko": "지하 하천 따개비",
+    "de": "Unterirdische Seepocke",
+    "fr": "Balane de rivière souterraine",
+    "es": "Percebe de río subterráneo",
+    "ru": "Усоногий рак подземной реки",
+    "pt-BR": "Craca do Rio Subterrâneo"
+   },
+   "group": "表面附着",
+   "confirmed": true,
+   "descZh": "长期浸泡在地下河水中的矿石容易附着这种藤壶，质地异常坚硬，建议先用锤子将其敲松，再以钳子拔除。",
+   "descs": {
+    "en": "Ores long soaked in underground river water are prone to this barnacle attachment. It is exceptionally hard; it is recommended to first loosen it with a hammer, then remove it with pliers.",
+    "zh-Hant": "長期浸泡在地下河水中的礦石容易附著這種藤壺，質地異常堅硬，建議先用錘子將其敲鬆，再以鉗子拔除。",
+    "ja": "長期間地下河水に浸かった鉱石にはこのフジツボが付着しやすく、非常に硬いため、まずハンマーで叩いて緩めてから、ペンチで引き抜くことを推奨する。",
+    "ko": "오랫동안 지하 하천 물에 잠긴 광석에는 이런 따개비가 붙기 쉬우며, 질감이 비정상적으로 단단하므로 망치로 먼저 두드려 느슨하게 한 후 집게로 제거하는 것이 좋습니다.",
+    "de": "Erze, die lange in unterirdischem Flusswasser getränkt sind, neigen dazu, diese Seepocken anzuziehen. Sie sind außergewöhnlich hart. Es wird empfohlen, sie zuerst mit einem Hammer zu lockern und dann mit einer Zange zu entfernen.",
+    "fr": "Les minerais longtemps immergés dans les eaux souterraines des rivières ont tendance à se couvrir de ces balanes, d'une dureté exceptionnelle. Il est recommandé de les desserrer d'abord avec un marteau, puis de les retirer avec une pince.",
+    "es": "Los minerales sumergidos durante mucho tiempo en el agua del río subterráneo tienden a adherirse a estos percebes, que son excepcionalmente duros. Se recomienda aflojarlos primero con un martillo y luego extraerlos con unas pinzas.",
+    "ru": "Руда, долгое время погружённая в подземную реку, легко обрастает этими усоногими рачками. Они чрезвычайно твёрдые, поэтому рекомендуется сначала разрыхлить их молотком, а затем удалить плоскогубцами.",
+    "pt-BR": "Essas cracas costumam se fixar em minérios que passam muito tempo submersos em rios subterrâneos. São excepcionalmente duras; recomenda-se soltá-las com um martelo antes de arrancá-las com um alicate."
+   }
+  },
+  {
+   "zh": "封印桩",
+   "en": "Seal Stake",
+   "names": {
+    "en": "Seal Stake",
+    "zh-Hant": "封印樁",
+    "ja": "封印の杭",
+    "ko": "봉인 말뚝",
+    "de": "Siegelpfahl",
+    "fr": "Pieu de scellement",
+    "es": "Estaca de sellado",
+    "ru": "Запечатывающий штырь",
+    "pt-BR": "Estaca de Selamento"
+   },
+   "group": "表面附着",
+   "confirmed": true,
+   "descZh": "恒定与静滞是“铅”的契语。这种封印桩能抑制矿石中的某些异常活动。",
+   "descs": {
+    "en": "Constancy and stasis are the covenant words of “lead”. This Seal Stake can suppress certain abnormal activities within ore.",
+    "zh-Hant": "恆定與靜滯是「鉛」的契語。這種封印樁能抑制礦石中的某些異常活動。",
+    "ja": "不変と静止は「鉛」の契りの言葉。この封印杭は、鉱石の中の一部の異常活動を抑える。",
+    "ko": "불변과 정체는 ‘납’의 계약어다. 이 봉인 말뚝은 광석 속 일부 이상 활동을 억제한다.",
+    "de": "Beständigkeit und Stillstand sind die Vertragsworte von „Blei“. Dieser Siegelpfahl kann bestimmte anomale Vorgänge im Erz unterdrücken.",
+    "fr": "La constance et la stase sont les mots du pacte du « plomb ». Ce pieu de scellement peut inhiber certaines activités anormales dans le minerai.",
+    "es": "La constancia y la inmovilidad son las palabras del pacto del «plomo». Esta estaca de sellado puede inhibir ciertas actividades anómalas en la mena.",
+    "ru": "Постоянство и неподвижность — таков завет «Свинца». Этот запечатывающий штырь подавляет некоторые аномальные процессы в руде.",
+    "pt-BR": "Constância e estase são as palavras do pacto do \"chumbo\". Esta estaca pode suprimir certas atividades anormais no interior do minério."
+   }
+  },
+  {
+   "zh": "矿石蘑菇",
+   "en": "Ore Mushroom",
+   "names": {
+    "en": "Ore Mushroom",
+    "zh-Hant": "礦石蘑菇",
+    "ja": "鉱石キノコ",
+    "ko": "광석 버섯",
+    "de": "Erzpilz",
+    "fr": "Champignon minéral",
+    "es": "Seta mineral",
+    "ru": "Рудный гриб",
+    "pt-BR": "Cogumelo de Minério"
+   },
+   "group": "表面附着",
+   "confirmed": false,
+   "descZh": "",
+   "descs": {}
+  },
+  {
+   "zh": "地桩赘生物",
+   "en": "Stake Excrescence",
+   "names": {
+    "en": "Stake Excrescence",
+    "zh-Hant": "地樁贅生物",
+    "ja": "杭増殖物",
+    "ko": "말뚝 증식체",
+    "de": "Erdspießwucherung",
+    "fr": "Excroissance de piquet",
+    "es": "Excrecencia de estaca",
+    "ru": "Земляной нарост",
+    "pt-BR": "Excrescência em Estaca"
+   },
+   "group": "表面附着",
+   "confirmed": false,
+   "descZh": "周期性放电的矿石赘生物，需看好时机处理。",
+   "descs": {
+    "en": "An ore overgrowth that discharges electricity periodically; requires careful timing to handle.",
+    "zh-Hant": "週期性放電的礦石贅生物，需看好時機處理。",
+    "ja": "周期的に放電する、鉱石のこぶ。放電の間合いを見計らって処理すること。",
+    "ko": "주기적으로 방전하는 광석 증식물로, 타이밍을 잘 맞춰 처리해야 한다.",
+    "de": "Ein Auswuchs am Erz, der sich in regelmäßigen Abständen elektrisch entlädt. Bei der Bearbeitung kommt es auf den richtigen Zeitpunkt an.",
+    "fr": "Excroissance minérale qui émet périodiquement des décharges électriques. Il faut choisir le bon moment pour la traiter.",
+    "es": "Excrecencia mineral que descarga electricidad periódicamente; hay que tratarla en el momento adecuado.",
+    "ru": "Периодически разряжающийся рудный нарост, требует обработки в подходящий момент.",
+    "pt-BR": "Uma excrescência do minério que libera descargas elétricas periodicamente. É preciso escolher bem o momento de lidar com ela."
+   }
+  }
+ ]
+}
