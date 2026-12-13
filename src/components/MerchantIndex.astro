@@ -1,0 +1,193 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import data from '../data/merchants.json';
+
+interface Props { locale: string }
+const { locale } = Astro.props;
+
+const UI: Record<string, { title: string; lede: string; ores: (n: number) => string; lic: (n: number) => string; noDesc: string; note: string }> = {
+	'zh-CN': {
+		title: '货源',
+		lede: '游戏里向你供货、收你东西、或者委托你做活的人。原矿商人按执照供应不同种类的矿石，其余几类不卖矿。',
+		ores: (n) => `供应 ${n} 种矿物`,
+		lic: (n) => `${n} 档执照`,
+		noDesc: '',
+		note: '原矿商人的供应统计来自矿物表的获取途径。其余商人的描述取自游戏内对话与委托文本；没有描述的暂未收录。',
+	},
+	en: {
+		title: 'Sources',
+		lede: 'The people who supply you, buy from you, or commission work. Ore merchants stock different minerals by licence tier; the other groups do not sell ore.',
+		ores: (n) => `${n} minerals supplied`,
+		lic: (n) => `${n} licence tiers`,
+		noDesc: '',
+		note: 'Supply counts for ore merchants come from the mineral table. Descriptions for the others are taken from in-game dialogue and commission text; entries without a description have none recorded yet.',
+	},
+	'zh-Hant': {
+		title: '貨源',
+		lede: '遊戲裡向你供貨、收你東西、或委託你做活的人。原礦商人依執照供應不同種類的礦石，其餘幾類不賣礦。',
+		ores: (n) => `供應 ${n} 種礦物`,
+		lic: (n) => `${n} 檔執照`,
+		noDesc: '',
+		note: '原礦商人的供應統計來自礦物表的取得途徑。其餘商人的描述取自遊戲內對話與委託文本；沒有描述的暫未收錄。',
+	},
+	ja: {
+		title: '入手先',
+		lede: 'あなたに品を供給し、買い取り、あるいは依頼を持ちかける人々。原鉱商人はライセンス別に鉱石を扱い、他の分類は鉱石を売りません。',
+		ores: (n) => `${n} 種を供給`,
+		lic: (n) => `${n} 段階のライセンス`,
+		noDesc: '',
+		note: '原鉱商人の供給数は鉱物表の入手経路から集計しています。他の商人の説明はゲーム内の会話や依頼文から取得しており、説明がないものは未収録です。',
+	},
+	ko: {
+		title: '입수처',
+		lede: '물품을 공급하고, 사들이고, 의뢰를 주는 사람들입니다. 원광 상인은 면허별로 광석을 취급하고 나머지 분류는 광석을 팔지 않습니다.',
+		ores: (n) => `${n}종 공급`,
+		lic: (n) => `${n}단계 면허`,
+		noDesc: '',
+		note: '원광 상인의 공급 수치는 광물표의 입수 경로에서 집계했습니다. 나머지 상인의 설명은 게임 내 대사와 의뢰문에서 가져왔으며, 설명이 없는 항목은 미수록입니다.',
+	},
+	de: {
+		title: 'Bezugsquellen',
+		lede: 'Die Menschen, die Sie beliefern, bei Ihnen kaufen oder Aufträge vergeben. Erzhändler führen je nach Lizenz andere Minerale; die übrigen Gruppen verkaufen kein Erz.',
+		ores: (n) => `${n} Minerale im Sortiment`,
+		lic: (n) => `${n} Lizenzstufen`,
+		noDesc: '',
+		note: 'Die Sortimentszahlen der Erzhändler stammen aus der Mineraltabelle. Beschreibungen der übrigen stammen aus Dialogen und Auftragstexten; ohne Beschreibung ist nichts erfasst.',
+	},
+	fr: {
+		title: 'Sources',
+		lede: 'Les personnes qui vous approvisionnent, vous achètent ou vous confient des commandes. Les marchands de minerai proposent des minéraux selon la licence ; les autres groupes n’en vendent pas.',
+		ores: (n) => `${n} minéraux fournis`,
+		lic: (n) => `${n} paliers de licence`,
+		noDesc: '',
+		note: 'Les chiffres des marchands de minerai viennent de la table des minéraux. Les descriptions des autres proviennent des dialogues et des textes de commande ; sans description, rien n’est encore consigné.',
+	},
+	es: {
+		title: 'Fuentes',
+		lede: 'Quienes te abastecen, te compran o te encargan trabajo. Los mercaderes de mineral ofrecen distintos minerales según la licencia; los demás grupos no venden mineral.',
+		ores: (n) => `${n} minerales suministrados`,
+		lic: (n) => `${n} niveles de licencia`,
+		noDesc: '',
+		note: 'Las cifras de los mercaderes de mineral vienen de la tabla de minerales. Las descripciones del resto proceden de diálogos y textos de encargo; sin descripción, no hay nada registrado.',
+	},
+	ru: {
+		title: 'Источники',
+		lede: 'Те, кто вас снабжает, у вас покупает или даёт заказы. Торговцы рудой предлагают разные минералы по лицензии; остальные группы руду не продают.',
+		ores: (n) => `${n} минералов в наличии`,
+		lic: (n) => `${n} уровней лицензии`,
+		noDesc: '',
+		note: 'Цифры по торговцам рудой взяты из таблицы минералов. Описания остальных — из диалогов и текстов заказов; где описания нет, там ничего не записано.',
+	},
+	'pt-BR': {
+		title: 'Fontes',
+		lede: 'Quem te abastece, compra de você ou faz encomendas. Os mercadores de minério oferecem minerais conforme a licença; os demais grupos não vendem minério.',
+		ores: (n) => `${n} minerais fornecidos`,
+		lic: (n) => `${n} níveis de licença`,
+		noDesc: '',
+		note: 'Os números dos mercadores de minério vêm da tabela de minerais. As descrições dos demais vêm de diálogos e textos de encomenda; sem descrição, nada foi registrado.',
+	},
+};
+
+const ui = UI[locale] ?? UI['zh-CN'];
+const GROUPS = ['原矿商人', '杂货商', '委托人', '收购商', '其他客人'];
+
+const GROUP_LABEL: Record<string, Record<string, string>> = {
+	'zh-CN': { 原矿商人: '原矿商人', 杂货商: '杂货商', 委托人: '委托人', 收购商: '收购商', 其他客人: '其他客人' },
+	en: { 原矿商人: 'Ore merchants', 杂货商: 'General traders', 委托人: 'Clients', 收购商: 'Buyers', 其他客人: 'Other guests' },
+	'zh-Hant': { 原矿商人: '原礦商人', 杂货商: '雜貨商', 委托人: '委託人', 收购商: '收購商', 其他客人: '其他客人' },
+	ja: { 原矿商人: '原鉱商人', 杂货商: '雑貨商', 委托人: '依頼人', 收购商: '買い取り商', 其他客人: 'その他の客' },
+	ko: { 原矿商人: '원광 상인', 杂货商: '잡화상', 委托人: '의뢰인', 收购商: '매입상', 其他客人: '기타 손님' },
+	de: { 原矿商人: 'Erzhändler', 杂货商: 'Krämer', 委托人: 'Auftraggeber', 收购商: 'Ankäufer', 其他客人: 'Weitere Gäste' },
+	fr: { 原矿商人: 'Marchands de minerai', 杂货商: 'Marchands divers', 委托人: 'Commanditaires', 收购商: 'Acheteurs', 其他客人: 'Autres visiteurs' },
+	es: { 原矿商人: 'Mercaderes de mineral', 杂货商: 'Comerciantes varios', 委托人: 'Clientes', 收购商: 'Compradores', 其他客人: 'Otros visitantes' },
+	ru: { 原矿商人: 'Торговцы рудой', 杂货商: 'Разноторговцы', 委托人: 'Заказчики', 收购商: 'Скупщики', 其他客人: 'Прочие гости' },
+	'pt-BR': { 原矿商人: 'Mercadores de minério', 杂货商: 'Comerciantes gerais', 委托人: 'Clientes', 收购商: 'Compradores', 其他客人: 'Outros visitantes' },
+};
+
+const items = data.items as any[];
+function nm(it: any) {
+	return locale === 'zh-CN' ? it.zh : (it.names?.[locale] || it.zh);
+}
+function desc(it: any) {
+	return locale === 'zh-CN' ? it.descZh : (it.descs?.[locale] || it.descZh);
+}
+---
+
+<StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
+	<p class="lede">{ui.lede}</p>
+
+	{GROUPS.map((g) => {
+		const list = items.filter((it) => it.group === g);
+		if (!list.length) return null;
+		return (
+			<section class="group">
+				<h2>{GROUP_LABEL[locale]?.[g] ?? g}</h2>
+				<div class="merchant-grid">
+					{list.map((it) => (
+						<article class="merchant-card" id={it.anchor}>
+							<div class="merchant-head">
+								<h3>{nm(it)}</h3>
+								{it.oreCount ? <span class="stat">{ui.ores(it.oreCount)}</span> : null}
+								{it.licCount ? <span class="stat">{ui.lic(it.licCount)}</span> : null}
+							</div>
+							{desc(it) && <p class="desc">{desc(it)}</p>}
+						</article>
+					))}
+				</div>
+			</section>
+		);
+	})}
+
+	<p class="source-note">{ui.note}</p>
+</StarlightPage>
+
+<style>
+	.lede { color: var(--sl-color-gray-2); font-size: var(--sl-text-sm); margin-block: 0 1.5rem; max-width: 48rem; }
+	.group { margin-block: 1.5rem; }
+	.group h2 { font-size: 1.05rem; margin-block: 0 0.6rem; }
+	.merchant-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+		gap: 0.7rem;
+	}
+	.merchant-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		padding: 0.7rem 0.9rem;
+		background: var(--sl-color-bg-nav);
+		scroll-margin-top: 6rem;
+	}
+	.merchant-head {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.45rem;
+		margin-bottom: 0.3rem;
+	}
+	.merchant-head h3 {
+		margin: 0;
+		font-size: var(--sl-text-base);
+		font-weight: 700;
+	}
+	.stat {
+		font-size: 0.7rem;
+		color: var(--sl-color-accent-high);
+		background: var(--sl-color-gray-6);
+		padding: 0.08em 0.45em;
+		border-radius: 0.25em;
+		white-space: nowrap;
+	}
+	.desc {
+		margin: 0;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-2);
+		line-height: 1.6;
+	}
+	.source-note {
+		margin-top: 2rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+</style>
