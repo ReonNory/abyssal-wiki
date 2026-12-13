@@ -320,9 +320,18 @@ const PAINTINGS = [
 		width: clamp(70px, 11vw, 165px);
 	}
 	.wp-train {
-		bottom: 22%;
-		left: 2.5%;
-		width: clamp(80px, 12vw, 185px);
+		/* 横画，往内挪并放大（用户指定位置） */
+		bottom: 21%;
+		left: 5.5%;
+		width: clamp(150px, 16vw, 320px);
+	}
+	/* 视口不够宽时，这张会压到书架最矮的那本书上，退回更靠外的小尺寸 */
+	@media (max-width: 1750px) {
+		.wp-train {
+			bottom: 22%;
+			left: 2.5%;
+			width: clamp(80px, 11vw, 190px);
+		}
 	}
 	.wp-citymap {
 		bottom: 12%;
