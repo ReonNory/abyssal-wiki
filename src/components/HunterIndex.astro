@@ -49,89 +49,98 @@ const canonical = hunter.minerals as any[];
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede(specials.length, canonical.length) }}>
-	<p class="lede">{ui.lede(specials.length, canonical.length)}</p>
+	<div class="hunter-page">
+		<p class="lede">{ui.lede(specials.length, canonical.length)}</p>
 
-	<h2>{ui.clueTitle}</h2>
-	<p class="dim small">{ui.clueNote(minPrice, maxPrice)}</p>
+		<h2>{ui.clueTitle}</h2>
+		<p class="dim small">{ui.clueNote(minPrice, maxPrice)}</p>
 
-	<div class="clue-list">
-		{specials.map((s, i) => (
-			<details class="clue-item">
-				<summary>
-					<span class="clue-index">{String(i + 1).padStart(2, '0')}</span>
-					<span class="clue-hint">{s.clueText}</span>
-					<span class="clue-price">{s.price.toLocaleString()}</span>
-					<span class={`clue-badge ${s.onceOnly ? 'once' : s.guaranteed ? 'guaranteed' : 'normal'}`}>
-						{s.onceOnly ? ui.badge.once : s.guaranteed ? ui.badge.guaranteed : ui.badge.normal}
-					</span>
-				</summary>
-				<div class="clue-answer">
-					<div class="answer-main">
-						<span class="answer-name">{s.nameText}</span>
-						<span class="answer-en">{s.en}</span>
+		<div class="clue-list">
+			{specials.map((s, i) => (
+				<details class="clue-item">
+					<summary>
+						<span class="clue-index">{String(i + 1).padStart(2, '0')}</span>
+						<span class="clue-hint">{s.clueText}</span>
+						<span class="clue-price">{s.price.toLocaleString()}</span>
+						<span class={`clue-badge ${s.onceOnly ? 'once' : s.guaranteed ? 'guaranteed' : 'normal'}`}>
+							{s.onceOnly ? ui.badge.once : s.guaranteed ? ui.badge.guaranteed : ui.badge.normal}
+						</span>
+					</summary>
+					<div class="clue-answer">
+						<div class="answer-main">
+							<span class="answer-name">{s.nameText}</span>
+						</div>
+						<div class="answer-meta">
+							<span><b>{ui.meta.license}</b> {licName(s.license)}</span>
+							<span><b>{ui.meta.price}</b> {s.price.toLocaleString()}</span>
+							<span><b>{ui.meta.cooldown}</b> {ui.days(s.cooldownDays)}</span>
+							<span><b>{ui.meta.weight}</b> {s.weight} g</span>
+							<span><b>{ui.meta.repeatable}</b> {s.repeatable ? ui.yes : ui.no}</span>
+						</div>
+						{s.note && <p class="answer-note">{s.note}</p>}
 					</div>
-					<div class="answer-meta">
-						<span><b>{ui.meta.license}</b> {licName(s.license)}</span>
-						<span><b>{ui.meta.price}</b> {s.price.toLocaleString()}</span>
-						<span><b>{ui.meta.cooldown}</b> {ui.days(s.cooldownDays)}</span>
-						<span><b>{ui.meta.weight}</b> {s.weight} g</span>
-						<span><b>{ui.meta.repeatable}</b> {s.repeatable ? ui.yes : ui.no}</span>
-					</div>
-					{s.note && <p class="answer-note">{s.note}</p>}
+				</details>
+			))}
+		</div>
+
+		<h2>{ui.rulesTitle}</h2>
+		<div class="rule-grid">
+			{ui.rules.map((r) => (
+				<div class="rule-card">
+					<div class="rule-title">{r.t}</div>
+					<p>{r.b}</p>
+					{r.note && <p class="dim">{r.note}</p>}
 				</div>
-			</details>
-		))}
-	</div>
+			))}
+		</div>
 
-	<h2>{ui.rulesTitle}</h2>
-	<div class="rule-grid">
-		{ui.rules.map((r) => (
-			<div class="rule-card">
-				<div class="rule-title">{r.t}</div>
-				<p>{r.b}</p>
-				{r.note && <p class="dim">{r.note}</p>}
-			</div>
-		))}
-	</div>
+		<h2>{ui.catalogTitle(canonical.length)}</h2>
+		<p class="dim small">{ui.catalogNote}</p>
 
-	<h2>{ui.catalogTitle(canonical.length)}</h2>
-	<p class="dim small">{ui.catalogNote}</p>
-
-	<div class="canon-wrap">
-		<table class="canon-table">
-			<thead>
-				<tr>
-					<th>{ui.cols.mineral}</th>
-					<th>{ui.cols.category}</th>
-					<th class="center">{ui.cols.level}</th>
-					<th class="center">{ui.cols.license}</th>
-					<th class="num">{ui.cols.basePrice}</th>
-					<th class="num">{ui.cols.ordinary}</th>
-					<th class="num">{ui.cols.fine}</th>
-					<th class="num">{ui.cols.superb}</th>
-					<th class="num">{ui.cols.cooldown}</th>
-				</tr>
-			</thead>
-			<tbody>
-				{canonical.map((m) => (
+		<div class="canon-wrap">
+			<table class="canon-table">
+				<thead>
 					<tr>
-						<td class="name-cell">{mineralName(m.name)}</td>
-						<td class="dim-cell">{catName(m.cat)}</td>
-						<td class="center">{String(m.lv).replace(/[^\d]/g, '')}</td>
-						<td class="center">{licName(m.license)}</td>
-						<td class="num">{m.basePrice.toLocaleString()}</td>
-						<td class="num">{m.qualityPrices[0]?.toLocaleString() ?? '—'}</td>
-						<td class="num">{m.qualityPrices[1]?.toLocaleString() ?? '—'}</td>
-						<td class="num">{m.qualityPrices[2]?.toLocaleString() ?? '—'}</td>
-						<td class="num">{ui.days(m.cooldownDays)}</td>
+						<th>{ui.cols.mineral}</th>
+						<th>{ui.cols.category}</th>
+						<th class="center">{ui.cols.level}</th>
+						<th class="center">{ui.cols.license}</th>
+						<th class="num">{ui.cols.basePrice}</th>
+						<th class="num">{ui.cols.ordinary}</th>
+						<th class="num">{ui.cols.fine}</th>
+						<th class="num">{ui.cols.superb}</th>
+						<th class="num">{ui.cols.cooldown}</th>
 					</tr>
-				))}
-			</tbody>
-		</table>
-	</div>
+				</thead>
+				<tbody>
+					{canonical.map((m) => (
+						<tr>
+							<td class="name-cell">{mineralName(m.name)}</td>
+							<td class="dim-cell">{catName(m.cat)}</td>
+							<td class="center">{String(m.lv).replace(/[^\d]/g, '')}</td>
+							<td class="center">{licName(m.license)}</td>
+							<td class="num">{m.basePrice.toLocaleString()}</td>
+							<td class="num">{m.qualityPrices[0]?.toLocaleString() ?? '—'}</td>
+							<td class="num">{m.qualityPrices[1]?.toLocaleString() ?? '—'}</td>
+							<td class="num">{m.qualityPrices[2]?.toLocaleString() ?? '—'}</td>
+							<td class="num">{ui.days(m.cooldownDays)}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</div>
 
-	<p class="source-note">{ui.note}</p>
+		<p class="source-note">{ui.note}</p>
+	</div>
 </StarlightPage>
+
+<style is:global>
+	/* 矿物猎人页放宽内容区：和矿物页同一档（都是 9 列表格）。
+	   默认 45rem 下这张表只能横向滚动 */
+	body:has(.hunter-page) {
+		--sl-content-width: 118rem;
+	}
+</style>
 
 <style>
 	.lede {
@@ -193,7 +202,6 @@ const canonical = hunter.minerals as any[];
 		font-weight: 700;
 		color: var(--sl-color-accent-high);
 	}
-	.answer-en { font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); }
 	.answer-meta {
 		display: flex;
 		flex-wrap: wrap;
@@ -234,6 +242,10 @@ const canonical = hunter.minerals as any[];
 		border-collapse: collapse;
 		font-size: 0.78rem;
 		line-height: 1.4;
+		/* Starlight 给 table 设了 display:block + overflow-x:auto，
+		   会让表格内部按内容宽度排版、右侧空出一截。恢复成真表格铺满；
+		   横向滚动由外层 .canon-wrap 兜底 */
+		display: table;
 	}
 	.canon-table th {
 		background: var(--sl-color-bg-nav);

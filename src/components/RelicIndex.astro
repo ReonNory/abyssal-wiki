@@ -67,57 +67,67 @@ const sortedGroups = [...groups.entries()]
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede(relics.length) }}>
-	<CategoryHeader title={ui.title} icon="relic" />
-	<p class="lede">{ui.lede(relics.length)}</p>
+	<div class="relic-page">
+		<CategoryHeader title={ui.title} icon="relic" />
+		<p class="lede">{ui.lede(relics.length)}</p>
 
-	<h2>{ui.sectionTitle}</h2>
+		<h2>{ui.sectionTitle}</h2>
 
-	{sortedGroups.map((g) => (
-		<section class="attr-section">
-			<h3>{g.label}</h3>
-			<table class="relic-table">
-				<thead>
-					<tr>
-						<th>{ui.cols.bonus}</th>
-						<th>{ui.cols.name}</th>
-						<th>{ui.cols.desc}</th>
-					</tr>
-				</thead>
-				<tbody>
-					{g.list.map((r) => (
+		{sortedGroups.map((g) => (
+			<section class="attr-section">
+				<h3>{g.label}</h3>
+				<table class="relic-table">
+					<thead>
 						<tr>
-							<td class={`bonus-cell ${(r.effectValue ?? 1) < 1 ? 'neg' : ''}`}>{r.effect || '—'}</td>
-							<td class="name-cell">{relicName(r.name)}</td>
-							<td class="desc-cell">
-								{descLines(relicDesc(r.name, r.desc)).map((line) => <div>{line}</div>)}
-							</td>
+							<th>{ui.cols.bonus}</th>
+							<th>{ui.cols.name}</th>
+							<th>{ui.cols.desc}</th>
 						</tr>
-					))}
-				</tbody>
-			</table>
-		</section>
-	))}
+					</thead>
+					<tbody>
+						{g.list.map((r) => (
+							<tr>
+								<td class={`bonus-cell ${(r.effectValue ?? 1) < 1 ? 'neg' : ''}`}>{r.effect || '—'}</td>
+								<td class="name-cell">{relicName(r.name)}</td>
+								<td class="desc-cell">
+									{descLines(relicDesc(r.name, r.desc)).map((line) => <div>{line}</div>)}
+								</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</section>
+		))}
 
-	<h2>{ui.ruleTitle}</h2>
-	<div class="rule-grid">
-		<div class="rule-card">
-			<div class="rule-title">{ui.rule1.t}</div>
-			<p>{ui.rule1.b}</p>
-			<p class="dim">{ui.rule1.note}</p>
+		<h2>{ui.ruleTitle}</h2>
+		<div class="rule-grid">
+			<div class="rule-card">
+				<div class="rule-title">{ui.rule1.t}</div>
+				<p>{ui.rule1.b}</p>
+				<p class="dim">{ui.rule1.note}</p>
+			</div>
+			<div class="rule-card">
+				<div class="rule-title">{ui.rule2.t}</div>
+				<p>{ui.rule2.b}</p>
+				<p class="dim">{ui.rule2.note}</p>
+			</div>
+			<div class="rule-card">
+				<div class="rule-title">{ui.rule3.t}</div>
+				<p>{ui.rule3.b}</p>
+			</div>
 		</div>
-		<div class="rule-card">
-			<div class="rule-title">{ui.rule2.t}</div>
-			<p>{ui.rule2.b}</p>
-			<p class="dim">{ui.rule2.note}</p>
-		</div>
-		<div class="rule-card">
-			<div class="rule-title">{ui.rule3.t}</div>
-			<p>{ui.rule3.b}</p>
-		</div>
+
+		<p class="source-note">{ui.note}</p>
 	</div>
-
-	<p class="source-note">{ui.note}</p>
 </StarlightPage>
+
+<style is:global>
+	/* 遗物页放宽内容区：和刻面页、原矿商人页同一档。
+	   默认 45rem 会让「描述」一列被挤成窄条、两侧留出大片空白 */
+	body:has(.relic-page) {
+		--sl-content-width: 104rem;
+	}
+</style>
 
 <style>
 	.lede {
@@ -127,7 +137,11 @@ const sortedGroups = [...groups.entries()]
 		max-width: 48rem;
 	}
 	.dim { color: var(--sl-color-gray-3); }
-	.attr-section { margin-block: 0 1.5rem; }
+	/* 横向滚动的兜底挪到外层，窄屏时仍可滚动 */
+	.attr-section {
+		margin-block: 0 1.5rem;
+		overflow-x: auto;
+	}
 	.attr-section h3 {
 		font-size: 1rem;
 		margin-block: 1.25rem 0.4rem;
@@ -136,6 +150,14 @@ const sortedGroups = [...groups.entries()]
 		width: 100%;
 		border-collapse: collapse;
 		font-size: var(--sl-text-sm);
+		/* Starlight 给内容里的 table 设了 display:block + overflow-x:auto（横向滚动兜底），
+		   那会让表格内部按内容宽度排版、右侧空出一截。这里恢复成真表格，让它铺满 */
+		display: table;
+	}
+	/* 窄屏给表格保底宽度：否则描述列会被挤成一字一行。
+	   宽度不足时由 .attr-section 横向滚动 */
+	@media (max-width: 48rem) {
+		.relic-table { min-width: 34rem; }
 	}
 	.relic-table th {
 		text-align: left;
@@ -145,6 +167,11 @@ const sortedGroups = [...groups.entries()]
 		white-space: nowrap;
 		font-size: var(--sl-text-xs);
 	}
+	/* 列宽：加成固定、名称自适应、描述吃掉剩下的空间 */
+	.relic-table th:nth-child(1),
+	.relic-table td:nth-child(1) { width: 6.5rem; }
+	.relic-table th:nth-child(2),
+	.relic-table td:nth-child(2) { width: 13rem; }
 	.relic-table td {
 		padding: 0.4rem 0.55rem;
 		border-bottom: 1px solid var(--sl-color-gray-6);
@@ -156,14 +183,12 @@ const sortedGroups = [...groups.entries()]
 		color: #5fd39a;
 		white-space: nowrap;
 		font-variant-numeric: tabular-nums;
-		width: 5.5rem;
 	}
 	.bonus-cell.neg { color: #f0808c; }
 	.name-cell { font-weight: 600; white-space: nowrap; }
 	.desc-cell {
 		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-xs);
-		max-width: 34rem;
 	}
 	.rule-grid {
 		display: grid;

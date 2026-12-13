@@ -102,29 +102,38 @@ const groups = ['附着', '器官', '赘生'].filter((g) => items.some((it) => i
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
-	<CategoryHeader title={ui.title} icon="oddities" />
-	<p class="lede">{ui.lede}</p>
+	<div class="anomaly-page">
+		<CategoryHeader title={ui.title} icon="oddities" />
+		<p class="lede">{ui.lede}</p>
 
-	{groups.map((g) => (
-		<section class="group">
-			<h2>{groupLabel(g)}</h2>
-			<div class="anomaly-grid">
-				{items.filter((it) => it.group === g).map((it) => (
-					<article class="anomaly-card">
-						<div class="anomaly-head">
-							<h3>{loc(it, 'names')}</h3>
-							<span class="en">{it.en}</span>
-							<span class="codex">{ui.codexPrefix}{it.codex}</span>
-						</div>
-						<p class="desc">{loc(it, 'descs')}</p>
-					</article>
-				))}
-			</div>
-		</section>
-	))}
+		{groups.map((g) => (
+			<section class="group">
+				<h2>{groupLabel(g)}</h2>
+				<div class="anomaly-grid">
+					{items.filter((it) => it.group === g).map((it) => (
+						<article class="anomaly-card">
+							<div class="anomaly-head">
+								<h3>{loc(it, 'names')}</h3>
+								<span class="codex">{ui.codexPrefix}{it.codex}</span>
+							</div>
+							<p class="desc">{loc(it, 'descs')}</p>
+						</article>
+					))}
+				</div>
+			</section>
+		))}
 
-	<p class="source-note">{ui.note}</p>
+		<p class="source-note">{ui.note}</p>
+	</div>
 </StarlightPage>
+
+<style is:global>
+	/* 矿石异象页放宽内容区：和刻面页、原矿商人页同一档。
+	   默认 45rem 时卡片只能排两列 */
+	body:has(.anomaly-page) {
+		--sl-content-width: 104rem;
+	}
+</style>
 
 <style>
 	.lede {
@@ -158,10 +167,6 @@ const groups = ['附着', '器官', '赘生'].filter((g) => items.some((it) => i
 		margin: 0;
 		font-size: var(--sl-text-base);
 		font-weight: 700;
-	}
-	.en {
-		font-size: var(--sl-text-xs);
-		color: var(--sl-color-gray-3);
 	}
 	.codex {
 		font-size: 0.66rem;
