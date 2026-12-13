@@ -56,6 +56,37 @@ dialog {
 	border-color: #4d3327;
 }
 
+/* ── 中性色（深色主题）：Starlight 原版是一套色相 224 的蓝灰 ──
+   正文灰度、边框、侧边栏底色、代码块底色、页脚分隔线全在这 8 个变量里，
+   所以只换这一组，整站就跟着暖过来了，不用逐个选择器改。
+   亮度沿用原版，只把色相挪到 28°（跟 accent 米黄同一支）。 */
+:root,
+:root[data-theme='dark'] {
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #efe6dc;
+	--sl-color-gray-2: #c4b8ac;
+	--sl-color-gray-3: #8d8177;
+	--sl-color-gray-4: #5f5249;
+	--sl-color-gray-5: #40342c;
+	--sl-color-gray-6: #2b201a;
+	--sl-color-black: #1c1512;
+	--sl-color-backdrop-overlay: #1a120fa8;
+}
+
+/* 浅色主题：亮度关系整组反过来（gray-1 最暗），色相同样是 28° */
+:root[data-theme='light'] {
+	--sl-color-white: #1c1512;
+	--sl-color-gray-1: #2b201a;
+	--sl-color-gray-2: #40342c;
+	--sl-color-gray-3: #5f5249;
+	--sl-color-gray-4: #8d8177;
+	--sl-color-gray-5: #c4b8ac;
+	--sl-color-gray-6: #efe6dc;
+	--sl-color-gray-7: #f7f2ec;
+	--sl-color-black: #ffffff;
+	--sl-color-backdrop-overlay: #3a2b24a8;
+}
+
 /* 键盘 Tab 时出现在页首的「跳到内容」链接，默认是紫蓝色（Starlight 没走 accent 变量），
    换成同一套米黄，免得全站只有它还是蓝的 */
 .sl-skip-link {
