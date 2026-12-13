@@ -31,7 +31,9 @@ def to_white(im):
 right = to_white(img)                  # 线在左、菱形在右
 left = to_white(ImageOps.mirror(img))  # 菱形在左、线在右
 
-for im, slug in [(left, 'title-deco-left'), (right, 'title-deco-right')]:
+# 放在文字左边用「菱形在右」的那张（菱形朝内、贴着文字），右边用镜像的那张。
+# 2026-12-13 用户纠正过一次：一开始左右放反了，菱形甩在外面。
+for im, slug in [(right, 'title-deco-left'), (left, 'title-deco-right')]:
     scale = TARGET_W / im.width
     out = im.resize((TARGET_W, max(1, round(im.height * scale))), Image.LANCZOS)
     dest = OUT / f'{slug}.png'
