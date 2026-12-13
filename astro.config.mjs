@@ -25,6 +25,10 @@ const SIDEBAR_ICON_CSS = MINERAL_CATEGORIES.map((c) => {
 	);
 }).join('\n');
 
+// 站点标题与首页大标题旁的图标（同样需要 base 前缀，用 CSS 变量传给 custom.css）
+const ICON_VARS_CSS = `:root{--icon-document:url("${SITE_BASE || ''}/icons/document.png");` +
+	`--icon-codex:url("${SITE_BASE || ''}/icons/codex.png");}`;
+
 export default defineConfig({
 	...(SITE_URL ? { site: SITE_URL } : {}),
 	...(SITE_BASE ? { base: SITE_BASE } : {}),
@@ -86,6 +90,11 @@ export default defineConfig({
 					// 侧边栏矿物分类图标（见文件顶部 SIDEBAR_ICON_CSS）
 					tag: 'style',
 					content: SIDEBAR_ICON_CSS,
+				},
+				{
+					// 图标 URL 变量（带 base 前缀），供 custom.css 使用
+					tag: 'style',
+					content: ICON_VARS_CSS,
 				},
 				{
 					// 关掉 Ctrl+K / Cmd+K 唤起搜索弹窗的快捷键（用户 2026-12-13 要求）。
