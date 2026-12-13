@@ -22,8 +22,27 @@ const TEXT: Record<string, string> = {
 	'pt-BR': `Dados para a versão ${V} do jogo · última revisão ${D}`,
 };
 
+// 非官方声明：公开站必须写清楚，避免和官方混淆，也说明素材归属
+const DISCLAIMER: Record<string, string> = {
+	'zh-CN':
+		'本网站为非官方粉丝资料站，与游戏开发者及发行商无关。站内游戏文本与美术素材版权归其各自权利人所有。',
+	en: 'An unofficial fan-made reference site, not affiliated with the game’s developer or publisher. Game text and artwork belong to their respective rights holders.',
+	'zh-Hant':
+		'本網站為非官方粉絲資料站，與遊戲開發者及發行商無關。站內遊戲文本與美術素材版權歸其各自權利人所有。',
+	ja: '本サイトは非公式のファン制作資料サイトであり、ゲームの開発元・販売元とは関係ありません。ゲーム内のテキストとアートワークの著作権は各権利者に帰属します。',
+	ko: '본 사이트는 비공식 팬 제작 자료 사이트이며, 게임 개발사 및 퍼블리셔와 무관합니다. 게임 내 텍스트와 아트워크의 저작권은 각 권리자에게 있습니다.',
+	de: 'Inoffizielle Fan-Referenzseite, nicht mit dem Entwickler oder Publisher des Spiels verbunden. Spieltexte und Artworks gehören ihren jeweiligen Rechteinhabern.',
+	fr: 'Site de référence non officiel réalisé par des fans, sans lien avec le développeur ou l’éditeur du jeu. Les textes et illustrations du jeu appartiennent à leurs détenteurs respectifs.',
+	es: 'Sitio de referencia no oficial hecho por fans, sin relación con el desarrollador ni el editor del juego. Los textos e ilustraciones del juego pertenecen a sus respectivos titulares.',
+	ru: 'Неофициальный фан-сайт, не связанный с разработчиком или издателем игры. Тексты и иллюстрации игры принадлежат их правообладателям.',
+	'pt-BR':
+		'Site de referência não oficial feito por fãs, sem vínculo com o desenvolvedor ou a publicadora do jogo. Textos e artes do jogo pertencem aos seus respectivos detentores.',
+};
+
 const locale: string = Astro.locals.starlightRoute?.locale ?? 'zh-CN';
 const text = TEXT[locale] ?? TEXT['zh-CN'];
+const disclaimer = DISCLAIMER[locale] ?? DISCLAIMER['zh-CN'];
+const year = new Date().getFullYear();
 ---
 
 <footer class="sl-flex">
@@ -34,7 +53,14 @@ const text = TEXT[locale] ?? TEXT['zh-CN'];
 	</div>
 	<Pagination />
 
-	<a class="kudos" href="https://starlight.astro.build">Built with Starlight</a>
+	<div class="site-legal">
+		<p class="disclaimer">{disclaimer}</p>
+		<p class="credit">
+			<span>© {year} ReonNory</span>
+			<span class="sep">·</span>
+			<a href="https://starlight.astro.build">Built with Starlight</a>
+		</p>
+	</div>
 </footer>
 
 <style>
@@ -60,13 +86,30 @@ const text = TEXT[locale] ?? TEXT['zh-CN'];
 		.meta > :global(p:only-child) {
 			margin-inline-start: auto;
 		}
-		.kudos {
-			margin: 1.5rem auto;
+		/* 免责声明与署名 */
+		.site-legal {
+			margin: 1.5rem 0 0;
+			padding-top: 1rem;
+			border-top: 1px solid var(--sl-color-gray-6);
 			font-size: var(--sl-text-xs);
-			text-decoration: none;
 			color: var(--sl-color-gray-3);
 		}
-		.kudos:hover {
+		.disclaimer {
+			margin: 0 0 0.5rem;
+			line-height: 1.6;
+			max-width: 72ch;
+		}
+		.credit {
+			margin: 0;
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.4em;
+		}
+		.credit a {
+			color: var(--sl-color-gray-3);
+			text-decoration: none;
+		}
+		.credit a:hover {
 			color: var(--sl-color-white);
 		}
 	}
