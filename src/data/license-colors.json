@@ -1,0 +1,93 @@
+{
+ "copper": {
+  "cn": "铜执照",
+  "hex": "#c67952",
+  "rgb": [
+   198,
+   121,
+   82
+  ],
+  "texture": "Copper1"
+ },
+ "silver": {
+  "cn": "银执照",
+  "hex": "#7e898d",
+  "rgb": [
+   126,
+   137,
+   141
+  ],
+  "texture": "Silver"
+ },
+ "gold": {
+  "cn": "金执照",
+  "hex": "#b28d59",
+  "rgb": [
+   178,
+   141,
+   89
+  ],
+  "texture": "Gold"
+ },
+ "crystal": {
+  "cn": "水晶执照",
+  "hex": "#9184b3",
+  "rgb": [
+   145,
+   132,
+   179
+  ],
+  "texture": "Crystal"
+ },
+ "emerald": {
+  "cn": "祖母绿执照",
+  "hex": "#79a366",
+  "rgb": [
+   121,
+   163,
+   102
+  ],
+  "texture": "Emerald"
+ },
+ "sapphire": {
+  "cn": "蓝宝石执照",
+  "hex": "#687da1",
+  "rgb": [
+   104,
+   125,
+   161
+  ],
+  "texture": "Sapphire"
+ },
+ "ruby": {
+  "cn": "红宝石执照",
+  "hex": "#ba595a",
+  "rgb": [
+   186,
+   89,
+   90
+  ],
+  "texture": "Ruby"
+ },
+ "diamond": {
+  "cn": "钻石执照",
+  "hex": "#9ca4ac",
+  "rgb": [
+   156,
+   164,
+   172
+  ],
+  "texture": "Diamond"
+ },
+ "master": {
+  "cn": "大师执照",
+  "hex": "#6d6257",
+  "rgb": [
+   109,
+   98,
+   87
+  ],
+  "texture": "Master",
+  "adjusted": true
+ }
+}

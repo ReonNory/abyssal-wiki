@@ -2,12 +2,22 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import f from '../data/faceting-deep.json';
 import fc from '../data/faceting-cuts.json';
+import licColors from '../data/license-colors.json';
 import fi18n from '../data/faceting-i18n.json';
 import { facetingUI, type LocaleKey } from '../i18n/faceting';
 
 interface Props { locale: LocaleKey }
 const { locale } = Astro.props;
 const ui = facetingUI[locale];
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// 执照中文名 -> { slug, hex }，用来给「执照」列上色 + 配图标
+// 数据来自 src/data/license-colors.json（颜色取自各执照的证书大图边框）
+const LIC_BY_CN: Record<string, { slug: string; hex: string }> = {};
+for (const [slug, v] of Object.entries(licColors as any)) {
+	LIC_BY_CN[(v as any).cn] = { slug, hex: (v as any).hex };
+}
+const licOf = (cn?: string | null) => (cn ? LIC_BY_CN[cn] : undefined);
 
 const cuts = f.cuts;
 const tiers = f.tiers;
@@ -98,6 +108,7 @@ const TIER_COL: Record<string, string> = {
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
+<div class="faceting-page">
 	<p class="lede">{ui.lede}</p>
 
 	<h2>{ui.limitsTitle}</h2>
@@ -166,9 +177,21 @@ const TIER_COL: Record<string, string> = {
 					{batchRows.map((b: any) => (
 						<tr>
 							<td class="center">{b.batch}</td>
-							<td>{b.licence ?? forge.cols.none}</td>
+							<td class="lic-cell">
+								{licOf(b.licence) ? (
+									<span
+										class="lic"
+										style={`--lic:${licOf(b.licence)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+									>
+										{b.licence}
+										<i class="lic-icon" aria-hidden="true" />
+									</span>
+								) : (
+									b.licence ?? forge.cols.none
+								)}
+							</td>
 							<td class="num">{b.millenniumCoin?.toLocaleString('en-US') ?? forge.cols.none}</td>
-							<td>{b.duration ?? forge.cols.none}</td>
+							<td class="time-cell">{b.duration ?? forge.cols.none}</td>
 							<td class="mat-cell">{materialsText(b.costs)}</td>
 							<td class="unlock-cell">{b.opens.join('、')}</td>
 						</tr>
@@ -315,7 +338,16 @@ const TIER_COL: Record<string, string> = {
 	</div>
 
 	<p class="source-note">{ui.note}</p>
+</div>
 </StarlightPage>
+
+<style is:global>
+	/* 刻面页内容区放宽：切法表 42 行、利用率矩阵 30 行 16 列，
+	   默认的 45rem 会把两侧留出大片空白，表格也被挤到换行 */
+	body:has(.faceting-page) {
+		--sl-content-width: 104rem;
+	}
+</style>
 
 <style>
 	.lede {
@@ -359,6 +391,24 @@ const TIER_COL: Record<string, string> = {
 	.forge-table .num, .forge-table th.num { text-align: right; }
 	.mat-cell { white-space: nowrap; color: var(--sl-color-gray-2); }
 	.unlock-cell { line-height: 1.7; color: var(--sl-color-gray-2); }
+	/* 执照列：文字不折行，按执照上色，图标跟在文字后面（剪影 + 同一颜色上色） */
+	.lic-cell { white-space: nowrap; }
+	.time-cell { white-space: nowrap; }
+	.lic {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4em;
+		color: var(--lic, inherit);
+		font-weight: 600;
+	}
+	.lic-icon {
+		display: inline-block;
+		width: 1.15em;
+		height: 1.15em;
+		background-color: var(--lic, currentColor);
+		-webkit-mask: var(--lic-icon) center / contain no-repeat;
+		mask: var(--lic-icon) center / contain no-repeat;
+	}
 
 	.limit-list {
 		margin-block: 0.75rem 1.5rem;
