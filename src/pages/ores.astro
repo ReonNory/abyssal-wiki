@@ -44,10 +44,10 @@ for (const r of parsed) for (const s of r.states) stateCount.set(s, (stateCount.
 const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].join(' / ');
 ---
 
-<StarlightPage frontmatter={{ title: '赌石与货源', description: '赌石所在档位、货源类型与富集／活化／遗物／伪装四种状态。' }}>
+<StarlightPage frontmatter={{ title: '赌石与货源', description: '赌石所在档位、货源类型，以及活化／遗物／富集三种状态与石皮包裹机制。' }}>
 	<p class="lede">
-		<strong>赌石只在 R3–R9 出现</strong>，每档有两种：普通赌石和伪装赌石。
-		买的是「看不见里面」的可能——这也是这个游戏的核心赌局。
+		<strong>赌石只在 R3–R9 出现</strong>。买的是「看不见里面」的可能——外层石皮挡住内部，
+		手电筒照进去的颜色也可能骗人。这就是核心赌局。
 	</p>
 
 	<h2>赌石速查</h2>
@@ -56,7 +56,7 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 			<tr>
 				<th>档位</th>
 				<th>普通赌石</th>
-				<th>伪装赌石</th>
+				<th>带石皮的赌石</th>
 			</tr>
 		</thead>
 		<tbody>
@@ -77,7 +77,7 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 		R0–R2 没有赌石货源。R9 有赌石，说明高等级矿区也赌——只是单价更高。
 	</p>
 
-	<h2>四种状态</h2>
+	<h2>三种状态</h2>
 	<div class="state-grid">
 		<div class="state-card verified">
 			<div class="state-head">
@@ -106,16 +106,33 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 			<p><strong>随机事件</strong>里才出现，<strong>不是常驻状态</strong>。</p>
 			<p class="dim">和活化的区别：活化是矿物自带的 buff，富集是事件把货源临时变成这个样子。具体加什么（含量？品质？出率？）还没查到。</p>
 		</div>
-		<div class="state-card pending">
-			<div class="state-head">
-				<span class="state-name">伪装</span>
-				<span class="badge guess">待确认</span>
-				<span class="state-count">{stateCount.get('伪装') ?? 0} 个货源</span>
-			</div>
-			<p>集中在<strong>容易混淆的品类</strong>上：赌石 7 个（R3–R9 每档一个）、类玉 4 个（R2–R5）、钻芯/岩芯 5 个（R5–R9 各一）、绿碧玺 1 个（R2）。</p>
-			<p class="dim">推测是「外观被伪装成别的东西」，所以只给这些本来就要靠眼力判断的货加。具体规则未在代码里找到。</p>
+	</div>
+
+	<h2>石皮包裹</h2>
+	<p>
+		数据里有一批货源带 <code>伪装</code> 后缀，但游戏里<strong>并没有「伪装」这个 buff</strong>——
+		它指的是<strong>原石外面包着一层石皮</strong>，肉眼和手电筒都看不准里面是什么。
+	</p>
+	<div class="skin-grid">
+		<div class="skin-card">
+			<div class="skin-title">为什么会被骗</div>
+			<p>石皮包住内部，<strong>手电筒打光进去</strong>看到的是绿色——很像玉。</p>
+			<p class="dim">实际里面可能是<strong>玻璃块</strong>。有人误判成玉，就把石头买下了。</p>
+		</div>
+		<div class="skin-card">
+			<div class="skin-title">陷阱：玻璃块</div>
+			<p>共 <strong>7 种</strong>：白 / 红 / 橙棕 / 黄 / 绿 / 蓝 / 紫玻璃块，归在<strong>废料</strong>类。</p>
+			<p class="dim">玻璃块不是矿物，凿开之前和真货长得像。</p>
+		</div>
+		<div class="skin-card">
+			<div class="skin-title">哪些货会带石皮</div>
+			<p>赌石 7 个（R3–R9 每档一个）、类玉 4 个（R2–R5）、钻芯/岩芯 5 个（R5–R9 各一）、绿碧玺 1 个（R2）。</p>
+			<p class="dim">都集中在本就要靠眼力判断的品类上。</p>
 		</div>
 	</div>
+	<p class="dim small">
+		所以「带石皮」不是额外加成或减益，而是<strong>信息不完整</strong>——你买到的是一个概率。
+	</p>
 
 	<h2>货源类型</h2>
 	<p class="dim small">共 {parsed.length} 个货源 ID。按族归类后如下——赌石只占其中一族，高档位还有钻芯、培育、彩料这些高价值品类。</p>
@@ -199,7 +216,7 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 	</details>
 
 	<p class="source-note">
-		货源 ID 来自社区查询工具反编译数据。档位 R0–R9 与执照 / 矿区层级的对应关系、以及「富集」「伪装」的确切效果尚未验证。
+		货源 ID 来自社区查询工具反编译数据。档位 R0–R9 与执照 / 矿区层级的对应关系、以及富集的具体效果尚未验证。
 	</p>
 </StarlightPage>
 
@@ -268,6 +285,27 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 	}
 	.state-card p { font-size: var(--sl-text-sm); margin-block: 0.3rem 0; }
 	.state-card code { font-size: 0.8em; }
+
+	.skin-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+		gap: 0.75rem;
+		margin-block: 0.75rem;
+	}
+	.skin-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-left: 3px solid #3b62c0;
+		border-radius: 0.5rem;
+		padding: 0.8rem 1rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.skin-title {
+		font-weight: 700;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-white);
+		margin-bottom: 0.3rem;
+	}
+	.skin-card p { font-size: var(--sl-text-sm); margin-block: 0.25rem 0; }
 
 	.fam-grid {
 		display: grid;
