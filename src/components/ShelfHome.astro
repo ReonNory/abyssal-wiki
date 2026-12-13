@@ -223,6 +223,11 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 // 背景墙上挂的画，都来自游戏资产（见 scripts/extract-paintings.py）。
 // 位置按用户给的排布：左上竖画（猫）、右上横画（星空）、左下横画（火车）、右下横画（地图）。
+//
+// 2026-12-13 晚：用户要求先隐藏——「还没想好具体要怎么摆」。
+// 四张的资产、提取脚本、坐标、压暗参数全部保留，改回 true 就恢复原样。
+const SHOW_WALL_PAINTINGS = false;
+
 const PAINTINGS = [
 	{ slug: 'cats', title: '猫', cls: 'wp-cats' },
 	{ slug: 'stars', title: '赤道带星空的想象', cls: 'wp-stars' },
@@ -232,13 +237,15 @@ const PAINTINGS = [
 ---
 
 <div class="shelf-home">
-	<div class="wall-paintings" aria-hidden="true">
-		{PAINTINGS.map((p) => (
-			<figure class={`wall-painting ${p.cls}`}>
-				<img src={`${BASE}/paintings/${p.slug}.jpg`} alt="" loading="lazy" decoding="async" />
-			</figure>
-		))}
-	</div>
+	{SHOW_WALL_PAINTINGS && (
+		<div class="wall-paintings" aria-hidden="true">
+			{PAINTINGS.map((p) => (
+				<figure class={`wall-painting ${p.cls}`}>
+					<img src={`${BASE}/paintings/${p.slug}.jpg`} alt="" loading="lazy" decoding="async" />
+				</figure>
+			))}
+		</div>
+	)}
 	<header class="shelf-head">
 		<h1>{head.title}</h1>
 		<p class="tagline">
