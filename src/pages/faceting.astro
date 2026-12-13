@@ -63,7 +63,7 @@ const maxUtil = Math.max(...util.flat().map((c: any) => c.v));
 		</div>
 		<ul class="note-list">
 			<li><strong>纯度</strong> = 1 − 杂质率。</li>
-			<li><strong>活化</strong>：活化状态取 2，否则取 1。</li>
+			<li><strong>活化</strong>：活化状态取 2（即<strong>价值 ×2</strong>），否则取 1。它在原矿价和切后价两边同时乘，所以只放大金额，不改变「该不该切」。</li>
 			<li>破损在原矿价里是<strong>三次方</strong>，在切后价里只有 <strong>0.7 次方</strong>——破损对「直接卖原矿」的打击更狠。</li>
 			<li>腐化只出现在原矿价里（0.7 次方），切后价不受腐化影响（腐化 &gt; 10% 直接禁止切割）。</li>
 			<li><strong>分界分数</strong>：让切后价追平原矿价所需的分数，程序用二分法求。若原矿/切后 ≤ 0.1 则「任意分数都赚」，≥ 2 则「切了不如直卖」。</li>

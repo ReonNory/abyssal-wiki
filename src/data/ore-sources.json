@@ -1,0 +1,1983 @@
+[
+ {
+  "raw": "Ore_R0_闪电水晶",
+  "special": false,
+  "tier": "R0",
+  "kind": "闪电水晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R1_孔雀石",
+  "special": false,
+  "tier": "R1",
+  "kind": "孔雀石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R1_小粒",
+  "special": false,
+  "tier": "R1",
+  "kind": "小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R1_晶洞",
+  "special": false,
+  "tier": "R1",
+  "kind": "晶洞",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R1_颜料矿石",
+  "special": false,
+  "tier": "R1",
+  "kind": "颜料矿石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R1_黄铁矿",
+  "special": false,
+  "tier": "R1",
+  "kind": "黄铁矿",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_小粒",
+  "special": false,
+  "tier": "R2",
+  "kind": "小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_小粒_神秘",
+  "special": false,
+  "tier": "R2",
+  "kind": "小粒/神秘",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_小粒_考古",
+  "special": false,
+  "tier": "R2",
+  "kind": "小粒/考古",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_晶洞",
+  "special": false,
+  "tier": "R2",
+  "kind": "晶洞",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_晶洞_考古",
+  "special": false,
+  "tier": "R2",
+  "kind": "晶洞/考古",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_有机矿",
+  "special": false,
+  "tier": "R2",
+  "kind": "有机矿",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_类玉",
+  "special": false,
+  "tier": "R2",
+  "kind": "类玉",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_类玉_伪装",
+  "special": false,
+  "tier": "R2",
+  "kind": "类玉",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_绿碧玺",
+  "special": false,
+  "tier": "R2",
+  "kind": "绿碧玺",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_绿碧玺_伪装",
+  "special": false,
+  "tier": "R2",
+  "kind": "绿碧玺",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_绿碧玺_考古",
+  "special": false,
+  "tier": "R2",
+  "kind": "绿碧玺/考古",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_贵金属",
+  "special": false,
+  "tier": "R2",
+  "kind": "贵金属",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R2_颜料矿石",
+  "special": false,
+  "tier": "R2",
+  "kind": "颜料矿石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_内场_富集",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "内场",
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_内场_活化",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "内场",
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_内场_遗物",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "内场",
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_外场_富集",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "外场",
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_外场_活化",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "外场",
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_外场_遗物",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "外场",
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_小粒",
+  "special": false,
+  "tier": "R3",
+  "kind": "小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_小粒_神秘",
+  "special": false,
+  "tier": "R3",
+  "kind": "小粒/神秘",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_小粒_考古",
+  "special": false,
+  "tier": "R3",
+  "kind": "小粒/考古",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_拍卖会_富集",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "拍卖会",
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_拍卖会_活化",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "拍卖会",
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_拍卖会_遗物",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "拍卖会",
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_晶洞",
+  "special": false,
+  "tier": "R3",
+  "kind": "晶洞",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_晶洞_考古",
+  "special": false,
+  "tier": "R3",
+  "kind": "晶洞/考古",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_有机矿",
+  "special": false,
+  "tier": "R3",
+  "kind": "有机矿",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_榴石",
+  "special": false,
+  "tier": "R3",
+  "kind": "榴石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_特邀场_富集",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "特邀场",
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_特邀场_活化",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "特邀场",
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_特邀场_遗物",
+  "special": false,
+  "tier": "R3",
+  "kind": "",
+  "venue": "特邀场",
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_类玉",
+  "special": false,
+  "tier": "R3",
+  "kind": "类玉",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_类玉_伪装",
+  "special": false,
+  "tier": "R3",
+  "kind": "类玉",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_类玉_考古",
+  "special": false,
+  "tier": "R3",
+  "kind": "类玉/考古",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_贵金属",
+  "special": false,
+  "tier": "R3",
+  "kind": "贵金属",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_赌石",
+  "special": false,
+  "tier": "R3",
+  "kind": "赌石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R3_赌石_伪装",
+  "special": false,
+  "tier": "R3",
+  "kind": "赌石",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_内场_富集",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "内场",
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_内场_活化",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "内场",
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_内场_遗物",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "内场",
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_外场_富集",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "外场",
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_外场_活化",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "外场",
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_外场_遗物",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "外场",
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_小粒",
+  "special": false,
+  "tier": "R4",
+  "kind": "小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_小粒_神秘",
+  "special": false,
+  "tier": "R4",
+  "kind": "小粒/神秘",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_小粒_考古",
+  "special": false,
+  "tier": "R4",
+  "kind": "小粒/考古",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_拍卖_外场_富集",
+  "special": false,
+  "tier": "R4",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_拍卖_外场_活化",
+  "special": false,
+  "tier": "R4",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_拍卖_外场_遗物",
+  "special": false,
+  "tier": "R4",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_拍卖会_富集",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "拍卖会",
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_拍卖会_活化",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "拍卖会",
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_拍卖会_遗物",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "拍卖会",
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_火珊瑚",
+  "special": false,
+  "tier": "R4",
+  "kind": "火珊瑚",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_特邀场_富集",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "特邀场",
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_特邀场_活化",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "特邀场",
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_特邀场_遗物",
+  "special": false,
+  "tier": "R4",
+  "kind": "",
+  "venue": "特邀场",
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_磁铁矿",
+  "special": false,
+  "tier": "R4",
+  "kind": "磁铁矿",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_类玉",
+  "special": false,
+  "tier": "R4",
+  "kind": "类玉",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_类玉_伪装",
+  "special": false,
+  "tier": "R4",
+  "kind": "类玉",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_赌石",
+  "special": false,
+  "tier": "R4",
+  "kind": "赌石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R4_赌石_伪装",
+  "special": false,
+  "tier": "R4",
+  "kind": "赌石",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_培育结晶",
+  "special": false,
+  "tier": "R5",
+  "kind": "培育结晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_小粒",
+  "special": false,
+  "tier": "R5",
+  "kind": "小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_小粒_神秘",
+  "special": false,
+  "tier": "R5",
+  "kind": "小粒/神秘",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_常规铂金料",
+  "special": false,
+  "tier": "R5",
+  "kind": "常规铂金料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_拍卖_内场_富集",
+  "special": false,
+  "tier": "R5",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_拍卖_内场_活化",
+  "special": false,
+  "tier": "R5",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_拍卖_内场_遗物",
+  "special": false,
+  "tier": "R5",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_拍卖_外场_富集",
+  "special": false,
+  "tier": "R5",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_拍卖_外场_活化",
+  "special": false,
+  "tier": "R5",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_拍卖_外场_遗物",
+  "special": false,
+  "tier": "R5",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_旧矿权贵晶",
+  "special": false,
+  "tier": "R5",
+  "kind": "旧矿权贵晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_有机遗存",
+  "special": false,
+  "tier": "R5",
+  "kind": "有机遗存",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_浅段钻芯",
+  "special": false,
+  "tier": "R5",
+  "kind": "浅段钻芯",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_浅段钻芯_伪装",
+  "special": false,
+  "tier": "R5",
+  "kind": "浅段钻芯",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_碧玺彩料",
+  "special": false,
+  "tier": "R5",
+  "kind": "碧玺彩料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_类玉",
+  "special": false,
+  "tier": "R5",
+  "kind": "类玉",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_类玉_伪装",
+  "special": false,
+  "tier": "R5",
+  "kind": "类玉",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_赌石",
+  "special": false,
+  "tier": "R5",
+  "kind": "赌石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_赌石_伪装",
+  "special": false,
+  "tier": "R5",
+  "kind": "赌石",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R5_铂金",
+  "special": false,
+  "tier": "R5",
+  "kind": "铂金",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_小粒",
+  "special": false,
+  "tier": "R6",
+  "kind": "小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_小粒_神秘",
+  "special": false,
+  "tier": "R6",
+  "kind": "小粒/神秘",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_常规胎铁料",
+  "special": false,
+  "tier": "R6",
+  "kind": "常规胎铁料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_拍卖_内场_富集",
+  "special": false,
+  "tier": "R6",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_拍卖_内场_活化",
+  "special": false,
+  "tier": "R6",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_拍卖_内场_遗物",
+  "special": false,
+  "tier": "R6",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_拍卖_外场_富集",
+  "special": false,
+  "tier": "R6",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_拍卖_外场_活化",
+  "special": false,
+  "tier": "R6",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_拍卖_外场_遗物",
+  "special": false,
+  "tier": "R6",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_拍卖_特邀场_富集",
+  "special": false,
+  "tier": "R6",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_拍卖_特邀场_活化",
+  "special": false,
+  "tier": "R6",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_拍卖_特邀场_遗物",
+  "special": false,
+  "tier": "R6",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_旧矿权青料",
+  "special": false,
+  "tier": "R6",
+  "kind": "旧矿权青料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_树脂遗存",
+  "special": false,
+  "tier": "R6",
+  "kind": "树脂遗存",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_管沟拆除料",
+  "special": false,
+  "tier": "R6",
+  "kind": "管沟拆除料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_胎铁",
+  "special": false,
+  "tier": "R6",
+  "kind": "胎铁",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_表皮密生晶粒",
+  "special": false,
+  "tier": "R6",
+  "kind": "表皮密生晶粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_赌石",
+  "special": false,
+  "tier": "R6",
+  "kind": "赌石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_赌石_伪装",
+  "special": false,
+  "tier": "R6",
+  "kind": "赌石",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_通气管岩芯",
+  "special": false,
+  "tier": "R6",
+  "kind": "通气管岩芯",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_通气管岩芯_伪装",
+  "special": false,
+  "tier": "R6",
+  "kind": "通气管岩芯",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_集市杂色小粒",
+  "special": false,
+  "tier": "R6",
+  "kind": "集市杂色小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R6_青色彩料",
+  "special": false,
+  "tier": "R6",
+  "kind": "青色彩料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_交界段钻芯",
+  "special": false,
+  "tier": "R7",
+  "kind": "交界段钻芯",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_交界段钻芯_伪装",
+  "special": false,
+  "tier": "R7",
+  "kind": "交界段钻芯",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_侵入体拆除料",
+  "special": false,
+  "tier": "R7",
+  "kind": "侵入体拆除料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_小粒",
+  "special": false,
+  "tier": "R7",
+  "kind": "小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_小粒_神秘",
+  "special": false,
+  "tier": "R7",
+  "kind": "小粒/神秘",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_常规合金料",
+  "special": false,
+  "tier": "R7",
+  "kind": "常规合金料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_拍卖_内场_富集",
+  "special": false,
+  "tier": "R7",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_拍卖_内场_活化",
+  "special": false,
+  "tier": "R7",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_拍卖_内场_遗物",
+  "special": false,
+  "tier": "R7",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_拍卖_外场_富集",
+  "special": false,
+  "tier": "R7",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_拍卖_外场_活化",
+  "special": false,
+  "tier": "R7",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_拍卖_外场_遗物",
+  "special": false,
+  "tier": "R7",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_拍卖_特邀场_富集",
+  "special": false,
+  "tier": "R7",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_拍卖_特邀场_活化",
+  "special": false,
+  "tier": "R7",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_拍卖_特邀场_遗物",
+  "special": false,
+  "tier": "R7",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_旧矿权贵晶脉",
+  "special": false,
+  "tier": "R7",
+  "kind": "旧矿权贵晶脉",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_珊瑚枝料",
+  "special": false,
+  "tier": "R7",
+  "kind": "珊瑚枝料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_第三城合金",
+  "special": false,
+  "tier": "R7",
+  "kind": "第三城合金",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_第二城琥珀遗存",
+  "special": false,
+  "tier": "R7",
+  "kind": "第二城琥珀遗存",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_结节贵晶",
+  "special": false,
+  "tier": "R7",
+  "kind": "结节贵晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_赌石",
+  "special": false,
+  "tier": "R7",
+  "kind": "赌石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R7_赌石_伪装",
+  "special": false,
+  "tier": "R7",
+  "kind": "赌石",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_冷色小粒_神秘",
+  "special": false,
+  "tier": "R8",
+  "kind": "冷色小粒/神秘",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_地基拆除料",
+  "special": false,
+  "tier": "R8",
+  "kind": "地基拆除料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_培育刚玉",
+  "special": false,
+  "tier": "R8",
+  "kind": "培育刚玉",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_小粒",
+  "special": false,
+  "tier": "R8",
+  "kind": "小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_拍卖_内场_富集",
+  "special": false,
+  "tier": "R8",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_拍卖_内场_活化",
+  "special": false,
+  "tier": "R8",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_拍卖_内场_遗物",
+  "special": false,
+  "tier": "R8",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_拍卖_外场_富集",
+  "special": false,
+  "tier": "R8",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_拍卖_外场_活化",
+  "special": false,
+  "tier": "R8",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_拍卖_外场_遗物",
+  "special": false,
+  "tier": "R8",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_拍卖_特邀场_富集",
+  "special": false,
+  "tier": "R8",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_拍卖_特邀场_活化",
+  "special": false,
+  "tier": "R8",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_拍卖_特邀场_遗物",
+  "special": false,
+  "tier": "R8",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_旧矿权柱晶",
+  "special": false,
+  "tier": "R8",
+  "kind": "旧矿权柱晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_星腔晶洞",
+  "special": false,
+  "tier": "R8",
+  "kind": "星腔晶洞",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_私售彩石",
+  "special": false,
+  "tier": "R8",
+  "kind": "私售彩石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_空腔壁钻芯",
+  "special": false,
+  "tier": "R8",
+  "kind": "空腔壁钻芯",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_空腔壁钻芯_伪装",
+  "special": false,
+  "tier": "R8",
+  "kind": "空腔壁钻芯",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_第三城鎏晶遗存",
+  "special": false,
+  "tier": "R8",
+  "kind": "第三城鎏晶遗存",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_红翡伴晶彩料",
+  "special": false,
+  "tier": "R8",
+  "kind": "红翡伴晶彩料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_赌石",
+  "special": false,
+  "tier": "R8",
+  "kind": "赌石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_赌石_伪装",
+  "special": false,
+  "tier": "R8",
+  "kind": "赌石",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R8_铂金夹层矿",
+  "special": false,
+  "tier": "R8",
+  "kind": "铂金夹层矿",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_侵入体硬壳料",
+  "special": false,
+  "tier": "R9",
+  "kind": "侵入体硬壳料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_双层封存钻芯",
+  "special": false,
+  "tier": "R9",
+  "kind": "双层封存钻芯",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_双层封存钻芯_伪装",
+  "special": false,
+  "tier": "R9",
+  "kind": "双层封存钻芯",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_双色玉料",
+  "special": false,
+  "tier": "R9",
+  "kind": "双色玉料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_对生培育刚玉",
+  "special": false,
+  "tier": "R9",
+  "kind": "对生培育刚玉",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_小粒",
+  "special": false,
+  "tier": "R9",
+  "kind": "小粒",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_异色小粒_神秘",
+  "special": false,
+  "tier": "R9",
+  "kind": "异色小粒/神秘",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_拍卖_内场_富集",
+  "special": false,
+  "tier": "R9",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_拍卖_内场_活化",
+  "special": false,
+  "tier": "R9",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_拍卖_内场_遗物",
+  "special": false,
+  "tier": "R9",
+  "kind": "拍卖/内场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_拍卖_外场_富集",
+  "special": false,
+  "tier": "R9",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_拍卖_外场_活化",
+  "special": false,
+  "tier": "R9",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_拍卖_外场_遗物",
+  "special": false,
+  "tier": "R9",
+  "kind": "拍卖/外场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_拍卖_特邀场_富集",
+  "special": false,
+  "tier": "R9",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "富集"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_拍卖_特邀场_活化",
+  "special": false,
+  "tier": "R9",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "活化"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_拍卖_特邀场_遗物",
+  "special": false,
+  "tier": "R9",
+  "kind": "拍卖/特邀场",
+  "venue": null,
+  "states": [
+   "遗物"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_断代工坊残料",
+  "special": false,
+  "tier": "R9",
+  "kind": "断代工坊残料",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_旧矿权共生贵晶",
+  "special": false,
+  "tier": "R9",
+  "kind": "旧矿权共生贵晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_私售拍品",
+  "special": false,
+  "tier": "R9",
+  "kind": "私售拍品",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_第三城合金回收块",
+  "special": false,
+  "tier": "R9",
+  "kind": "第三城合金回收块",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_赌石",
+  "special": false,
+  "tier": "R9",
+  "kind": "赌石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Ore_R9_赌石_伪装",
+  "special": false,
+  "tier": "R9",
+  "kind": "赌石",
+  "venue": null,
+  "states": [
+   "伪装"
+  ],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R3_静默石",
+  "special": true,
+  "tier": "R3",
+  "kind": "静默石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_丰饶晶母白水晶",
+  "special": true,
+  "tier": "R4",
+  "kind": "丰饶晶母白水晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_丰饶晶母紫水晶",
+  "special": true,
+  "tier": "R4",
+  "kind": "丰饶晶母紫水晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_丰饶晶母黄水晶",
+  "special": true,
+  "tier": "R4",
+  "kind": "丰饶晶母黄水晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_仓储奇矿",
+  "special": true,
+  "tier": "R4",
+  "kind": "仓储奇矿",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_红食色者",
+  "special": true,
+  "tier": "R4",
+  "kind": "红食色者",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_绿食色者",
+  "special": true,
+  "tier": "R4",
+  "kind": "绿食色者",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_腐化之母",
+  "special": true,
+  "tier": "R4",
+  "kind": "腐化之母",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_蓝食色者",
+  "special": true,
+  "tier": "R4",
+  "kind": "蓝食色者",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_蛰金",
+  "special": true,
+  "tier": "R4",
+  "kind": "蛰金",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R4_闪电水晶",
+  "special": true,
+  "tier": "R4",
+  "kind": "闪电水晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R5_弥石",
+  "special": true,
+  "tier": "R5",
+  "kind": "弥石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R5_析晶石",
+  "special": true,
+  "tier": "R5",
+  "kind": "析晶石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R5_模仿者",
+  "special": true,
+  "tier": "R5",
+  "kind": "模仿者",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R5_点金石",
+  "special": true,
+  "tier": "R5",
+  "kind": "点金石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R5_盲者烛",
+  "special": true,
+  "tier": "R5",
+  "kind": "盲者烛",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R5_褪金石",
+  "special": true,
+  "tier": "R5",
+  "kind": "褪金石",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R5_错时岩",
+  "special": true,
+  "tier": "R5",
+  "kind": "错时岩",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R5_饕餮",
+  "special": true,
+  "tier": "R5",
+  "kind": "饕餮",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R7_深渊之喉",
+  "special": true,
+  "tier": "R7",
+  "kind": "深渊之喉",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R7_眩光晶",
+  "special": true,
+  "tier": "R7",
+  "kind": "眩光晶",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R8_寰茵之息",
+  "special": true,
+  "tier": "R8",
+  "kind": "寰茵之息",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ },
+ {
+  "raw": "Special/Ore_R8_铅王泪",
+  "special": true,
+  "tier": "R8",
+  "kind": "铅王泪",
+  "venue": null,
+  "states": [],
+  "parsed": true
+ }
+]

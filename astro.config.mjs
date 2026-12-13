@@ -33,6 +33,7 @@ export default defineConfig({
 					translations: { en: 'Contents' },
 					items: [
 						{ label: '矿物总表', translations: { en: 'Mineral index' }, link: '/minerals' },
+						{ label: '赌石与货源', translations: { en: 'Ore sources' }, link: '/ores' },
 						{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
 						{ label: '矿物猎人', translations: { en: 'Mineral hunter' }, link: '/hunts' },
 						{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
