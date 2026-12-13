@@ -100,11 +100,11 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 		<div class="state-card pending">
 			<div class="state-head">
 				<span class="state-name">富集</span>
-				<span class="badge guess">待确认</span>
+				<span class="badge guess">部分确认</span>
 				<span class="state-count">{stateCount.get('富集') ?? 0} 个货源</span>
 			</div>
-			<p>名字上看是「矿更密、出好东西概率更高」，但<strong>没有在代码或数据里找到具体倍率</strong>。</p>
-			<p class="dim">占位说明：暂按「品质或含量更好」理解，等你游戏内确认。</p>
+			<p><strong>随机事件</strong>里才出现，<strong>不是常驻状态</strong>。</p>
+			<p class="dim">和活化的区别：活化是矿物自带的 buff，富集是事件把货源临时变成这个样子。具体加什么（含量？品质？出率？）还没查到。</p>
 		</div>
 		<div class="state-card pending">
 			<div class="state-head">
