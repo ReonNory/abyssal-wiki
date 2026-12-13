@@ -226,7 +226,7 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 //
 // 2026-12-13 晚：用户要求先隐藏——「还没想好具体要怎么摆」。
 // 四张的资产、提取脚本、坐标、压暗参数全部保留，改回 true 就恢复原样。
-const SHOW_WALL_PAINTINGS = false;
+const SHOW_WALL_PAINTINGS = true;
 
 const PAINTINGS = [
 	{ slug: 'cats', title: '猫', cls: 'wp-cats' },
@@ -288,8 +288,10 @@ const PAINTINGS = [
 	}
 
 	/* ── 背景墙上的画 ──
-	   纯装饰。用 fixed 挂到视口两侧的空白处（内容区被 Starlight 限宽，
-	   绝对定位会被压进内容区里和标题打架）；窄屏直接不显示。 */
+	   当作墙面的一部分：整层 fixed 在内容之下，被书架挡住的部分就算了。
+	   四张按「一排」的思路挂——共享同一条水平挂线（top:50% + translateY(-50%)，画廊挂法），
+	   分布在书架左右两侧各两张。中间那段墙被 984px 宽的书架完全遮住，挂什么都看不见，
+	   所以这排画在视觉上是被书架隔断的一整排。 */
 	.wall-paintings {
 		position: fixed;
 		inset: 0;
@@ -298,69 +300,85 @@ const PAINTINGS = [
 	}
 	.wall-painting {
 		position: absolute;
+		/* 所有画的中线对齐在同一条挂线上（真实画廊都这么挂） */
+		top: 50%;
+		transform: translateY(-50%);
 		margin: 0;
-		padding: 6px;
-		/* 木框：深浅渐变压出边框的立体感 */
-		background: linear-gradient(135deg, #5c3a24 0%, #3a2113 35%, #4e2f1c 65%, #2b1809 100%);
-		box-shadow:
-			0 10px 26px rgba(0, 0, 0, 0.7),
-			0 2px 6px rgba(0, 0, 0, 0.5),
-			inset 0 0 0 1px rgba(255, 220, 170, 0.1);
+		padding: 7px;
+		/* 木框：光源统一在左上——顶边那层暖色高光表示受光，渐变往右下越来越暗 */
+		background:
+			linear-gradient(180deg, rgba(255, 214, 166, 0.18) 0%, rgba(255, 214, 166, 0) 26%),
+			linear-gradient(150deg, #6b452a 0%, #4a2a15 42%, #3a2010 72%, #26150a 100%);
 		border-radius: 2px;
+		/* 四层阴影，由贴到离：缝隙暗线 → 接触阴影 → 朝右下（光源左上）的方向投影 → 墙面环境光遮蔽。
+		   原来那套 0 10px 26px 是大范围柔光，读起来是悬浮卡片；贴墙的画只有很短的接触暗部 */
+		box-shadow:
+			0 0 0 1px rgba(0, 0, 0, 0.55),
+			0 1px 2px rgba(0, 0, 0, 0.6),
+			4px 6px 12px rgba(0, 0, 0, 0.42),
+			0 0 14px 4px rgba(0, 0, 0, 0.25);
+	}
+	/* 框的内缘：顶 / 左一道亮线、底 / 右一道暗线，做出画框的厚度 */
+	.wall-painting::after {
+		content: '';
+		position: absolute;
+		inset: 6px;
+		pointer-events: none;
+		border-top: 1px solid rgba(255, 224, 182, 0.24);
+		border-left: 1px solid rgba(255, 224, 182, 0.13);
+		border-right: 1px solid rgba(0, 0, 0, 0.45);
+		border-bottom: 1px solid rgba(0, 0, 0, 0.6);
 	}
 	.wall-painting img {
 		display: block;
 		width: 100%;
 		height: auto;
-		/* 压暗 30%（brightness 0.7）、降一点饱和，让它像挂在墙上而不是贴上去的 */
-		filter: saturate(0.85) brightness(0.7) contrast(1.02);
+		/* 挂在墙上的画是房间里受光的那一面，比墙亮才成立。
+		   墙纸本身已经压过一层 50~66% 的黑，所以这里往上提而不是往下压 */
+		filter: saturate(0.94) brightness(1.12) contrast(1.03);
 	}
+	/* ── 这一排的左右两段 ──
+	   左侧：猫（竖）× 星空（横）；右侧：火车（横）× 法顿霍姆（横）。
+	   横向坐标只负责「排在墙上哪一段」，尺寸是「画多大」，都不跟视口联动 */
 	.wp-cats {
-		/* 竖画，比其它三张更靠内、更大（用户指定位置） */
-		top: 6.5%;
-		left: 14.5%;
-		width: clamp(120px, 12.5vw, 260px);
+		left: 1.5%;
+		width: 210px;
 	}
 	.wp-stars {
-		/* 横画，从右上角往内下挪（用户指定位置） */
-		top: 39%;
-		right: 6%;
-		width: clamp(120px, 16vw, 320px);
+		left: 12.7%;
+		width: 280px;
 	}
 	.wp-train {
-		/* 横画，往内挪并放大（用户指定位置） */
-		bottom: 21%;
-		left: 5.5%;
-		width: clamp(150px, 16vw, 320px);
+		right: 15.1%;
+		width: 230px;
 	}
 	.wp-citymap {
-		/* 横画，从右下角往内挪到书架下方（用户指定位置）。
-		   top 取 73% 是为了避开书架横板（横板底边在 920 高的视口里约 670px）；
-		   宽度再用 46vh 兜底，免得图的下沿被视口截掉 */
-		top: 73%;
-		right: 2.5%;
-		width: min(26vw, 500px, 46vh);
+		right: 0.7%;
+		width: 310px;
 	}
-	/* 视口不够宽时，这几张会压到书架，退回靠边的小尺寸 */
-	@media (max-width: 1750px) {
+	/* 2000px 以下两侧空白各只剩 300~360，整排缩一号（仍是每侧两张） */
+	@media (max-width: 2000px) {
+		.wp-cats {
+			left: 1%;
+			width: 130px;
+		}
 		.wp-stars {
-			top: 9%;
-			right: 3%;
-			width: clamp(70px, 11vw, 165px);
+			left: 9.5%;
+			width: 150px;
 		}
 		.wp-train {
-			bottom: 22%;
-			left: 2.5%;
-			width: clamp(80px, 11vw, 190px);
+			right: 11%;
+			width: 140px;
 		}
 		.wp-citymap {
-			top: auto;
-			bottom: 12%;
-			width: clamp(100px, 13vw, 200px);
+			right: 0.5%;
+			width: 160px;
 		}
 	}
-	/* 内容区固定约 984px 宽，视口窄于 1450 时两侧空白不够挂画，直接不显示 */
-	@media (max-width: 1450px) {
+	/* 书架固定约 984px 宽，视口窄于 1650 时两侧空白放不下「每侧两张」，整组不显示。
+	   （原来是 1450，但那时候每侧只挂一张；改成每侧两张后需要更宽。
+	   1650 这个数是按「视口 - 滚动条 15px - 书架 984px」的两侧余量算的） */
+	@media (max-width: 1650px) {
 		.wall-paintings {
 			display: none;
 		}
