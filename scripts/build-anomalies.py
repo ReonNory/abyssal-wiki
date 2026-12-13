@@ -33,7 +33,6 @@ CANDIDATES = [
     {"zh": "尖刺赘生物", "kw": "尖刺赘生物", "group": "赘生", "confirmed": True},
     {"zh": "放电赘生物", "kw": "放电赘生物", "group": "赘生", "confirmed": True},
     {"zh": "电流赘生物", "kw": "电流赘生物", "group": "赘生", "confirmed": True},
-    {"zh": "矿石蘑菇", "kw": "蘑菇", "group": "附着", "confirmed": False},
 ]
 
 rows = []

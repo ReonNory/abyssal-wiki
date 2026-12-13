@@ -202,25 +202,6 @@
    "confirmed": true,
    "descZh": "",
    "descs": {}
-  },
-  {
-   "zh": "矿石蘑菇",
-   "en": "Ore Mushroom",
-   "names": {
-    "en": "Ore Mushroom",
-    "zh-Hant": "礦石蘑菇",
-    "ja": "鉱石キノコ",
-    "ko": "광석 버섯",
-    "de": "Erzpilz",
-    "fr": "Champignon minéral",
-    "es": "Seta mineral",
-    "ru": "Рудный гриб",
-    "pt-BR": "Cogumelo de Minério"
-   },
-   "group": "附着",
-   "confirmed": false,
-   "descZh": "",
-   "descs": {}
   }
  ]
 }
