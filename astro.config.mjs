@@ -46,6 +46,8 @@ export default defineConfig({
 				'pt-BR': { label: 'Português (BR)', lang: 'pt-BR' },
 			},
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/ReonNory' }],
+			// 关掉右侧「本页内容」目录栏，标题已经够明确
+			tableOfContents: false,
 			// 字体：思源宋体（Source Han Serif），子集化后的 woff2 放在 public/fonts/
 			// @font-face 在这里注入，是为了让 URL 带上 GitHub Pages 的 base 前缀
 			customCss: ['./src/styles/custom.css'],
