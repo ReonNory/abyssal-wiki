@@ -3,6 +3,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import minerals from '../data/minerals.json';
 import i18n from '../data/minerals-i18n.json';
 import { mineralsUI, type LocaleKey } from '../i18n/minerals';
+import { MINERAL_CATEGORIES } from '../data/mineral-categories.js';
 
 interface Props {
 	locale: LocaleKey;
@@ -12,6 +13,11 @@ interface Props {
 
 const { locale, category } = Astro.props;
 const ui = mineralsUI[locale];
+
+// 分类图标：从游戏纹理里提取的白色剪影，见 scripts/extract-mineral-icons.py
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const slugByZh = new Map<string, string>(MINERAL_CATEGORIES.map((c) => [c.zh, c.slug]));
+const iconOf = (zh: string) => (slugByZh.has(zh) ? `${BASE}/icons/minerals/${slugByZh.get(zh)}.png` : null);
 
 // 「无法打磨」有两条独立原因，页脚说明里都要讲到：
 //   1) 类玉宝石本身不可打磨（矿物属性）
@@ -96,7 +102,17 @@ function searchText(m: (typeof minerals)[number]) {
 
 <StarlightPage frontmatter={{ title: pageTitle, description: ui.lead }}>
 	<div class="mineral-page">
-	{!category && <p class="lede">{ui.lead}</p>}
+	{category ? (
+		<div class="cat-hero">
+			{iconOf(category) && <img class="cat-icon" src={iconOf(category)!} alt="" width="56" height="56" />}
+			<div class="cat-meta">
+				<span class="cat-count">{grouped.get(category)!.length} {ui.count}</span>
+				{ui.catNote[category] && <span class="cat-note">{ui.catNote[category]}</span>}
+			</div>
+		</div>
+	) : (
+		<p class="lede">{ui.lead}</p>
+	)}
 
 	<div class="mineral-toolbar">
 		<input id="mineral-search" type="search" placeholder={ui.searchPlaceholder} aria-label={ui.searchPlaceholder} />
@@ -131,17 +147,10 @@ function searchText(m: (typeof minerals)[number]) {
 					{!category && (
 						<tr class="group-row">
 							<th colspan="9">
+								{iconOf(cat) && <img class="group-icon" src={iconOf(cat)!} alt="" width="22" height="22" />}
 								<span class="group-name">{localCategory(cat)}</span>
 								<span class="group-count">{grouped.get(cat)!.length} {ui.count}</span>
 								{ui.catNote[cat] && <span class="group-note">{ui.catNote[cat]}</span>}
-							</th>
-						</tr>
-					)}
-					{category && ui.catNote[cat] && (
-						<tr class="group-row">
-							<th colspan="9">
-								<span class="group-count">{grouped.get(cat)!.length} {ui.count}</span>
-								<span class="group-note">{ui.catNote[cat]}</span>
 							</th>
 						</tr>
 					)}
@@ -193,6 +202,37 @@ function searchText(m: (typeof minerals)[number]) {
 		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-sm);
 		margin-block: 0 1rem;
+	}
+	/* 分类页顶部：游戏里的分类图标 + 数量 + 备注 */
+	.cat-hero {
+		display: flex;
+		align-items: center;
+		gap: 0.9rem;
+		margin-block: 0.25rem 1.25rem;
+	}
+	.cat-icon {
+		width: 56px;
+		height: 56px;
+		object-fit: contain;
+		opacity: 0.92;
+	}
+	.cat-meta { display: flex; flex-direction: column; gap: 0.25rem; }
+	.cat-count {
+		font-weight: 700;
+		color: var(--sl-color-white);
+		font-size: var(--sl-text-sm);
+	}
+	.cat-note {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+	}
+	.group-icon {
+		width: 22px;
+		height: 22px;
+		object-fit: contain;
+		vertical-align: -5px;
+		margin-inline-end: 0.45rem;
+		opacity: 0.9;
 	}
 	.mineral-toolbar {
 		display: flex;
