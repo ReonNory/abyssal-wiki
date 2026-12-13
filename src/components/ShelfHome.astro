@@ -1,0 +1,225 @@
+---
+// 首页书架：背景是游戏里的深红墙纸（T_Wallpaper_CMask 的花纹），
+// 每个栏目是一本立着的书，书脊上竖排写分类名。
+interface Props {
+	locale?: string;
+}
+
+const { locale = 'zh-CN' } = Astro.props;
+
+interface Book {
+	title: string;
+	href: string;
+	h: number; // 书脊高度，故意参差
+	w: number; // 书脊厚度
+	theme: string; // 配色
+	lede: string;
+}
+
+const BOOKS: Record<string, Book[]> = {
+	'zh-CN': [
+		{ title: '珠宝匠常识', href: '/lapidary/mineral', h: 246, w: 58, theme: 'wine', lede: '游戏图鉴的两节' },
+		{ title: '矿物', href: '/minerals', h: 228, w: 52, theme: 'sapphire', lede: '156 种矿物' },
+		{ title: '矿石异象', href: '/anomalies', h: 208, w: 46, theme: 'forest', lede: '7 项' },
+		{ title: '遗物', href: '/relics', h: 232, w: 44, theme: 'plum', lede: '23 件' },
+		{ title: '货源', href: '/merchants', h: 196, w: 54, theme: 'leather', lede: '28 位商人' },
+		{ title: '刻面加工', href: '/faceting', h: 220, w: 48, theme: 'ink', lede: '16 种切法' },
+		{ title: '矿物猎人', href: '/hunts', h: 200, w: 50, theme: 'olive', lede: '14 条线索' },
+		{ title: '成就', href: '/achievements', h: 216, w: 42, theme: 'rust', lede: '31 项' },
+	],
+};
+
+const books = BOOKS[locale] ?? BOOKS['zh-CN'];
+
+const TITLE: Record<string, string> = {
+	'zh-CN': '朱红馆书架',
+	en: 'Vermilion House Bookshelf',
+};
+const SUB: Record<string, string> = {
+	'zh-CN': '凡以手剥离寰茵之皮壳者，必以身承受历史之余震。',
+	en: 'Whoever peels the skin of Vasternity with their hands shall bear the aftershocks of history with their body.',
+};
+
+const title = TITLE[locale] ?? TITLE['zh-CN'];
+const sub = SUB[locale] ?? SUB['zh-CN'];
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<div class="shelf-home">
+	<header class="shelf-head">
+		<h1>{title}</h1>
+		<p class="tagline">{sub}</p>
+	</header>
+
+	<div class="shelf">
+		<div class="books">
+			{books.map((b) => (
+				<a class={`book theme-${b.theme}`} href={b.href} style={`--h:${b.h}px;--w:${b.w}px`} title={b.lede}>
+					<span class="book-cap"></span>
+					<span class="book-title">{b.title}</span>
+					<span class="book-cap"></span>
+				</a>
+			))}
+		</div>
+		<div class="board"></div>
+	</div>
+</div>
+
+<style>
+	.shelf-home {
+		padding: clamp(2rem, 5vw, 4.5rem) clamp(1rem, 4vw, 3rem) clamp(3rem, 6vw, 5rem);
+		min-height: 58vh;
+	}
+
+	.shelf-head {
+		max-width: 60rem;
+		margin: 0 auto clamp(2rem, 5vw, 3.5rem);
+		text-align: center;
+	}
+	.shelf-head h1 {
+		color: #f3e7d8;
+		font-size: clamp(2rem, 5vw, 3.2rem);
+		letter-spacing: 0.08em;
+		margin: 0 0 1rem;
+		text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+	}
+	.tagline {
+		color: #c9b8a5;
+		font-size: clamp(0.9rem, 1.6vw, 1.15rem);
+		line-height: 1.9;
+		margin: 0;
+		text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8);
+	}
+
+	/* 书架：书本底下压一块厚木板 */
+	.shelf {
+		max-width: 72rem;
+		margin: 0 auto;
+	}
+	.books {
+		display: flex;
+		align-items: flex-end;
+		justify-content: center;
+		gap: 6px;
+		padding-inline: 1.5rem;
+	}
+	.board {
+		height: 22px;
+		border-radius: 3px;
+		background: linear-gradient(180deg, #6b4a32 0%, #4a3122 45%, #2b1c13 100%);
+		box-shadow:
+			0 -2px 0 rgba(255, 255, 255, 0.08) inset,
+			0 10px 22px rgba(0, 0, 0, 0.65),
+			1.2rem 0 0 -0.6rem rgba(0, 0, 0, 0.25),
+			-1.2rem 0 0 -0.6rem rgba(0, 0, 0, 0.25);
+	}
+
+	/* 一本立着的书 */
+	.book {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: space-between;
+		width: var(--w);
+		height: var(--h);
+		padding: 0.55rem 0;
+		border-radius: 3px 3px 2px 2px;
+		text-decoration: none;
+		writing-mode: vertical-rl;
+		text-orientation: upright;
+		transition: transform 0.18s ease, filter 0.18s ease;
+		box-shadow:
+			inset 2px 0 0 rgba(255, 255, 255, 0.12),
+			inset -2px 0 0 rgba(0, 0, 0, 0.35),
+			2px 0 6px rgba(0, 0, 0, 0.45);
+	}
+	.book:hover {
+		transform: translateY(-10px);
+		filter: brightness(1.18);
+	}
+	.book-title {
+		color: #f0dfc4;
+		font-size: 1rem;
+		font-weight: 700;
+		letter-spacing: 0.16em;
+		text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+	}
+	.book-lede {
+		color: rgba(240, 223, 196, 0.55);
+		font-size: 0.66rem;
+		letter-spacing: 0.08em;
+	}
+	/* 书脊上下的金色压条 */
+	.book-cap {
+		width: 62%;
+		height: 2px;
+		background: linear-gradient(90deg, transparent, #c9a24a, transparent);
+		opacity: 0.75;
+	}
+
+	/* 书脊配色：取自游戏里的书本图集（皮革装帧） */
+	.theme-wine {
+		background: linear-gradient(90deg, #6d1d22 0%, #8a2830 48%, #521317 100%);
+	}
+	.theme-sapphire {
+		background: linear-gradient(90deg, #1d2f4d 0%, #27405f 48%, #131f33 100%);
+	}
+	.theme-forest {
+		background: linear-gradient(90deg, #22402f 0%, #2d5540 48%, #16281d 100%);
+	}
+	.theme-plum {
+		background: linear-gradient(90deg, #3f2240 0%, #523059 48%, #2a1630 100%);
+	}
+	.theme-leather {
+		background: linear-gradient(90deg, #6a4a2a 0%, #8a6438 48%, #4a3018 100%);
+	}
+	.theme-ink {
+		background: linear-gradient(90deg, #23262e 0%, #333844 48%, #171a20 100%);
+	}
+	.theme-olive {
+		background: linear-gradient(90deg, #454418 0%, #5d5b25 48%, #2e2d10 100%);
+	}
+	.theme-rust {
+		background: linear-gradient(90deg, #6b3a1c 0%, #8a4d26 48%, #4a2712 100%);
+	}
+
+	@media (max-width: 720px) {
+		.books {
+			gap: 4px;
+		}
+		.book {
+			--h: 190px !important;
+			width: 38px;
+		}
+		.book-title {
+			font-size: 0.85rem;
+			letter-spacing: 0.1em;
+		}
+		.book-lede {
+			display: none;
+		}
+	}
+</style>
+
+<style is:global>
+	/* 首页整页铺游戏里的墙纸，压暗一点让书更突出 */
+	body:has(.shelf-home) {
+		background-color: #0a0203;
+		background-image:
+			linear-gradient(rgba(9, 2, 3, 0.5), rgba(9, 2, 3, 0.66)),
+			url('/bg/wallpaper.jpg');
+		background-size: auto, 680px;
+		background-repeat: repeat, repeat;
+		background-attachment: fixed, fixed;
+	}
+	/* 顶栏融进墙纸 */
+	body:has(.shelf-home) .header {
+		background-color: transparent;
+		border-bottom-color: rgba(255, 255, 255, 0.06);
+	}
+	/* splash 模板会在内容上方渲染一个页面标题，和书架里的大标题重复，藏掉 */
+	body:has(.shelf-home) .sl-container > h1 {
+		display: none;
+	}
+</style>

@@ -74,6 +74,12 @@ export default defineConfig({
 			customCss: ['./src/styles/custom.css'],
 			head: [
 				{
+					// 界面固定深色（用户 2026-12-13 说明）。除了设 data-theme，
+					// 还要写 localStorage——Starlight 的客户端脚本会读它，否则会被覆盖回浅色。
+					tag: 'script',
+					content: `try{localStorage.setItem('starlight-theme','dark')}catch(e){}document.documentElement.dataset.theme='dark';`,
+				},
+				{
 					tag: 'link',
 					attrs: {
 						rel: 'preload',
