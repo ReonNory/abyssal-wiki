@@ -1,5 +1,5 @@
 ---
-import CodexIndex from '../../components/CodexIndex.astro';
+import CodexIndex from '../../../components/CodexIndex.astro';
 
 export function getStaticPaths() {
 	const langs = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
@@ -9,4 +9,4 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as string;
 ---
 
-<CodexIndex locale={lang} />
+<CodexIndex locale={lang} section="mineral" />
