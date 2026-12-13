@@ -114,7 +114,7 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 			-1.2rem 0 0 -0.6rem rgba(0, 0, 0, 0.25);
 	}
 
-	/* 一本立着的书 */
+	/* 一本立着的书：底纹用游戏书本图集里裁下来的皮革花纹，颜色由各主题的渐变叠上去 */
 	.book {
 		position: relative;
 		display: flex;
@@ -129,6 +129,10 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		writing-mode: vertical-rl;
 		text-orientation: upright;
 		transition: transform 0.18s ease, filter 0.18s ease;
+		background-image: url('/books/leather.png'), var(--grad, linear-gradient(90deg, #4a2a2a, #5c3535));
+		background-size: 260% auto, 100% 100%;
+		background-repeat: repeat-y, no-repeat;
+		background-blend-mode: soft-light;
 		box-shadow:
 			inset 2px 0 0 rgba(255, 255, 255, 0.12),
 			inset -2px 0 0 rgba(0, 0, 0, 0.35),
@@ -158,30 +162,30 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		opacity: 0.75;
 	}
 
-	/* 书脊配色：取自游戏里的书本图集（皮革装帧） */
+	/* 书脊配色：取自游戏书本图集（T_Books02_B）里的皮革装帧 */
 	.theme-wine {
-		background: linear-gradient(90deg, #6d1d22 0%, #8a2830 48%, #521317 100%);
+		--grad: linear-gradient(90deg, #6d1d22 0%, #8a2830 48%, #521317 100%);
 	}
 	.theme-sapphire {
-		background: linear-gradient(90deg, #1d2f4d 0%, #27405f 48%, #131f33 100%);
+		--grad: linear-gradient(90deg, #1d2f4d 0%, #27405f 48%, #131f33 100%);
 	}
 	.theme-forest {
-		background: linear-gradient(90deg, #22402f 0%, #2d5540 48%, #16281d 100%);
+		--grad: linear-gradient(90deg, #22402f 0%, #2d5540 48%, #16281d 100%);
 	}
 	.theme-plum {
-		background: linear-gradient(90deg, #3f2240 0%, #523059 48%, #2a1630 100%);
+		--grad: linear-gradient(90deg, #3f2240 0%, #523059 48%, #2a1630 100%);
 	}
 	.theme-leather {
-		background: linear-gradient(90deg, #6a4a2a 0%, #8a6438 48%, #4a3018 100%);
+		--grad: linear-gradient(90deg, #6a4a2a 0%, #8a6438 48%, #4a3018 100%);
 	}
 	.theme-ink {
-		background: linear-gradient(90deg, #23262e 0%, #333844 48%, #171a20 100%);
+		--grad: linear-gradient(90deg, #23262e 0%, #333844 48%, #171a20 100%);
 	}
 	.theme-olive {
-		background: linear-gradient(90deg, #454418 0%, #5d5b25 48%, #2e2d10 100%);
+		--grad: linear-gradient(90deg, #454418 0%, #5d5b25 48%, #2e2d10 100%);
 	}
 	.theme-rust {
-		background: linear-gradient(90deg, #6b3a1c 0%, #8a4d26 48%, #4a2712 100%);
+		--grad: linear-gradient(90deg, #6b3a1c 0%, #8a4d26 48%, #4a2712 100%);
 	}
 
 	@media (max-width: 720px) {
