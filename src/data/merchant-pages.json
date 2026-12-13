@@ -215,7 +215,7 @@
   "slug": "ore-buyer",
   "group": "收购商",
   "ore": false,
-  "descZh": "",
+  "descZh": "收购加工后的各种矿石，价格公道。",
   "descs": {}
  },
  "奥利弗，遗物收购人": {
@@ -239,7 +239,7 @@
   "slug": "the-case-bearer",
   "group": "收购商",
   "ore": false,
-  "descZh": "帮抱匣人备一块带腐化的矿石，品质需达到优良及以上，分量不能太轻。",
+  "descZh": "专门收购高度腐化矿石的客人。",
   "descs": {
    "en": "Find the Case Bearer a substantial piece of corrupted ore of Fine quality or better.",
    "zh-Hant": "幫抱匣人準備一塊帶有腐化的礦石，品質須達到優良以上，分量不能太輕。",
@@ -280,7 +280,7 @@
   "slug": "anomaly-researcher",
   "group": "其他客人",
   "ore": false,
-  "descZh": "这种新型的相机能直接产出胶片。如果你拍到了什么有意思的东西，比如矿石表面的附着物，或埋在矿石里的遗物，我就会用不错的价钱收购胶片。",
+  "descZh": "开尔文父子石化的摄影师，对矿石中出现的异象很感兴趣。",
   "descs": {
    "en": "Photograph the Intrusion upstairs and bring the print to the Anomaly Researcher.",
    "zh-Hant": "拍下二樓的侵入體，把照片帶給異象研究者。",
