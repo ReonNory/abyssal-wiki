@@ -11,6 +11,11 @@ const { locale } = Astro.props;
 const ui = facetingUI[locale];
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
+// 利用率矩阵 / 每个体素档的最佳切法 / 矿石形状 这三个板块，
+// 游戏开发者不希望公开（用户 2026-12-13 转达）。构建时整块不输出，
+// 数据仍原样留在 faceting-deep.json 里，改 true 就能恢复。
+const SHOW_DEV_HIDDEN = false;
+
 // 执照中文名 -> { slug, hex }，用来给「执照」列上色 + 配图标
 // 数据来自 src/data/license-colors.json（颜色取自各执照的证书大图边框）
 const LIC_BY_CN: Record<string, { slug: string; hex: string }> = {};
@@ -286,6 +291,8 @@ const TIER_COL: Record<string, string> = {
 		data-arrow-right={`${BASE}/icons/arrow-right.png`}
 	></nav>
 
+	{SHOW_DEV_HIDDEN && (
+	<>
 	<h2>{ui.matrixTitle}</h2>
 	<p class="dim small">{ui.matrixNote(maxUtil)}</p>
 	<div class="matrix-wrap">
@@ -345,6 +352,8 @@ const TIER_COL: Record<string, string> = {
 			</div>
 		))}
 	</div>
+	</>
+	)}
 
 	<p class="source-note">{ui.note}</p>
 </div>
