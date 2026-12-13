@@ -1,0 +1,1110 @@
+{
+ "source": "游戏资产 ItemSystem/Items/Misc/FacetMethod/*.uasset + HouseUpgradeUnit_宝石刻面台.uasset",
+ "note": "批次 = 第几批拓展切法解锁（批次 1 是开局自带的三种）。升级消耗的是千年币 + 刻面余料材料；材料只解出克数，种类除切法批次外未确认。",
+ "upgradeUnit": {
+  "locName": "/F0BE57014D9EEAC688EEAD9FBDAC3D9A",
+  "names": {
+   "zh": "宝石刻面台",
+   "en": "Gem Faceting Table",
+   "zh-Hant": "寶石刻面台",
+   "ja": "宝石ファセット加工台",
+   "ko": "보석 커팅 작업대",
+   "de": "Edelstein-Facettentisch",
+   "fr": "Table de facettage",
+   "es": "Mesa de facetado de gemas",
+   "ru": "Стол для огранки самоцветов",
+   "pt-BR": "Mesa de Lapidação"
+  },
+  "tracks": {
+   "cuts": {
+    "label": "拓展切法",
+    "entries": [
+     {
+      "text": "拓展切法：双面台面切法、风筝切法、双面风筝切法、菱形切法、双面菱形切法、菱心方切法。",
+      "millenniumCoin": 250,
+      "duration": "30分钟",
+      "costs": [
+       {
+        "item": "岩石",
+        "grams": 1000,
+        "amount": "1.0 kg"
+       }
+      ]
+     },
+     {
+      "text": "拓展切法：长方阶梯切法、双面老式单切法、祖母绿切割法 I、双面菱心方切法、梯形长阶梯切法、椭圆玫瑰切法、圆形玫瑰切法。",
+      "millenniumCoin": 500,
+      "duration": "1小时",
+      "costs": [
+       {
+        "item": "岩石",
+        "grams": 2000,
+        "amount": "2.0 kg"
+       },
+       {
+        "item": "贱金属",
+        "grams": 200,
+        "amount": "200 g"
+       }
+      ]
+     },
+     {
+      "text": "拓展切法：六边形阶梯切法、祖母绿切割法 II、马扎林切法、三角明亮式切割法、老式圆钻切法。",
+      "millenniumCoin": 950,
+      "duration": "1小时",
+      "costs": [
+       {
+        "item": "贱金属(推断)",
+        "grams": 500,
+        "amount": "500 g"
+       }
+      ]
+     },
+     {
+      "text": "拓展切法：马赛克切割法、祖母绿切割法 III、佩鲁齐切法、阿斯切法、雷迪恩切法、双面三角明亮式切割法、公主方切法。",
+      "millenniumCoin": 1900,
+      "duration": "1小时30分钟",
+      "costs": [
+       {
+        "item": "贱金属",
+        "grams": 800,
+        "amount": "800 g"
+       },
+       {
+        "item": "贵金属",
+        "grams": 100,
+        "amount": "100 g"
+       }
+      ]
+     },
+     {
+      "text": "拓展切法：双面椭圆玫瑰切法、双面圆形玫瑰切法、梨形切法、椭圆切法、枕形明亮式切割法、圆形明亮式切割法。",
+      "millenniumCoin": 2900,
+      "duration": "2小时",
+      "costs": [
+       {
+        "item": "贵金属",
+        "grams": 250,
+        "amount": "250 g"
+       },
+       {
+        "item": "刚玉",
+        "grams": 100,
+        "amount": "100 g"
+       }
+      ]
+     },
+     {
+      "text": "拓展切法：双面梨形切法、双面椭圆切法、双面圆形明亮式切割法、马眼切法、双面马眼切法、水滴布里奥莱切法、双环切法。",
+      "millenniumCoin": 4300,
+      "duration": "3小时",
+      "costs": [
+       {
+        "item": "贵金属",
+        "grams": 400,
+        "amount": "400 g"
+       },
+       {
+        "item": "贵晶余料",
+        "grams": 120,
+        "amount": "120 g"
+       }
+      ]
+     }
+    ]
+   },
+   "memory": {
+    "label": "记忆能力",
+    "entries": [
+     {
+      "level": 1,
+      "millenniumCoin": 750,
+      "duration": "1小时",
+      "materials": [
+       {
+        "grams": 400,
+        "amount": "400 g"
+       }
+      ]
+     },
+     {
+      "level": 2,
+      "millenniumCoin": 1500,
+      "duration": "1小时30分钟",
+      "materials": [
+       {
+        "grams": 800,
+        "amount": "800 g"
+       },
+       {
+        "grams": 100,
+        "amount": "100 g"
+       }
+      ]
+     },
+     {
+      "level": 3,
+      "millenniumCoin": 3100,
+      "duration": "2小时",
+      "materials": [
+       {
+        "grams": 300,
+        "amount": "300 g"
+       },
+       {
+        "grams": 60,
+        "amount": "60 g"
+       }
+      ]
+     }
+    ]
+   },
+   "recovery": {
+    "label": "余料回收率",
+    "entries": [
+     {
+      "level": 1,
+      "millenniumCoin": 450,
+      "duration": "1小时",
+      "materials": [
+       {
+        "grams": 2000,
+        "amount": "2.0 kg"
+       }
+      ]
+     },
+     {
+      "level": 2,
+      "millenniumCoin": 850,
+      "duration": "1小时30分钟",
+      "materials": [
+       {
+        "grams": 500,
+        "amount": "500 g"
+       }
+      ]
+     },
+     {
+      "level": 3,
+      "millenniumCoin": 1700,
+      "duration": "1小时30分钟",
+      "materials": [
+       {
+        "grams": 800,
+        "amount": "800 g"
+       },
+       {
+        "grams": 100,
+        "amount": "100 g"
+       }
+      ]
+     },
+     {
+      "level": 4,
+      "millenniumCoin": 3500,
+      "duration": "2小时",
+      "materials": [
+       {
+        "grams": 300,
+        "amount": "300 g"
+       },
+       {
+        "grams": 60,
+        "amount": "60 g"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "shapes": {
+  "方": "Square",
+  "圆": "Round",
+  "异": "Other"
+ },
+ "cuts": [
+  {
+   "short": "PointCut",
+   "locName": "/1FD8CEF54B211D4E26D236A5C7F02784",
+   "names": {
+    "zh": "点切法",
+    "en": "Point Cut",
+    "zh-Hant": "點切法",
+    "ja": "ポイントカット",
+    "ko": "포인트 컷",
+    "de": "Punktschliff",
+    "fr": "Taille en pointe",
+    "es": "Talla en punta",
+    "ru": "Точечная огранка",
+    "pt-BR": "Corte em Ponta"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 8,
+   "gain": 0.0,
+   "batch": 1
+  },
+  {
+   "short": "TableCut",
+   "locName": "/C42053FD432A43FD42F3EF94BA649969",
+   "names": {
+    "zh": "台面切割法",
+    "en": "Table Cut",
+    "zh-Hant": "枱面切割法",
+    "ja": "テーブルカット",
+    "ko": "테이블 컷",
+    "de": "Tafelschliff",
+    "fr": "Taille en table",
+    "es": "Talla tabla",
+    "ru": "Столовая огранка",
+    "pt-BR": "Corte em Mesa"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 10,
+   "gain": 0.3,
+   "batch": 1
+  },
+  {
+   "short": "OldSingleCut",
+   "locName": "/1631840549F47B4762675683BF3045E6",
+   "names": {
+    "zh": "老式单切法",
+    "en": "Old Single Cut",
+    "zh-Hant": "老式單切法",
+    "ja": "オールドシングルカット",
+    "ko": "올드 싱글 컷",
+    "de": "Alter Einfachschliff",
+    "fr": "Taille simple ancienne",
+    "es": "Talla simple antigua",
+    "ru": "Старая одинарная огранка",
+    "pt-BR": "Corte Simples Antigo"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 18,
+   "gain": 0.5,
+   "batch": 1
+  },
+  {
+   "short": "DoubleCrown_TableCut",
+   "locName": "/DCAC8F1BA47B7C8E5DA58917FAD5EF14",
+   "names": {
+    "zh": "双面台面切法",
+    "en": "Double Table Cut",
+    "zh-Hant": "雙面台面切法",
+    "ja": "両面テーブルカット",
+    "ko": "양면 테이블 컷",
+    "de": "Beidseitiger Tafelschliff",
+    "fr": "Taille en table à double face",
+    "es": "Talla tabla de doble cara",
+    "ru": "Двусторонняя табличная огранка",
+    "pt-BR": "Corte em Mesa Duplo"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 10,
+   "gain": 0.3,
+   "batch": 2
+  },
+  {
+   "short": "Kite",
+   "locName": "/A9A9CDA6D5233C5B5DA58917FAD5EF14",
+   "names": {
+    "zh": "风筝切法",
+    "en": "Kite Cut",
+    "zh-Hant": "風箏切法",
+    "ja": "カイトカット",
+    "ko": "카이트 컷",
+    "de": "Drachenschliff",
+    "fr": "Taille cerf-volant",
+    "es": "Talla cometa",
+    "ru": "Огранка «Воздушный змей»",
+    "pt-BR": "Corte Pipa"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 10,
+   "gain": 0.3,
+   "batch": 2
+  },
+  {
+   "short": "KiteDouble",
+   "locName": "/3A001270B7E9C8B65DA58917FAD5EF14",
+   "names": {
+    "zh": "双面风筝切法",
+    "en": "Double Kite Cut",
+    "zh-Hant": "雙面風箏切法",
+    "ja": "両面カイトカット",
+    "ko": "양면 카이트 컷",
+    "de": "Beidseitiger Drachenschliff",
+    "fr": "Taille cerf-volant double face",
+    "es": "Talla cometa de doble cara",
+    "ru": "Двусторонняя огранка «Воздушный змей»",
+    "pt-BR": "Corte Pipa Duplo"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 10,
+   "gain": 0.3,
+   "batch": 2
+  },
+  {
+   "short": "Lozenge",
+   "locName": "/DAA77A95D62D1ECD5DA58917FAD5EF14",
+   "names": {
+    "zh": "菱形切法",
+    "en": "Lozenge Cut",
+    "zh-Hant": "菱形切法",
+    "ja": "ひし形カット",
+    "ko": "로젠지 컷",
+    "de": "Rautenschliff",
+    "fr": "Taille losange",
+    "es": "Talla romboidal",
+    "ru": "Ромбовидная огранка",
+    "pt-BR": "Corte Losango"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 10,
+   "gain": 0.3,
+   "batch": 2
+  },
+  {
+   "short": "LozengeDouble",
+   "locName": "/E1D00147FA2F9B4A5DA58917FAD5EF14",
+   "names": {
+    "zh": "双面菱形切法",
+    "en": "Double Lozenge Cut",
+    "zh-Hant": "雙面菱形切法",
+    "ja": "両面ひし形カット",
+    "ko": "양면 로젠지 컷",
+    "de": "Beidseitiger Rautenschliff",
+    "fr": "Taille losange à double face",
+    "es": "Talla romboidal de doble cara",
+    "ru": "Двусторонняя ромбическая огранка",
+    "pt-BR": "Corte Losango Duplo"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 10,
+   "gain": 0.3,
+   "batch": 2
+  },
+  {
+   "short": "French",
+   "locName": "/7A12ADAA0F91DDF35DA58917FAD5EF14",
+   "names": {
+    "zh": "菱心方切法",
+    "en": "Diamond-heart Square Cut",
+    "zh-Hant": "菱心方切法",
+    "ja": "ダイヤハートスクエアカット",
+    "ko": "다이아몬드 하트 스퀘어 컷",
+    "de": "Quadratschliff mit Rautenkern",
+    "fr": "Taille carrée à cœur losangé",
+    "es": "Talla cuadrada de corazón de diamante",
+    "ru": "Квадратная огранка с ромбическим сердцем",
+    "pt-BR": "Corte Quadrado Coração de Diamante"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 14,
+   "gain": 0.5,
+   "batch": 2
+  },
+  {
+   "short": "Baguette_Shallow",
+   "locName": "/2937D7AF4BA8DC815DA58917FAD5EF14",
+   "names": {
+    "zh": "长方阶梯切法",
+    "en": "Rectangular Step Cut",
+    "zh-Hant": "長方階梯切法",
+    "ja": "長方形ステップカット",
+    "ko": "직사각 스텝 컷",
+    "de": "Rechteckiger Treppenschliff",
+    "fr": "Taille rectangulaire à degrés",
+    "es": "Talla rectangular escalonada",
+    "ru": "Прямоугольная ступенчатая огранка",
+    "pt-BR": "Corte Retangular em Degraus"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 18,
+   "gain": 0.5,
+   "batch": 3
+  },
+  {
+   "short": "DoubleCrown_OldSingleCut",
+   "locName": "/2D3543190663644D5DA58917FAD5EF14",
+   "names": {
+    "zh": "双面老式单切法",
+    "en": "Double-sided Old Single Cut",
+    "zh-Hant": "雙面老式單切法",
+    "ja": "両面オールドシングルカット",
+    "ko": "양면 올드 싱글 컷",
+    "de": "Beidseitiger alter Einfachschliff",
+    "fr": "Taille ancienne simple à double face",
+    "es": "Talla simple antigua de doble cara",
+    "ru": "Двусторонняя старая одинарная огранка",
+    "pt-BR": "Corte Simples Antigo de Coroa Dupla"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 18,
+   "gain": 0.5,
+   "batch": 3
+  },
+  {
+   "short": "EmeraldSimple",
+   "locName": "/935BA777942202E25DA58917FAD5EF14",
+   "names": {
+    "zh": "祖母绿切割法 I",
+    "en": "Emerald Cut I",
+    "zh-Hant": "祖母綠切割法 I",
+    "ja": "エメラルドカット I",
+    "ko": "에메랄드 컷 I",
+    "de": "Smaragdschliff I",
+    "fr": "Taille émeraude I",
+    "es": "Talla esmeralda I",
+    "ru": "Изумрудная огранка I",
+    "pt-BR": "Corte Esmeralda I"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 18,
+   "gain": 0.5,
+   "batch": 3
+  },
+  {
+   "short": "FrenchDouble",
+   "locName": "/F3AF89404C74B9DC5DA58917FAD5EF14",
+   "names": {
+    "zh": "双面菱心方切法",
+    "en": "Double-sided Diamond-heart Square Cut",
+    "zh-Hant": "雙面菱心方切法",
+    "ja": "両面ダイヤハートスクエアカット",
+    "ko": "양면 다이아몬드 하트 스퀘어 컷",
+    "de": "Beidseitiger Quadratschliff mit Rautenkern",
+    "fr": "Taille carrée à cœur losangé double face",
+    "es": "Talla cuadrada de corazón de diamante de doble cara",
+    "ru": "Двусторонняя квадратная огранка с ромбическим сердцем",
+    "pt-BR": "Corte Quadrado Coração de Diamante Duplo"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 18,
+   "gain": 0.5,
+   "batch": 3
+  },
+  {
+   "short": "TaperedBaguette_Shallow",
+   "locName": "/472078916DE548FF5DA58917FAD5EF14",
+   "names": {
+    "zh": "梯形长阶梯切法",
+    "en": "Tapered Baguette Cut",
+    "zh-Hant": "梯形長階梯切法",
+    "ja": "台形ロングステップカット",
+    "ko": "긴 사다리꼴 스텝 컷",
+    "de": "Langer trapezförmiger Treppenschliff",
+    "fr": "Taille trapézoïdale allongée à degrés",
+    "es": "Talla escalonada larga trapezoidal",
+    "ru": "Трапециевидная удлинённая ступенчатая огранка",
+    "pt-BR": "Corte Baguete Afunilado"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 18,
+   "gain": 0.5,
+   "batch": 3
+  },
+  {
+   "short": "Rose_Oval_Pavilion",
+   "locName": "/9D19CF7FE3DB90925DA58917FAD5EF14",
+   "names": {
+    "zh": "椭圆玫瑰切法",
+    "en": "Oval Rose Cut",
+    "zh-Hant": "橢圓玫瑰切法",
+    "ja": "オーバルローズカット",
+    "ko": "타원형 로즈 컷",
+    "de": "Ovaler Rosenschliff",
+    "fr": "Taille rose ovale",
+    "es": "Talla rosa ovalada",
+    "ru": "Овальная огранка «роза»",
+    "pt-BR": "Corte Rosa Oval"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 48,
+   "gain": 1.0,
+   "batch": 3
+  },
+  {
+   "short": "Rose_Round_Pavilion",
+   "locName": "/EDFDF64D53A9E67B5DA58917FAD5EF14",
+   "names": {
+    "zh": "圆形玫瑰切法",
+    "en": "Round Rose Cut",
+    "zh-Hant": "圓形玫瑰切法",
+    "ja": "ラウンドローズカット",
+    "ko": "라운드 로즈 컷",
+    "de": "Runder Rosenschliff",
+    "fr": "Taille rose ronde",
+    "es": "Talla rosa redonda",
+    "ru": "Круглая огранка «Роза»",
+    "pt-BR": "Corte Rosa Redondo"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 48,
+   "gain": 1.0,
+   "batch": 3
+  },
+  {
+   "short": "Hexagon_Step_Shallow",
+   "locName": "/05BC33FEAE6D3CDD5DA58917FAD5EF14",
+   "names": {
+    "zh": "六边形阶梯切法",
+    "en": "Hexagonal Step Cut",
+    "zh-Hant": "六邊形階梯切法",
+    "ja": "六角形ステップカット",
+    "ko": "육각 스텝 컷",
+    "de": "Sechseckiger Treppenschliff",
+    "fr": "Taille hexagonale à degrés",
+    "es": "Talla hexagonal escalonada",
+    "ru": "Шестигранная ступенчатая огранка",
+    "pt-BR": "Corte Hexagonal em Degraus"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 26,
+   "gain": 1.0,
+   "batch": 4
+  },
+  {
+   "short": "EmeraldMedium",
+   "locName": "/AE2D627A77EF0AFB5DA58917FAD5EF14",
+   "names": {
+    "zh": "祖母绿切割法 II",
+    "en": "Emerald Cut II",
+    "zh-Hant": "祖母綠切割法 II",
+    "ja": "エメラルドカット II",
+    "ko": "에메랄드 컷 II",
+    "de": "Smaragdschliff II",
+    "fr": "Taille émeraude II",
+    "es": "Talla esmeralda II",
+    "ru": "Изумрудная огранка II",
+    "pt-BR": "Corte Esmeralda II"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 34,
+   "gain": 1.0,
+   "batch": 4
+  },
+  {
+   "short": "Mazarin",
+   "locName": "/8333193F0D1E9E555DA58917FAD5EF14",
+   "names": {
+    "zh": "马扎林切法",
+    "en": "Mazarin Cut",
+    "zh-Hant": "馬扎林切法",
+    "ja": "マザランカット",
+    "ko": "마자랭 컷",
+    "de": "Mazarin-Schliff",
+    "fr": "Taille Mazarin",
+    "es": "Talla Mazarino",
+    "ru": "Огранка Мазарини",
+    "pt-BR": "Corte Mazarin"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 38,
+   "gain": 1.0,
+   "batch": 4
+  },
+  {
+   "short": "Trillion",
+   "locName": "/95E04D40D16407FF5DA58917FAD5EF14",
+   "names": {
+    "zh": "三角明亮式切割法",
+    "en": "Trillion Brilliant Cut",
+    "zh-Hant": "三角明亮式切割法",
+    "ja": "トリリアントカット",
+    "ko": "트라이앵글 브릴리언트 컷",
+    "de": "Dreieckiger Brillantschliff",
+    "fr": "Taille brillant triangulaire",
+    "es": "Talla brillante triangular",
+    "ru": "Треугольная бриллиантовая огранка",
+    "pt-BR": "Corte Brilhante Trilhão"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 54,
+   "gain": 1.0,
+   "batch": 4
+  },
+  {
+   "short": "OldEuropeanCut",
+   "locName": "/15EBF2ED40A1DA5A92D82B990BF84786",
+   "names": {
+    "zh": "老式圆钻切法",
+    "en": "Old Round Brilliant Cut",
+    "zh-Hant": "老式圓鑽切法",
+    "ja": "オールドラウンドブリリアントカット",
+    "ko": "올드 라운드 브릴리언트 컷",
+    "de": "Alter runder Brillantschliff",
+    "fr": "Taille ancienne en brillant rond",
+    "es": "Talla brillante redondo antigua",
+    "ru": "Старая круглая бриллиантовая огранка",
+    "pt-BR": "Corte Brilhante Redondo Antigo"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 55,
+   "gain": 1.0,
+   "batch": 4
+  },
+  {
+   "short": "Mosaic",
+   "locName": "/42F33815417A5819BDFDF7A755FC90B1",
+   "names": {
+    "zh": "马赛克切割法",
+    "en": "Mosaic Cut",
+    "zh-Hant": "馬賽克切割法",
+    "ja": "モザイクカット",
+    "ko": "모자이크 컷",
+    "de": "Mosaikschliff",
+    "fr": "Taille mosaïque",
+    "es": "Talla mosaico",
+    "ru": "Мозаичная огранка",
+    "pt-BR": "Corte Mosaico"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 49,
+   "gain": 1.2,
+   "batch": 5
+  },
+  {
+   "short": "Emerald",
+   "locName": "/A51764C7F31029255DA58917FAD5EF14",
+   "names": {
+    "zh": "祖母绿切割法 III",
+    "en": "Emerald Cut III",
+    "zh-Hant": "祖母綠切割法 III",
+    "ja": "エメラルドカット III",
+    "ko": "에메랄드 컷 III",
+    "de": "Smaragdschliff III",
+    "fr": "Taille émeraude III",
+    "es": "Talla esmeralda III",
+    "ru": "Изумрудная огранка III",
+    "pt-BR": "Corte Esmeralda III"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 50,
+   "gain": 1.2,
+   "batch": 5
+  },
+  {
+   "short": "Peruzzi",
+   "locName": "/F02D5D786A03E4545DA58917FAD5EF14",
+   "names": {
+    "zh": "佩鲁齐切法",
+    "en": "Peruzzi Cut",
+    "zh-Hant": "佩魯齊切法",
+    "ja": "ペルッツィカット",
+    "ko": "페루치 컷",
+    "de": "Peruzzi-Schliff",
+    "fr": "Taille Peruzzi",
+    "es": "Talla Peruzzi",
+    "ru": "Огранка Перуцци",
+    "pt-BR": "Corte Peruzzi"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 53,
+   "gain": 1.2,
+   "batch": 5
+  },
+  {
+   "short": "Asscher",
+   "locName": "/5515C71A5DCDD4835DA58917FAD5EF14",
+   "names": {
+    "zh": "阿斯切法",
+    "en": "Asscher Cut",
+    "zh-Hant": "阿斯切法",
+    "ja": "アッシャーカット",
+    "ko": "애셔 컷",
+    "de": "Asscherschliff",
+    "fr": "Taille Asscher",
+    "es": "Talla Asscher",
+    "ru": "Огранка «Ашер»",
+    "pt-BR": "Corte Asscher"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 57,
+   "gain": 1.2,
+   "batch": 5
+  },
+  {
+   "short": "Radiant",
+   "locName": "/F3A86596E2CA7F1D5DA58917FAD5EF14",
+   "names": {
+    "zh": "雷迪恩切法",
+    "en": "Radiant Cut",
+    "zh-Hant": "雷迪恩切法",
+    "ja": "ラディアントカット",
+    "ko": "래디언트 컷",
+    "de": "Radiantschliff",
+    "fr": "Taille radiant",
+    "es": "Talla radiante",
+    "ru": "Огранка «радиант»",
+    "pt-BR": "Corte Radiante"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 59,
+   "gain": 1.2,
+   "batch": 5
+  },
+  {
+   "short": "DoubleCrown_Trillion",
+   "locName": "/133A1971911131905DA58917FAD5EF14",
+   "names": {
+    "zh": "双面三角明亮式切割法",
+    "en": "Double-sided Trillion Brilliant Cut",
+    "zh-Hant": "雙面三角明亮式切割法",
+    "ja": "両面トライアングルブリリアントカット",
+    "ko": "양면 트라이앵글 브릴리언트 컷",
+    "de": "Beidseitiger dreieckiger Brillantschliff",
+    "fr": "Taille brillant triangulaire à double face",
+    "es": "Talla brillante triangular de doble cara",
+    "ru": "Двусторонняя треугольная бриллиантовая огранка",
+    "pt-BR": "Corte Brilhante Trilhão Duplo"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 60,
+   "gain": 1.2,
+   "batch": 5
+  },
+  {
+   "short": "Princess",
+   "locName": "/A1445BA3993B1D655DA58917FAD5EF14",
+   "names": {
+    "zh": "公主方切法",
+    "en": "Princess Cut",
+    "zh-Hant": "公主方切法",
+    "ja": "プリンセスカット",
+    "ko": "프린세스 컷",
+    "de": "Prinzessschliff",
+    "fr": "Taille princesse",
+    "es": "Talla princesa",
+    "ru": "Огранка «принцесса»",
+    "pt-BR": "Corte Princesa"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 61,
+   "gain": 1.2,
+   "batch": 5
+  },
+  {
+   "short": "DoubleRoseOval",
+   "locName": "/D0063DFFFF37044D5DA58917FAD5EF14",
+   "names": {
+    "zh": "双面椭圆玫瑰切法",
+    "en": "Double-sided Oval Rose Cut",
+    "zh-Hant": "雙面橢圓玫瑰切法",
+    "ja": "両面オーバルローズカット",
+    "ko": "양면 타원형 로즈 컷",
+    "de": "Beidseitiger ovaler Rosenschliff",
+    "fr": "Taille rose ovale à double face",
+    "es": "Talla rosa ovalada de doble cara",
+    "ru": "Двусторонняя овальная огранка «роза»",
+    "pt-BR": "Corte Rosa Oval Duplo"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 64,
+   "gain": 1.2,
+   "batch": 6
+  },
+  {
+   "short": "DoubleRoseRound",
+   "locName": "/61F1F3DE59E0D3405DA58917FAD5EF14",
+   "names": {
+    "zh": "双面圆形玫瑰切法",
+    "en": "Double-sided Round Rose Cut",
+    "zh-Hant": "雙面圓形玫瑰切法",
+    "ja": "両面ラウンドローズカット",
+    "ko": "양면 원형 로즈 컷",
+    "de": "Beidseitiger runder Rosenschliff",
+    "fr": "Taille rose ronde à double face",
+    "es": "Talla rosa redonda de doble cara",
+    "ru": "Двусторонняя круглая огранка «Роза»",
+    "pt-BR": "Corte Rosa Redondo Duplo"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 64,
+   "gain": 1.2,
+   "batch": 6
+  },
+  {
+   "short": "Pear",
+   "locName": "/5EBC45C3261878B35DA58917FAD5EF14",
+   "names": {
+    "zh": "梨形切法",
+    "en": "Pear Cut",
+    "zh-Hant": "梨形切法",
+    "ja": "ペアカット",
+    "ko": "페어 컷",
+    "de": "Tropfenschliff",
+    "fr": "Taille poire",
+    "es": "Talla pera",
+    "ru": "Грушевидная огранка",
+    "pt-BR": "Corte Pera"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 71,
+   "gain": 1.2,
+   "batch": 6
+  },
+  {
+   "short": "CushionBrilliant",
+   "locName": "/8B7A3BDDBC2DEE785DA58917FAD5EF14",
+   "names": {
+    "zh": "枕形明亮式切割法",
+    "en": "Cushion Brilliant Cut",
+    "zh-Hant": "枕形明亮式切割法",
+    "ja": "クッションブリリアントカット",
+    "ko": "쿠션 브릴리언트 컷",
+    "de": "Kissen-Brillantschliff",
+    "fr": "Taille coussin brillant",
+    "es": "Talla cojín brillante",
+    "ru": "Подушечная бриллиантовая огранка",
+    "pt-BR": "Corte Brilhante Almofada"
+   },
+   "shape": "Square",
+   "shapeCn": "方",
+   "faceNum": 73,
+   "gain": 1.2,
+   "batch": 6
+  },
+  {
+   "short": "Oval",
+   "locName": "/21E5DED663C63FCE5DA58917FAD5EF14",
+   "names": {
+    "zh": "椭圆切法",
+    "en": "Oval Cut",
+    "zh-Hant": "橢圓切法",
+    "ja": "オーバルカット",
+    "ko": "오벌 컷",
+    "de": "Ovalschliff",
+    "fr": "Taille ovale",
+    "es": "Talla ovalada",
+    "ru": "Овальная огранка",
+    "pt-BR": "Corte Oval"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 73,
+   "gain": 1.2,
+   "batch": 6
+  },
+  {
+   "short": "RoundBrilliant",
+   "locName": "/23E98C0180C7A13E5DA58917FAD5EF14",
+   "names": {
+    "zh": "圆形明亮式切割法",
+    "en": "Round Brilliant Cut",
+    "zh-Hant": "圓形明亮式切割法",
+    "ja": "ラウンドブリリアントカット",
+    "ko": "라운드 브릴리언트 컷",
+    "de": "Runder Brillantschliff",
+    "fr": "Taille brillant rond",
+    "es": "Talla brillante redonda",
+    "ru": "Круглая бриллиантовая огранка",
+    "pt-BR": "Corte Brilhante Redondo"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 74,
+   "gain": 1.2,
+   "batch": 6
+  },
+  {
+   "short": "RoundBrilliant_Girdle",
+   "locName": "/EBC3D69C4F3E2AACB72CCD89B4F7543F",
+   "names": {
+    "zh": "圆形明亮式切割法",
+    "en": "Round Brilliant Cut",
+    "zh-Hant": "圓形明亮式切割法",
+    "ja": "ラウンドブリリアントカット",
+    "ko": "라운드 브릴리언트 컷",
+    "de": "Runder Brillantschliff",
+    "fr": "Taille brillant rond",
+    "es": "Talla brillante redonda",
+    "ru": "Круглая бриллиантовая огранка",
+    "pt-BR": "Corte Brilhante Redondo"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 74,
+   "gain": 1.2,
+   "batch": 6
+  },
+  {
+   "short": "DoubleCrown_Pear",
+   "locName": "/F2E4E81EF8B31FE25DA58917FAD5EF14",
+   "names": {
+    "zh": "双面梨形切法",
+    "en": "Double Pear Cut",
+    "zh-Hant": "雙面梨形切法",
+    "ja": "両面ペアカット",
+    "ko": "양면 페어 컷",
+    "de": "Beidseitiger Birnenschliff",
+    "fr": "Taille poire à double face",
+    "es": "Talla pera de doble cara",
+    "ru": "Двусторонняя грушевидная огранка",
+    "pt-BR": "Corte Pera Duplo"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 77,
+   "gain": 1.2,
+   "batch": 7
+  },
+  {
+   "short": "DoubleCrown_Oval",
+   "locName": "/146661B5A9A5565C5DA58917FAD5EF14",
+   "names": {
+    "zh": "双面椭圆切法",
+    "en": "Double Oval Cut",
+    "zh-Hant": "雙面橢圓切法",
+    "ja": "両面オーバルカット",
+    "ko": "양면 오벌 컷",
+    "de": "Beidseitiger Ovalschliff",
+    "fr": "Taille ovale à double face",
+    "es": "Talla ovalada de doble cara",
+    "ru": "Двусторонняя овальная огранка",
+    "pt-BR": "Corte Oval Duplo"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 82,
+   "gain": 1.2,
+   "batch": 7
+  },
+  {
+   "short": "DoubleCrown_RoundBrilliant",
+   "locName": "/A8C6A6303A1C2B045DA58917FAD5EF14",
+   "names": {
+    "zh": "双面圆形明亮式切割法",
+    "en": "Double-sided Round Brilliant Cut",
+    "zh-Hant": "雙面圓形明亮式切割法",
+    "ja": "両面ラウンドブリリアントカット",
+    "ko": "양면 라운드 브릴리언트 컷",
+    "de": "Beidseitiger runder Brillantschliff",
+    "fr": "Taille brillant rond à double face",
+    "es": "Talla brillante redonda de doble cara",
+    "ru": "Двусторонняя круглая бриллиантовая огранка",
+    "pt-BR": "Corte Brilhante Redondo de Coroa Dupla"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 82,
+   "gain": 1.2,
+   "batch": 7
+  },
+  {
+   "short": "Marquise",
+   "locName": "/AE2066361EF5A7985DA58917FAD5EF14",
+   "names": {
+    "zh": "马眼切法",
+    "en": "Marquise Cut",
+    "zh-Hant": "馬眼切法",
+    "ja": "マーキスカット",
+    "ko": "마르키즈 컷",
+    "de": "Marquiseschliff",
+    "fr": "Taille marquise",
+    "es": "Talla marquesa",
+    "ru": "Огранка «маркиз»",
+    "pt-BR": "Corte Marquise"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 86,
+   "gain": 1.2,
+   "batch": 7
+  },
+  {
+   "short": "DoubleCrown_Marquise",
+   "locName": "/7269BFD6E6CCD2C35DA58917FAD5EF14",
+   "names": {
+    "zh": "双面马眼切法",
+    "en": "Double Marquise Cut",
+    "zh-Hant": "雙面馬眼切法",
+    "ja": "両面マーキスカット",
+    "ko": "양면 마르키즈 컷",
+    "de": "Beidseitiger Marquiseschliff",
+    "fr": "Taille marquise à double face",
+    "es": "Talla marquesa de doble cara",
+    "ru": "Двусторонняя огранка «Маркиз»",
+    "pt-BR": "Corte Marquise Duplo"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 104,
+   "gain": 1.2,
+   "batch": 7
+  },
+  {
+   "short": "Briolette_Drop",
+   "locName": "/FED6933EEC048C4A5DA58917FAD5EF14",
+   "names": {
+    "zh": "水滴布里奥莱切法",
+    "en": "Drop Briolette Cut",
+    "zh-Hant": "水滴布里奧萊切法",
+    "ja": "しずく型ブリオレットカット",
+    "ko": "물방울 브리올레트 컷",
+    "de": "Tropfen-Briolettschliff",
+    "fr": "Taille briolette en goutte",
+    "es": "Talla briolette de gota",
+    "ru": "Каплевидная огранка «бриолет»",
+    "pt-BR": "Corte Briolette em Gota"
+   },
+   "shape": "Other",
+   "shapeCn": "异",
+   "faceNum": 144,
+   "gain": 1.2,
+   "batch": 7
+  },
+  {
+   "short": "Portuguese2Bands",
+   "locName": "/2D97FE7CB3E7A3A15DA58917FAD5EF14",
+   "names": {
+    "zh": "双环切法",
+    "en": "Double-ring Cut",
+    "zh-Hant": "雙環切法",
+    "ja": "ダブルリングカット",
+    "ko": "이중 링 컷",
+    "de": "Doppelringschliff",
+    "fr": "Taille à double anneau",
+    "es": "Talla de doble anillo",
+    "ru": "Двухкольцевая огранка",
+    "pt-BR": "Corte de Anel Duplo"
+   },
+   "shape": "Round",
+   "shapeCn": "圆",
+   "faceNum": 169,
+   "gain": 1.2,
+   "batch": 7
+  }
+ ]
+}
