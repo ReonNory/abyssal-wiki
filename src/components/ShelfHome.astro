@@ -220,9 +220,25 @@ const books = SHAPES.map((s) => {
 });
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// 背景墙上挂的画，都来自游戏资产（见 scripts/extract-paintings.py）。
+// 位置按用户给的排布：左上竖画（猫）、右上横画（星空）、左下横画（火车）、右下横画（地图）。
+const PAINTINGS = [
+	{ slug: 'cats', title: '猫', cls: 'wp-cats' },
+	{ slug: 'stars', title: '赤道带星空的想象', cls: 'wp-stars' },
+	{ slug: 'train', title: '中城区环线', cls: 'wp-train' },
+	{ slug: 'citymap', title: '法顿霍姆', cls: 'wp-citymap' },
+];
 ---
 
 <div class="shelf-home">
+	<div class="wall-paintings" aria-hidden="true">
+		{PAINTINGS.map((p) => (
+			<figure class={`wall-painting ${p.cls}`}>
+				<img src={`${BASE}/paintings/${p.slug}.jpg`} alt="" loading="lazy" decoding="async" />
+			</figure>
+		))}
+	</div>
 	<header class="shelf-head">
 		<h1>{head.title}</h1>
 		<p class="tagline">
@@ -261,12 +277,70 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 	.shelf-home {
 		padding: clamp(2rem, 5vw, 4.5rem) clamp(1rem, 4vw, 3rem) clamp(3rem, 6vw, 5rem);
 		min-height: 58vh;
+		position: relative;
+	}
+
+	/* ── 背景墙上的画 ──
+	   纯装饰。用 fixed 挂到视口两侧的空白处（内容区被 Starlight 限宽，
+	   绝对定位会被压进内容区里和标题打架）；窄屏直接不显示。 */
+	.wall-paintings {
+		position: fixed;
+		inset: 0;
+		pointer-events: none;
+		z-index: 0;
+	}
+	.wall-painting {
+		position: absolute;
+		margin: 0;
+		padding: 6px;
+		/* 木框：深浅渐变压出边框的立体感 */
+		background: linear-gradient(135deg, #5c3a24 0%, #3a2113 35%, #4e2f1c 65%, #2b1809 100%);
+		box-shadow:
+			0 10px 26px rgba(0, 0, 0, 0.7),
+			0 2px 6px rgba(0, 0, 0, 0.5),
+			inset 0 0 0 1px rgba(255, 220, 170, 0.1);
+		border-radius: 2px;
+	}
+	.wall-painting img {
+		display: block;
+		width: 100%;
+		height: auto;
+		/* 压暗一点，让它像挂在墙上而不是贴上去的 */
+		filter: saturate(0.9) brightness(0.86) contrast(1.02);
+	}
+	.wp-cats {
+		top: 12%;
+		left: 3%;
+		width: clamp(56px, 9vw, 130px);
+	}
+	.wp-stars {
+		top: 9%;
+		right: 3%;
+		width: clamp(70px, 11vw, 165px);
+	}
+	.wp-train {
+		bottom: 22%;
+		left: 2.5%;
+		width: clamp(80px, 12vw, 185px);
+	}
+	.wp-citymap {
+		bottom: 12%;
+		right: 2.5%;
+		width: clamp(100px, 13vw, 200px);
+	}
+	/* 内容区固定约 984px 宽，视口窄于 1450 时两侧空白不够挂画，直接不显示 */
+	@media (max-width: 1450px) {
+		.wall-paintings {
+			display: none;
+		}
 	}
 
 	.shelf-head {
 		max-width: 60rem;
 		margin: 0 auto clamp(2rem, 5vw, 3.5rem);
 		text-align: center;
+		position: relative;
+		z-index: 1;
 	}
 	.shelf-head h1 {
 		color: #f3e7d8;
@@ -313,6 +387,8 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 	.shelf {
 		max-width: 72rem;
 		margin: 0 auto;
+		position: relative;
+		z-index: 1;
 	}
 	.books {
 		display: flex;
