@@ -1,4 +1,4 @@
----
+﻿---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import minerals from '../data/minerals.json';
 import i18n from '../data/minerals-i18n.json';
@@ -101,7 +101,6 @@ function searchText(m: (typeof minerals)[number]) {
 			<thead>
 				<tr>
 					<th class="sticky-col">{ui.cols.name}</th>
-					<th>{ui.cols.en}</th>
 					<th class="center">{ui.cols.grade}</th>
 					<th class="center" title={ui.cols.hard}>{ui.cols.hard}</th>
 					<th class="center" title={ui.cols.tough}>{ui.cols.tough}</th>
@@ -115,7 +114,7 @@ function searchText(m: (typeof minerals)[number]) {
 			{categories.map((cat) => (
 				<tbody data-group={cat}>
 					<tr class="group-row">
-						<th colspan="10">
+						<th colspan="9">
 							<span class="group-name">{localCategory(cat)}</span>
 							<span class="group-count">{grouped.get(cat)!.length} {ui.count}</span>
 							{ui.catNote[cat] && <span class="group-note">{ui.catNote[cat]}</span>}
@@ -124,7 +123,6 @@ function searchText(m: (typeof minerals)[number]) {
 					{grouped.get(cat)!.map((m) => (
 						<tr data-category={cat} data-search={searchText(m)}>
 							<td class="sticky-col name-cell">{localName(m.name)}</td>
-							<td class="en-cell">{m.nameEn}</td>
 							<td class="center">{m.grade.replace(' 级', '')}</td>
 							<td class="center num">{m.hardness}</td>
 							<td class="center num">{m.toughness}</td>
@@ -254,11 +252,6 @@ function searchText(m: (typeof minerals)[number]) {
 	}
 	.name-cell {
 		font-weight: 600;
-		white-space: nowrap;
-	}
-	.en-cell {
-		color: var(--sl-color-gray-3);
-		font-size: 0.75rem;
 		white-space: nowrap;
 	}
 	.center { text-align: center; }

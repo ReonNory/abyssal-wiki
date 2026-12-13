@@ -24,6 +24,15 @@ function relicDesc(zhName: string, fallback: string) {
 	const d = row?.descs?.[locale];
 	return d || fallback;
 }
+
+/** 描述里的 `\n` 是字面量，拆成多行渲染 */
+function descLines(s: string): string[] {
+	return (s || '')
+		.replace(/\\n/g, '\n')
+		.split('\n')
+		.map((x) => x.trim())
+		.filter(Boolean);
+}
 function attrName(zhAttr: string) {
 	if (!zhAttr) return ui.noAttr;
 	if (locale === 'zh-CN') return zhAttr;
@@ -69,7 +78,6 @@ const sortedGroups = [...groups.entries()]
 					<tr>
 						<th>{ui.cols.bonus}</th>
 						<th>{ui.cols.name}</th>
-						<th>{ui.cols.en}</th>
 						<th>{ui.cols.desc}</th>
 					</tr>
 				</thead>
@@ -78,8 +86,9 @@ const sortedGroups = [...groups.entries()]
 						<tr>
 							<td class={`bonus-cell ${(r.effectValue ?? 1) < 1 ? 'neg' : ''}`}>{r.effect || '—'}</td>
 							<td class="name-cell">{relicName(r.name)}</td>
-							<td class="en-cell">{r.en?.replace(/^Relic_/, '')}</td>
-							<td class="desc-cell">{relicDesc(r.name, r.desc)}</td>
+							<td class="desc-cell">
+								{descLines(relicDesc(r.name, r.desc)).map((line) => <div>{line}</div>)}
+							</td>
 						</tr>
 					))}
 				</tbody>
@@ -149,11 +158,6 @@ const sortedGroups = [...groups.entries()]
 	}
 	.bonus-cell.neg { color: #f0808c; }
 	.name-cell { font-weight: 600; white-space: nowrap; }
-	.en-cell {
-		color: var(--sl-color-gray-3);
-		font-size: var(--sl-text-xs);
-		white-space: nowrap;
-	}
 	.desc-cell {
 		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-xs);
