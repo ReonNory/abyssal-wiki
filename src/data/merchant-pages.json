@@ -273,14 +273,14 @@
   "slug": "grey-clad-visitor",
   "group": "收购商",
   "ore": false,
-  "descZh": "",
+  "descZh": "前跛行者的徒弟。",
   "descs": {}
  },
  "异象研究者": {
   "slug": "anomaly-researcher",
   "group": "其他客人",
   "ore": false,
-  "descZh": "拍下二楼的侵入体，把相片带给异象研究者。",
+  "descZh": "这种新型的相机能直接产出胶片。如果你拍到了什么有意思的东西，比如矿石表面的附着物，或埋在矿石里的遗物，我就会用不错的价钱收购胶片。",
   "descs": {
    "en": "Photograph the Intrusion upstairs and bring the print to the Anomaly Researcher.",
    "zh-Hant": "拍下二樓的侵入體，把照片帶給異象研究者。",
