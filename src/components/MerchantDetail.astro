@@ -7,6 +7,7 @@ import tools from '../data/tools.json';
 import consumables from '../data/consumables.json';
 import blueprints from '../data/blueprints.json';
 import books from '../data/books.json';
+import licColors from '../data/license-colors.json';
 
 interface Props {
 	locale: string;
@@ -79,6 +80,14 @@ const info = entry?.[1] as any;
 const oreInfo = zhName ? (ores as any)[zhName] : null;
 const tiers = oreInfo?.tiers ?? [];
 const totalOres = new Set(tiers.flatMap((t: any) => t.minerals.map((m: any) => m.zh))).size;
+
+// 执照中文名 -> 颜色：给「执照」列上色 + 配图标，和刻面台表格一套
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const LIC_BY_CN: Record<string, { hex: string }> = {};
+for (const v of Object.values(licColors as any)) {
+	LIC_BY_CN[(v as any).cn] = { hex: (v as any).hex };
+}
+const licOf = (cn?: string | null) => (cn ? LIC_BY_CN[cn] : undefined);
 
 // 商人的供应清单
 // 茶商：嗜好品（常驻 / 特殊货）；梅森：工具 / 消耗品 / 图纸
@@ -199,7 +208,19 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 						<tbody>
 							{tiers.map((t: any) => (
 								<tr>
-									<th scope="row">{t.tier}</th>
+									<th scope="row">
+										{licOf(t.tier) ? (
+											<span
+												class="lic"
+												style={`--lic:${licOf(t.tier)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+											>
+												{t.tier}
+												<i class="lic-icon" aria-hidden="true" />
+											</span>
+										) : (
+											t.tier
+										)}
+									</th>
 									<td>
 										{t.minerals.map((m: any, i: number) => (
 											<>
@@ -240,6 +261,13 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		</div>
 	</div>
 </StarlightPage>
+
+<style is:global>
+	/* 原矿商人页的执照表：矿物名很长，默认 45rem 内容宽会让两侧大片留白 */
+	body:has(.tier-table) {
+		--sl-content-width: 104rem;
+	}
+</style>
 
 <style>
 	.back {
@@ -400,8 +428,22 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		font-weight: 700;
 		white-space: nowrap;
 		color: var(--sl-color-white);
+	}	.tier-table tbody tr:hover { background: var(--sl-color-bg-nav); }
+	/* 执照：按执照上色，图标跟在名字后面（白色剪影 + mask 上色） */
+	.lic {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4em;
+		color: var(--lic, inherit);
 	}
-	.tier-table tbody tr:hover { background: var(--sl-color-bg-nav); }
+	.lic-icon {
+		display: inline-block;
+		width: 1.1em;
+		height: 1.1em;
+		background-color: var(--lic, currentColor);
+		-webkit-mask: var(--lic-icon) center / contain no-repeat;
+		mask: var(--lic-icon) center / contain no-repeat;
+	}
 	.ore { white-space: nowrap; }
 	.sep { color: var(--sl-color-gray-3); }
 	.note {
