@@ -16,96 +16,134 @@
     "k": "升温效率",
     "v": "100%"
    }
-  ]
+  ],
+  "locName": "D2BF4DAE2EA58C9A24072B4BC51E9CD3/FA871CCE426D34A2E72E889D0015A6A3",
+  "locDesc": "D2BF4DAE2EA58C9A24072B4BC51E9CD3/9210DB7846EB01F9E7E886B613343A2E"
  },
  {
   "id": "Chisel_Hammer",
   "zh": "锤子",
-  "descZh": "用于大范围破坏硬度高，韧度低的矿物。"
+  "descZh": "用于大范围破坏硬度高，韧度低的矿物。",
+  "locName": "/2C9B1EC94EE20E158D14D5AB6A4A04BD",
+  "locDesc": "/A9B0C4984F42D63A00D1FF951FAF506F"
  },
  {
   "id": "Chisel_HandDrill",
   "zh": "手钻",
-  "descZh": "用于精确快速破坏矿石结构的工具，可随时切换硬度、韧度处理模式。"
+  "descZh": "用于精确快速破坏矿石结构的工具，可随时切换硬度、韧度处理模式。",
+  "locName": "/EF654A3344F91820DD88FB93E97F7536",
+  "locDesc": "/1A10B0E741F3250BADB2FA8E08A6CC48"
  },
  {
   "id": "DebrisRecycler",
   "zh": "碎块回收器",
-  "descZh": "放置在工作台上自动吸入矿物碎块。"
+  "descZh": "放置在工作台上自动吸入矿物碎块。",
+  "locName": "/E6AE43614F82B318936B988456FFEB9E",
+  "locDesc": "/C3959F104EE2D3A892DB6DAF50633E12"
  },
  {
   "id": "CorruptionDetector",
   "zh": "腐化检测仪",
-  "descZh": "这个仪器能检测矿石腐化的活性与腐化程度。"
+  "descZh": "这个仪器能检测矿石腐化的活性与腐化程度。",
+  "locName": "/A7C38E0A4B846660E38144928F9C5E90",
+  "locDesc": "/0CD634A94F65C1537337FFBEED7C9F55"
  },
  {
   "id": "ProbeInspector",
   "zh": "透照仪",
-  "descZh": "透照矿石内部，检测内容由装载的核心决定。"
+  "descZh": "透照矿石内部，检测内容由装载的核心决定。",
+  "locName": "/11B1E4FC4F0A5CF82B043DA0EE211C8D",
+  "locDesc": "/5B983631458081E4EBE9B3AD8FC81F75"
  },
  {
   "id": "Sprayer_Rebuilt",
   "zh": "喷液装置",
-  "descZh": "可装载不同液罐，对矿石进行酸蚀，腐化抑制等作用。"
+  "descZh": "可装载不同液罐，对矿石进行酸蚀，腐化抑制等作用。",
+  "locName": "/E6E5F0394143A8D99DD972B6120DF3A5",
+  "locDesc": "/DD1EB10C4A2A39326AB733994D56FAE0"
  },
  {
   "id": "ActivationDetector",
   "zh": "活化检测器",
-  "descZh": "放在工作台上，检测当前矿石中可评定品质的矿物活化比例。指针越靠右，晶体的震动和声响越强；红色区域表示活化强烈。"
+  "descZh": "放在工作台上，检测当前矿石中可评定品质的矿物活化比例。指针越靠右，晶体的震动和声响越强；红色区域表示活化强烈。",
+  "locName": "/26D3B61C497ADC9FBD21E7A90A40AF7A",
+  "locDesc": "/00224C964C3947F26CCE049A0C2E3F12"
  },
  {
   "id": "Chisel_Precision",
   "zh": "精密小凿",
-  "descZh": "精密处理的加工工具，同时有着高硬度和韧度处理等级"
+  "descZh": "精密处理的加工工具，同时有着高硬度和韧度处理等级",
+  "locName": "/B6F0BDF642454BE1B3728F928B1CACFE",
+  "locDesc": "/39A15D5E4C9114813B0AC8BBCD835EA8"
  },
  {
   "id": "Chisel_NoduleDetectHammer",
   "zh": "结节检测锤",
-  "descZh": "轻敲矿石，通过手感探知矿石内部可能存在的应力结节。"
+  "descZh": "轻敲矿石，通过手感探知矿石内部可能存在的应力结节。",
+  "locName": "/2EC54071482596CD492B7A874757ACC4",
+  "locDesc": "/392BD934425255B71DA7A4B34AD26FBD"
  },
  {
   "id": "Dynamite_Blue",
   "zh": "安全炸药",
-  "descZh": "更高级的炸药，大幅减少爆炸对宝石造成的损害。"
+  "descZh": "更高级的炸药，大幅减少爆炸对宝石造成的损害。",
+  "locName": "/49393C983B7544059B1AAE6859125EC9",
+  "locDesc": "/7F77DD93FA4643C8B645D930602E4FF2"
  },
  {
   "id": "CorruptionInjector",
   "zh": "黄铜穿刺器",
-  "descZh": "装载腐化接种针可注入腐化，装载“水蛭”置换针可抽取腐化。\n抽取腐化时会提升觉知。"
+  "descZh": "装载腐化接种针可注入腐化，装载“水蛭”置换针可抽取腐化。\n抽取腐化时会提升觉知。",
+  "locName": "/EB5D0A73489705BA026AAD8ACF8B6908",
+  "locDesc": "/465D8F04483F076E499752B06ED654CA"
  },
  {
   "id": "PurificationStake",
   "zh": "净化桩",
-  "descZh": "用于涤除腐化的一次性工具。\n插入矿石表面后，用工具敲击任一净化桩即可触发净化。\n插入净化桩时会对矿石造成局部破损。矿物过硬时会弹开。同一矿石上的数个净化桩会产生连锁效果。"
+  "descZh": "用于涤除腐化的一次性工具。\n插入矿石表面后，用工具敲击任一净化桩即可触发净化。\n插入净化桩时会对矿石造成局部破损。矿物过硬时会弹开。同一矿石上的数个净化桩会产生连锁效果。",
+  "locName": "/5CD7CEED4A22FB37B26C12A7D3165131",
+  "locDesc": "/F58FF5F94F76CB803260409CFD86CB1C"
  },
  {
   "id": "CopingSaw",
   "zh": "线锯",
-  "descZh": "用于矿石中切出整齐平面的工具，需要安装锯条使用。"
+  "descZh": "用于矿石中切出整齐平面的工具，需要安装锯条使用。",
+  "locName": "/14A2EBCB4AD3351FAD7FFB8099F92877",
+  "locDesc": "/3943345DB84F42B8B041C83735684515"
  },
  {
   "id": "Whetstone",
   "zh": "抛光石",
-  "descZh": "在矿石表面来回摩擦，能多少消除矿石表面的损伤。对深处的损伤无能为力。"
+  "descZh": "在矿石表面来回摩擦，能多少消除矿石表面的损伤。对深处的损伤无能为力。",
+  "locName": "/78EDB86738CB66A1A4BD9666FAD5EF14",
+  "locDesc": "/78EDB86738CB66A1A4BD9666DF157E71"
  },
  {
   "id": "RepairGreaseInjector",
   "zh": "注射器",
-  "descZh": "装载修补脂罐，从接触处向矿石内部修补破损。高品质的脂罐才能完全修补破损。"
+  "descZh": "装载修补脂罐，从接触处向矿石内部修补破损。高品质的脂罐才能完全修补破损。",
+  "locName": "/071A6498FD9B9020A4BD9666FAD5EF14",
+  "locDesc": "/071A6498FD9B9020A4BD9666DF157E71"
  },
  {
   "id": "Dynamite",
   "zh": "炸药",
-  "descZh": "用于大范围破坏矿石的一次性工具，通常会将岩石连同宝石一起炸烂。"
+  "descZh": "用于大范围破坏矿石的一次性工具，通常会将岩石连同宝石一起炸烂。",
+  "locName": "/7BEBE6D345076B8840BEB0A13C5891FD",
+  "locDesc": "/EF1357D84705E64816592A93890EB44E"
  },
  {
   "id": "Compass",
   "zh": "遗物指南针",
-  "descZh": "持有指南针对准矿石，若矿石中藏有遗物，指针将不停颤动。"
+  "descZh": "持有指南针对准矿石，若矿石中藏有遗物，指针将不停颤动。",
+  "locName": "/3837415B404B6A9F1AEE84BB4F4365B1",
+  "locDesc": "/0C03EEC54F2CE24F63BB95BF60A6B08C"
  },
  {
   "id": "Chisel_Shovel",
   "zh": "铲子",
-  "descZh": "用于大范围铲除韧度高、硬度低的矿物。"
+  "descZh": "用于大范围铲除韧度高、硬度低的矿物。",
+  "locName": "/998D57F5397B4AB292FFA5DACF8E5CDD",
+  "locDesc": "/433CEB2B0F7D43229264DD8DEB9C1A38"
  }
 ]

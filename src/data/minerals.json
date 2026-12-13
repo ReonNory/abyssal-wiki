@@ -17,7 +17,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/633D87F941C5CA21AB24938F5ADAA059"
  },
  {
   "sheet": "贵晶",
@@ -37,7 +38,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/DB133B7D430FA575A7DF35A8FDD8ACFF"
  },
  {
   "sheet": "贵晶",
@@ -64,7 +66,8 @@
   "commission": [],
   "tempChanges": [
    "1000°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Realgar_Name"
  },
  {
   "sheet": "贵晶",
@@ -84,7 +87,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/GoldenZircon_Name"
  },
  {
   "sheet": "贵晶",
@@ -106,7 +110,8 @@
   "commission": [],
   "tempChanges": [
    "1000°F：分解"
-  ]
+  ],
+  "locName": "/5894D59749BB8A32B0B22EB071DD7EB4"
  },
  {
   "sheet": "贵晶",
@@ -133,7 +138,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/0325854F484C454AF5A7D18D71C1F85F"
  },
  {
   "sheet": "贵晶",
@@ -157,7 +163,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/6A3146CF499F947DEB0BC681F6D1F74D"
  },
  {
   "sheet": "贵晶",
@@ -192,7 +199,8 @@
   "commission": [],
   "tempChanges": [
    "1200°F：韧性变为 1"
-  ]
+  ],
+  "locName": "/6568734549C35092422A95833B596DAA"
  },
  {
   "sheet": "贵晶",
@@ -228,7 +236,8 @@
   "tempChanges": [
    "1300°F：硬度变为 6；韧性变为 1",
    "1600°F：崩解"
-  ]
+  ],
+  "locName": "/7B39DC1C4DED7D9A8AF157A80E5737CA"
  },
  {
   "sheet": "贵晶",
@@ -253,7 +262,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/3FC276B04841BC7765303886D50550AA"
  },
  {
   "sheet": "贵晶",
@@ -284,7 +294,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/BCA87ADD2B1740FEA6D265560C9305FB"
  },
  {
   "sheet": "贵晶",
@@ -313,7 +324,8 @@
   "commission": [],
   "tempChanges": [
    "1200°F：硬度变为 3"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Aquamarine_Name"
  },
  {
   "sheet": "贵晶",
@@ -341,7 +353,8 @@
   "commission": [],
   "tempChanges": [
    "1300°F：硬度变为 4"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Morganite_Name"
  },
  {
   "sheet": "贵晶",
@@ -363,7 +376,8 @@
   "commission": [],
   "tempChanges": [
    "1200°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Scapolite_Name"
  },
  {
   "sheet": "贵晶",
@@ -383,7 +397,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Rhodolite_Name"
  },
  {
   "sheet": "贵晶",
@@ -408,7 +423,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/PinkTourmaline_Name"
  },
  {
   "sheet": "贵晶",
@@ -428,7 +444,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Spessartine_Name"
  },
  {
   "sheet": "贵晶",
@@ -453,7 +470,8 @@
   "commission": [],
   "tempChanges": [
    "1400°F：硬度变为 5"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/ChromeDiopside_Name"
  },
  {
   "sheet": "贵晶",
@@ -495,7 +513,8 @@
   "commission": [],
   "tempChanges": [
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "/6BCDCDBA4336B3CCE910A797E63E19E3"
  },
  {
   "sheet": "贵晶",
@@ -531,7 +550,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/1BD0B73F4B7BBB384C7D57AB65F3C920"
  },
  {
   "sheet": "贵晶",
@@ -573,7 +593,8 @@
   "commission": [],
   "tempChanges": [
    "900°F：崩解"
-  ]
+  ],
+  "locName": "/0827AB4F97814944B1B47FD87FE9362E"
  },
  {
   "sheet": "贵晶",
@@ -616,7 +637,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/E3AA7DB2F27C40529A824FEF41A074F5"
  },
  {
   "sheet": "贵晶",
@@ -658,7 +680,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/5384B5C214B2430FB9EFACD258D77046"
  },
  {
   "sheet": "贵晶",
@@ -684,7 +707,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/DE59D6BDDE1044FA970C427B7D65054B"
  },
  {
   "sheet": "贵晶",
@@ -713,7 +737,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Kelvinite_Name"
  },
  {
   "sheet": "贵晶",
@@ -736,7 +761,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/ImperialTopaz_Name"
  },
  {
   "sheet": "贵晶",
@@ -770,7 +796,8 @@
   "commission": [],
   "tempChanges": [
    "1050°F：韧性变为 4"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Shrivestone_Name"
  },
  {
   "sheet": "贵晶",
@@ -804,7 +831,8 @@
   "commission": [],
   "tempChanges": [
    "1050°F：韧性变为 4"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Thrallstone_Name"
  },
  {
   "sheet": "贵晶",
@@ -840,7 +868,8 @@
   "commission": [],
   "tempChanges": [
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Demantoid_Name"
  },
  {
   "sheet": "贵晶",
@@ -884,7 +913,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/CobaltSpinel_Name"
  },
  {
   "sheet": "贵晶",
@@ -922,7 +952,8 @@
   "commission": [],
   "tempChanges": [
    "1200°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Hauyne_Name"
  },
  {
   "sheet": "贵晶",
@@ -946,7 +977,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Shrineteal_Name"
  },
  {
   "sheet": "贵晶",
@@ -974,7 +1006,8 @@
   "commission": [],
   "tempChanges": [
    "1200°F：韧性变为 5"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Savorbane_Name"
  },
  {
   "sheet": "贵晶",
@@ -1019,7 +1052,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Taaffeite_Name"
  },
  {
   "sheet": "贵晶",
@@ -1048,7 +1082,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Grandidierite_Name"
  },
  {
   "sheet": "贵晶",
@@ -1086,7 +1121,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Musgravite_Name"
  },
  {
   "sheet": "贵晶",
@@ -1123,7 +1159,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Jeremejevite_Name"
  },
  {
   "sheet": "贵晶",
@@ -1161,7 +1198,8 @@
   "commission": [],
   "tempChanges": [
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Poudretteite_Name"
  },
  {
   "sheet": "贵晶",
@@ -1185,7 +1223,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/ThirdCityGilt_Name"
  },
  {
   "sheet": "贵晶",
@@ -1210,7 +1249,8 @@
   "commission": [],
   "tempChanges": [
    "1400°F：韧性变为 6"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/LeadenKingsTear_Name"
  },
  {
   "sheet": "贵晶",
@@ -1240,7 +1280,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Painite_Name"
  },
  {
   "sheet": "贵晶",
@@ -1266,7 +1307,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Serendibite_Name"
  },
  {
   "sheet": "水晶",
@@ -1299,7 +1341,8 @@
   "commission": [],
   "tempChanges": [
    "850°F：转化为 黄水晶"
-  ]
+  ],
+  "locName": "/2CE563264F72E8BA7A0E2A8D154ED0F1"
  },
  {
   "sheet": "水晶",
@@ -1327,7 +1370,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/16DDE8884C36FB9F9993E4931589CE97"
  },
  {
   "sheet": "水晶",
@@ -1355,7 +1399,8 @@
   "commission": [],
   "tempChanges": [
    "1000°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Fluorite_Name"
  },
  {
   "sheet": "水晶",
@@ -1393,7 +1438,8 @@
   "commission": [],
   "tempChanges": [
    "950°F：转化为 黄水晶"
-  ]
+  ],
+  "locName": "/53D0723E4EC870376EFCCC8DC47CF755"
  },
  {
   "sheet": "水晶",
@@ -1425,7 +1471,8 @@
   "commission": [],
   "tempChanges": [
    "1150°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Apatite_Name"
  },
  {
   "sheet": "水晶",
@@ -1460,7 +1507,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/RockCrystal_Name"
  },
  {
   "sheet": "水晶",
@@ -1478,7 +1526,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/AmethystBroodstone_Name"
  },
  {
   "sheet": "水晶",
@@ -1496,7 +1545,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/CitrineBroodstone_Name"
  },
  {
   "sheet": "水晶",
@@ -1517,7 +1567,8 @@
   "commission": [],
   "tempChanges": [
    "1400°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Boltglass_Name"
  },
  {
   "sheet": "水晶",
@@ -1537,7 +1588,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/MotherOfCorruption_Name"
  },
  {
   "sheet": "水晶",
@@ -1571,7 +1623,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Phenakite_Name"
  },
  {
   "sheet": "水晶",
@@ -1591,7 +1644,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/FadingGoldStone_Name"
  },
  {
   "sheet": "水晶",
@@ -1611,7 +1665,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/CrystallizationStone_Name"
  },
  {
   "sheet": "水晶",
@@ -1629,7 +1684,8 @@
    "拍卖行|内场/特邀场"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/RockCrystalBroodstone_Name"
  },
  {
   "sheet": "水晶",
@@ -1660,7 +1716,8 @@
   "commission": [],
   "tempChanges": [
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Firmamentspar_Name"
  },
  {
   "sheet": "水晶",
@@ -1678,7 +1735,8 @@
    "拍卖行|内场/外场/特邀场"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/DormantGold_Name"
  },
  {
   "sheet": "水晶",
@@ -1698,7 +1756,8 @@
   ],
   "tempChanges": [
    "1550°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Glarespar_Name"
  },
  {
   "sheet": "水晶",
@@ -1718,7 +1777,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Touchstone_Name"
  },
  {
   "sheet": "水晶",
@@ -1736,7 +1796,8 @@
    "【放置】蛰金"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/DreamOfGold_Name"
  },
  {
   "sheet": "水晶",
@@ -1758,7 +1819,8 @@
   "commission": [],
   "tempChanges": [
    "1550°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Starhollow_Name"
  },
  {
   "sheet": "水晶",
@@ -1776,7 +1838,8 @@
    "拍卖行|内场/特邀场"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/MimicStone_Name"
  },
  {
   "sheet": "水晶",
@@ -1796,7 +1859,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/MendingStone_Name"
  },
  {
   "sheet": "水晶",
@@ -1817,7 +1881,8 @@
   "commission": [],
   "tempChanges": [
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/LimperRelic_Name"
  },
  {
   "sheet": "水晶",
@@ -1837,7 +1902,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Taotie_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -1881,7 +1947,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/665C04324B20D8E90A7428A9510AA21C"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -1916,7 +1983,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/06B33055006D4D85BFCE121E014E2DFD"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -1952,7 +2020,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/CC5D1C8E3D47451AA01531BB23134C97"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -1990,7 +2059,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/GreenDiamond_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2008,7 +2078,8 @@
    "【石碑】催化石碑"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Returnscape_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2052,7 +2123,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/OrangeDiamond_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2088,7 +2160,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/60EA12D07A394C02B39F0464D6389331"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2106,7 +2179,8 @@
    "【石碑】催化石碑"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/RedReturnscape_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2124,7 +2198,8 @@
    "【石碑】催化石碑"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/BlueReturnscape_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2142,7 +2217,8 @@
    "【石碑】催化石碑"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/PinkReturnscape_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2163,7 +2239,8 @@
   "tempChanges": [
    "1050°F：韧性变为 2",
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "/0E27550949D34412F6C1AE9B1AEBFCB0"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2181,7 +2258,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/GreenChromavore_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2228,7 +2306,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/3C579C8B43CB76C57A6468A746B92EE7"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2274,7 +2353,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/81F7E3FA451D6CE933190698DE655325"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2300,7 +2380,8 @@
    "【委托】大图书馆颜料师"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/BlueChromavore_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2318,7 +2399,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/BlindMansCandle_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2343,7 +2425,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/RedChromavore_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2372,7 +2455,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Padparadscha_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2405,7 +2489,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/PigeonBloodRuby_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2439,7 +2524,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/CornflowerSapphire_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2460,7 +2546,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/DropOfVermilion_Name"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2485,7 +2572,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/EpochCorundum_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2513,7 +2601,8 @@
   "commission": [],
   "tempChanges": [
    "1000°F：崩解"
-  ]
+  ],
+  "locName": "/007A548B424B33F3A293968FACC9E614"
  },
  {
   "sheet": "类玉+生体",
@@ -2541,7 +2630,8 @@
   "commission": [],
   "tempChanges": [
    "1200°F：崩解"
-  ]
+  ],
+  "locName": "/3444556445264CFE824868BD70DBD4E1"
  },
  {
   "sheet": "类玉+生体",
@@ -2572,7 +2662,8 @@
   "tempChanges": [
    "1050°F：韧性变为 1",
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "/163D76844C3B8C5278E232B88225BD3B"
  },
  {
   "sheet": "类玉+生体",
@@ -2601,7 +2692,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/1276619F487F30220D137E9F723BBCE4"
  },
  {
   "sheet": "类玉+生体",
@@ -2636,7 +2728,8 @@
   "tempChanges": [
    "1050°F：韧性变为 3",
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/RedJadeite_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2668,7 +2761,8 @@
   "tempChanges": [
    "1150°F：韧性变为 3",
    "1550°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/WhiteJade_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2697,7 +2791,8 @@
   "tempChanges": [
    "1150°F：韧性变为 4",
    "1550°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Abyssmaw_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2720,7 +2815,8 @@
   "tempChanges": [
    "300°F：韧性变为 1",
    "900°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Pitchsugar_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2743,7 +2839,8 @@
   "tempChanges": [
    "160°F：韧性变为 1",
    "850°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Ozokerite_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2772,7 +2869,8 @@
   "tempChanges": [
    "650°F：韧性变为 1",
    "1100°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Jet_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2807,7 +2905,8 @@
   "tempChanges": [
    "250°F：韧性变为 1",
    "850°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Copal_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2836,7 +2935,8 @@
   },
   "special": [],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "/65F21E8E421A0DAE42050B8214AEFC36"
  },
  {
   "sheet": "类玉+生体",
@@ -2862,7 +2962,8 @@
   "tempChanges": [
    "250°F：韧性变为 1",
    "650°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/WaterbeastMusk_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2894,7 +2995,8 @@
   "tempChanges": [
    "900°F：韧性变为 1",
    "1300°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/BlueCoral_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2926,7 +3028,8 @@
   "tempChanges": [
    "750°F：崩解",
    "1150°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Scalespar_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2958,7 +3061,8 @@
   "tempChanges": [
    "400°F：韧性变为 1",
    "1000°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Bloodamber_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -2990,7 +3094,8 @@
   "tempChanges": [
    "500°F：韧性变为 1",
    "1200°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/SecondCityAmber_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -3008,7 +3113,8 @@
    "拍卖行|特邀场"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/BreathOfHuanyin_Name"
  },
  {
   "sheet": "类玉+生体",
@@ -3030,7 +3136,8 @@
   "commission": [],
   "tempChanges": [
    "350°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Rotmud_Name"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3058,7 +3165,8 @@
   "commission": [],
   "tempChanges": [
    "1050°F：韧性变为 1"
-  ]
+  ],
+  "locName": "/0FF66A864DC0092B8EA1978EE8884B48"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3092,7 +3200,8 @@
   "commission": [],
   "tempChanges": [
    "1050°F：硬度变为 2"
-  ]
+  ],
+  "locName": "/16AE260C487EDE0727D96C8C410557D6"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3123,7 +3232,8 @@
   "commission": [],
   "tempChanges": [
    "1300°F：韧性变为 2"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Platinum_Name"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3154,7 +3264,8 @@
   "commission": [],
   "tempChanges": [
    "1300°F：硬度变为 4"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/ThirdCityAlloy_Name"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3175,7 +3286,8 @@
   "commission": [],
   "tempChanges": [
    "1300°F：硬度变为 3"
-  ]
+  ],
+  "locName": "/6D49B9D74512426D2692D0ACF8CAC1E6"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3203,7 +3315,8 @@
   "commission": [],
   "tempChanges": [
    "1200°F：崩解"
-  ]
+  ],
+  "locName": "/152FE4B745D4B08680F968A1F8EB1C4C"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3231,7 +3344,8 @@
   "commission": [],
   "tempChanges": [
    "1150°F：崩解"
-  ]
+  ],
+  "locName": "/41405A1C44E7E3BB8723E0B59E6441F4"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3250,7 +3364,8 @@
    "【事件】坠落的金属块"
   ],
   "commission": [],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/DomefallMetal_Name"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3279,7 +3394,8 @@
   "commission": [],
   "tempChanges": [
    "1200°F：硬度变为 3"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Magnetite_Name"
  },
  {
   "sheet": "贱金属+贵金属",
@@ -3311,7 +3427,8 @@
   "tempChanges": [
    "1000°F：韧性变为 3",
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Wombiron_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3347,7 +3464,8 @@
   "commission": [],
   "tempChanges": [
    "650°F：崩解"
-  ]
+  ],
+  "locName": "/5EA39D324AEB08E4AF82E08A7D1D526A"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3385,7 +3503,8 @@
   "tempChanges": [
    "600°F：韧性变为 1",
    "1000°F：崩解"
-  ]
+  ],
+  "locName": "/845377734F2EB928263FDCB25F0176EE"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3421,7 +3540,8 @@
   "commission": [],
   "tempChanges": [
    "1000°F：崩解"
-  ]
+  ],
+  "locName": "/063AABE2403DA86057D5319E669A6CE0"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3462,7 +3582,8 @@
   "commission": [],
   "tempChanges": [
    "1150°F：物理效率变为 1"
-  ]
+  ],
+  "locName": "/43F1978C4C267B417650D2ADBFED80C8"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3514,7 +3635,8 @@
   "tempChanges": [
    "1000°F：物理效率变为 0.8",
    "1400°F：崩解"
-  ]
+  ],
+  "locName": "/25EE4D7143467DAA30F7B59CD149B9B0"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3584,7 +3706,8 @@
   "tempChanges": [
    "1150°F：硬度变为 3",
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "/5D99E8AF4125941AA4568DBE5BB172EE"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3623,7 +3746,8 @@
   "commission": [],
   "tempChanges": [
    "750°F：韧性变为 1"
-  ]
+  ],
+  "locName": "/2750D1B348C3648739DD9496B358E818"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3655,7 +3779,8 @@
   "tempChanges": [
    "600°F：韧性变为 1",
    "1150°F：崩解"
-  ]
+  ],
+  "locName": "/015F18D546B968F3B4824482CD7DE61E"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3701,7 +3826,8 @@
   "commission": [],
   "tempChanges": [
    "250°F：转化为 解冻土"
-  ]
+  ],
+  "locName": "/3451897645C6E8D6895DD2BADA58AF3F"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3727,7 +3853,8 @@
   "tempChanges": [
    "200°F：硬度变为 2",
    "500°F：分解"
-  ]
+  ],
+  "locName": "/19E5912D4328729F40C4848D1B161ACF"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3765,7 +3892,8 @@
   "commission": [],
   "tempChanges": [
    "1050°F：崩解"
-  ]
+  ],
+  "locName": "/66D1915444C136C18028D2B052189048"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3817,7 +3945,8 @@
   "commission": [],
   "tempChanges": [
    "800°F：崩解"
-  ]
+  ],
+  "locName": "/525BE75A4C931028061EBCB645CE0C61"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3839,7 +3968,8 @@
   "commission": [
    "矿物猎人|特殊委托"
   ],
-  "tempChanges": []
+  "tempChanges": [],
+  "locName": "DT_MineralMaterial/Waybane_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3874,7 +4004,8 @@
   "tempChanges": [
    "800°F：韧性变为 2",
    "1300°F：转化为 页岩"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Quickstone_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3929,7 +4060,8 @@
   "tempChanges": [
    "1050°F：物理效率变为 0.85",
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Quartzite_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -3999,7 +4131,8 @@
   "tempChanges": [
    "800°F：韧性变为 1",
    "1300°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Gneiss_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4051,7 +4184,8 @@
   "tempChanges": [
    "1200°F：硬度变为 3",
    "1550°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Peridotite_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4086,7 +4220,8 @@
   "commission": [],
   "tempChanges": [
    "1450°F：硬度变为 5；物理效率变为 0.45"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Corundumite_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4146,7 +4281,8 @@
   "tempChanges": [
    "750°F：韧性变为 1",
    "1200°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Serpentinite_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4197,7 +4333,8 @@
   "tempChanges": [
    "1200°F：韧性变为 4",
    "1550°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/StarDross_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4261,7 +4398,8 @@
   "tempChanges": [
    "800°F：韧性变为 2",
    "1300°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Moltstone_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4281,7 +4419,8 @@
   "commission": [],
   "tempChanges": [
    "650°F：崩解"
-  ]
+  ],
+  "locName": "MineralMaterial/ThawedSoil_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4335,7 +4474,8 @@
   "tempChanges": [
    "200°F：韧性变为 1",
    "600°F：分解"
-  ]
+  ],
+  "locName": "/0AC4F9E9440DF8FA6F049C851154DA12"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4413,7 +4553,8 @@
   "tempChanges": [
    "800°F：韧性变为 2；物理效率变为 0.7",
    "1400°F：转化为 页岩"
-  ]
+  ],
+  "locName": "/15CDB16F42E0D7492458D09441A70518"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4438,7 +4579,8 @@
   "tempChanges": [
    "600°F：韧性变为 3；物理效率变为 0.6",
    "1150°F：分解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Protoplasm_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4504,7 +4646,8 @@
   "commission": [],
   "tempChanges": [
    "1200°F：韧性变为 3"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Blackstone_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4537,7 +4680,8 @@
   "commission": [],
   "tempChanges": [
    "1150°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Azurebone_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4572,7 +4716,8 @@
   "commission": [],
   "tempChanges": [
    "1450°F：硬度变为 5"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/VasternityHide_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4610,7 +4755,8 @@
   "commission": [],
   "tempChanges": [
    "1000°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Pallidbone_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4631,7 +4777,8 @@
   "tempChanges": [
    "650°F：物理效率变为 0.8",
    "1150°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/Stonebloom_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4652,7 +4799,8 @@
   "tempChanges": [
    "800°F：硬度变为 3；物理效率变为 0.6",
    "1300°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/HardenedStonebloom_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4673,7 +4821,8 @@
   "tempChanges": [
    "1000°F：硬度变为 4；物理效率变为 0.5",
    "1450°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/DenseStonebloom_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4720,7 +4869,8 @@
   "commission": [],
   "tempChanges": [
    "900°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/GreenGlassChunk_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4748,7 +4898,8 @@
   "commission": [],
   "tempChanges": [
    "900°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/BrownGlassChunk_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4771,7 +4922,8 @@
   "commission": [],
   "tempChanges": [
    "900°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/PurpleGlassChunk_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4810,7 +4962,8 @@
   "commission": [],
   "tempChanges": [
    "900°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/RedGlassChunk_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4851,7 +5004,8 @@
   "commission": [],
   "tempChanges": [
    "900°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/BlueGlassChunk_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4882,7 +5036,8 @@
   "commission": [],
   "tempChanges": [
    "900°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/YellowGlassChunk_Name"
  },
  {
   "sheet": "岩石+异质+废料",
@@ -4912,6 +5067,7 @@
   "commission": [],
   "tempChanges": [
    "900°F：崩解"
-  ]
+  ],
+  "locName": "DT_MineralMaterial/WhiteGlassChunk_Name"
  }
 ]

@@ -22,7 +22,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 4,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/RedChromavore_Name"
   },
   {
    "clue": "会长出晶体的矿物",
@@ -35,7 +36,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 8,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/AmethystBroodstone_Name"
   },
   {
    "clue": "会侵染旁边矿石的矿物",
@@ -48,7 +50,8 @@
    "onceOnly": true,
    "weight": 1.0,
    "cooldownDays": 8,
-   "note": "腐化之母仅一次"
+   "note": "腐化之母仅一次",
+   "locName": "DT_MineralMaterial/MotherOfCorruption_Name"
   },
   {
    "clue": "会吞掉声音的矿物",
@@ -61,7 +64,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 4,
-   "note": ""
+   "note": "",
+   "locName": "/0E27550949D34412F6C1AE9B1AEBFCB0"
   },
   {
    "clue": "挑食的、吞食颜色的矿物",
@@ -74,7 +78,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 4,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/GreenChromavore_Name"
   },
   {
    "clue": "会让岩石结晶的矿物",
@@ -87,7 +92,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 8,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/CitrineBroodstone_Name"
   },
   {
    "clue": "让明眼人目盲的矿物",
@@ -100,7 +106,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 4,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/BlindMansCandle_Name"
   },
   {
    "clue": "能把贱金属变成金子的矿物",
@@ -113,7 +120,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 8,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/Touchstone_Name"
   },
   {
    "clue": "会让贵金属褪色的矿物",
@@ -126,7 +134,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 8,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/FadingGoldStone_Name"
   },
   {
    "clue": "能把玻璃变成宝石的矿物",
@@ -139,7 +148,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 8,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/CrystallizationStone_Name"
   },
   {
    "clue": "会吞食邻近宝石的矿物",
@@ -152,7 +162,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 9,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/Taotie_Name"
   },
   {
    "clue": "能修补邻近矿石的矿物",
@@ -165,7 +176,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 9,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/MendingStone_Name"
   },
   {
    "clue": "让时间难以辨认的岩石",
@@ -178,7 +190,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 4,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/Waybane_Name"
   },
   {
    "clue": "受压会迸发强光的矿物",
@@ -191,7 +204,8 @@
    "onceOnly": false,
    "weight": 1.0,
    "cooldownDays": 5,
-   "note": ""
+   "note": "",
+   "locName": "DT_MineralMaterial/Glarespar_Name"
   }
  ],
  "minerals": [
@@ -207,7 +221,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/2CE563264F72E8BA7A0E2A8D154ED0F1"
   },
   {
    "name": "萤石",
@@ -221,7 +236,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Fluorite_Name"
   },
   {
    "name": "黄水晶",
@@ -235,7 +251,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/16DDE8884C36FB9F9993E4931589CE97"
   },
   {
    "name": "尖晶石",
@@ -249,7 +266,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/633D87F941C5CA21AB24938F5ADAA059"
   },
   {
    "name": "蓝锆石",
@@ -263,7 +281,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/DB133B7D430FA575A7DF35A8FDD8ACFF"
   },
   {
    "name": "金色锆石",
@@ -277,7 +296,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/GoldenZircon_Name"
   },
   {
    "name": "雄黄",
@@ -291,7 +311,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Realgar_Name"
   },
   {
    "name": "烟晶",
@@ -305,7 +326,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/53D0723E4EC870376EFCCC8DC47CF755"
   },
   {
    "name": "磷灰石",
@@ -319,7 +341,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Apatite_Name"
   },
   {
    "name": "地蜡",
@@ -333,7 +356,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Ozokerite_Name"
   },
   {
    "name": "焦油晶",
@@ -347,7 +371,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Pitchsugar_Name"
   },
   {
    "name": "绿松石",
@@ -361,7 +386,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/007A548B424B33F3A293968FACC9E614"
   },
   {
    "name": "青金石",
@@ -375,7 +401,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/3444556445264CFE824868BD70DBD4E1"
   },
   {
    "name": "朱砂",
@@ -389,7 +416,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/5894D59749BB8A32B0B22EB071DD7EB4"
   },
   {
    "name": "橄榄石",
@@ -403,7 +431,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/6568734549C35092422A95833B596DAA"
   },
   {
    "name": "绿碧玺",
@@ -417,7 +446,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/6A3146CF499F947DEB0BC681F6D1F74D"
   },
   {
    "name": "金红石",
@@ -431,7 +461,8 @@
     null,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/0325854F484C454AF5A7D18D71C1F85F"
   },
   {
    "name": "绿食色者",
@@ -445,7 +476,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/GreenChromavore_Name"
   },
   {
    "name": "静默石",
@@ -459,7 +491,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/0E27550949D34412F6C1AE9B1AEBFCB0"
   },
   {
    "name": "白水晶",
@@ -473,7 +506,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/RockCrystal_Name"
   },
   {
    "name": "科巴脂",
@@ -487,7 +521,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Copal_Name"
   },
   {
    "name": "黑玉",
@@ -501,7 +536,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Jet_Name"
   },
   {
    "name": "玛瑙",
@@ -515,7 +551,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/163D76844C3B8C5278E232B88225BD3B"
   },
   {
    "name": "摩根石",
@@ -529,7 +566,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Morganite_Name"
   },
   {
    "name": "方柱石",
@@ -543,7 +581,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Scapolite_Name"
   },
   {
    "name": "暮蓝石",
@@ -557,7 +596,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/BCA87ADD2B1740FEA6D265560C9305FB"
   },
   {
    "name": "海蓝宝石",
@@ -571,7 +611,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Aquamarine_Name"
   },
   {
    "name": "玫红碧玺",
@@ -585,7 +626,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/PinkTourmaline_Name"
   },
   {
    "name": "石榴石",
@@ -599,7 +641,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/3FC276B04841BC7765303886D50550AA"
   },
   {
    "name": "紫牙乌",
@@ -613,7 +656,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Rhodolite_Name"
   },
   {
    "name": "铬透辉石",
@@ -627,7 +671,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/ChromeDiopside_Name"
   },
   {
    "name": "锰铝榴石",
@@ -641,7 +686,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "DT_MineralMaterial/Spessartine_Name"
   },
   {
    "name": "黄玉",
@@ -655,7 +701,8 @@
     3300,
     null
    ],
-   "cooldownDays": 3
+   "cooldownDays": 3,
+   "locName": "/7B39DC1C4DED7D9A8AF157A80E5737CA"
   },
   {
    "name": "红宝石",
@@ -669,7 +716,8 @@
     5700,
     null
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/3C579C8B43CB76C57A6468A746B92EE7"
   },
   {
    "name": "蓝宝石",
@@ -683,7 +731,8 @@
     5700,
     null
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/81F7E3FA451D6CE933190698DE655325"
   },
   {
    "name": "丰饶晶母·紫水晶",
@@ -697,7 +746,8 @@
     5700,
     null
    ],
-   "cooldownDays": 8
+   "cooldownDays": 8,
+   "locName": "DT_MineralMaterial/AmethystBroodstone_Name"
   },
   {
    "name": "丰饶晶母·黄水晶",
@@ -711,7 +761,8 @@
     5700,
     null
    ],
-   "cooldownDays": 8
+   "cooldownDays": 8,
+   "locName": "DT_MineralMaterial/CitrineBroodstone_Name"
   },
   {
    "name": "闪电水晶",
@@ -725,7 +776,8 @@
     5700,
     null
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Boltglass_Name"
   },
   {
    "name": "红翡",
@@ -739,7 +791,8 @@
     5700,
     null
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/RedJadeite_Name"
   },
   {
    "name": "翡翠",
@@ -753,7 +806,8 @@
     5700,
     null
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/1276619F487F30220D137E9F723BBCE4"
   },
   {
    "name": "祖母绿",
@@ -767,7 +821,8 @@
     5700,
     null
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/6BCDCDBA4336B3CCE910A797E63E19E3"
   },
   {
    "name": "金绿宝石",
@@ -781,7 +836,8 @@
     5700,
     null
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/1BD0B73F4B7BBB384C7D57AB65F3C920"
   },
   {
    "name": "盲者烛",
@@ -795,7 +851,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/BlindMansCandle_Name"
   },
   {
    "name": "蓝食色者",
@@ -809,7 +866,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/BlueChromavore_Name"
   },
   {
    "name": "析晶石",
@@ -823,7 +881,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 8
+   "cooldownDays": 8,
+   "locName": "DT_MineralMaterial/CrystallizationStone_Name"
   },
   {
    "name": "硅铍石",
@@ -837,7 +896,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Phenakite_Name"
   },
   {
    "name": "腐化之母",
@@ -851,7 +911,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 8
+   "cooldownDays": 8,
+   "locName": "DT_MineralMaterial/MotherOfCorruption_Name"
   },
   {
    "name": "褪金石",
@@ -865,7 +926,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 8
+   "cooldownDays": 8,
+   "locName": "DT_MineralMaterial/FadingGoldStone_Name"
   },
   {
    "name": "水兽香",
@@ -879,7 +941,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/WaterbeastMusk_Name"
   },
   {
    "name": "火珊瑚",
@@ -893,7 +956,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/65F21E8E421A0DAE42050B8214AEFC36"
   },
   {
    "name": "蓝珊瑚",
@@ -907,7 +971,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/BlueCoral_Name"
   },
   {
    "name": "白玉",
@@ -921,7 +986,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/WhiteJade_Name"
   },
   {
    "name": "开尔文石",
@@ -935,7 +1001,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Kelvinite_Name"
   },
   {
    "name": "磷叶石",
@@ -949,7 +1016,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/0827AB4F97814944B1B47FD87FE9362E"
   },
   {
    "name": "红色绿柱石",
@@ -963,7 +1031,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/5384B5C214B2430FB9EFACD258D77046"
   },
   {
    "name": "蓝锥石",
@@ -977,7 +1046,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/E3AA7DB2F27C40529A824FEF41A074F5"
   },
   {
    "name": "贵族黄玉",
@@ -991,7 +1061,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/ImperialTopaz_Name"
   },
   {
    "name": "霓蓝碧玺",
@@ -1005,7 +1076,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/DE59D6BDDE1044FA970C427B7D65054B"
   },
   {
    "name": "钻石",
@@ -1019,7 +1091,8 @@
     9000,
     12000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/665C04324B20D8E90A7428A9510AA21C"
   },
   {
    "name": "红食色者",
@@ -1033,7 +1106,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/RedChromavore_Name"
   },
   {
    "name": "丰饶晶母·白水晶",
@@ -1047,7 +1121,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 8
+   "cooldownDays": 8,
+   "locName": "DT_MineralMaterial/RockCrystalBroodstone_Name"
   },
   {
    "name": "天穹水晶",
@@ -1061,7 +1136,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Firmamentspar_Name"
   },
   {
    "name": "蛰金",
@@ -1075,7 +1151,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/DormantGold_Name"
   },
   {
    "name": "血珀",
@@ -1089,7 +1166,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Bloodamber_Name"
   },
   {
    "name": "鳞粉结晶",
@@ -1103,7 +1181,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Scalespar_Name"
   },
   {
    "name": "俯首石",
@@ -1117,7 +1196,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Thrallstone_Name"
   },
   {
    "name": "告解石",
@@ -1131,7 +1211,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Shrivestone_Name"
   },
   {
    "name": "翠榴石",
@@ -1145,7 +1226,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Demantoid_Name"
   },
   {
    "name": "蓝方石",
@@ -1159,7 +1241,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Hauyne_Name"
   },
   {
    "name": "识宫青",
@@ -1173,7 +1256,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/Shrineteal_Name"
   },
   {
    "name": "钴尖晶石",
@@ -1187,7 +1271,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "DT_MineralMaterial/CobaltSpinel_Name"
   },
   {
    "name": "粉色钻石",
@@ -1201,7 +1286,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/CC5D1C8E3D47451AA01531BB23134C97"
   },
   {
    "name": "蓝钻石",
@@ -1215,7 +1301,8 @@
     13500,
     18000
    ],
-   "cooldownDays": 4
+   "cooldownDays": 4,
+   "locName": "/06B33055006D4D85BFCE121E014E2DFD"
   },
   {
    "name": "点金石",
@@ -1229,7 +1316,8 @@
     19500,
     26000
    ],
-   "cooldownDays": 9
+   "cooldownDays": 9,
+   "locName": "DT_MineralMaterial/Touchstone_Name"
   },
   {
    "name": "眩光晶",
@@ -1243,7 +1331,8 @@
     19500,
     26000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Glarespar_Name"
   },
   {
    "name": "金之梦",
@@ -1257,7 +1346,8 @@
     19500,
     26000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/DreamOfGold_Name"
   },
   {
    "name": "第二城琥珀",
@@ -1271,7 +1361,8 @@
     19500,
     26000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/SecondCityAmber_Name"
   },
   {
    "name": "塔菲石",
@@ -1285,7 +1376,8 @@
     19500,
     26000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Taaffeite_Name"
   },
   {
    "name": "斋戒石",
@@ -1299,7 +1391,8 @@
     19500,
     26000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Savorbane_Name"
   },
   {
    "name": "硅硼镁铝矿",
@@ -1313,7 +1406,8 @@
     19500,
     26000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Grandidierite_Name"
   },
   {
    "name": "铍镁晶石",
@@ -1327,7 +1421,8 @@
     19500,
     26000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Musgravite_Name"
   },
   {
    "name": "绿钻石",
@@ -1341,7 +1436,8 @@
     19500,
     26000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/GreenDiamond_Name"
   },
   {
    "name": "帕帕拉恰",
@@ -1355,7 +1451,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Padparadscha_Name"
   },
   {
    "name": "矢车菊蓝宝石",
@@ -1369,7 +1466,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/CornflowerSapphire_Name"
   },
   {
    "name": "鸽血红宝石",
@@ -1383,7 +1481,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/PigeonBloodRuby_Name"
   },
   {
    "name": "弥石",
@@ -1397,7 +1496,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 9
+   "cooldownDays": 9,
+   "locName": "DT_MineralMaterial/MendingStone_Name"
   },
   {
    "name": "星腔水晶",
@@ -1411,7 +1511,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Starhollow_Name"
   },
   {
    "name": "模仿者",
@@ -1425,7 +1526,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/MimicStone_Name"
   },
   {
    "name": "深渊之喉",
@@ -1439,7 +1541,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Abyssmaw_Name"
   },
   {
    "name": "水硅钾锂石",
@@ -1453,7 +1556,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Poudretteite_Name"
   },
   {
    "name": "硼铝石",
@@ -1467,7 +1571,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Jeremejevite_Name"
   },
   {
    "name": "第三城鎏晶",
@@ -1481,7 +1586,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/ThirdCityGilt_Name"
   },
   {
    "name": "回归景",
@@ -1495,7 +1601,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/Returnscape_Name"
   },
   {
    "name": "橙钻石",
@@ -1509,7 +1616,8 @@
     27000,
     36000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/OrangeDiamond_Name"
   },
   {
    "name": "一滴朱红",
@@ -1523,7 +1631,8 @@
     37500,
     50000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/DropOfVermilion_Name"
   },
   {
    "name": "跛行者舍利",
@@ -1537,7 +1646,8 @@
     37500,
     50000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/LimperRelic_Name"
   },
   {
    "name": "饕餮",
@@ -1551,7 +1661,8 @@
     37500,
     50000
    ],
-   "cooldownDays": 9
+   "cooldownDays": 9,
+   "locName": "DT_MineralMaterial/Taotie_Name"
   },
   {
    "name": "寰茵之息",
@@ -1565,7 +1676,8 @@
     37500,
     50000
    ],
-   "cooldownDays": 9
+   "cooldownDays": 9,
+   "locName": "DT_MineralMaterial/BreathOfHuanyin_Name"
   },
   {
    "name": "铅王泪",
@@ -1579,7 +1691,8 @@
     37500,
     50000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/LeadenKingsTear_Name"
   },
   {
    "name": "粉回归景",
@@ -1593,7 +1706,8 @@
     37500,
     50000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/PinkReturnscape_Name"
   },
   {
    "name": "红回归景",
@@ -1607,7 +1721,8 @@
     37500,
     50000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/RedReturnscape_Name"
   },
   {
    "name": "红钻石",
@@ -1621,7 +1736,8 @@
     37500,
     50000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "/60EA12D07A394C02B39F0464D6389331"
   },
   {
    "name": "蓝回归景",
@@ -1635,7 +1751,8 @@
     37500,
     50000
    ],
-   "cooldownDays": 5
+   "cooldownDays": 5,
+   "locName": "DT_MineralMaterial/BlueReturnscape_Name"
   }
  ]
 }

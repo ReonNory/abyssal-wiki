@@ -92,6 +92,13 @@ def resolve(zh_name, en_name=None):
     return None, 'miss'
 
 
+# 手动指定的例外：名字在本地化里有多义或格式差异，自动匹配不到的
+MANUAL = {
+    ('relics', '引擎部件'): '/7C683174B28940BBBF8608E1725AA12B',
+    ('relics', '蜕变蛹室'): '/29B63302A80C46DDA04B13B239D4D55A',
+    ('merchants', '\u201c茶商\u201d卡玛拉·萨赫尼'): '/547180CB4B4BF390E4AF0CA1489F23F0',
+}
+
 report = []
 stat = collections.Counter()
 
@@ -100,12 +107,18 @@ def annotate(items, name_field, desc_field, label):
     for it in items:
         nm = it.get(name_field)
         en = it.get('en') or it.get('nameEn')
-        key, kind = resolve(nm, en)
-        stat[f'{label}:{kind}'] += 1
-        if key:
-            it['locName'] = key
+        manual = MANUAL.get((label, nm))
+        if manual:
+            it['locName'] = manual
+            stat[f'{label}:manual'] += 1
+            key, kind = manual, 'manual'
         else:
-            report.append(f'  [名称未命中] {label} / {nm} -> {kind}')
+            key, kind = resolve(nm, en)
+            stat[f'{label}:{kind}'] += 1
+            if key:
+                it['locName'] = key
+            else:
+                report.append(f'  [名称未命中] {label} / {nm} -> {kind}')
         if desc_field:
             d = it.get(desc_field)
             if d:

@@ -19,7 +19,9 @@
     "value": "+20%"
    }
   ],
-  "special": "特殊货"
+  "special": "特殊货",
+  "locName": "/C65A41CC4EDC0DAD670BF5BE52A38EB1",
+  "locDesc": "/15311AA74FBC96F0A655B18EFF772A04"
  },
  {
   "id": "ThousandwoodLeafCigar",
@@ -37,7 +39,9 @@
     "value": "+20%"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/39AA43274A352834E201299DA6287A4C",
+  "locDesc": "/161589584C488B9FA082818AD30D8940"
  },
  {
   "id": "SilverBud",
@@ -55,7 +59,9 @@
     "value": "-30%"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/B7AB6DF8451EEEC37002BD920C4F4687",
+  "locDesc": "/3B461AD24CFF0C2411852DBBE5EBF9BA"
  },
  {
   "id": "StarPatternIceWine",
@@ -69,7 +75,9 @@
     "value": "+5"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/A39D3D5D4598FF4A7C86F7B89A73E3AD",
+  "locDesc": "/F8AC251943E3278C169788ADCD4B930C"
  },
  {
   "id": "ThreeBoilBlackTea",
@@ -87,7 +95,9 @@
     "value": "+30%"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/1342D33946E9645398F9D2A4ACEE5115",
+  "locDesc": "/3A1893E94620C578C3A67AB3402966AC"
  },
  {
   "id": "NightmareTincture",
@@ -101,7 +111,9 @@
     "value": "（wiki作者注）"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/3746F54C4E1BFC1D272D539AA16B8A4F",
+  "locDesc": "/FA14D1D94EA6B8E4DE436CA31C5C5F39"
  },
  {
   "id": "SaltTonic",
@@ -119,7 +131,9 @@
     "value": "+25%"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/5A0B530548CC2F3975CE7485F98B7590",
+  "locDesc": "/A850E4B5489EF5F500D9AF9E6369A6D8"
  },
  {
   "id": "PipeRed",
@@ -137,7 +151,9 @@
     "value": "+25%"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/6BC6893742055CC26EA099A9B1CFD942",
+  "locDesc": "/19BEF1A04297D0BCCF85C8BAE184F295"
  },
  {
   "id": "LimpersSnuff",
@@ -155,7 +171,9 @@
     "value": "+30%"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/1F7AB2344C835167331C54A4EE596427",
+  "locDesc": "/82AB6C86448B067AC548D881FA699C0E"
  },
  {
   "id": "RivetRoastTea",
@@ -169,7 +187,9 @@
     "value": "+10%"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/042741C1452AE51DFB5D7897FD44A893",
+  "locDesc": "/6FE796EC4A1D0CDB9819C8AFA8FFE934"
  },
  {
   "id": "TaroSweetBrew",
@@ -183,7 +203,9 @@
     "value": "+15%"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/F291127441C6A9F725B2C6822F5BDA54",
+  "locDesc": "/6E48E79947FFCF79C83170B2BC162E22"
  },
  {
   "id": "RedCatIceMilk",
@@ -201,7 +223,9 @@
     "value": "+20%"
    }
   ],
-  "special": ""
+  "special": "",
+  "locName": "/D6D044DA497BA6C5851F93A8E003C677",
+  "locDesc": "/A05CED164F048F36550816AAF988A045"
  },
  {
   "id": "BlueArcSoda",
@@ -219,7 +243,9 @@
     "value": "+20%"
    }
   ],
-  "special": "特殊货 · 雷暴天气才有货"
+  "special": "特殊货 · 雷暴天气才有货",
+  "locName": "/74D195724218C53CFB51EFB359B7BB6F",
+  "locDesc": "/8897D4A04DF73AC712E0F393E384F050"
  },
  {
   "id": "EquatorialTableColdWine",
@@ -233,7 +259,9 @@
     "value": "+15%"
    }
   ],
-  "special": "特殊货"
+  "special": "特殊货",
+  "locName": "/7338735D471BA5EBE69726A1602A0A88",
+  "locDesc": "/33D20B4845EDAFBADE26888CA4A349D1"
  },
  {
   "id": "NinetyTwoDayTea",
@@ -251,6 +279,8 @@
     "value": "+30%"
    }
   ],
-  "special": "特殊货 · 年末才有货"
+  "special": "特殊货 · 年末才有货",
+  "locName": "/92D3AE324510D657DD8C268A2AB0023B",
+  "locDesc": "/8133B41D44D8DF3AD112CABD6982EAA1"
  }
 ]

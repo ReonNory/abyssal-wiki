@@ -6,7 +6,9 @@
   "effectAttr": "矿石售价",
   "effectValue": 1.15,
   "hasEffectValue": true,
-  "desc": "由三重嵌套金属环构成的装置。学者推测，它可能是古代观测设备或导航仪器的一部分。"
+  "desc": "由三重嵌套金属环构成的装置。学者推测，它可能是古代观测设备或导航仪器的一部分。",
+  "locName": "/CDFD980309964B8C99D7B6ECC4E23999",
+  "locDesc": "/44DB603E493E41494885C1BA6D11F1B1"
  },
  {
   "name": "人形陶偶",
@@ -15,7 +17,9 @@
   "effectAttr": "委托完成奖金",
   "effectValue": 1.06,
   "hasEffectValue": true,
-  "desc": "外形似孩童般的陶质偶像，质地粗糙，表面残留少量烧制痕迹。据信出自红陶文明早期，用作某种祭祀或炼金仪式。虽然没有明确用途，但仍被部分收藏家视为不祥之物。"
+  "desc": "外形似孩童般的陶质偶像，质地粗糙，表面残留少量烧制痕迹。据信出自红陶文明早期，用作某种祭祀或炼金仪式。虽然没有明确用途，但仍被部分收藏家视为不祥之物。",
+  "locName": "/1B2E1795228149C89A959702D1E20029",
+  "locDesc": "/08B838C5468B87EA152DE0813CE15562"
  },
  {
   "name": "信鼠脚环",
@@ -24,7 +28,9 @@
   "effectAttr": "限时委托额外期限",
   "effectValue": 1.0,
   "hasEffectValue": true,
-  "desc": "用于标记信鼠的黄铜环，内侧刻着某个城市区段的编号，如今也模糊不清。\\n\\n信鼠是法顿霍姆百年前最为主流的通讯手段，如今只有极少数人还会训练信鼠。"
+  "desc": "用于标记信鼠的黄铜环，内侧刻着某个城市区段的编号，如今也模糊不清。\\n\\n信鼠是法顿霍姆百年前最为主流的通讯手段，如今只有极少数人还会训练信鼠。",
+  "locName": "/544FCF29E36E4D9989CB1D78F1940539",
+  "locDesc": "1F7BCA3749D47EB96DB5625F792155D4/6AD317AB4264F95AD28208AC851CA78B"
  },
  {
   "name": "图腾·恸哭",
@@ -33,7 +39,9 @@
   "effectAttr": "破坏效率",
   "effectValue": 1.3,
   "hasEffectValue": true,
-  "desc": "形似月牙的黑石图腾。它所寄生的结构将变得尤为脆弱。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，肉体的崩解是一种殊胜的消融。"
+  "desc": "形似月牙的黑石图腾。它所寄生的结构将变得尤为脆弱。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，肉体的崩解是一种殊胜的消融。",
+  "locName": "/B5F9900D86644F8B8F0B416998D6A9D3",
+  "locDesc": "/CC285DFF079D4394B05267B6347DB401"
  },
  {
   "name": "图腾·纯洁",
@@ -42,7 +50,9 @@
   "effectAttr": "觉知污染抗性",
   "effectValue": 0.25,
   "hasEffectValue": true,
-  "desc": "头部裂作两半的人形图腾，能抑制矿石中腐化的传播。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，头颅的统治是一种绝望的暴政。"
+  "desc": "头部裂作两半的人形图腾，能抑制矿石中腐化的传播。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，头颅的统治是一种绝望的暴政。",
+  "locName": "/0FB4A666F4FF48609D6CC1377DF9D764",
+  "locDesc": "/BA95BAEEBF4D481EBF00FFE7A93250DD"
  },
  {
   "name": "嬗变核心",
@@ -51,7 +61,9 @@
   "effectAttr": "全局售价",
   "effectValue": 1.15,
   "hasEffectValue": true,
-  "desc": "这种球体被认为是某种自动嬗变装置的核心，距今至少2000年，上一次断代灾害之前。\\n\\n球体由铅合金制成，重量异常。"
+  "desc": "这种球体被认为是某种自动嬗变装置的核心，距今至少2000年，上一次断代灾害之前。\\n\\n球体由铅合金制成，重量异常。",
+  "locName": "/9FDEF3D6BBD6432CAC2DDC6B893EDB25",
+  "locDesc": "/5439733A41994593F2B4E8BE9AE83A09"
  },
  {
   "name": "巨大的寰椎",
@@ -60,7 +72,9 @@
   "effectAttr": "",
   "effectValue": 0.0,
   "hasEffectValue": false,
-  "desc": "有着热烈心跳的巨大类人生物寰椎，似乎在呼唤着什么。"
+  "desc": "有着热烈心跳的巨大类人生物寰椎，似乎在呼唤着什么。",
+  "locName": "/31E1126A0663449C9F247E5E4BAD08DA",
+  "locDesc": "/52E7235C45BB94CC7C8EA589B01707E2"
  },
  {
   "name": "引擎部件",
@@ -69,7 +83,9 @@
   "effectAttr": "矿石工具使用速度",
   "effectValue": 1.22,
   "hasEffectValue": true,
-  "desc": "被蓝白色辐光烧蚀的陶瓷与金属混合部件，似乎是古代的引擎维护部件。"
+  "desc": "被蓝白色辐光烧蚀的陶瓷与金属混合部件，似乎是古代的引擎维护部件。",
+  "locDesc": "/A869E24FCCD349DABFFDA7085B195E2A",
+  "locName": "/7C683174B28940BBBF8608E1725AA12B"
  },
  {
   "name": "心脏",
@@ -78,7 +94,9 @@
   "effectAttr": "工具耐久节约概率",
   "effectValue": 0.35,
   "hasEffectValue": true,
-  "desc": "“真正永恒、仁慈阴影、无边黑潭、万父之母，万母之父。”"
+  "desc": "“真正永恒、仁慈阴影、无边黑潭、万父之母，万母之父。”",
+  "locName": "/235BB2C144DCC648CAEA398E892ABA5C",
+  "locDesc": "/0108F4FE6CCD4404A39F258A71F73530"
  },
  {
   "name": "战争利刃",
@@ -87,7 +105,9 @@
   "effectAttr": "矿石售价",
   "effectValue": 1.07,
   "hasEffectValue": true,
-  "desc": "是灭绝动物的利齿，还是人造武器的尖端，学界至今未能得出定论。"
+  "desc": "是灭绝动物的利齿，还是人造武器的尖端，学界至今未能得出定论。",
+  "locName": "/2D112EC44D7E4149E5D4E38EDB77D7AB",
+  "locDesc": "/8405DFEA3A5440D9869B366E1A57E583"
  },
  {
   "name": "标识物·I",
@@ -96,7 +116,8 @@
   "effectAttr": "矿石鉴定速度",
   "effectValue": 1.5,
   "hasEffectValue": true,
-  "desc": "大图书馆向城市外投放的第一代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体为铁合金铸造，以抵御岩层的挤压。"
+  "desc": "大图书馆向城市外投放的第一代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体为铁合金铸造，以抵御岩层的挤压。",
+  "locName": "/22E76DEE24A34069B6920EB68B5F9326"
  },
  {
   "name": "标识物·II",
@@ -105,7 +126,8 @@
   "effectAttr": "矿石鉴定速度",
   "effectValue": 2.0,
   "hasEffectValue": true,
-  "desc": "大图书馆向城市外投放的第二代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n岩层活动愈发剧烈，故较第一代重点提升了结构强度，以提高回收率。"
+  "desc": "大图书馆向城市外投放的第二代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n岩层活动愈发剧烈，故较第一代重点提升了结构强度，以提高回收率。",
+  "locName": "/A0DE77EC529641C880F760E83D313676"
  },
  {
   "name": "标识物·III",
@@ -114,7 +136,8 @@
   "effectAttr": "矿石鉴定速度",
   "effectValue": 3.0,
   "hasEffectValue": true,
-  "desc": "大图书馆向城市外投放的第三代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体结构再度加强，并增设了水汽与震动的测量机构。"
+  "desc": "大图书馆向城市外投放的第三代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体结构再度加强，并增设了水汽与震动的测量机构。",
+  "locName": "/76C70EB02F1D4ACC8E41456958787827"
  },
  {
   "name": "猫的头骨",
@@ -123,7 +146,8 @@
   "effectAttr": "遗物售价",
   "effectValue": 1.16,
   "hasEffectValue": true,
-  "desc": "在法顿霍姆的无数种历史中，都有猫的存在。"
+  "desc": "在法顿霍姆的无数种历史中，都有猫的存在。",
+  "locName": "/8DEC854E8A0243BC8410363F0357684C"
  },
  {
   "name": "老旧的戒环",
@@ -132,7 +156,9 @@
   "effectAttr": "饰品售价",
   "effectValue": 1.11,
   "hasEffectValue": true,
-  "desc": "来自另一个时代的珠宝匠造物。"
+  "desc": "来自另一个时代的珠宝匠造物。",
+  "locName": "/1DCB493343CADAD7479F60AD6C953DDF",
+  "locDesc": "/9E51664246DAF33A6A7A5A914F34E213"
  },
  {
   "name": "蜕变蛹室",
@@ -141,7 +167,9 @@
   "effectAttr": "消耗品使用节约概率",
   "effectValue": 0.22,
   "hasEffectValue": true,
-  "desc": "已经矿化的飞蛾蛹室，表面有一道深深的裂纹。"
+  "desc": "已经矿化的飞蛾蛹室，表面有一道深深的裂纹。",
+  "locDesc": "/DDE0F545B2BA499694996F3C30776CBD",
+  "locName": "/29B63302A80C46DDA04B13B239D4D55A"
  },
  {
   "name": "角质护符·仁慈",
@@ -150,7 +178,9 @@
   "effectAttr": "工具耐久节约概率",
   "effectValue": 0.22,
   "hasEffectValue": true,
-  "desc": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“仁慈”。"
+  "desc": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“仁慈”。",
+  "locName": "/530344E90D1B4E96BAABB8D122A1667E",
+  "locDesc": "/2118260C39B848A39EE5E81BE480BBCE"
  },
  {
   "name": "角质护符·消融",
@@ -159,7 +189,9 @@
   "effectAttr": "矿石工具加工范围",
   "effectValue": 1.18,
   "hasEffectValue": true,
-  "desc": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“消融”。"
+  "desc": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“消融”。",
+  "locName": "/F033CD3EB3784D3F8E2A8179411274FD",
+  "locDesc": "/5351ECBCDF157E717791E853DF157E71"
  },
  {
   "name": "角质护符·黑潭",
@@ -168,7 +200,9 @@
   "effectAttr": "加工耗时",
   "effectValue": 0.75,
   "hasEffectValue": true,
-  "desc": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“黑潭”。"
+  "desc": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“黑潭”。",
+  "locName": "/920934C9C59A4BB58974E75035F5DD52",
+  "locDesc": "/80ACA1F2F34E4E229F2174C3F3BD784D"
  },
  {
   "name": "锈蚀的钥匙",
@@ -177,7 +211,9 @@
   "effectAttr": "刻面宝石售价",
   "effectValue": 1.13,
   "hasEffectValue": true,
-  "desc": "从未有人找到与这类遗物相配的锁，不过这似乎并不影响它们的收藏价值。"
+  "desc": "从未有人找到与这类遗物相配的锁，不过这似乎并不影响它们的收藏价值。",
+  "locName": "/40FDF50257074BBBB4A8CD471A2F3BA5",
+  "locDesc": "/074DB79147C64D4F782A719CB20472C3"
  },
  {
   "name": "陶片",
@@ -186,7 +222,9 @@
   "effectAttr": "矿潮与矿荒预报天数",
   "effectValue": 1.0,
   "hasEffectValue": true,
-  "desc": "陶器的残片，制成时间离我们并不久远。"
+  "desc": "陶器的残片，制成时间离我们并不久远。",
+  "locName": "/625020B3D5FD498BA0CE051920E5E1FC",
+  "locDesc": "/34B2A7ADA1384280BF48F14F00F1B112"
  },
  {
   "name": "青铜铃铛",
@@ -195,7 +233,9 @@
   "effectAttr": "矿石售价",
   "effectValue": 1.09,
   "hasEffectValue": true,
-  "desc": "钟形的小铃铛，发声的球体被泥浆糊住。"
+  "desc": "钟形的小铃铛，发声的球体被泥浆糊住。",
+  "locName": "/60E2B6D209FF400681779BE9C538BF71",
+  "locDesc": "/2127C15D4FCC3B4F8D570A8BCE9C3BE4"
  },
  {
   "name": "齿轮",
@@ -204,6 +244,8 @@
   "effectAttr": "矿石售价",
   "effectValue": 1.03,
   "hasEffectValue": true,
-  "desc": "形状完好的齿轮状金属部件。"
+  "desc": "形状完好的齿轮状金属部件。",
+  "locName": "/88DB6C9E4AFBD12460C337A9FAA29E32",
+  "locDesc": "/50A8E9C74DCD9BF1599BCE8C01114977"
  }
 ]

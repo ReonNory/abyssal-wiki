@@ -29,7 +29,8 @@
    "oreCount": 18,
    "licCount": 4,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "/AB51C8464ABC26782B5C3286D9B7FBD7"
   },
   {
    "group": "原矿商人",
@@ -49,7 +50,8 @@
    "oreCount": 40,
    "licCount": 8,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "/D03A57974672EC2E21DC7D95FF62D044"
   },
   {
    "group": "原矿商人",
@@ -69,7 +71,8 @@
    "oreCount": 64,
    "licCount": 9,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "/2F94FD924F7CF823232003A450404AD8"
   },
   {
    "group": "原矿商人",
@@ -89,7 +92,8 @@
    "oreCount": 48,
    "licCount": 7,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "/4182F98848D834C8F96494A3DF092F1F"
   },
   {
    "group": "原矿商人",
@@ -119,7 +123,9 @@
     "es": "Con la licencia de cuarzo puedes comprarle al arqueólogo mineral con cristales pequeños. Si encuentras mineral extraído de una antigua concesión, también vale la pena examinarlo.",
     "ru": "С кварцевой лицензией вы можете покупать у археолога руду с мелкими кристаллами. Если попадётся руда со старого горного отвода, её тоже стоит осмотреть.",
     "pt-BR": "Com a Licença de Cristal, você pode comprar do arqueólogo minério com pequenos cristais. Se encontrar minério extraído de uma antiga concessão de mineração, também vale a pena dar uma olhada."
-   }
+   },
+   "locName": "/FE194E334A8375BE7A0BBD8FDCE8E3D4",
+   "locDesc": "/F2ADBFDD3D08293D588EE703DB8734D4"
   },
   {
    "group": "原矿商人",
@@ -139,7 +145,8 @@
    "oreCount": 46,
    "licCount": 8,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "/98F9467348664DA8CBE54AA0080B1A51"
   },
   {
    "group": "原矿商人",
@@ -159,7 +166,8 @@
    "oreCount": 27,
    "licCount": 5,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "4176D9C37D4B13D3150D545334985061/C2BE58374850A8775E611F8CEC107ED9"
   },
   {
    "group": "原矿商人",
@@ -179,7 +187,8 @@
    "oreCount": 26,
    "licCount": 5,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "/9DDBB369450A9AF2AD3866AB9E0F7105"
   },
   {
    "group": "原矿商人",
@@ -199,7 +208,8 @@
    "oreCount": 20,
    "licCount": 5,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "GCMCDisplay/MiningHeir"
   },
   {
    "group": "原矿商人",
@@ -219,7 +229,8 @@
    "oreCount": 30,
    "licCount": 5,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "OreMerchantSupply/OreMerchant_信鼠训练师_Name"
   },
   {
    "group": "原矿商人",
@@ -239,7 +250,8 @@
    "oreCount": 22,
    "licCount": 4,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "OreMerchantSupply/OreMerchant_清垢工_Name"
   },
   {
    "group": "原矿商人",
@@ -259,7 +271,8 @@
    "oreCount": 25,
    "licCount": 4,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "/DB0DA0094A1C300C664E46BCEF5391B5"
   },
   {
    "group": "原矿商人",
@@ -279,7 +292,8 @@
    "oreCount": 26,
    "licCount": 4,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "GCMCDisplay/IntrusionForeman"
   },
   {
    "group": "原矿商人",
@@ -299,7 +313,8 @@
    "oreCount": 30,
    "licCount": 2,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "/889C8A0346E1EFB276FF338820AB8408"
   },
   {
    "group": "杂货商",
@@ -329,7 +344,9 @@
     "es": "Hola, soy el heredero de la ferretería Mason. A partir de ahora me haré cargo de la tienda.",
     "ru": "Здравствуйте. Я наследник скобяной лавки Мейсона. Отныне делами лавки буду заниматься я.",
     "pt-BR": "Olá. Sou o herdeiro das Ferragens Mason. De agora em diante, vou assumir os negócios."
-   }
+   },
+   "locName": "/EA912D9D426C1D7F51BFEA875081383D",
+   "locDesc": "/4405F51242BF83D0DACF2DB0B686A58C"
   },
   {
    "group": "杂货商",
@@ -339,7 +356,8 @@
    "oreCount": null,
    "licCount": null,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "locName": "/547180CB4B4BF390E4AF0CA1489F23F0"
   },
   {
    "group": "杂货商",
@@ -369,7 +387,9 @@
     "es": "Prestamista cada vez más activo durante la epidemia de fiebre amnésica. Suele presentarse como librero.",
     "ru": "Ростовщик, ставший особенно активным во время эпидемии амнезической лихорадки, обычно появляется под видом продавца книг.",
     "pt-BR": "Um credor cujos negócios cresceram durante a epidemia da Febre do Esquecimento. No dia a dia, costuma aparecer como livreiro."
-   }
+   },
+   "locName": "/A9A3C50548477369E9A5FBA1397525AB",
+   "locDesc": "/31B53767495A466AFE20AE82F094B5F2"
   },
   {
    "group": "委托人",
@@ -399,7 +419,9 @@
     "es": "Figurilla de barro con forma de niño, de textura tosca y con restos de cocción en la superficie. Se cree que procede de los inicios de la civilización de la cerámica roja y que se usaba en algún rito sacrificial o alquímico. Aunque se desconoce su función exacta, algunos coleccionistas la consideran un objeto de mal agüero.",
     "ru": "Грубый глиняный идол в форме ребёнка, с шероховатой поверхностью и остаточными следами обжига. Считается, что он создан на заре красноглиняной цивилизации и служил для жертвоприношений или алхимических обрядов. Хотя его точное назначение неизвестно, некоторые коллекционеры по-прежнему считают его недобрым знаком.",
     "pt-BR": "Um ídolo de argila com forma de criança, de textura grosseira e com vestígios de queima na superfície. Acredita-se que tenha surgido no início da civilização Terracota, para algum ritual religioso ou alquímico. Embora seu uso exato seja desconhecido, alguns colecionadores ainda o consideram um mau presságio."
-   }
+   },
+   "locName": "/F832930C442A316830911297D463132A",
+   "locDesc": "/437A43ED403C25F015F8E9A6F45EF22E"
   },
   {
    "group": "委托人",
@@ -429,7 +451,9 @@
     "es": "La Señora Satén Blanco encarga esta joya para un cliente del distrito alto que desea permanecer en el anonimato. El metal principal debe ser hierro y la gema principal, una piedra del silencio de calidad común o superior. Tanto el tipo de joya como la talla son de libre elección.",
     "ru": "Госпожа Атласная Белизна заказала украшение для клиента из Верхнего города, который не желает называть своё имя. Основной металл — железо, главный камень — камень безмолвия обычного качества или выше. Вид украшения и огранку можно выбрать свободно.",
     "pt-BR": "A Dama Branca de Cetim encomendou uma joia para um cliente do Distrito Superior que prefere manter o anonimato. O metal principal deve ser ferro, e a pedra principal, uma Pedra do Silêncio de qualidade comum ou superior. O tipo de joia e a lapidação ficam a seu critério."
-   }
+   },
+   "locName": "/E8AA7ED8402DFF933E52CEA6F23A44E7",
+   "locDesc": "/9AB7DB054B5B899CF3C8C791D8DC6517"
   },
   {
    "group": "委托人",
@@ -449,7 +473,9 @@
    "oreCount": null,
    "licCount": null,
    "descZh": "大图书馆的颜料师，需要各类染色矿石。",
-   "descs": {}
+   "descs": {},
+   "locName": "/65EF6C31468FDC8F29A90AB71CAD16FD",
+   "locDesc": "/EC103C6B4D216B0E4DA1CC888165B01E"
   },
   {
    "group": "委托人",
@@ -479,7 +505,8 @@
     "es": "Si conoces al cazador de minerales, puedes preguntarle.",
     "ru": "Если вы знакомы с охотником за минералами, можете расспросить его.",
     "pt-BR": "Se conhecer o Caçador de Minerais, pode perguntar a ele."
-   }
+   },
+   "locName": "8B2EA1ED575545F294BAC97E7246D83A/8C946F3C4B49160B4C08F0A6725C3DA7"
   },
   {
    "group": "委托人",
@@ -489,7 +516,9 @@
    "oreCount": null,
    "licCount": null,
    "descZh": "前跛行者，有一些奇怪的矿石委托。",
-   "descs": {}
+   "descs": {},
+   "locName": "/186497388B4985EA7BAD1FBBFAD5EF14",
+   "locDesc": "/BE832E3144D60DD7CA1A5CA6B0CA1ABE"
   },
   {
    "group": "委托人",
@@ -519,7 +548,9 @@
     "es": "Consigue una piedra del ayuno y engástala como piedra principal en un collar para el maestro perfumista.",
     "ru": "Раздобудьте Постный камень и вставьте его в центр ожерелья для мастера-парфюмера.",
     "pt-BR": "Consiga uma Pedra do Jejum e use-a como pedra principal de um colar sob medida para o Mestre Perfumista."
-   }
+   },
+   "locName": "/9F99F7B14FE99150B14AD1B5CD246D6B",
+   "locDesc": "/A96437794875C31710BA07A1E5AFC3C6"
   },
   {
    "group": "收购商",
@@ -539,7 +570,8 @@
    "oreCount": null,
    "licCount": null,
    "descZh": "收购加工后的各种矿石，价格公道。",
-   "descs": {}
+   "descs": {},
+   "locName": "/8AE3B48E481D73D093A3A99F86DDE863"
   },
   {
    "group": "收购商",
@@ -569,7 +601,8 @@
     "es": "Has entregado la Vértebra atlas a Oliver para que la estudie la Gran Biblioteca. Ahora solo queda esperar sus conclusiones.",
     "ru": "Вы передали атлант Оливеру для изучения в Великой библиотеке. Теперь остаётся лишь ждать результатов.",
     "pt-BR": "Você entregou o atlas a Oliver para que a Grande Biblioteca o estudasse. Agora, basta aguardar as conclusões."
-   }
+   },
+   "locName": "/5681A6EE49BD2A594242B39443E6A290"
   },
   {
    "group": "收购商",
@@ -599,7 +632,9 @@
     "es": "Consigue para el portador del estuche una pieza de mineral corrompido. No debe ser demasiado ligera, y su calidad debe ser excelente o superior.",
     "ru": "Подготовьте для Человека с ларцом кусок руды, тронутой порчей. Он должен быть достаточно тяжёлым, а его качество — хорошим или выше.",
     "pt-BR": "Prepare para o Homem com o Estojo um pedaço de minério corrompido de qualidade boa ou superior. O pedaço precisa ter um peso razoável."
-   }
+   },
+   "locName": "/339DABF51A5B00E97BAD1FBBFAD5EF14",
+   "locDesc": "/ADEE3AB44CF647D397D174BA456C2043"
   },
   {
    "group": "收购商",
@@ -629,7 +664,9 @@
     "es": "Extrae una Baliza · I de una mena y entrégasela a Guillermina.",
     "ru": "Извлеките из руды одну метку · I и передайте Вильгельмине.",
     "pt-BR": "Extraia um Marcador I de um minério e entregue-o a Wilhelmina."
-   }
+   },
+   "locName": "/4DA5792548808F656307149C442E8AE9",
+   "locDesc": "/1C4B90064829924BA115C790B448F1D2"
   },
   {
    "group": "收购商",
@@ -649,7 +686,8 @@
    "oreCount": null,
    "licCount": null,
    "descZh": "前跛行者的徒弟。",
-   "descs": {}
+   "descs": {},
+   "locName": "/027E15ADE5AD62B77BAD1FBBFAD5EF14"
   },
   {
    "group": "其他客人",
@@ -679,7 +717,9 @@
     "es": "Fotografía la intrusión del piso de arriba y llévale la foto al investigador de anomalías.",
     "ru": "Сфотографируйте Вторгшийся камень на втором этаже и покажите снимок Исследователю аномалий.",
     "pt-BR": "Fotografe a Rocha Intrusa no segundo andar e leve a foto ao Pesquisador de Anomalias."
-   }
+   },
+   "locName": "/89E344A84A85E02E861FCF9E9730B5FC",
+   "locDesc": "/0BC9C44C4D0E944B84B2A9B2E5331E35"
   }
  ]
 }
