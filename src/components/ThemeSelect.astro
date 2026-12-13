@@ -1,0 +1,10 @@
+---
+// 覆盖 Starlight 的「主题选择」下拉（深色 / 浅色 / 自动）。
+//
+// 站点是固定深色主题：颜色在 src/styles/custom.css 里定死，astro.config.mjs 的 head
+// 还会强制 data-theme='dark'。所以这个切换器切了也留不住——只对当前页生效，
+// 一刷新就被顶回深色。留着只会让人以为能换主题，干脆整个覆盖成空组件。
+//
+// 它在两个地方被引用：桌面顶栏（Header.astro）和手机菜单底部（MobileMenuFooter.astro），
+// 覆盖这里两边同时消失。
+---

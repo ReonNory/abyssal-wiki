@@ -72,6 +72,8 @@ export default defineConfig({
 			// 覆盖页脚：加一行「数据对应游戏版本」标注（见 src/components/Footer.astro）
 			components: {
 				Footer: './src/components/Footer.astro',
+				// 站点固定深色主题，主题切换器没有意义，覆盖成空组件（见该文件注释）
+				ThemeSelect: './src/components/ThemeSelect.astro',
 			},
 			// 关掉右侧「本页内容」目录栏，标题已经够明确
 			tableOfContents: false,
@@ -82,6 +84,8 @@ export default defineConfig({
 				{
 					// 界面固定深色（用户 2026-12-13 说明）。除了设 data-theme，
 					// 还要写 localStorage——Starlight 的客户端脚本会读它，否则会被覆盖回浅色。
+					// 2026-12-13：主题切换器已经覆盖成空组件（见 components.ThemeSelect），
+					// 所以这段是唯一入口，改动它等于改全站配色。
 					tag: 'script',
 					content: `try{localStorage.setItem('starlight-theme','dark')}catch(e){}document.documentElement.dataset.theme='dark';`,
 				},
