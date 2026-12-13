@@ -1,0 +1,35 @@
+---
+title: 游戏 Wiki
+description: 游戏资料、机制与攻略的整理站。
+template: splash
+hero:
+  tagline: 玩家参与测试期间整理的资料库 —— 玩法、数值、踩坑记录都在这里。
+  actions:
+    - text: 从入门看起
+      link: start-here
+      icon: right-arrow
+    - text: 更新日志
+      link: changelog
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## 这站有什么
+
+<CardGrid stagger>
+	<Card title="入门" icon="rocket">
+		第一次进游戏的流程、基础操作、界面说明。见 [入门](start-here)。
+	</Card>
+	<Card title="机制" icon="setting">
+		核心玩法规则、数值关系、隐藏设定。见 [机制](mechanics)。
+	</Card>
+	<Card title="更新日志" icon="list-format">
+		测试版本的改动追踪，改了什么、影响哪些结论。见 [更新日志](changelog)。
+	</Card>
+</CardGrid>
+
+:::tip[内容正在长出来]
+这是刚搭好的骨架。板块会随着测试进度补齐，先看结构、再填内容。
+:::

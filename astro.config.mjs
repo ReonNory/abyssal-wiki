@@ -1,0 +1,39 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+import mdx from '@astrojs/mdx';
+import starlight from '@astrojs/starlight';
+
+// ─────────────────────────────────────────────────────────────
+// 部署地址由环境变量控制，本地开发不用设。
+//   SITE_URL  例如 https://yourname.github.io
+//   SITE_BASE 例如 /repo-name（用户站 <名字>.github.io 则不需要）
+// 这两个值由 .github/workflows/deploy.yml 自动注入，平时不用手动填。
+// ─────────────────────────────────────────────────────────────
+const SITE_URL = process.env.SITE_URL;
+const SITE_BASE = process.env.SITE_BASE;
+
+export default defineConfig({
+	...(SITE_URL ? { site: SITE_URL } : {}),
+	...(SITE_BASE ? { base: SITE_BASE } : {}),
+	integrations: [
+		starlight({
+			// 站点名按语言区分；改成你的游戏名
+			title: { 'zh-CN': '游戏 Wiki', en: 'Game Wiki' },
+			description: '游戏资料与攻略百科',
+			defaultLocale: 'root',
+			locales: {
+				// 中文放在根路径，页面地址不带 /zh-cn 前缀
+				root: { label: '简体中文', lang: 'zh-CN' },
+				en: { label: 'English', lang: 'en' },
+			},
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/YOUR-USERNAME/YOUR-REPO' }],
+			sidebar: [
+				{
+					label: '目录',
+					translations: { en: 'Contents' },
+					items: [{ slug: 'start-here' }, { slug: 'mechanics' }, { slug: 'changelog' }],
+				},
+			],
+		}),
+	],
+});

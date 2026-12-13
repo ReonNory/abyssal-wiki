@@ -1,0 +1,35 @@
+---
+title: Game Wiki
+description: Game data, mechanics and strategy notes.
+template: splash
+hero:
+  tagline: Player-maintained knowledge base collected during playtesting.
+  actions:
+    - text: Start here
+      link: start-here
+      icon: right-arrow
+    - text: Changelog
+      link: changelog
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## What's here
+
+<CardGrid stagger>
+	<Card title="Getting started" icon="rocket">
+		First launch flow, controls and UI. See [Getting started](start-here).
+	</Card>
+	<Card title="Mechanics" icon="setting">
+		Core rules, numbers and hidden systems. See [Mechanics](mechanics).
+	</Card>
+	<Card title="Changelog" icon="list-format">
+		Version-by-version changes. See [Changelog](changelog).
+	</Card>
+</CardGrid>
+
+:::tip[Growing content]
+Skeleton only for now. Sections get filled in as testing progresses.
+:::
