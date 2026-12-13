@@ -142,7 +142,7 @@
     "pt-BR": "Excrescência em Estaca"
    },
    "group": "赘生",
-   "confirmed": true,
+   "confirmed": false,
    "descZh": "",
    "descs": {}
   },
@@ -161,7 +161,7 @@
     "pt-BR": "Excrescência Espinhosa"
    },
    "group": "赘生",
-   "confirmed": true,
+   "confirmed": false,
    "descZh": "",
    "descs": {}
   },
@@ -180,7 +180,7 @@
     "pt-BR": "Excrescência Elétrica"
    },
    "group": "赘生",
-   "confirmed": true,
+   "confirmed": false,
    "descZh": "",
    "descs": {}
   },
@@ -199,7 +199,7 @@
     "pt-BR": "Excrescência Galvânica"
    },
    "group": "赘生",
-   "confirmed": true,
+   "confirmed": false,
    "descZh": "",
    "descs": {}
   }

@@ -29,10 +29,10 @@ CANDIDATES = [
     {"zh": "矿石伞菌", "kw": "伞菌", "group": "附着", "confirmed": True},
     {"zh": "地下河藤壶", "kw": "藤壶", "group": "附着", "confirmed": True},
     {"zh": "封印桩", "kw": "封印桩", "group": "附着", "confirmed": True},
-    {"zh": "地桩赘生物", "kw": "地桩赘生物", "group": "赘生", "confirmed": True},
-    {"zh": "尖刺赘生物", "kw": "尖刺赘生物", "group": "赘生", "confirmed": True},
-    {"zh": "放电赘生物", "kw": "放电赘生物", "group": "赘生", "confirmed": True},
-    {"zh": "电流赘生物", "kw": "电流赘生物", "group": "赘生", "confirmed": True},
+    {"zh": "地桩赘生物", "kw": "地桩赘生物", "group": "赘生", "confirmed": False},
+    {"zh": "尖刺赘生物", "kw": "尖刺赘生物", "group": "赘生", "confirmed": False},
+    {"zh": "放电赘生物", "kw": "放电赘生物", "group": "赘生", "confirmed": False},
+    {"zh": "电流赘生物", "kw": "电流赘生物", "group": "赘生", "confirmed": False},
 ]
 
 rows = []
