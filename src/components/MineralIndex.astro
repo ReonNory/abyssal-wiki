@@ -95,6 +95,7 @@ function searchText(m: (typeof minerals)[number]) {
 ---
 
 <StarlightPage frontmatter={{ title: pageTitle, description: ui.lead }}>
+	<div class="mineral-page">
 	{!category && <p class="lede">{ui.lead}</p>}
 
 	<div class="mineral-toolbar">
@@ -176,7 +177,16 @@ function searchText(m: (typeof minerals)[number]) {
 
 	<p class="source-note">{ui.note}</p>
 	<p class="source-note polish-note">{POLISH_NOTE[locale] ?? POLISH_NOTE['zh-CN']}</p>
+	</div>
 </StarlightPage>
+
+<style is:global>
+	/* 矿物页放宽内容区：这张表有 9 列，「获取途径」最需要空间，
+	   默认的 45rem 内容宽度会把它压成最窄的一列 */
+	body:has(.mineral-page) {
+		--sl-content-width: 118rem;
+	}
+</style>
 
 <style>
 	.lede {
@@ -278,17 +288,18 @@ function searchText(m: (typeof minerals)[number]) {
 		font-weight: 600;
 		white-space: nowrap;
 	}
-	.center { text-align: center; }
-	.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
-	.color-cell { white-space: nowrap; }
-	.effect-cell { min-width: 7.5rem; }
+	.center { text-align: center; width: 1%; }
+	.num { font-variant-numeric: tabular-nums; white-space: nowrap; width: 1%; }
+	.color-cell { white-space: nowrap; width: 1%; }
+	.effect-cell { min-width: 8rem; }
 	.temp-cell {
-		min-width: 9rem;
+		min-width: 10rem;
 		color: var(--sl-color-gray-2);
 		font-size: 0.75rem;
 	}
+	/* 获取途径是玩家最关心的信息，给足宽度，不参与压缩 */
 	.src-cell {
-		min-width: 12rem;
+		min-width: 28rem;
 		font-size: 0.75rem;
 		color: var(--sl-color-gray-2);
 	}
