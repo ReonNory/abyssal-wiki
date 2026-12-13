@@ -1,0 +1,4917 @@
+[
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "尖晶石",
+  "nameEn": "Spinel",
+  "grade": "1 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "1.1",
+  "color": "淡红色",
+  "effect": "矿石工具使用速度",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "蓝锆石",
+  "nameEn": "BlueZircon",
+  "grade": "1 级",
+  "hardness": "4",
+  "toughness": "2",
+  "unitPrice": "1.2",
+  "color": "浅蓝色",
+  "effect": "矿石工具使用速度",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "雄黄",
+  "nameEn": "Realgar",
+  "grade": "1 级",
+  "hardness": "2",
+  "toughness": "2",
+  "unitPrice": "0.22",
+  "color": "橙色",
+  "effect": "觉知污染抗性",
+  "sources": {
+   "银执照": [
+    "玉石与颜料商人|银执照"
+   ],
+   "金执照": [
+    "玉石与颜料商人|金执照"
+   ]
+  },
+  "special": [
+   "【委托】香水大师"
+  ],
+  "commission": [],
+  "tempChanges": [
+   "1000°F：分解"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "金色锆石",
+  "nameEn": "GoldenZircon",
+  "grade": "1 级",
+  "hardness": "3",
+  "toughness": "1",
+  "unitPrice": "1.6",
+  "color": "浅橙黄色",
+  "effect": "矿石工具使用速度",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "朱砂",
+  "nameEn": "Cinnabar",
+  "grade": "2 级",
+  "hardness": "3",
+  "toughness": "2",
+  "unitPrice": "0.28",
+  "color": "红色",
+  "effect": "觉知上限",
+  "sources": {
+   "银执照": [
+    "玉石与颜料商人|银执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1000°F：分解"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "金红石",
+  "nameEn": "Rutile",
+  "grade": "2 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "1.3",
+  "color": "橙色",
+  "effect": "矿石工具使用速度",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照"
+   ],
+   "银执照": [
+    "集市商人|银执照",
+    "考古学者|银执照"
+   ],
+   "金执照": [
+    "神秘商人|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "绿碧玺",
+  "nameEn": "GreenTourmaline",
+  "grade": "2 级",
+  "hardness": "3",
+  "toughness": "1",
+  "unitPrice": "0.05",
+  "color": "浅绿色",
+  "effect": "经验获取速度",
+  "sources": {
+   "银执照": [
+    "玉石与颜料商人|银执照",
+    "考古学者|银执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "橄榄石",
+  "nameEn": "Olivine",
+  "grade": "2 级",
+  "hardness": "4",
+  "toughness": "2",
+  "unitPrice": "1.2",
+  "color": "浅绿色",
+  "effect": "觉知污染抗性",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照"
+   ],
+   "银执照": [
+    "集市商人|银执照",
+    "考古学者|银执照"
+   ],
+   "金执照": [
+    "神秘商人|金执照"
+   ],
+   "祖母绿执照": [
+    "通气管样本中间人|祖母绿执照"
+   ],
+   "大师执照": [
+    "通气管样本中间人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：韧性变为 1"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "黄玉",
+  "nameEn": "Topaz",
+  "grade": "3 级",
+  "hardness": "8",
+  "toughness": "3",
+  "unitPrice": "2.1",
+  "color": "黄色",
+  "effect": "经验获取速度",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ],
+   "祖母绿执照": [
+    "矿权继承人|祖母绿执照"
+   ],
+   "大师执照": [
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1300°F：硬度变为 6；韧性变为 1",
+   "1600°F：崩解"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "石榴石",
+  "nameEn": "RedGarnet",
+  "grade": "3 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "2",
+  "color": "红色",
+  "effect": "消耗品使用节约概率",
+  "sources": {
+   "银执照": [
+    "集市商人|银执照",
+    "考古学者|银执照"
+   ],
+   "金执照": [
+    "集市商人|金执照",
+    "神秘商人|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "暮蓝石",
+  "nameEn": "Tanzanite",
+  "grade": "3 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "2.9",
+  "color": "浅蓝色",
+  "effect": "矿石工具加工范围",
+  "sources": {
+   "银执照": [
+    "集市商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "祖母绿执照": [
+    "神秘商人|祖母绿执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "海蓝宝石",
+  "nameEn": "Aquamarine",
+  "grade": "3 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "2.5",
+  "color": "浅青色",
+  "effect": "饰品售价",
+  "sources": {
+   "银执照": [
+    "集市商人|银执照",
+    "考古学者|银执照"
+   ],
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：硬度变为 3"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "摩根石",
+  "nameEn": "Morganite",
+  "grade": "3 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "2.5",
+  "color": "淡红色",
+  "effect": "拍卖会售出物品价值",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "祖母绿执照": [
+    "神秘商人|祖母绿执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1300°F：硬度变为 4"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "方柱石",
+  "nameEn": "Scapolite",
+  "grade": "3 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "2.5",
+  "color": "浅橙黄色",
+  "effect": "心流积累效率",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：崩解"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "紫牙乌",
+  "nameEn": "Rhodolite",
+  "grade": "3 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "2.6",
+  "color": "紫红色",
+  "effect": "消耗品使用节约概率",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "玫红碧玺",
+  "nameEn": "PinkTourmaline",
+  "grade": "3 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "2.3",
+  "color": "浅紫红色",
+  "effect": "经验获取速度",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "神秘商人|金执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "锰铝榴石",
+  "nameEn": "Spessartine",
+  "grade": "3 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "2.6",
+  "color": "橙色",
+  "effect": "工具耐久节约概率",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "铬透辉石",
+  "nameEn": "ChromeDiopside",
+  "grade": "3 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "2.4",
+  "color": "绿色",
+  "effect": "饰品售价",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照"
+   ],
+   "祖母绿执照": [
+    "通气管样本中间人|祖母绿执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1400°F：硬度变为 5"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "祖母绿",
+  "nameEn": "Emerald",
+  "grade": "4 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "4.3",
+  "color": "青绿色",
+  "effect": "饰品售价",
+  "sources": {
+   "银执照": [
+    "集市商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "考古学者|祖母绿执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "金绿宝石",
+  "nameEn": "Chrysoberyl",
+  "grade": "4 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "4.7",
+  "color": "黄绿色",
+  "effect": "拍卖会拍下物品消耗金钱",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "考古学者|祖母绿执照",
+    "宝石饲育者|祖母绿执照",
+    "通气管样本中间人|祖母绿执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "磷叶石",
+  "nameEn": "Phosphophyllite",
+  "grade": "5 级",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "13",
+  "color": "淡青绿色",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "神秘商人|祖母绿执照",
+    "宝石饲育者|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "宝石饲育者|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "900°F：崩解"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "蓝锥石",
+  "nameEn": "BlueBenitoite",
+  "grade": "5 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "11",
+  "color": "蓝色",
+  "effect": "拍卖会售出物品价值",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "神秘商人|祖母绿执照",
+    "宝石饲育者|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "内贼|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "特许供货代表|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "红色绿柱石",
+  "nameEn": "RedBeryl",
+  "grade": "5 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "12",
+  "color": "红色",
+  "effect": "刻面宝石售价",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照",
+    "神秘商人|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "宝石饲育者|蓝宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "霓蓝碧玺",
+  "nameEn": "ParaibaTourmaline",
+  "grade": "5 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "1.4",
+  "color": "蓝色",
+  "effect": "全局售价",
+  "sources": {
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "玉石与颜料商人|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "开尔文石",
+  "nameEn": "Kelvinite",
+  "grade": "5 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "14",
+  "color": "绿色",
+  "effect": "完成委托获得金钱",
+  "sources": {
+   "祖母绿执照": [
+    "通气管样本中间人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "通气管样本中间人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "通气管样本中间人|红宝石执照"
+   ],
+   "大师执照": [
+    "通气管样本中间人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "贵族黄玉",
+  "nameEn": "ImperialTopaz",
+  "grade": "5 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "10",
+  "color": "浅橙色",
+  "effect": "经验获取速度",
+  "sources": {
+   "祖母绿执照": [
+    "矿权继承人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "矿权继承人|蓝宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "告解石",
+  "nameEn": "Shrivestone",
+  "grade": "6 级",
+  "hardness": "4",
+  "toughness": "6",
+  "unitPrice": "26",
+  "color": "浅橙色",
+  "effect": "觉知上限",
+  "sources": {
+   "水晶执照": [
+    "集市商人|水晶执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1050°F：韧性变为 4"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "俯首石",
+  "nameEn": "Thrallstone",
+  "grade": "6 级",
+  "hardness": "4",
+  "toughness": "6",
+  "unitPrice": "21",
+  "color": "紫色",
+  "effect": "全局购买价格；全局售价",
+  "sources": {
+   "水晶执照": [
+    "集市商人|水晶执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1050°F：韧性变为 4"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "翠榴石",
+  "nameEn": "Demantoid",
+  "grade": "6 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "27",
+  "color": "浅绿色",
+  "effect": "消耗品使用节约概率",
+  "sources": {
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "宝石饲育者|蓝宝石执照",
+    "清垢工|蓝宝石执照",
+    "特许供货代表|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "宝石饲育者|红宝石执照",
+    "矿权继承人|红宝石执照",
+    "特许供货代表|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "钴尖晶石",
+  "nameEn": "CobaltSpinel",
+  "grade": "6 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "27",
+  "color": "蓝色",
+  "effect": "矿石工具使用速度",
+  "sources": {
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "神秘商人|祖母绿执照",
+    "宝石饲育者|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "宝石饲育者|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照",
+    "清垢工|蓝宝石执照",
+    "特许供货代表|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "神秘商人|红宝石执照",
+    "宝石饲育者|红宝石执照",
+    "侵入体清除工头|红宝石执照",
+    "特许供货代表|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "蓝方石",
+  "nameEn": "Hauyne",
+  "grade": "6 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "29",
+  "color": "蓝色",
+  "effect": "宝石切割出界或失误时的分数",
+  "sources": {
+   "祖母绿执照": [
+    "神秘商人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照",
+    "特许供货代表|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "神秘商人|红宝石执照",
+    "侵入体清除工头|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "大师执照": [
+    "神秘商人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：崩解"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "识宫青",
+  "nameEn": "Shrineteal",
+  "grade": "6 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "22",
+  "color": "青色",
+  "effect": "完成委托获取声誉",
+  "sources": {
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照",
+    "矿权继承人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "玉石与颜料商人|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "斋戒石",
+  "nameEn": "Savorbane",
+  "grade": "7 级",
+  "hardness": "5",
+  "toughness": "7",
+  "unitPrice": "1.4",
+  "color": "白色",
+  "effect": "嗜好品效果",
+  "sources": {
+   "红宝石执照": [
+    "神秘商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "神秘商人|钻石执照"
+   ],
+   "大师执照": [
+    "神秘商人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：韧性变为 5"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "塔菲石",
+  "nameEn": "Taaffeite",
+  "grade": "7 级",
+  "hardness": "7",
+  "toughness": "1",
+  "unitPrice": "41",
+  "color": "淡紫红色",
+  "effect": "矿石购买价格",
+  "sources": {
+   "祖母绿执照": [
+    "集市商人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "内贼|蓝宝石执照",
+    "神秘商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "内贼|红宝石执照",
+    "神秘商人|红宝石执照",
+    "宝石饲育者|红宝石执照",
+    "清垢工|红宝石执照",
+    "特许供货代表|红宝石执照",
+    "通气管样本中间人|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "内贼|钻石执照",
+    "神秘商人|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "神秘商人|大师执照",
+    "矿权继承人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "硅硼镁铝矿",
+  "nameEn": "Grandidierite",
+  "grade": "7 级",
+  "hardness": "7",
+  "toughness": "1",
+  "unitPrice": "40",
+  "color": "青绿色",
+  "effect": "拍卖会售出物品价值",
+  "sources": {
+   "蓝宝石执照": [
+    "神秘商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "神秘商人|红宝石执照",
+    "矿权继承人|红宝石执照",
+    "特许供货代表|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "铍镁晶石",
+  "nameEn": "Musgravite",
+  "grade": "7 级",
+  "hardness": "7",
+  "toughness": "1",
+  "unitPrice": "35",
+  "color": "淡蓝紫色",
+  "effect": "工具类购买价格",
+  "sources": {
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "宝石饲育者|红宝石执照",
+    "矿权继承人|红宝石执照",
+    "侵入体清除工头|红宝石执照",
+    "清垢工|红宝石执照",
+    "特许供货代表|红宝石执照",
+    "通气管样本中间人|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "矿权继承人|钻石执照",
+    "侵入体清除工头|钻石执照"
+   ],
+   "大师执照": [
+    "矿权继承人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "硼铝石",
+  "nameEn": "Jeremejevite",
+  "grade": "8 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "58",
+  "color": "浅蓝色",
+  "effect": "矿石工具加工范围",
+  "sources": {
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "神秘商人|红宝石执照",
+    "侵入体清除工头|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "神秘商人|钻石执照",
+    "矿权继承人|钻石执照",
+    "侵入体清除工头|钻石执照",
+    "清垢工|钻石执照",
+    "通气管样本中间人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "神秘商人|大师执照",
+    "矿权继承人|大师执照",
+    "侵入体清除工头|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "水硅钾锂石",
+  "nameEn": "Poudretteite",
+  "grade": "8 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "84",
+  "color": "淡紫色",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "sources": {
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "神秘商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "神秘商人|钻石执照",
+    "矿权继承人|钻石执照",
+    "侵入体清除工头|钻石执照",
+    "清垢工|钻石执照",
+    "通气管样本中间人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "神秘商人|大师执照",
+    "矿权继承人|大师执照",
+    "侵入体清除工头|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "第三城鎏晶",
+  "nameEn": "ThirdCityGilt",
+  "grade": "8 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "1.8",
+  "color": "黄色",
+  "effect": "收集贵金属碎块的材料获得量",
+  "sources": {
+   "钻石执照": [
+    "考古学者|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "考古学者|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "铅王泪",
+  "nameEn": "LeadenKingsTear",
+  "grade": "9 级",
+  "hardness": "6",
+  "toughness": "8",
+  "unitPrice": "82",
+  "color": "蓝色",
+  "effect": "矿石工具使用速度",
+  "sources": {
+   "钻石执照": [
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1400°F：韧性变为 6"
+  ]
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "硼铝钙锆石",
+  "nameEn": "Painite",
+  "grade": "10 级",
+  "hardness": "8",
+  "toughness": "1",
+  "unitPrice": "98",
+  "color": "红色",
+  "effect": "拍卖会售出物品价值",
+  "sources": {
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "内贼|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "内贼|大师执照",
+    "俱乐部供货人|大师执照",
+    "清垢工|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贵晶",
+  "category": "贵晶",
+  "name": "蓝硼铝镁钙石",
+  "nameEn": "Serendibite",
+  "grade": "10 级",
+  "hardness": "7",
+  "toughness": "1",
+  "unitPrice": "107",
+  "color": "蓝色",
+  "effect": "心流积累效率",
+  "sources": {
+   "钻石执照": [
+    "神秘商人|钻石执照",
+    "清垢工|钻石执照"
+   ],
+   "大师执照": [
+    "内贼|大师执照",
+    "俱乐部供货人|大师执照",
+    "清垢工|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "紫水晶",
+  "nameEn": "Amethyst",
+  "grade": "1 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "0.045",
+  "color": "蓝紫色",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "sources": {
+   "铜执照": [
+    "水晶商人|铜执照"
+   ],
+   "银执照": [
+    "水晶商人|银执照",
+    "考古学者|银执照"
+   ],
+   "金执照": [
+    "水晶商人|金执照",
+    "考古学者|金执照"
+   ],
+   "钻石执照": [
+    "水晶商人|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "850°F：转化为 黄水晶"
+  ]
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "黄水晶",
+  "nameEn": "Citrine",
+  "grade": "1 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "0.053",
+  "color": "浅橙黄色",
+  "effect": "矿石工具加工范围",
+  "sources": {
+   "铜执照": [
+    "水晶商人|铜执照"
+   ],
+   "银执照": [
+    "水晶商人|银执照",
+    "考古学者|银执照"
+   ],
+   "金执照": [
+    "水晶商人|金执照",
+    "考古学者|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "萤石",
+  "nameEn": "Fluorite",
+  "grade": "1 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "1.4",
+  "color": "浅绿色",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照"
+   ],
+   "红宝石执照": [
+    "通气管样本中间人|红宝石执照"
+   ],
+   "钻石执照": [
+    "通气管样本中间人|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1000°F：崩解"
+  ]
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "烟晶",
+  "nameEn": "SmokyQuartz",
+  "grade": "2 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "0.04",
+  "color": "浅橙色",
+  "effect": "工具耐久节约概率",
+  "sources": {
+   "铜执照": [
+    "水晶商人|铜执照"
+   ],
+   "银执照": [
+    "水晶商人|银执照",
+    "考古学者|银执照"
+   ],
+   "金执照": [
+    "水晶商人|金执照",
+    "玉石与颜料商人|金执照",
+    "考古学者|金执照"
+   ],
+   "钻石执照": [
+    "水晶商人|钻石执照",
+    "通气管样本中间人|钻石执照"
+   ],
+   "大师执照": [
+    "通气管样本中间人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "950°F：转化为 黄水晶"
+  ]
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "磷灰石",
+  "nameEn": "Apatite",
+  "grade": "2 级",
+  "hardness": "2",
+  "toughness": "2",
+  "unitPrice": "2.1",
+  "color": "青绿色",
+  "effect": "矿石鉴定速度",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照"
+   ],
+   "银执照": [
+    "集市商人|银执照",
+    "考古学者|银执照"
+   ],
+   "金执照": [
+    "神秘商人|金执照"
+   ],
+   "红宝石执照": [
+    "通气管样本中间人|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1150°F：崩解"
+  ]
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "白水晶",
+  "nameEn": "RockCrystal",
+  "grade": "3 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "0.14",
+  "color": "白色",
+  "effect": "饰品售价",
+  "sources": {
+   "金执照": [
+    "水晶商人|金执照",
+    "考古学者|金执照"
+   ],
+   "蓝宝石执照": [
+    "通气管样本中间人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "通气管样本中间人|红宝石执照"
+   ],
+   "钻石执照": [
+    "水晶商人|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "通气管样本中间人|钻石执照"
+   ],
+   "大师执照": [
+    "通气管样本中间人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "丰饶晶母·紫水晶",
+  "nameEn": "AmethystBroodstone",
+  "grade": "4 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "0.27",
+  "color": "浅紫色",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "sources": {},
+  "special": [],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "丰饶晶母·黄水晶",
+  "nameEn": "CitrineBroodstone",
+  "grade": "4 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "0.3",
+  "color": "浅橙黄色",
+  "effect": "矿石工具加工范围",
+  "sources": {},
+  "special": [],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "闪电水晶",
+  "nameEn": "Boltglass",
+  "grade": "4 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "0.19",
+  "color": "蓝色",
+  "effect": "加工耗时",
+  "sources": {},
+  "special": [
+   "放贷人|特殊事件",
+   "【事件】放贷人"
+  ],
+  "commission": [],
+  "tempChanges": [
+   "1400°F：崩解"
+  ]
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "腐化之母",
+  "nameEn": "MotherOfCorruption",
+  "grade": "5 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "12",
+  "color": "白色",
+  "effect": "综合破坏效率；觉知上限",
+  "sources": {},
+  "special": [
+   "拍卖行|特邀场"
+  ],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "硅铍石",
+  "nameEn": "Phenakite",
+  "grade": "5 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "11",
+  "color": "白色",
+  "effect": "刻面宝石售价",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "考古学者|祖母绿执照",
+    "矿权继承人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "矿权继承人|蓝宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "褪金石",
+  "nameEn": "FadingGoldStone",
+  "grade": "5 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "14",
+  "color": "浅橙色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "拍卖行|内场/外场/特邀场"
+  ],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "析晶石",
+  "nameEn": "CrystallizationStone",
+  "grade": "5 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "11",
+  "color": "淡蓝色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "拍卖行|内场/外场/特邀场"
+  ],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "丰饶晶母·白水晶",
+  "nameEn": "RockCrystalBroodstone",
+  "grade": "6 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "0.25",
+  "color": "浅蓝色",
+  "effect": "饰品售价",
+  "sources": {},
+  "special": [
+   "拍卖行|内场/特邀场"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "天穹水晶",
+  "nameEn": "Firmamentspar",
+  "grade": "6 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "0.72",
+  "color": "蓝色",
+  "effect": "矿石工具加工范围",
+  "sources": {
+   "蓝宝石执照": [
+    "通气管样本中间人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "通气管样本中间人|红宝石执照"
+   ],
+   "钻石执照": [
+    "通气管样本中间人|钻石执照"
+   ],
+   "大师执照": [
+    "通气管样本中间人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "蛰金",
+  "nameEn": "DormantGold",
+  "grade": "6 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "0.9",
+  "color": "浅橙色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "拍卖行|内场/外场/特邀场"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "眩光晶",
+  "nameEn": "Glarespar",
+  "grade": "7 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "48",
+  "color": "黄色",
+  "effect": "觉知污染抗性",
+  "sources": {},
+  "special": [],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": [
+   "1550°F：崩解"
+  ]
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "点金石",
+  "nameEn": "Touchstone",
+  "grade": "7 级",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "61",
+  "color": "浅橙黄色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "拍卖行|内场/特邀场"
+  ],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "金之梦",
+  "nameEn": "DreamOfGold",
+  "grade": "7 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "1.7",
+  "color": "黄色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "【放置】蛰金"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "星腔水晶",
+  "nameEn": "Starhollow",
+  "grade": "8 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "1.9",
+  "color": "浅蓝色",
+  "effect": "破坏效率",
+  "sources": {
+   "钻石执照": [
+    "水晶商人|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1550°F：崩解"
+  ]
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "模仿者",
+  "nameEn": "MimicStone",
+  "grade": "8 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "1.7",
+  "color": "蓝色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "拍卖行|内场/特邀场"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "弥石",
+  "nameEn": "MendingStone",
+  "grade": "8 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "2",
+  "color": "浅青色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "拍卖行|内场/特邀场"
+  ],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "跛行者舍利",
+  "nameEn": "LimperRelic",
+  "grade": "9 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "27",
+  "color": "紫红色",
+  "effect": "矿石鉴定速度",
+  "sources": {},
+  "special": [
+   "前跛行者|特殊事件",
+   "【事件】前跛行者"
+  ],
+  "commission": [],
+  "tempChanges": [
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "水晶",
+  "category": "水晶",
+  "name": "饕餮",
+  "nameEn": "Taotie",
+  "grade": "9 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "14",
+  "color": "红色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "拍卖行|特邀场"
+  ],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "钻石",
+  "nameEn": "Diamond",
+  "grade": "5 级",
+  "hardness": "8",
+  "toughness": "1",
+  "unitPrice": "8.8",
+  "color": "白色",
+  "effect": "全局售价",
+  "sources": {
+   "银执照": [
+    "集市商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "内贼|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "蓝钻石",
+  "nameEn": "BlueDiamond",
+  "grade": "6 级",
+  "hardness": "8",
+  "toughness": "1",
+  "unitPrice": "20",
+  "color": "蓝色",
+  "effect": "全局售价",
+  "sources": {
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "内贼|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "内贼|红宝石执照",
+    "清垢工|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "粉色钻石",
+  "nameEn": "PinkDiamond",
+  "grade": "6 级",
+  "hardness": "8",
+  "toughness": "1",
+  "unitPrice": "22",
+  "color": "浅紫红色",
+  "effect": "全局售价",
+  "sources": {
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "内贼|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "内贼|红宝石执照"
+   ],
+   "大师执照": [
+    "特许供货代表|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "绿钻石",
+  "nameEn": "GreenDiamond",
+  "grade": "7 级",
+  "hardness": "8",
+  "toughness": "1",
+  "unitPrice": "36",
+  "color": "浅绿色",
+  "effect": "全局售价",
+  "sources": {
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "内贼|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "内贼|蓝宝石执照",
+    "清垢工|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "内贼|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "内贼|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "特许供货代表|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "回归景",
+  "nameEn": "Returnscape",
+  "grade": "8 级",
+  "hardness": "9",
+  "toughness": "1",
+  "unitPrice": "61",
+  "color": "白色",
+  "effect": "全局售价",
+  "sources": {},
+  "special": [
+   "【石碑】催化石碑"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "橙钻石",
+  "nameEn": "OrangeDiamond",
+  "grade": "8 级",
+  "hardness": "8",
+  "toughness": "1",
+  "unitPrice": "53",
+  "color": "橙色",
+  "effect": "全局售价",
+  "sources": {
+   "蓝宝石执照": [
+    "内贼|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "内贼|红宝石执照",
+    "清垢工|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "内贼|钻石执照",
+    "神秘商人|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "侵入体清除工头|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "内贼|大师执照",
+    "神秘商人|大师执照",
+    "俱乐部供货人|大师执照",
+    "清垢工|大师执照",
+    "特许供货代表|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "红钻石",
+  "nameEn": "RedDiamond",
+  "grade": "9 级",
+  "hardness": "8",
+  "toughness": "1",
+  "unitPrice": "84",
+  "color": "红色",
+  "effect": "全局售价",
+  "sources": {
+   "红宝石执照": [
+    "内贼|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "内贼|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "内贼|大师执照",
+    "俱乐部供货人|大师执照",
+    "侵入体清除工头|大师执照",
+    "清垢工|大师执照",
+    "特许供货代表|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "红回归景",
+  "nameEn": "RedReturnscape",
+  "grade": "9 级",
+  "hardness": "9",
+  "toughness": "1",
+  "unitPrice": "97",
+  "color": "红色",
+  "effect": "全局售价",
+  "sources": {},
+  "special": [
+   "【石碑】催化石碑"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "蓝回归景",
+  "nameEn": "BlueReturnscape",
+  "grade": "9 级",
+  "hardness": "9",
+  "toughness": "1",
+  "unitPrice": "85",
+  "color": "蓝色",
+  "effect": "全局售价",
+  "sources": {},
+  "special": [
+   "【石碑】催化石碑"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "金刚石",
+  "name": "粉回归景",
+  "nameEn": "PinkReturnscape",
+  "grade": "9 级",
+  "hardness": "9",
+  "toughness": "1",
+  "unitPrice": "88",
+  "color": "浅紫红色",
+  "effect": "全局售价",
+  "sources": {},
+  "special": [
+   "【石碑】催化石碑"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "静默石",
+  "nameEn": "HushStone",
+  "grade": "3 级",
+  "hardness": "4",
+  "toughness": "4",
+  "unitPrice": "2.2",
+  "color": "蓝色",
+  "effect": "听觉丧失",
+  "sources": {},
+  "special": [],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": [
+   "1050°F：韧性变为 2",
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "绿食色者",
+  "nameEn": "GreenChromavore",
+  "grade": "3 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "4.6",
+  "color": "绿色",
+  "effect": "食色",
+  "sources": {},
+  "special": [],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "红宝石",
+  "nameEn": "Ruby",
+  "grade": "4 级",
+  "hardness": "7",
+  "toughness": "1",
+  "unitPrice": "5.7",
+  "color": "红色",
+  "effect": "刻面宝石售价",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "钻石执照": [
+    "玉石与颜料商人|钻石执照",
+    "宝石饲育者|钻石执照",
+    "特许供货代表|钻石执照"
+   ],
+   "大师执照": [
+    "玉石与颜料商人|大师执照",
+    "考古学者|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "蓝宝石",
+  "nameEn": "Sapphire",
+  "grade": "4 级",
+  "hardness": "7",
+  "toughness": "1",
+  "unitPrice": "5.1",
+  "color": "蓝色",
+  "effect": "矿石售价",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "钻石执照": [
+    "宝石饲育者|钻石执照",
+    "特许供货代表|钻石执照"
+   ],
+   "大师执照": [
+    "考古学者|大师执照",
+    "宝石饲育者|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "蓝食色者",
+  "nameEn": "BlueChromavore",
+  "grade": "5 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "4.8",
+  "color": "蓝色",
+  "effect": "食色",
+  "sources": {
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照",
+    "神秘商人|祖母绿执照"
+   ],
+   "大师执照": [
+    "神秘商人|大师执照"
+   ]
+  },
+  "special": [
+   "【委托】大图书馆颜料师"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "盲者烛",
+  "nameEn": "BlindMansCandle",
+  "grade": "5 级",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "11",
+  "color": "白色",
+  "effect": "视觉丧失",
+  "sources": {},
+  "special": [],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "红食色者",
+  "nameEn": "RedChromavore",
+  "grade": "6 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "5.7",
+  "color": "红色",
+  "effect": "食色",
+  "sources": {
+   "蓝宝石执照": [
+    "神秘商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "神秘商人|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "帕帕拉恰",
+  "nameEn": "Padparadscha",
+  "grade": "8 级",
+  "hardness": "7",
+  "toughness": "1",
+  "unitPrice": "58",
+  "color": "橙色",
+  "effect": "刻面宝石售价；矿石售价",
+  "sources": {
+   "钻石执照": [
+    "玉石与颜料商人|钻石执照",
+    "宝石饲育者|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "特许供货代表|钻石执照"
+   ],
+   "大师执照": [
+    "玉石与颜料商人|大师执照",
+    "考古学者|大师执照",
+    "宝石饲育者|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "鸽血红宝石",
+  "nameEn": "PigeonBloodRuby",
+  "grade": "8 级",
+  "hardness": "7",
+  "toughness": "1",
+  "unitPrice": "61",
+  "color": "红色",
+  "effect": "刻面宝石售价",
+  "sources": {
+   "红宝石执照": [
+    "内贼|红宝石执照"
+   ],
+   "钻石执照": [
+    "宝石饲育者|钻石执照",
+    "特许供货代表|钻石执照"
+   ],
+   "大师执照": [
+    "考古学者|大师执照",
+    "内贼|大师执照",
+    "神秘商人|大师执照",
+    "宝石饲育者|大师执照",
+    "俱乐部供货人|大师执照",
+    "侵入体清除工头|大师执照",
+    "清垢工|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "矢车菊蓝宝石",
+  "nameEn": "CornflowerSapphire",
+  "grade": "8 级",
+  "hardness": "7",
+  "toughness": "1",
+  "unitPrice": "52",
+  "color": "蓝色",
+  "effect": "矿石售价",
+  "sources": {
+   "红宝石执照": [
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "内贼|钻石执照",
+    "神秘商人|钻石执照",
+    "宝石饲育者|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "特许供货代表|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "考古学者|大师执照",
+    "宝石饲育者|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "一滴朱红",
+  "nameEn": "DropOfVermilion",
+  "grade": "9 级",
+  "hardness": "8",
+  "toughness": "1",
+  "unitPrice": "73",
+  "color": "红色",
+  "effect": "刻面完成加分",
+  "sources": {
+   "大师执照": [
+    "内贼|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "金刚石+刚玉",
+  "category": "刚玉",
+  "name": "断代刚玉",
+  "nameEn": "EpochCorundum",
+  "grade": "10级",
+  "hardness": "8",
+  "toughness": "1",
+  "unitPrice": "2.5",
+  "color": "紫红色",
+  "effect": "刻面宝石售价",
+  "sources": {
+   "钻石执照": [
+    "考古学者|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "考古学者|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "类玉宝石",
+  "name": "绿松石",
+  "nameEn": "",
+  "grade": "2 级",
+  "hardness": "3",
+  "toughness": "2",
+  "unitPrice": "0.11",
+  "color": "淡青绿色",
+  "effect": "无法打磨",
+  "sources": {
+   "银执照": [
+    "玉石与颜料商人|银执照"
+   ],
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "玉石与颜料商人|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1000°F：崩解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "类玉宝石",
+  "name": "青金石",
+  "nameEn": "",
+  "grade": "2 级",
+  "hardness": "4",
+  "toughness": "2",
+  "unitPrice": "0.19",
+  "color": "蓝色",
+  "effect": "无法打磨",
+  "sources": {
+   "银执照": [
+    "玉石与颜料商人|银执照"
+   ],
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "玉石与颜料商人|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：崩解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "类玉宝石",
+  "name": "玛瑙",
+  "nameEn": "",
+  "grade": "3 级",
+  "hardness": "1",
+  "toughness": "3",
+  "unitPrice": "0.33",
+  "color": "浅紫色",
+  "effect": "无法打磨",
+  "sources": {
+   "金执照": [
+    "玉石与颜料商人|金执照",
+    "考古学者|金执照"
+   ],
+   "钻石执照": [
+    "玉石与颜料商人|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "玉石与颜料商人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1050°F：韧性变为 1",
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "类玉宝石",
+  "name": "翡翠",
+  "nameEn": "",
+  "grade": "4 级",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "0.33",
+  "color": "绿色",
+  "effect": "无法打磨",
+  "sources": {
+   "水晶执照": [
+    "玉石与颜料商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照"
+   ],
+   "大师执照": [
+    "玉石与颜料商人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "类玉宝石",
+  "name": "红翡",
+  "nameEn": "",
+  "grade": "4 级",
+  "hardness": "3",
+  "toughness": "5",
+  "unitPrice": "0.34",
+  "color": "红色",
+  "effect": "无法打磨",
+  "sources": {
+   "水晶执照": [
+    "玉石与颜料商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照"
+   ],
+   "钻石执照": [
+    "玉石与颜料商人|钻石执照"
+   ],
+   "大师执照": [
+    "玉石与颜料商人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1050°F：韧性变为 3",
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "类玉宝石",
+  "name": "白玉",
+  "nameEn": "",
+  "grade": "5 级",
+  "hardness": "4",
+  "toughness": "6",
+  "unitPrice": "0.49",
+  "color": "淡黄绿色",
+  "effect": "无法打磨",
+  "sources": {
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照"
+   ],
+   "钻石执照": [
+    "玉石与颜料商人|钻石执照"
+   ],
+   "大师执照": [
+    "玉石与颜料商人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1150°F：韧性变为 3",
+   "1550°F：崩解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "类玉宝石",
+  "name": "深渊之喉",
+  "nameEn": "",
+  "grade": "8 级",
+  "hardness": "5",
+  "toughness": "7",
+  "unitPrice": "7.3",
+  "color": "紫色",
+  "effect": "无法打磨",
+  "sources": {
+   "红宝石执照": [
+    "侵入体清除工头|红宝石执照"
+   ],
+   "钻石执照": [
+    "侵入体清除工头|钻石执照"
+   ],
+   "大师执照": [
+    "侵入体清除工头|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1150°F：韧性变为 4",
+   "1550°F：崩解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "焦油晶",
+  "nameEn": "",
+  "grade": "2 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.053",
+  "color": "深橙红色",
+  "effect": "",
+  "sources": {
+   "银执照": [
+    "考古学者|银执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "300°F：韧性变为 1",
+   "900°F：分解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "地蜡",
+  "nameEn": "",
+  "grade": "2 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.053",
+  "color": "浅橙色",
+  "effect": "",
+  "sources": {
+   "银执照": [
+    "考古学者|银执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "160°F：韧性变为 1",
+   "850°F：分解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "黑玉",
+  "nameEn": "",
+  "grade": "3 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.097",
+  "color": "深蓝色",
+  "effect": "",
+  "sources": {
+   "金执照": [
+    "考古学者|金执照"
+   ],
+   "祖母绿执照": [
+    "考古学者|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "考古学者|蓝宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "650°F：韧性变为 1",
+   "1100°F：分解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "科巴脂",
+  "nameEn": "",
+  "grade": "3 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.1",
+  "color": "浅橙色",
+  "effect": "",
+  "sources": {
+   "金执照": [
+    "考古学者|金执照"
+   ],
+   "祖母绿执照": [
+    "考古学者|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "考古学者|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "考古学者|红宝石执照"
+   ],
+   "钻石执照": [
+    "考古学者|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "250°F：韧性变为 1",
+   "850°F：分解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "火珊瑚",
+  "nameEn": "",
+  "grade": "5 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.97",
+  "color": "深红色",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "玉石与颜料商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照"
+   ],
+   "红宝石执照": [
+    "玉石与颜料商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "玉石与颜料商人|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "水兽香",
+  "nameEn": "",
+  "grade": "5 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.59",
+  "color": "浅橙色",
+  "effect": "",
+  "sources": {
+   "祖母绿执照": [
+    "考古学者|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "考古学者|蓝宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "250°F：韧性变为 1",
+   "650°F：分解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "蓝珊瑚",
+  "nameEn": "",
+  "grade": "5 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.98",
+  "color": "蓝色",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "玉石与颜料商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照"
+   ],
+   "红宝石执照": [
+    "玉石与颜料商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "玉石与颜料商人|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "900°F：韧性变为 1",
+   "1300°F：崩解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "鳞粉结晶",
+  "nameEn": "",
+  "grade": "6 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "21",
+  "color": "淡蓝紫色",
+  "effect": "",
+  "sources": {
+   "蓝宝石执照": [
+    "考古学者|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "考古学者|红宝石执照"
+   ],
+   "钻石执照": [
+    "考古学者|钻石执照"
+   ],
+   "大师执照": [
+    "考古学者|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "750°F：崩解",
+   "1150°F：分解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "血珀",
+  "nameEn": "",
+  "grade": "6 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.76",
+  "color": "红色",
+  "effect": "",
+  "sources": {
+   "祖母绿执照": [
+    "考古学者|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "考古学者|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "考古学者|红宝石执照"
+   ],
+   "钻石执照": [
+    "考古学者|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "400°F：韧性变为 1",
+   "1000°F：分解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "第二城琥珀",
+  "nameEn": "",
+  "grade": "7 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "1.9",
+  "color": "浅橙色",
+  "effect": "",
+  "sources": {
+   "祖母绿执照": [
+    "考古学者|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "考古学者|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "考古学者|红宝石执照"
+   ],
+   "钻石执照": [
+    "考古学者|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "500°F：韧性变为 1",
+   "1200°F：分解"
+  ]
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "寰茵之息",
+  "nameEn": "",
+  "grade": "10 级",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "13",
+  "color": "浅绿色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "拍卖行|特邀场"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "类玉+生体",
+  "category": "生体组织",
+  "name": "腐泥",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "3",
+  "unitPrice": "",
+  "color": "深橙红色",
+  "effect": "",
+  "sources": {
+   "蓝宝石执照": [
+    "侵入体清除工头|蓝宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "350°F：分解"
+  ]
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贵金属",
+  "name": "自然金",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.0115",
+  "color": "黄绿色",
+  "effect": "",
+  "sources": {
+   "银执照": [
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "矿工代表|金执照"
+   ],
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1050°F：韧性变为 1"
+  ]
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贵金属",
+  "name": "自然银",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "3",
+  "toughness": "1",
+  "unitPrice": "0.0095",
+  "color": "深青色",
+  "effect": "",
+  "sources": {
+   "银执照": [
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "矿工代表|金执照"
+   ],
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ],
+   "钻石执照": [
+    "矿工代表|钻石执照"
+   ],
+   "大师执照": [
+    "矿工代表|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1050°F：硬度变为 2"
+  ]
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贵金属",
+  "name": "铂金",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "4",
+  "unitPrice": "0.015",
+  "color": "白色",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ],
+   "蓝宝石执照": [
+    "矿工代表|蓝宝石执照"
+   ],
+   "钻石执照": [
+    "矿工代表|钻石执照"
+   ],
+   "大师执照": [
+    "矿工代表|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1300°F：韧性变为 2"
+  ]
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贵金属",
+  "name": "第三城合金",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "0.023",
+  "color": "白色",
+  "effect": "",
+  "sources": {
+   "红宝石执照": [
+    "矿工代表|红宝石执照"
+   ],
+   "钻石执照": [
+    "考古学者|钻石执照",
+    "矿工代表|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "考古学者|大师执照",
+    "矿工代表|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1300°F：硬度变为 4"
+  ]
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贱金属",
+  "name": "神秘铸钢",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "金属立方|特殊事件",
+   "【事件】金属立方"
+  ],
+  "commission": [],
+  "tempChanges": [
+   "1300°F：硬度变为 3"
+  ]
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贱金属",
+  "name": "黄铁矿",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "2",
+  "toughness": "1",
+  "unitPrice": "0.0017",
+  "color": "深橙色",
+  "effect": "",
+  "sources": {
+   "铜执照": [
+    "矿工代表|铜执照"
+   ],
+   "银执照": [
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "矿工代表|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：崩解"
+  ]
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贱金属",
+  "name": "孔雀石",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "0.002",
+  "color": "青绿色",
+  "effect": "",
+  "sources": {
+   "铜执照": [
+    "矿工代表|铜执照"
+   ],
+   "银执照": [
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "矿工代表|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1150°F：崩解"
+  ]
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贱金属",
+  "name": "穹顶金属",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "7",
+  "toughness": "7",
+  "unitPrice": "",
+  "color": "白色",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "坠落的金属块|特殊事件",
+   "【事件】坠落的金属块"
+  ],
+  "commission": [],
+  "tempChanges": []
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贱金属",
+  "name": "磁铁矿",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "0.003",
+  "color": "深蓝色",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ],
+   "钻石执照": [
+    "矿工代表|钻石执照"
+   ],
+   "大师执照": [
+    "矿工代表|大师执照",
+    "侵入体清除工头|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：硬度变为 3"
+  ]
+ },
+ {
+  "sheet": "贱金属+贵金属",
+  "category": "贱金属",
+  "name": "胎铁",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "5",
+  "unitPrice": "0.005",
+  "color": "红色",
+  "effect": "",
+  "sources": {
+   "蓝宝石执照": [
+    "矿工代表|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "矿工代表|红宝石执照",
+    "侵入体清除工头|红宝石执照"
+   ],
+   "大师执照": [
+    "矿工代表|大师执照",
+    "侵入体清除工头|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1000°F：韧性变为 3",
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "砂岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "2",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照",
+    "水晶商人|铜执照",
+    "矿工代表|铜执照"
+   ],
+   "银执照": [
+    "集市商人|银执照",
+    "水晶商人|银执照",
+    "玉石与颜料商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "矿工代表|金执照",
+    "神秘商人|金执照",
+    "玉石与颜料商人|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "650°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "页岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照",
+    "水晶商人|铜执照",
+    "矿工代表|铜执照"
+   ],
+   "银执照": [
+    "集市商人|银执照",
+    "水晶商人|银执照",
+    "玉石与颜料商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "神秘商人|金执照",
+    "玉石与颜料商人|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "600°F：韧性变为 1",
+   "1000°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "大理石",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "2",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照",
+    "水晶商人|铜执照",
+    "矿工代表|铜执照"
+   ],
+   "银执照": [
+    "集市商人|银执照",
+    "水晶商人|银执照",
+    "玉石与颜料商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "矿工代表|金执照",
+    "神秘商人|金执照",
+    "玉石与颜料商人|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1000°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "玄武岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "2",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "铜执照": [
+    "水晶商人|铜执照"
+   ],
+   "银执照": [
+    "集市商人|银执照",
+    "水晶商人|银执照",
+    "玉石与颜料商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "集市商人|金执照",
+    "水晶商人|金执照",
+    "玉石与颜料商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1150°F：物理效率变为 1"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "花岗岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "3",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "玉石与颜料商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "玉石与颜料商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照",
+    "矿权继承人|祖母绿执照",
+    "通气管样本中间人|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "矿工代表|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1000°F：物理效率变为 0.8",
+   "1400°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "壑岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "玉石与颜料商人|蓝宝石执照",
+    "考古学者|蓝宝石执照",
+    "矿工代表|蓝宝石执照",
+    "内贼|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "宝石饲育者|蓝宝石执照",
+    "矿权继承人|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照",
+    "清垢工|蓝宝石执照",
+    "特许供货代表|蓝宝石执照",
+    "通气管样本中间人|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "玉石与颜料商人|红宝石执照",
+    "考古学者|红宝石执照",
+    "矿工代表|红宝石执照",
+    "内贼|红宝石执照",
+    "神秘商人|红宝石执照",
+    "矿权继承人|红宝石执照",
+    "侵入体清除工头|红宝石执照",
+    "清垢工|红宝石执照",
+    "特许供货代表|红宝石执照",
+    "通气管样本中间人|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "水晶商人|钻石执照",
+    "玉石与颜料商人|钻石执照",
+    "考古学者|钻石执照",
+    "矿工代表|钻石执照",
+    "内贼|钻石执照",
+    "神秘商人|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "矿权继承人|钻石执照",
+    "侵入体清除工头|钻石执照",
+    "特许供货代表|钻石执照",
+    "通气管样本中间人|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "玉石与颜料商人|大师执照",
+    "考古学者|大师执照",
+    "矿工代表|大师执照",
+    "神秘商人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1150°F：硬度变为 3",
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "浪花石",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "2",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "银执照": [
+    "集市商人|银执照",
+    "水晶商人|银执照",
+    "玉石与颜料商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "集市商人|金执照",
+    "水晶商人|金执照",
+    "玉石与颜料商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "玉石与颜料商人|水晶执照",
+    "矿工代表|水晶执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "750°F：韧性变为 1"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "珊瑚岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "3",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "玉石与颜料商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照"
+   ],
+   "红宝石执照": [
+    "玉石与颜料商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "玉石与颜料商人|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "600°F：韧性变为 1",
+   "1150°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "冻土",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "3",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "玉石与颜料商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照",
+    "考古学者|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "矿工代表|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "250°F：转化为 解冻土"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "坚冰",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "红宝石执照": [
+    "矿工代表|红宝石执照"
+   ],
+   "钻石执照": [
+    "矿工代表|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "200°F：硬度变为 2",
+   "500°F：分解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "黑曜石",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "2",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "银执照": [
+    "集市商人|银执照",
+    "水晶商人|银执照",
+    "玉石与颜料商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "集市商人|金执照",
+    "水晶商人|金执照",
+    "玉石与颜料商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1050°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "石灰岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "铜执照": [
+    "集市商人|铜执照",
+    "水晶商人|铜执照",
+    "矿工代表|铜执照"
+   ],
+   "银执照": [
+    "集市商人|银执照",
+    "水晶商人|银执照",
+    "玉石与颜料商人|银执照",
+    "考古学者|银执照",
+    "矿工代表|银执照"
+   ],
+   "金执照": [
+    "集市商人|金执照",
+    "水晶商人|金执照",
+    "玉石与颜料商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ],
+   "蓝宝石执照": [
+    "清垢工|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "清垢工|红宝石执照"
+   ],
+   "钻石执照": [
+    "清垢工|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "800°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "错时岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "祖母绿执照": [
+    "神秘商人|祖母绿执照"
+   ]
+  },
+  "special": [],
+  "commission": [
+   "矿物猎人|特殊委托"
+  ],
+  "tempChanges": []
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "动石",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "4",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ],
+   "蓝宝石执照": [
+    "矿工代表|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "矿工代表|红宝石执照",
+    "侵入体清除工头|红宝石执照"
+   ],
+   "钻石执照": [
+    "矿工代表|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "800°F：韧性变为 2",
+   "1300°F：转化为 页岩"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "石英岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "3",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "水晶商人|金执照",
+    "玉石与颜料商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "玉石与颜料商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照",
+    "考古学者|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1050°F：物理效率变为 0.85",
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "片麻岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "3",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "玉石与颜料商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "玉石与颜料商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照",
+    "神秘商人|祖母绿执照",
+    "宝石饲育者|祖母绿执照",
+    "矿权继承人|祖母绿执照",
+    "通气管样本中间人|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "玉石与颜料商人|蓝宝石执照",
+    "考古学者|蓝宝石执照",
+    "矿工代表|蓝宝石执照",
+    "内贼|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "矿权继承人|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照",
+    "清垢工|蓝宝石执照",
+    "特许供货代表|蓝宝石执照",
+    "通气管样本中间人|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "矿工代表|红宝石执照",
+    "神秘商人|红宝石执照",
+    "矿权继承人|红宝石执照",
+    "侵入体清除工头|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "神秘商人|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "神秘商人|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "800°F：韧性变为 1",
+   "1300°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "橄榄岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "玉石与颜料商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照",
+    "神秘商人|祖母绿执照",
+    "宝石饲育者|祖母绿执照",
+    "矿权继承人|祖母绿执照",
+    "通气管样本中间人|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "玉石与颜料商人|蓝宝石执照",
+    "考古学者|蓝宝石执照",
+    "矿工代表|蓝宝石执照",
+    "内贼|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "矿权继承人|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照",
+    "特许供货代表|蓝宝石执照",
+    "通气管样本中间人|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "玉石与颜料商人|红宝石执照",
+    "矿工代表|红宝石执照",
+    "侵入体清除工头|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：硬度变为 3",
+   "1550°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "刚玉岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "大师执照": [
+    "集市商人|大师执照",
+    "玉石与颜料商人|大师执照",
+    "考古学者|大师执照",
+    "矿工代表|大师执照",
+    "内贼|大师执照",
+    "神秘商人|大师执照",
+    "宝石饲育者|大师执照",
+    "俱乐部供货人|大师执照",
+    "矿权继承人|大师执照",
+    "侵入体清除工头|大师执照",
+    "清垢工|大师执照",
+    "特许供货代表|大师执照",
+    "通气管样本中间人|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1450°F：硬度变为 5；物理效率变为 0.45"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "蛇纹岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "3",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "金执照": [
+    "集市商人|金执照",
+    "水晶商人|金执照",
+    "玉石与颜料商人|金执照",
+    "考古学者|金执照",
+    "矿工代表|金执照",
+    "内贼|金执照",
+    "神秘商人|金执照"
+   ],
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "玉石与颜料商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "神秘商人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "玉石与颜料商人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "玉石与颜料商人|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "玉石与颜料商人|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "玉石与颜料商人|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "750°F：韧性变为 1",
+   "1200°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "星之垢",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "5",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "水晶商人|钻石执照",
+    "玉石与颜料商人|钻石执照",
+    "考古学者|钻石执照",
+    "矿工代表|钻石执照",
+    "内贼|钻石执照",
+    "神秘商人|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "矿权继承人|钻石执照",
+    "清垢工|钻石执照",
+    "特许供货代表|钻石执照",
+    "通气管样本中间人|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "玉石与颜料商人|大师执照",
+    "考古学者|大师执照",
+    "矿工代表|大师执照",
+    "内贼|大师执照",
+    "神秘商人|大师执照",
+    "宝石饲育者|大师执照",
+    "俱乐部供货人|大师执照",
+    "矿权继承人|大师执照",
+    "侵入体清除工头|大师执照",
+    "清垢工|大师执照",
+    "特许供货代表|大师执照",
+    "通气管样本中间人|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：韧性变为 4",
+   "1550°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "蜕壳岩",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "5",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "玉石与颜料商人|红宝石执照",
+    "考古学者|红宝石执照",
+    "矿工代表|红宝石执照",
+    "内贼|红宝石执照",
+    "神秘商人|红宝石执照",
+    "宝石饲育者|红宝石执照",
+    "矿权继承人|红宝石执照",
+    "侵入体清除工头|红宝石执照",
+    "清垢工|红宝石执照",
+    "特许供货代表|红宝石执照",
+    "通气管样本中间人|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "玉石与颜料商人|钻石执照",
+    "考古学者|钻石执照",
+    "矿工代表|钻石执照",
+    "内贼|钻石执照",
+    "神秘商人|钻石执照",
+    "宝石饲育者|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "矿权继承人|钻石执照",
+    "侵入体清除工头|钻石执照",
+    "清垢工|钻石执照",
+    "特许供货代表|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "玉石与颜料商人|大师执照",
+    "考古学者|大师执照",
+    "矿工代表|大师执照",
+    "内贼|大师执照",
+    "神秘商人|大师执照",
+    "宝石饲育者|大师执照",
+    "俱乐部供货人|大师执照",
+    "侵入体清除工头|大师执照",
+    "清垢工|大师执照",
+    "特许供货代表|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "800°F：韧性变为 2",
+   "1300°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "岩石",
+  "name": "解冻土",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "2",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "【加热】冻土"
+  ],
+  "commission": [],
+  "tempChanges": [
+   "650°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "奇怪的肉",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "3",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "集市商人|水晶执照",
+    "玉石与颜料商人|水晶执照",
+    "考古学者|水晶执照",
+    "矿工代表|水晶执照",
+    "内贼|水晶执照",
+    "神秘商人|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "神秘商人|祖母绿执照",
+    "宝石饲育者|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "考古学者|蓝宝石执照",
+    "宝石饲育者|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "考古学者|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "考古学者|钻石执照",
+    "俱乐部供货人|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "考古学者|大师执照",
+    "俱乐部供货人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "200°F：韧性变为 1",
+   "600°F：分解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "流形残余",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "4",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "水晶执照": [
+    "矿工代表|水晶执照"
+   ],
+   "祖母绿执照": [
+    "集市商人|祖母绿执照",
+    "玉石与颜料商人|祖母绿执照",
+    "考古学者|祖母绿执照",
+    "内贼|祖母绿执照",
+    "神秘商人|祖母绿执照",
+    "矿权继承人|祖母绿执照",
+    "通气管样本中间人|祖母绿执照",
+    "信鼠训练师|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "集市商人|蓝宝石执照",
+    "玉石与颜料商人|蓝宝石执照",
+    "考古学者|蓝宝石执照",
+    "矿工代表|蓝宝石执照",
+    "内贼|蓝宝石执照",
+    "神秘商人|蓝宝石执照",
+    "宝石饲育者|蓝宝石执照",
+    "矿权继承人|蓝宝石执照",
+    "侵入体清除工头|蓝宝石执照",
+    "清垢工|蓝宝石执照",
+    "特许供货代表|蓝宝石执照",
+    "通气管样本中间人|蓝宝石执照",
+    "信鼠训练师|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "玉石与颜料商人|红宝石执照",
+    "考古学者|红宝石执照",
+    "矿工代表|红宝石执照",
+    "内贼|红宝石执照",
+    "宝石饲育者|红宝石执照",
+    "侵入体清除工头|红宝石执照",
+    "清垢工|红宝石执照",
+    "特许供货代表|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "水晶商人|钻石执照",
+    "玉石与颜料商人|钻石执照",
+    "考古学者|钻石执照",
+    "矿工代表|钻石执照",
+    "内贼|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "清垢工|钻石执照",
+    "特许供货代表|钻石执照",
+    "通气管样本中间人|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "玉石与颜料商人|大师执照",
+    "考古学者|大师执照",
+    "矿工代表|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "800°F：韧性变为 2；物理效率变为 0.7",
+   "1400°F：转化为 页岩"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "原生质",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "6",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "大师执照": [
+    "宝石饲育者|大师执照",
+    "侵入体清除工头|大师执照",
+    "通气管样本中间人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "600°F：韧性变为 3；物理效率变为 0.6",
+   "1150°F：分解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "黑石",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "5",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "红宝石执照": [
+    "集市商人|红宝石执照",
+    "玉石与颜料商人|红宝石执照",
+    "考古学者|红宝石执照",
+    "矿工代表|红宝石执照",
+    "内贼|红宝石执照",
+    "神秘商人|红宝石执照",
+    "宝石饲育者|红宝石执照",
+    "矿权继承人|红宝石执照",
+    "侵入体清除工头|红宝石执照",
+    "清垢工|红宝石执照",
+    "特许供货代表|红宝石执照",
+    "通气管样本中间人|红宝石执照",
+    "信鼠训练师|红宝石执照"
+   ],
+   "钻石执照": [
+    "集市商人|钻石执照",
+    "水晶商人|钻石执照",
+    "玉石与颜料商人|钻石执照",
+    "考古学者|钻石执照",
+    "矿工代表|钻石执照",
+    "内贼|钻石执照",
+    "神秘商人|钻石执照",
+    "宝石饲育者|钻石执照",
+    "俱乐部供货人|钻石执照",
+    "矿权继承人|钻石执照",
+    "侵入体清除工头|钻石执照",
+    "清垢工|钻石执照",
+    "特许供货代表|钻石执照",
+    "通气管样本中间人|钻石执照",
+    "信鼠训练师|钻石执照"
+   ],
+   "大师执照": [
+    "集市商人|大师执照",
+    "玉石与颜料商人|大师执照",
+    "考古学者|大师执照",
+    "矿工代表|大师执照",
+    "内贼|大师执照",
+    "神秘商人|大师执照",
+    "俱乐部供货人|大师执照",
+    "矿权继承人|大师执照",
+    "侵入体清除工头|大师执照",
+    "清垢工|大师执照",
+    "特许供货代表|大师执照",
+    "通气管样本中间人|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1200°F：韧性变为 3"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "苍青骨骼",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "蓝色",
+  "effect": "",
+  "sources": {
+   "红宝石执照": [
+    "考古学者|红宝石执照",
+    "宝石饲育者|红宝石执照",
+    "侵入体清除工头|红宝石执照",
+    "通气管样本中间人|红宝石执照"
+   ],
+   "钻石执照": [
+    "考古学者|钻石执照",
+    "宝石饲育者|钻石执照",
+    "侵入体清除工头|钻石执照"
+   ],
+   "大师执照": [
+    "宝石饲育者|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1150°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "寰茵之皮",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "6",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {
+   "大师执照": [
+    "集市商人|大师执照",
+    "玉石与颜料商人|大师执照",
+    "考古学者|大师执照",
+    "矿工代表|大师执照",
+    "内贼|大师执照",
+    "神秘商人|大师执照",
+    "宝石饲育者|大师执照",
+    "俱乐部供货人|大师执照",
+    "矿权继承人|大师执照",
+    "侵入体清除工头|大师执照",
+    "清垢工|大师执照",
+    "特许供货代表|大师执照",
+    "通气管样本中间人|大师执照",
+    "信鼠训练师|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1450°F：硬度变为 5"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "灰白骨骼",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "4",
+  "unitPrice": "",
+  "color": "浅橙色",
+  "effect": "",
+  "sources": {
+   "祖母绿执照": [
+    "考古学者|祖母绿执照",
+    "宝石饲育者|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "考古学者|蓝宝石执照",
+    "宝石饲育者|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "考古学者|红宝石执照",
+    "宝石饲育者|红宝石执照"
+   ],
+   "钻石执照": [
+    "考古学者|钻石执照",
+    "宝石饲育者|钻石执照"
+   ],
+   "大师执照": [
+    "考古学者|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "1000°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "增生物",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "3",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "【石碑】催化石碑"
+  ],
+  "commission": [],
+  "tempChanges": [
+   "650°F：物理效率变为 0.8",
+   "1150°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "坚硬增生物",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "4",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "【石碑】催化石碑"
+  ],
+  "commission": [],
+  "tempChanges": [
+   "800°F：硬度变为 3；物理效率变为 0.6",
+   "1300°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "异质",
+  "name": "致密增生物",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "5",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "",
+  "effect": "",
+  "sources": {},
+  "special": [
+   "【石碑】催化石碑"
+  ],
+  "commission": [],
+  "tempChanges": [
+   "1000°F：硬度变为 4；物理效率变为 0.5",
+   "1450°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "废料",
+  "name": "绿玻璃块",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "绿色",
+  "effect": "",
+  "sources": {
+   "银执照": [
+    "玉石与颜料商人|银执照"
+   ],
+   "金执照": [
+    "内贼|金执照"
+   ],
+   "水晶执照": [
+    "玉石与颜料商人|水晶执照",
+    "内贼|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照",
+    "通气管样本中间人|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照",
+    "通气管样本中间人|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "内贼|红宝石执照",
+    "通气管样本中间人|红宝石执照"
+   ],
+   "钻石执照": [
+    "内贼|钻石执照"
+   ],
+   "大师执照": [
+    "通气管样本中间人|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "900°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "废料",
+  "name": "棕玻璃块",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "浅橙色",
+  "effect": "",
+  "sources": {
+   "金执照": [
+    "玉石与颜料商人|金执照"
+   ],
+   "水晶执照": [
+    "内贼|水晶执照"
+   ],
+   "大师执照": [
+    "内贼|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "900°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "废料",
+  "name": "紫玻璃块",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "淡紫色",
+  "effect": "",
+  "sources": {
+   "金执照": [
+    "玉石与颜料商人|金执照",
+    "内贼|金执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "900°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "废料",
+  "name": "红玻璃块",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "红色",
+  "effect": "",
+  "sources": {
+   "金执照": [
+    "内贼|金执照"
+   ],
+   "水晶执照": [
+    "内贼|水晶执照"
+   ],
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照",
+    "内贼|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照",
+    "内贼|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "内贼|红宝石执照"
+   ],
+   "大师执照": [
+    "内贼|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "900°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "废料",
+  "name": "蓝玻璃块",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "蓝色",
+  "effect": "",
+  "sources": {
+   "银执照": [
+    "玉石与颜料商人|银执照"
+   ],
+   "金执照": [
+    "内贼|金执照"
+   ],
+   "水晶执照": [
+    "内贼|水晶执照"
+   ],
+   "祖母绿执照": [
+    "内贼|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "内贼|蓝宝石执照"
+   ],
+   "钻石执照": [
+    "内贼|钻石执照",
+    "通气管样本中间人|钻石执照"
+   ],
+   "大师执照": [
+    "内贼|大师执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "900°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "废料",
+  "name": "黄玻璃块",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "浅橙黄色",
+  "effect": "",
+  "sources": {
+   "金执照": [
+    "内贼|金执照"
+   ],
+   "水晶执照": [
+    "内贼|水晶执照"
+   ],
+   "红宝石执照": [
+    "内贼|红宝石执照"
+   ],
+   "钻石执照": [
+    "内贼|钻石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "900°F：崩解"
+  ]
+ },
+ {
+  "sheet": "岩石+异质+废料",
+  "category": "废料",
+  "name": "白玻璃块",
+  "nameEn": "",
+  "grade": "",
+  "hardness": "1",
+  "toughness": "1",
+  "unitPrice": "",
+  "color": "白色",
+  "effect": "",
+  "sources": {
+   "祖母绿执照": [
+    "玉石与颜料商人|祖母绿执照",
+    "内贼|祖母绿执照"
+   ],
+   "蓝宝石执照": [
+    "玉石与颜料商人|蓝宝石执照",
+    "内贼|蓝宝石执照"
+   ],
+   "红宝石执照": [
+    "内贼|红宝石执照"
+   ]
+  },
+  "special": [],
+  "commission": [],
+  "tempChanges": [
+   "900°F：崩解"
+  ]
+ }
+]

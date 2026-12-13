@@ -31,7 +31,12 @@ export default defineConfig({
 				{
 					label: '目录',
 					translations: { en: 'Contents' },
-					items: [{ slug: 'start-here' }, { slug: 'mechanics' }, { slug: 'changelog' }],
+					items: [
+						{ label: '矿物总表', translations: { en: 'Mineral index' }, link: '/minerals' },
+						{ slug: 'start-here' },
+						{ slug: 'mechanics' },
+						{ slug: 'changelog' },
+					],
 				},
 			],
 		}),

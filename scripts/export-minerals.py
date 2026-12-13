@@ -1,0 +1,113 @@
+"""把《正式版宝石速查》全量导出为结构化 JSON，供 wiki 页面使用。
+
+实测表结构（openpyxl, 0 基）：
+  row1  标题
+  row2  说明：吸引力/刻面效果与价格正相关
+  row3  全矿物表类别总览
+  row4  主表头：  [0]类别 [1]名称 [2]宝石等级 [3]硬度 [4]韧度 [5]单位价格
+                  [6]显色 [7]刻面宝石效果 [8]获取途径 [19]温度变化
+  row5  执照子表头：[8]铜 [9]银 [10]金 [11]水晶 [12]祖母绿 [13]蓝宝石
+                  [14]红宝石 [15]钻石 [16]大师 | [17]拍卖行/特殊 | [18]矿物猎人|特殊委托
+  row6+ 数据；[0] 类别为纵向合并单元格，只在组首行有值
+"""
+import json
+import re
+import openpyxl
+from pathlib import Path
+
+SRC = r"C:\Users\NN\Desktop\新建文件夹\正式版宝石速查1.0.2.xlsx"
+OUT = Path(r"F:\wiki\src\data\minerals.json")
+SUMMARY = Path(r"F:\wiki\_export_summary.txt")
+
+LICENSE_COLS = ["铜执照", "银执照", "金执照", "水晶执照", "祖母绿执照",
+                "蓝宝石执照", "红宝石执照", "钻石执照", "大师执照"]
+
+wb = openpyxl.load_workbook(SRC, data_only=True)
+records = []
+
+
+def cell(row, idx):
+    v = row[idx] if idx < len(row) else None
+    if v is None:
+        return ""
+    if isinstance(v, float) and v.is_integer():
+        v = int(v)
+    return str(v).strip()
+
+
+def split_lines(text):
+    if not text:
+        return []
+    return [p.strip() for p in re.split(r"[\r\n]+", text) if p.strip()]
+
+
+for ws in wb.worksheets:
+    current_category = ""
+    for row in ws.iter_rows(values_only=True):
+        name = cell(row, 1)
+        if not name or name == "名称":
+            continue
+
+        category = cell(row, 0)
+        if category:
+            current_category = category
+
+        sources = {}
+        for offset, lic in enumerate(LICENSE_COLS):
+            vals = split_lines(cell(row, 8 + offset))
+            if vals:
+                sources[lic] = vals
+
+        records.append({
+            "sheet": ws.title,
+            "category": current_category,
+            "name": name,
+            "nameEn": "",
+            "grade": cell(row, 2),
+            "hardness": cell(row, 3),
+            "toughness": cell(row, 4),
+            "unitPrice": cell(row, 5),
+            "color": cell(row, 6),
+            "effect": cell(row, 7),
+            "sources": sources,
+            "special": split_lines(cell(row, 17)),
+            "commission": split_lines(cell(row, 18)),
+            "tempChanges": split_lines(cell(row, 19)),
+        })
+
+# 合并催化表里的英译名（只覆盖 88 种催化矿种）
+name_map_path = Path(r"C:\Users\NN\Desktop\新建文件夹\催化预测\催化预测\name_map.json")
+if name_map_path.exists():
+    name_map = json.loads(name_map_path.read_text(encoding="utf-8"))
+    zh_to_en = {v: k for k, v in name_map.items()}
+    for r in records:
+        r["nameEn"] = zh_to_en.get(r["name"], "")
+
+OUT.parent.mkdir(parents=True, exist_ok=True)
+OUT.write_text(json.dumps(records, ensure_ascii=False, indent=1), encoding="utf-8")
+
+lines = []
+lines.append(f"总条目: {len(records)}")
+lines.append(f"有英译名: {sum(1 for r in records if r['nameEn'])}")
+lines.append(f"有温度变化: {sum(1 for r in records if r['tempChanges'])}")
+lines.append(f"有获取途径: {sum(1 for r in records if r['sources'])}")
+lines.append("")
+lines.append("=== 类别分布 ===")
+cats = {}
+for r in records:
+    cats[r["category"]] = cats.get(r["category"], 0) + 1
+for k, v in cats.items():
+    lines.append(f"  {k}: {v}")
+lines.append("")
+lines.append("=== 各 sheet 条目 ===")
+sheets = {}
+for r in records:
+    sheets[r["sheet"]] = sheets.get(r["sheet"], 0) + 1
+for k, v in sheets.items():
+    lines.append(f"  {k}: {v}")
+lines.append("")
+lines.append("=== 前 5 条样例 ===")
+for r in records[:5]:
+    lines.append(f"  {r['name']} | {r['category']} | {r['grade']} | 硬{r['hardness']} 韧{r['toughness']} | {r['unitPrice']} | {r['effect']} | 英:{r['nameEn']} | 温度:{r['tempChanges']}")
+SUMMARY.write_text("\n".join(lines), encoding="utf-8")
+print("done")
