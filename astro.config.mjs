@@ -13,6 +13,18 @@ import { MINERAL_CATEGORIES } from './src/data/mineral-categories.js';
 const SITE_URL = process.env.SITE_URL;
 const SITE_BASE = process.env.SITE_BASE;
 
+// 侧边栏矿物分类的小图标：Starlight 的侧边栏项不支持插图，
+// 只能按 href 后缀匹配加 ::after。URL 必须带上 base 前缀，所以在这里拼 CSS。
+const SIDEBAR_ICON_CSS = MINERAL_CATEGORIES.map((c) => {
+	const url = `${SITE_BASE || ''}/icons/minerals/${c.slug}.png`;
+	return (
+		`nav a[href$="/minerals/${c.slug}"]::after{` +
+		`content:"";display:inline-block;width:13px;height:13px;` +
+		`margin-inline-start:.45em;vertical-align:-2px;opacity:.8;` +
+		`background:url("${url}") center/contain no-repeat}`
+	);
+}).join('\n');
+
 export default defineConfig({
 	...(SITE_URL ? { site: SITE_URL } : {}),
 	...(SITE_BASE ? { base: SITE_BASE } : {}),
@@ -69,6 +81,11 @@ export default defineConfig({
 						`@font-face{font-family:'Source Han Serif CN';src:url('${SITE_BASE || ''}/fonts/SourceHanSerifCN-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}`,
 						`@font-face{font-family:'Source Han Serif CN';src:url('${SITE_BASE || ''}/fonts/SourceHanSerifCN-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}`,
 					].join('\n'),
+				},
+				{
+					// 侧边栏矿物分类图标（见文件顶部 SIDEBAR_ICON_CSS）
+					tag: 'style',
+					content: SIDEBAR_ICON_CSS,
 				},
 			],
 			// 侧边栏：珠宝匠常识（复刻游戏内图鉴，两节各自独立成页），矿物展开为分类
