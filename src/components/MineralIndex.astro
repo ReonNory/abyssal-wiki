@@ -11,19 +11,20 @@ interface Props {
 const { locale } = Astro.props;
 const ui = mineralsUI[locale];
 
-// 「无法打磨」不是刻面效果，而是矿石重量超过 300g 导致的不可切割状态。
-// 表里不把它当效果展示，改用页脚说明。
+// 「无法打磨」有两条独立原因，页脚说明里都要讲到：
+//   1) 类玉宝石本身不可打磨（矿物属性）
+//   2) 任何矿石重量超过 300g 也无法打磨（重量限制，与刻面效果无关）
 const POLISH_NOTE: Record<string, string> = {
-	'zh-CN': '效果列显示「—」表示该矿无法打磨——原因是矿石重量超过 300 g，与刻面效果无关。',
-	en: 'An em dash in the effect column means the ore cannot be polished: its weight exceeds 300 g. This is not a facet effect.',
-	'zh-Hant': '效果欄顯示「—」表示該礦無法打磨——原因是礦石重量超過 300 g，與刻面效果無關。',
-	ja: '効果欄の「—」は研磨不可を意味します。原因は鉱石の重量が 300 g を超えていることで、ファセット効果とは関係ありません。',
-	ko: '효과 열의 —는 연마 불가를 뜻합니다. 원인은 광석 무게가 300 g을 초과하는 것이며 면 효과와는 무관합니다.',
-	de: 'Ein Gedankenstrich in der Effektspalte bedeutet „nicht polierbar“ — das Erz wiegt über 300 g. Das ist kein Schliffeffekt.',
-	fr: 'Un tiret dans la colonne effet signifie « non polissable » : le minerai pèse plus de 300 g. Ce n’est pas un effet de taille.',
-	es: 'Un guion en la columna de efecto significa que no se puede pulir: el mineral pesa más de 300 g. No es un efecto de facetado.',
-	ru: 'Прочерк в столбце эффекта означает, что минерал не полируется: его вес превышает 300 г. Это не эффект огранки.',
-	'pt-BR': 'Um travessão na coluna de efeito significa que não pode ser polido: o minério pesa mais de 300 g. Não é um efeito de lapidação.',
+	'zh-CN': '「无法打磨」表示该矿不能刻面：类玉宝石本身不可打磨；此外矿石重量超过 300 g 也无法打磨。后者是重量限制，与刻面效果无关。',
+	en: '“Cannot be polished” means the mineral cannot be faceted: jade-like gems are inherently unpolishable, and any ore heavier than 300 g also cannot be polished. The weight limit is not a facet effect.',
+	'zh-Hant': '「無法打磨」表示該礦無法刻面：類玉寶石本身不可打磨；此外礦石重量超過 300 g 也無法打磨。後者是重量限制，與刻面效果無關。',
+	ja: '「研磨不可」はその鉱物をファセット加工できないことを意味します。類玉宝石は元々研磨できず、さらに鉱石の重量が 300 g を超えても研磨できません。後者は重量制限であり、ファセット効果とは無関係です。',
+	ko: '「연마 불가」는 해당 광물을 면 가공할 수 없다는 뜻입니다. 유사 옥 보석은 원래 연마할 수 없고, 광석 무게가 300 g을 초과해도 연마할 수 없습니다. 후자는 무게 제한이며 면 효과와 무관합니다.',
+	de: '„Nicht polierbar“ bedeutet, dass das Mineral nicht facettiert werden kann: Edelsteinähnliche Steine sind von Natur aus nicht polierbar, und Erz über 300 g ebenfalls nicht. Die Gewichtsgrenze ist kein Schliffeffekt.',
+	fr: '« Non polissable » signifie que le minéral ne peut pas être taillé : les gemmes de type jade ne sont pas polissables par nature, et tout minerai de plus de 300 g non plus. Cette limite de poids n’est pas un effet de taille.',
+	es: '«No se puede pulir» significa que el mineral no puede facetarse: las gemas de tipo jade no se pueden pulir por naturaleza, y un mineral de más de 300 g tampoco. El límite de peso no es un efecto de facetado.',
+	ru: '«Не полируется» означает, что минерал нельзя огранить: нефритоподобные камни не полируются по природе, а руда тяжелее 300 г — тоже. Ограничение по весу не является эффектом огранки.',
+	'pt-BR': '“Não pode ser polido” significa que o mineral não pode ser lapidado: gemas do tipo jade não são políveis por natureza, e minério acima de 300 g também não. O limite de peso não é um efeito de lapidação.',
 };
 
 const CATEGORY_ORDER = [
@@ -129,7 +130,7 @@ function searchText(m: (typeof minerals)[number]) {
 							<td class="center num">{m.toughness}</td>
 							<td class="num">{m.unitPrice}</td>
 							<td class="color-cell">{m.color}</td>
-							<td class="effect-cell">{m.effect === '无法打磨' ? '—' : localEffect(m.effect)}</td>
+							<td class="effect-cell">{localEffect(m.effect)}</td>
 							<td class="temp-cell">
 								{m.tempChanges.map((t) => <div>{t}</div>)}
 							</td>
