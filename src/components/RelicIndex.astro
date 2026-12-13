@@ -50,11 +50,15 @@ function attrLabel(zhAttr: string) {
 	return zhAttr;
 }
 
-/** effect 字段一般是「+15%」这种数值，只有一个是文字「特殊/无属性」 */
+/** effect 字段一般是「+15%」这种数值，只有两个是文字：特殊/无属性、+1 天 */
 function effectText(e: string) {
 	if (!e) return '—';
-	if (e !== '特殊/无属性') return e;
-	return locale === 'zh-CN' ? e : (ui.specialNoAttr ?? e);
+	if (e === '特殊/无属性') return locale === 'zh-CN' ? e : (ui.specialNoAttr ?? e);
+	if (e === '+1 天') {
+		if (locale === 'zh-CN' || locale === 'zh-Hant') return e;
+		return '+1 day';
+	}
+	return e;
 }
 
 // 分组

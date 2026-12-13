@@ -32,6 +32,7 @@ MANUAL = {
     '加工耗时': 'Processing Time',
     '精力上限': 'Max Stamina',
     '血量上限': 'Max Health',
+    '觉知条直接上涨一个档位': 'The Awareness bar rises by one full segment',
 }
 
 zh_index = {}

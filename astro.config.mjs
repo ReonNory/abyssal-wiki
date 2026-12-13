@@ -11,10 +11,17 @@ import sidebarHant from './src/data/sidebar-labels.json';
 function withHant(items) {
 	return items.map((it) => {
 		const out = { ...it };
-		const hant = it.label ? sidebarHant[it.label] : undefined;
-		// 注意 key 用 'zh-TW'：Starlight 的 translations 是按 locales 里的 lang 字段匹配的，
-		// 而繁体的 lang 是 zh-TW（locale key 才是 zh-Hant）
-		if (hant) out.translations = { ...(it.translations ?? {}), 'zh-TW': hant };
+		const row = it.label ? sidebarHant[it.label] : undefined;
+		if (row) {
+			const tr = { ...(it.translations ?? {}) };
+			// 注意 key 用 'zh-TW'：Starlight 的 translations 是按 locales 里的 lang 字段匹配的，
+			// 而繁体的 lang 是 zh-TW（locale key 才是 zh-Hant）
+			const hant = typeof row === 'string' ? row : row['zh-Hant'];
+			const en = typeof row === 'string' ? undefined : row.en;
+			if (hant) tr['zh-TW'] = hant;
+			if (en && !tr.en) tr.en = en;
+			if (Object.keys(tr).length) out.translations = tr;
+		}
 		if (Array.isArray(it.items)) out.items = withHant(it.items);
 		return out;
 	});

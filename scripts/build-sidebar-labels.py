@@ -47,6 +47,7 @@ for v in loc.values():
 
 merchants = json.loads((DATA / 'merchants.json').read_text(encoding='utf-8'))
 m_names = {m['zh']: (m.get('names') or {}).get('zh-Hant') for m in merchants['items']}
+m_names_en = {m['zh']: (m.get('names') or {}).get('en') for m in merchants['items']}
 
 # 从 astro.config.mjs 里抓所有字面量 label
 src = CFG.read_text(encoding='utf-8')
@@ -67,18 +68,24 @@ result = {}
 by_source = {'locres': 0, 'merchant': 0, 'category': 0, 'convert': 0}
 cats = mi18n.get('categories') or {}
 for zh in labels:
+    row = {}
     if zh in m_names and m_names[zh]:
-        result[zh] = m_names[zh]
+        row['zh-Hant'] = m_names[zh]
         by_source['merchant'] += 1
     elif (cats.get(zh) or {}).get('zh-Hant'):
-        result[zh] = cats[zh]['zh-Hant']
+        row['zh-Hant'] = cats[zh]['zh-Hant']
         by_source['category'] += 1
     elif zh in zh_map:
-        result[zh] = zh_map[zh]
+        row['zh-Hant'] = zh_map[zh]
         by_source['locres'] += 1
     else:
-        result[zh] = to_hant(zh)
+        row['zh-Hant'] = to_hant(zh)
         by_source['convert'] += 1
+    # 英文：商人名和矿物分类有官方译名，其余交给 astro.config.mjs 里手写的 translations.en
+    en = (m_names_en or {}).get(zh) or ((cats.get(zh) or {}).get('en'))
+    if en:
+        row['en'] = en
+    result[zh] = row
 
 OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
 

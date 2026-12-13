@@ -12,6 +12,18 @@ const ui = hunterUI[locale];
 const pager = pagerUI[locale];
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
+// 线索里的注解（note）是我们自己写的，只有一条
+const NOTE_TEXT: Record<string, Record<string, string>> = {
+	'腐化之母仅一次': {
+		en: 'Mother of Corruption appears only once',
+		'zh-Hant': '腐化之母僅一次',
+	},
+};
+function noteText(s: string): string {
+	if (locale === 'zh-CN' || !s) return s;
+	return NOTE_TEXT[s]?.[locale] ?? s;
+}
+
 const LIC_ORDER = ['铜执照', '银执照', '金执照', '水晶执照', '祖母绿执照', '蓝宝石执照', '红宝石执照', '钻石执照', '大师执照'];
 
 function licName(n: number) {
@@ -80,7 +92,7 @@ const canonical = hunter.minerals as any[];
 							<span><b>{ui.meta.weight}</b> {s.weight} g</span>
 							<span><b>{ui.meta.repeatable}</b> {s.repeatable ? ui.yes : ui.no}</span>
 						</div>
-						{s.note && <p class="answer-note">{s.note}</p>}
+						{s.note && <p class="answer-note">{noteText(s.note)}</p>}
 					</div>
 				</details>
 			))}

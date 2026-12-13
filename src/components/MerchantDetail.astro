@@ -21,6 +21,19 @@ function merchantDesc(zh: string): string {
 	return (merchantsValues as Record<string, Record<string, string>>)[zh]?.[locale] ?? zh;
 }
 
+// 嗜好品的特殊货标记与少量纯文字效果值
+const INDULGENCE_TEXT: Record<string, Record<string, string>> = {
+	特殊货: { en: 'Special stock', 'zh-Hant': '特殊貨' },
+	'特殊货 · 年末才有货': { en: "Special stock · only at the year's end", 'zh-Hant': '特殊貨 · 年末才有貨' },
+	'特殊货 · 雷暴天气才有货': { en: 'Special stock · only in thunderstorms', 'zh-Hant': '特殊貨 · 雷暴天氣才有貨' },
+	'+3 天': { en: '+3 days', 'zh-Hant': '+3 天' },
+	'（wiki作者注）': { en: "(wiki author's note)", 'zh-Hant': '（wiki作者註）' },
+};
+function indulgenceText(s: string): string {
+	if (locale === 'zh-CN' || !s) return s;
+	return INDULGENCE_TEXT[s]?.[locale] ?? s;
+}
+
 // 效果属性名（饰品售价、觉知上限…），scripts/build-attrs-i18n.py 生成
 function attrLabel(zh: string): string {
 	if (locale === 'zh-CN' || !zh) return zh;
@@ -35,6 +48,7 @@ const SUPPLY_GROUP: Record<string, Record<string, string>> = {
 	液罐: { en: 'Liquid canisters', 'zh-Hant': '液罐' },
 	修补脂罐: { en: 'Repair grease canisters', 'zh-Hant': '修補脂罐' },
 	腐化穿刺: { en: 'Corruption piercing', 'zh-Hant': '腐化穿刺' },
+	炸药: { en: 'Explosives', 'zh-Hant': '炸藥' },
 };
 function supplyGroupLabel(zh: string): string {
 	if (locale === 'zh-CN' || !zh) return zh;
@@ -204,6 +218,25 @@ for (const v of Object.values(licColors as any)) {
 }
 const licOf = (cn?: string | null) => (cn ? LIC_BY_CN[cn] : undefined);
 
+// 执照名（铜执照…）按语言显示；颜色和图标仍按中文名查。
+// 短名映射表里「铜执照」对应的正好是短名（Copper / 銅）——和矿物页共用一份数据。
+const LIC_SHORT: Record<string, Record<string, string>> = {
+	铜执照: { en: 'Copper', 'zh-Hant': '銅' },
+	银执照: { en: 'Silver', 'zh-Hant': '銀' },
+	金执照: { en: 'Gold', 'zh-Hant': '金' },
+	水晶执照: { en: 'Crystal', 'zh-Hant': '水晶' },
+	祖母绿执照: { en: 'Emerald', 'zh-Hant': '祖母綠' },
+	蓝宝石执照: { en: 'Sapphire', 'zh-Hant': '藍寶石' },
+	红宝石执照: { en: 'Ruby', 'zh-Hant': '紅寶石' },
+	钻石执照: { en: 'Diamond', 'zh-Hant': '鑽石' },
+	大师执照: { en: 'Master', 'zh-Hant': '大師' },
+};
+function licLabel(cn?: string | null): string {
+	if (!cn) return '';
+	if (locale === 'zh-CN') return cn;
+	return LIC_SHORT[cn]?.[locale] ?? cn;
+}
+
 // 商人的供应清单
 // 茶商：嗜好品（常驻 / 特殊货）；梅森：工具 / 消耗品 / 图纸
 const mapTool = (t: any) => ({
@@ -288,14 +321,14 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 											<h3>{it.body !== undefined ? `《${itemName(it.zh)}》` : itemName(it.zh)}</h3>
 											{it.price ? <span class="ind-price"><span class="coin-chip"><i class="coin" style={`--coin:url('${COIN}')`}></i></span>{it.price.toLocaleString('zh-CN')}</span> : <span class="ind-price na">{ui.na}</span>}
 										</div>
-										{it.special ? <div class="tag">{it.special}</div> : null}
+										{it.special ? <div class="tag">{indulgenceText(it.special)}</div> : null}
 										{it.descZh ? <p class="ind-desc">{itemDesc(it.zh, it.descZh)}</p> : <p class="ind-desc na">{ui.na}</p>}
 										<div class="ind-eff">
 											{it.effects === null ? null : it.effects.length ? (
 												it.effects.map((e: any) => (
 													<span class="eff">
 														<span class="eff-name">{attrLabel(e.attr)}</span>
-														{e.value ? <b class="eff-val">{e.value}</b> : null}
+														{e.value ? <b class="eff-val">{indulgenceText(e.value)}</b> : null}
 													</span>
 												))
 											) : (
@@ -329,11 +362,11 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 												class="lic"
 												style={`--lic:${licOf(t.tier)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
 											>
-												{t.tier}
+												{licLabel(t.tier)}
 												<i class="lic-icon" aria-hidden="true" />
 											</span>
 										) : (
-											t.tier
+											licLabel(t.tier)
 										)}
 									</th>
 									<td>

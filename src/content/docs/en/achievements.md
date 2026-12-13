@@ -75,7 +75,7 @@ The game has **31 achievements**, in four groups.
 		</div>
 		<div id="pm-content" hidden>
 			<p class="plot-desc" id="pm-desc"></p>
-			<div class="plot-btns"><button type="button" id="pm-close">关闭</button></div>
+			<div class="plot-btns"><button type="button" id="pm-close">Close</button></div>
 		</div>
 	</div>
 </div>

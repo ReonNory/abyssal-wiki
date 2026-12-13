@@ -70,7 +70,9 @@
   "en": "Max Awareness",
   "zh-Hant": "覺知上限"
  },
- "觉知条直接上涨一个档位": {},
+ "觉知条直接上涨一个档位": {
+  "en": "The Awareness bar rises by one full segment"
+ },
  "觉知污染抗性": {
   "en": "Awareness Taint Resistance",
   "zh-Hant": "覺知污染抗性"

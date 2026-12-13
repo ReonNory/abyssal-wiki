@@ -58,21 +58,22 @@ for v in loc.values():
         zh_index.setdefault(z, v)
 
 # 直接从本地化取的英文/繁中
+# 注意：merchant-pages.json 的 descZh 和 merchants.json 的不一定一样（缎白夫人就是两段不同文本），
+# 所以对**收集到的每个值**都试一次反查，而不是只查 merchants.json 的描述。
 loc_en = {}
 loc_hant = {}
-for x in merchants['items']:
-    d = (x.get('descZh') or '').strip()
-    if not d:
-        continue
-    row = zh_index.get(norm(d))
+
+
+def try_loc(v: str):
+    row = zh_index.get(norm(v))
     if not row:
-        continue
+        return
     en = norm(row.get('en') or '')
     hant = norm(row.get('zh-Hant') or '')
     if en:
-        loc_en[d] = en
+        loc_en.setdefault(v, en)
     if hant:
-        loc_hant[d] = hant
+        loc_hant.setdefault(v, hant)
 
 values = set()
 for name in ('merchants.json', 'merchant-pages.json', 'merchant-ores.json'):
@@ -106,6 +107,7 @@ for v in sorted(values):
     if '/' in v and '，' not in v and '。' not in v:  # 内部资源 key
         continue
     row = {}
+    try_loc(v)
     if v in loc_en:
         row['en'] = loc_en[v]
     elif v in MANUAL_EN:

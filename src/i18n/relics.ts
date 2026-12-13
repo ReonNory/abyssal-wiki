@@ -60,6 +60,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		title: 'Relics',
 		lede: (n) => `Relics give permanent bonuses once acquired. ${n} entries, grouped by the attribute they affect — several relics can stack on the same attribute.`,
 		noAttr: 'No attribute',
+		specialNoAttr: 'Special / no attribute',
 		cols: { bonus: 'Bonus', name: 'Relic', en: 'English', desc: 'Description' },
 		sectionTitle: 'By affected attribute',
 		ruleTitle: 'Notes',

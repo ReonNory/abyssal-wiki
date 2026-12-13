@@ -75,7 +75,7 @@ description: 游戏的成就列表，共 31 项。
 		</div>
 		<div id="pm-content" hidden>
 			<p class="plot-desc" id="pm-desc"></p>
-			<div class="plot-btns"><button type="button" id="pm-close">关闭</button></div>
+			<div class="plot-btns"><button type="button" id="pm-close">Fermer</button></div>
 		</div>
 	</div>
 </div>

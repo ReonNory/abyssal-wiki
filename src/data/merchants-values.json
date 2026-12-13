@@ -2,11 +2,15 @@
  "“茶商”卡玛拉·萨赫尼": {
   "zh-Hant": "「茶商」卡瑪拉·薩赫尼"
  },
+ "「茶商」卡瑪拉·薩赫尼": {
+  "zh-Hant": "「茶商」卡瑪拉·薩赫尼"
+ },
  "一位转而从事香水工艺的医师。": {
   "en": "A physician who turned to perfumery.",
   "zh-Hant": "一位轉而從事香水工藝的醫師。"
  },
  "一滴朱红": {
+  "en": "Vermilion Drop",
   "zh-Hant": "一滴朱紅"
  },
  "专门收购高度腐化矿石的客人。": {
@@ -24,6 +28,7 @@
   "zh-Hant": "你已經把寰椎交給奧利弗，由大圖書館研究，現在只需要等待結論。"
  },
  "侵入体清除工头": {
+  "en": "Intrusion Removal Foreman",
   "zh-Hant": "侵入體清除工頭"
  },
  "侵入體清除工頭": {
@@ -33,12 +38,15 @@
   "zh-Hant": "信鼠訓練師"
  },
  "信鼠训练师": {
+  "en": "Courier Rat Trainer",
   "zh-Hant": "信鼠訓練師"
  },
  "俯首石": {
+  "en": "Kneeling Stone",
   "zh-Hant": "俯首石"
  },
  "俱乐部供货人": {
+  "en": "Club Supplier",
   "zh-Hant": "俱樂部供貨人"
  },
  "俱樂部供貨人": {
@@ -51,12 +59,15 @@
   "zh-Hant": "其他客人"
  },
  "内贼": {
+  "en": "Inside Man",
   "zh-Hant": "內賊"
  },
  "冻土": {
+  "en": "Permafrost",
   "zh-Hant": "凍土"
  },
  "刚玉岩": {
+  "en": "Corundum Rock",
   "zh-Hant": "剛玉岩"
  },
  "前跛行者的徒弟。": {
@@ -68,24 +79,29 @@
   "zh-Hant": "前跛行者，有一些奇怪的礦石委託。"
  },
  "动石": {
+  "en": "Quickstone",
   "zh-Hant": "動石"
  },
  "卖书的放贷人": {
+  "en": "Book-selling Moneylender",
   "zh-Hant": "賣書的放貸人"
  },
  "卡玛拉": {
   "zh-Hant": "卡瑪拉"
  },
  "原生质": {
+  "en": "Protoplasm",
   "zh-Hant": "原生質"
  },
  "原矿商人": {
+  "en": "Ore Merchant",
   "zh-Hant": "原礦商人"
  },
  "収集家": {
   "zh-Hant": "収集家"
  },
  "告解石": {
+  "en": "Shrift Stone",
   "zh-Hant": "告解石"
  },
  "在失忆热疫情期间愈发活跃的放贷人，平日多以一名书商的身份出现。": {
@@ -96,15 +112,19 @@
   "zh-Hant": "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。"
  },
  "地蜡": {
+  "en": "Ozokerite",
   "zh-Hant": "地蠟"
  },
  "坚冰": {
+  "en": "Hard Ice",
   "zh-Hant": "堅冰"
  },
  "塔菲石": {
+  "en": "Taaffeite",
   "zh-Hant": "塔菲石"
  },
  "壑岩": {
+  "en": "Chasmstone",
   "zh-Hant": "壑岩"
  },
  "外形似孩童般的陶質偶像，質地粗糙，表面殘留少量燒製痕跡。據信出自紅陶文明早期，用作某種祭祀或煉金儀式。雖然沒有明確用途，但仍被部分收藏家視為不祥之物。": {
@@ -119,27 +139,33 @@
   "zh-Hant": "大圖書館的顏料師，需要各類染色礦石。"
  },
  "大图书馆颜料师": {
+  "en": "Great Library Pigment Master",
   "zh-Hant": "大圖書館顏料師"
  },
  "大圖書館顏料師": {
   "zh-Hant": "大圖書館顏料師"
  },
  "大师执照": {
+  "en": "Master Licence",
   "zh-Hant": "大師執照"
  },
  "大理石": {
+  "en": "Marble",
   "zh-Hant": "大理石"
  },
  "天穹水晶": {
+  "en": "Firmament Crystal",
   "zh-Hant": "天穹水晶"
  },
  "奇怪的肉": {
+  "en": "Peculiar Flesh",
   "zh-Hant": "奇怪的肉"
  },
  "奥利弗": {
   "zh-Hant": "奧利弗"
  },
  "奥利弗，遗物收购人": {
+  "en": "Oliver, Relic Buyer",
   "zh-Hant": "奧利弗，遺物收購人"
  },
  "奧利弗，遺物收購人": {
@@ -153,33 +179,40 @@
   "zh-Hant": "姐姐在大圖書館的同事。"
  },
  "委托人": {
+  "en": "Client",
   "zh-Hant": "委託人"
  },
  "威廉明娜": {
   "zh-Hant": "威廉明娜"
  },
  "威廉明娜，寰茵目录长": {
+  "en": "Wilhelmina, Catalog Master of Vasternity",
   "zh-Hant": "威廉明娜，寰茵目錄長"
  },
  "威廉明娜，寰茵目錄長": {
   "zh-Hant": "威廉明娜，寰茵目錄長"
  },
  "孔雀石": {
+  "en": "Malachite",
   "zh-Hant": "孔雀石"
  },
  "宝石饲育者": {
+  "en": "Gem Breeder",
   "zh-Hant": "寶石飼育者"
  },
  "寰茵之皮": {
+  "en": "Vasternity Hide",
   "zh-Hant": "寰茵之皮"
  },
  "寶石飼育者": {
   "zh-Hant": "寶石飼育者"
  },
  "尖晶石": {
+  "en": "Spinel",
   "zh-Hant": "尖晶石"
  },
  "帕帕拉恰": {
+  "en": "Padparadscha",
   "zh-Hant": "帕帕拉恰"
  },
  "幫抱匣人準備一塊帶有腐化的礦石，品質須達到優良以上，分量不能太輕。": {
@@ -190,24 +223,29 @@
   "zh-Hant": "開爾文父子石化的攝影師，對礦石中出現的異象很感興趣。"
  },
  "开尔文石": {
+  "en": "Kelvinite",
   "zh-Hant": "開爾文石"
  },
  "异象研究者": {
+  "en": "Anomaly Researcher",
   "zh-Hant": "異象研究者"
  },
  "從礦石中挖出一枚標識物·I，交給威廉明娜。": {
   "zh-Hant": "從礦石中挖出一枚標識物·I，交給威廉明娜。"
  },
  "抱匣人": {
+  "en": "The Case Bearer",
   "zh-Hant": "抱匣人"
  },
  "拍下二樓的侵入體，把照片帶給異象研究者。": {
   "zh-Hant": "拍下二樓的侵入體，把照片帶給異象研究者。"
  },
  "摩根石": {
+  "en": "Morganite",
   "zh-Hant": "摩根石"
  },
  "收藏家": {
+  "en": "Collector",
   "zh-Hant": "收藏家"
  },
  "收购加工后的各种矿石，价格公道。": {
@@ -215,60 +253,76 @@
   "zh-Hant": "收購加工後的各種礦石，價格公道。"
  },
  "收购商": {
+  "en": "Buyer",
   "zh-Hant": "收購商"
  },
  "放贷人": {
   "zh-Hant": "放貸人"
  },
  "断代刚玉": {
+  "en": "Pre-Epoch Corundum",
   "zh-Hant": "斷代剛玉"
  },
  "方柱石": {
+  "en": "Scapolite",
   "zh-Hant": "方柱石"
  },
  "星之垢": {
+  "en": "Stardross",
   "zh-Hant": "星之垢"
  },
  "星腔水晶": {
+  "en": "Starhollow Crystal",
   "zh-Hant": "星腔水晶"
  },
  "暮蓝石": {
+  "en": "Duskstone",
   "zh-Hant": "暮藍石"
  },
  "有了水晶執照，就能向考古學者購買小粒原石了。要是碰上從舊礦權範圍裡挖出來的礦料，也值得看一看。": {
   "zh-Hant": "有了水晶執照，就能向考古學者購買小粒原石了。要是碰上從舊礦權範圍裡挖出來的礦料，也值得看一看。"
  },
  "朱砂": {
+  "en": "Cinnabar",
   "zh-Hant": "硃砂"
  },
  "杂货商": {
+  "en": "Chandler",
   "zh-Hant": "雜貨商"
  },
  "梅森": {
   "zh-Hant": "梅森"
  },
  "梅森，工具商": {
+  "en": "Mason, Ironmonger",
   "zh-Hant": "梅森，工具商"
  },
  "棕玻璃块": {
+  "en": "Brown Cullet",
   "zh-Hant": "棕玻璃塊"
  },
  "橄榄岩": {
+  "en": "Peridotite",
   "zh-Hant": "橄欖岩"
  },
  "橄榄石": {
+  "en": "Peridot",
   "zh-Hant": "橄欖石"
  },
  "橙钻石": {
+  "en": "Orange Diamond",
   "zh-Hant": "橙鑽石"
  },
  "水兽香": {
+  "en": "Waterbeast Musk",
   "zh-Hant": "水獸香"
  },
  "水晶商人": {
+  "en": "Crystalmonger",
   "zh-Hant": "水晶商人"
  },
  "水晶执照": {
+  "en": "Quartz Licence",
   "zh-Hant": "水晶執照"
  },
  "水晶执照能买到考古学者的小粒原石了。要是碰上旧矿权里挖出来的料，也值得看一看。": {
@@ -276,100 +330,128 @@
   "zh-Hant": "有了水晶執照，就能向考古學者購買小粒原石了。要是碰上從舊礦權範圍裡挖出來的礦料，也值得看一看。"
  },
  "水硅钾锂石": {
-  "zh-Hant": "水硅鉀鋰石"
+  "en": "Poudretteite",
+  "zh-Hant": "水矽鉀鋰石"
  },
  "法顿霍姆上城区的有钱人，出于个人兴趣收藏各种矿石。\n\n他的资产中，最昂贵的是矿石收藏，第二昂贵的则是存放那些矿石的仓库。": {
   "en": "A wealthy person from the Upper District of Fathomholm, who collects various ores as a personal hobby.\nAmong his assets, the most expensive is his ore collection, and the second most expensive is the warehouse that stores those ores.",
   "zh-Hant": "法頓霍姆上城區的有錢人，出於個人興趣收藏各種礦石。\n他的資產中，最昂貴的是礦石收藏，第二昂貴的則是存放那些礦石的倉庫。"
  },
  "流形残余": {
+  "en": "Manifold Remnant",
   "zh-Hant": "流形殘餘"
  },
  "浪花石": {
+  "en": "Spumestone",
   "zh-Hant": "浪花石"
  },
  "海蓝宝石": {
+  "en": "Aquamarine",
   "zh-Hant": "海藍寶石"
  },
  "深渊之喉": {
+  "en": "Abyssmaw",
   "zh-Hant": "深淵之喉"
  },
  "清垢工": {
+  "en": "Pipe Descaler",
   "zh-Hant": "清垢工"
  },
  "火珊瑚": {
+  "en": "Fire Coral",
   "zh-Hant": "火珊瑚"
  },
  "灰白骨骼": {
+  "en": "Ashen Bone",
   "zh-Hant": "灰白骨骼"
  },
  "灰衣來客": {
   "zh-Hant": "灰衣來客"
  },
  "灰衣来客": {
+  "en": "Grey-Clad Visitor",
   "zh-Hant": "灰衣來客"
  },
  "烟晶": {
+  "en": "Smoky Quartz",
   "zh-Hant": "煙晶"
  },
  "焦油晶": {
+  "en": "Tarsugar",
   "zh-Hant": "焦油晶"
  },
  "片麻岩": {
+  "en": "Gneiss",
   "zh-Hant": "片麻岩"
  },
  "特許供貨代表": {
   "zh-Hant": "特許供貨代表"
  },
  "特许供货代表": {
+  "en": "Licensed Supply Agent",
   "zh-Hant": "特許供貨代表"
  },
  "玄武岩": {
+  "en": "Basalt",
   "zh-Hant": "玄武岩"
  },
  "玉石商人": {
+  "en": "Jademonger",
   "zh-Hant": "玉石商人"
  },
  "玛瑙": {
+  "en": "Agate",
   "zh-Hant": "瑪瑙"
  },
  "玫红碧玺": {
+  "en": "Rose-Pink Tourmaline",
   "zh-Hant": "玫紅碧璽"
  },
  "珊瑚岩": {
+  "en": "Coral Rock",
   "zh-Hant": "珊瑚岩"
  },
  "異象研究者": {
   "zh-Hant": "異象研究者"
  },
  "白水晶": {
+  "en": "Rock Crystal",
   "zh-Hant": "白水晶"
  },
  "白玉": {
+  "en": "White Jade",
   "zh-Hant": "白玉"
  },
  "白玻璃块": {
+  "en": "White Glass Block",
   "zh-Hant": "白玻璃塊"
  },
  "矢车菊蓝宝石": {
+  "en": "Cornflower Sapphire",
   "zh-Hant": "矢車菊藍寶石"
  },
  "石榴石": {
+  "en": "Garnet",
   "zh-Hant": "石榴石"
  },
  "石灰岩": {
+  "en": "Limestone",
   "zh-Hant": "石灰岩"
  },
  "石英岩": {
+  "en": "Quartzite",
   "zh-Hant": "石英岩"
  },
  "矿工代表": {
+  "en": "Miners' Delegate",
   "zh-Hant": "礦工代表"
  },
  "矿权继承人": {
+  "en": "Mining Rights Heiress",
   "zh-Hant": "礦權繼承人"
  },
  "矿物猎人": {
+  "en": "Mineral Hunter",
   "zh-Hant": "礦物獵人"
  },
  "矿物猎人退休前在开尔文父子公司跑货。跛行者活动范围以外的矿产几乎都由这家公司开采，他至今还和几位老同事有往来：付得起钱，就能托他们从公司的矿货里留出你要的那一种，次日送到物流窗口。偶尔，他也会带来名录之外的消息。": {
@@ -377,30 +459,39 @@
   "zh-Hant": "礦物獵人退休前在開爾文父子公司跑貨。跛行者活動範圍以外的礦產幾乎都由這家公司開採。他至今還和幾位老同事有往來，付得起錢，就能託他們從公司的礦貨裡留出你要的那一種，隔天送到物流窗口。偶爾，他也會帶來名錄之外的消息。"
  },
  "矿石收购商": {
+  "en": "Ore Buyer",
   "zh-Hant": "礦石收購商"
  },
  "砂岩": {
+  "en": "Sandstone",
   "zh-Hant": "砂岩"
  },
  "硅硼镁铝矿": {
-  "zh-Hant": "硅硼鎂鋁礦"
+  "en": "Grandidierite",
+  "zh-Hant": "矽硼鎂鋁礦"
  },
  "硅铍石": {
-  "zh-Hant": "硅鈹石"
+  "en": "Phenakite",
+  "zh-Hant": "矽鈹石"
  },
  "硼铝石": {
+  "en": "Jeremejevite",
   "zh-Hant": "硼鋁石"
  },
  "硼铝钙锆石": {
+  "en": "Painite",
   "zh-Hant": "硼鋁鈣鋯石"
  },
  "磁铁矿": {
+  "en": "Magnetite",
   "zh-Hant": "磁鐵礦"
  },
  "磷叶石": {
+  "en": "Phosphophyllite",
   "zh-Hant": "磷葉石"
  },
  "磷灰石": {
+  "en": "Apatite",
   "zh-Hant": "磷灰石"
  },
  "礦工代表": {
@@ -416,33 +507,43 @@
   "zh-Hant": "礦石收購商"
  },
  "祖母绿": {
+  "en": "Emerald",
   "zh-Hant": "祖母綠"
  },
  "祖母绿执照": {
+  "en": "Emerald Licence",
   "zh-Hant": "祖母綠執照"
  },
  "科巴脂": {
-  "zh-Hant": "科巴脂"
+  "en": "Copal",
+  "zh-Hant": "柯巴脂"
  },
  "第三城合金": {
+  "en": "Third-City Alloy",
   "zh-Hant": "第三城合金"
  },
  "第三城鎏晶": {
+  "en": "Third City Gilt",
   "zh-Hant": "第三城鎏晶"
  },
  "第二城琥珀": {
+  "en": "Second-City Amber",
   "zh-Hant": "第二城琥珀"
  },
  "粉色钻石": {
+  "en": "Pink Diamond",
   "zh-Hant": "粉色鑽石"
  },
  "紫水晶": {
+  "en": "Amethyst",
   "zh-Hant": "紫水晶"
  },
  "紫牙乌": {
+  "en": "Rhodolite",
   "zh-Hant": "紫牙烏"
  },
  "紫玻璃块": {
+  "en": "Purple Cullet",
   "zh-Hant": "紫玻璃塊"
  },
  "緞白夫人": {
@@ -452,36 +553,47 @@
   "zh-Hant": "緞白夫人代一位不願留名的上城區客人訂製的飾品。須以鐵為主體金屬，主石選用品質普通以上的靜默石，飾品種類與切法不限。"
  },
  "红宝石": {
+  "en": "Ruby",
   "zh-Hant": "紅寶石"
  },
  "红宝石执照": {
+  "en": "Ruby Licence",
   "zh-Hant": "紅寶石執照"
  },
  "红玻璃块": {
+  "en": "Red Cullet",
   "zh-Hant": "紅玻璃塊"
  },
  "红翡": {
+  "en": "Red Jadeite",
   "zh-Hant": "紅翡"
  },
  "红色绿柱石": {
+  "en": "Red Beryl",
   "zh-Hant": "紅色綠柱石"
  },
  "红钻石": {
+  "en": "Red Diamond",
   "zh-Hant": "紅鑽石"
  },
  "绿松石": {
+  "en": "Turquoise",
   "zh-Hant": "綠松石"
  },
  "绿玻璃块": {
+  "en": "Green Cullet",
   "zh-Hant": "綠玻璃塊"
  },
  "绿碧玺": {
+  "en": "Verdelite",
   "zh-Hant": "綠碧璽"
  },
  "绿钻石": {
+  "en": "Green Diamond",
   "zh-Hant": "綠鑽石"
  },
  "缎白夫人": {
+  "en": "Satin-White Lady",
   "zh-Hant": "緞白夫人"
  },
  "缎白夫人代一位不愿留名的上城区客人订制的饰品。须以铁为主体金属，主石选用普通及以上品质的静默石，饰品种类与切法不限。": {
@@ -489,195 +601,255 @@
   "zh-Hant": "緞白夫人代一位不願留名的上城區客人訂製的飾品。須以鐵為主體金屬，主石選用品質普通以上的靜默石，飾品種類與切法不限。"
  },
  "缎白夫人是上城区某些贵族沙龙的礼仪顾问，她带来的委托往往来自那些不愿在朱红馆留下姓名、却仍需要珠宝维持体面、或完成某场社交交易的人。": {
+  "en": "Satin-White Lady is an etiquette consultant for noble salons in the Upper District. She often brings commissions from people who would rather keep their names out of Vermilion House’s records but need jewellery to keep up appearances or seal a social bargain.",
   "zh-Hant": "緞白夫人是上城區某些貴族沙龍的禮儀顧問，她帶來的委託往往來自那些不願在朱紅館留下姓名、卻仍需要珠寶維持體面、或完成某場社交交易的人。"
  },
  "翠榴石": {
+  "en": "Demantoid",
   "zh-Hant": "翠榴石"
  },
  "翡翠": {
+  "en": "Jadeite",
   "zh-Hant": "翡翠"
  },
  "考古学者": {
+  "en": "Archaeologist",
   "zh-Hant": "考古學者"
  },
  "考古學者": {
   "zh-Hant": "考古學者"
  },
  "胎铁": {
+  "en": "Unborn Iron",
   "zh-Hant": "胎鐵"
  },
  "腐泥": {
+  "en": "Sapropel",
   "zh-Hant": "腐泥"
  },
  "自備一顆齋戒石作為主石，替香水大師訂製一條項鍊。": {
   "zh-Hant": "自備一顆齋戒石作為主石，替香水大師訂製一條項鍊。"
  },
  "自然金": {
+  "en": "Native Gold",
   "zh-Hant": "自然金"
  },
  "自然银": {
+  "en": "Native Silver",
   "zh-Hant": "自然銀"
  },
  "花岗岩": {
+  "en": "Granite",
   "zh-Hant": "花崗岩"
  },
  "苍青骨骼": {
+  "en": "Glaucous Bone",
   "zh-Hant": "蒼青骨骼"
  },
  "莱因霍尔德": {
   "zh-Hant": "萊因霍爾德"
  },
  "莱因霍尔德，前跛行者": {
+  "en": "Reinhold, Former Limper",
+  "zh-Hant": "萊因霍爾德，前跛行者"
+ },
+ "萊因霍爾德，前跛行者": {
   "zh-Hant": "萊因霍爾德，前跛行者"
  },
  "萤石": {
+  "en": "Fluorite",
   "zh-Hant": "螢石"
  },
  "蓝宝石": {
+  "en": "Sapphire",
   "zh-Hant": "藍寶石"
  },
  "蓝宝石执照": {
+  "en": "Sapphire Licence",
   "zh-Hant": "藍寶石執照"
  },
  "蓝方石": {
+  "en": "Hauyne",
   "zh-Hant": "藍方石"
  },
  "蓝玻璃块": {
+  "en": "Blue Cullet",
   "zh-Hant": "藍玻璃塊"
  },
  "蓝珊瑚": {
+  "en": "Blue Coral",
   "zh-Hant": "藍珊瑚"
  },
  "蓝硼铝镁钙石": {
+  "en": "Serendibite",
   "zh-Hant": "藍硼鋁鎂鈣石"
  },
  "蓝钻石": {
+  "en": "Blue Diamond",
   "zh-Hant": "藍鑽石"
  },
  "蓝锆石": {
+  "en": "Blue Zircon",
   "zh-Hant": "藍鋯石"
  },
  "蓝锥石": {
+  "en": "Benitoite",
   "zh-Hant": "藍錐石"
  },
  "蓝食色者": {
+  "en": "Blue Chromophage",
   "zh-Hant": "藍食色者"
  },
  "蛇纹岩": {
+  "en": "Serpentinite",
   "zh-Hant": "蛇紋岩"
  },
  "蜕壳岩": {
+  "en": "Moultstone",
   "zh-Hant": "蛻殼岩"
  },
  "血珀": {
+  "en": "Blood Amber",
   "zh-Hant": "血珀"
  },
  "识宫青": {
+  "en": "Shrine Teal",
   "zh-Hant": "識宮青"
  },
  "賣書的放貸人": {
   "zh-Hant": "賣書的放貸人"
  },
  "贵族黄玉": {
+  "en": "Imperial Topaz",
   "zh-Hant": "貴族黃玉"
  },
  "通气管样本中间人": {
+  "en": "Snorkel Sample Broker",
   "zh-Hant": "通氣管樣本中間人"
  },
  "通氣管樣本中間人": {
   "zh-Hant": "通氣管樣本中間人"
  },
  "金执照": {
+  "en": "Gold Licence",
   "zh-Hant": "金執照"
  },
  "金红石": {
+  "en": "Rutile",
   "zh-Hant": "金紅石"
  },
  "金绿宝石": {
+  "en": "Chrysoberyl",
   "zh-Hant": "金綠寶石"
  },
  "金色锆石": {
+  "en": "Golden Zircon",
   "zh-Hant": "金色鋯石"
  },
  "鉱石買取商": {
   "zh-Hant": "鉱石買取商"
  },
  "钴尖晶石": {
+  "en": "Cobalt Spinel",
   "zh-Hant": "鈷尖晶石"
  },
  "钻石": {
+  "en": "Diamond",
   "zh-Hant": "鑽石"
  },
  "钻石执照": {
+  "en": "Diamond Licence",
   "zh-Hant": "鑽石執照"
  },
  "铂金": {
+  "en": "Platinum",
   "zh-Hant": "鉑金"
  },
  "铅王泪": {
+  "en": "Lead King's Tear",
   "zh-Hant": "鉛王淚"
  },
  "铍镁晶石": {
+  "en": "Musgravite",
   "zh-Hant": "鈹鎂晶石"
  },
  "铜执照": {
+  "en": "Copper Licence",
   "zh-Hant": "銅執照"
  },
  "铬透辉石": {
+  "en": "Chrome Diopside",
   "zh-Hant": "鉻透輝石"
  },
  "银执照": {
+  "en": "Silver Licence",
   "zh-Hant": "銀執照"
  },
  "锰铝榴石": {
+  "en": "Spessartine",
   "zh-Hant": "錳鋁榴石"
  },
  "雄黄": {
+  "en": "Realgar",
   "zh-Hant": "雄黃"
  },
  "集市商人": {
+  "en": "Terracotta Trader",
   "zh-Hant": "集市商人"
  },
  "霓蓝碧玺": {
+  "en": "Neon-blue Tourmaline",
   "zh-Hant": "霓藍碧璽"
  },
  "青金石": {
+  "en": "Lapis Lazuli",
   "zh-Hant": "青金石"
  },
  "页岩": {
+  "en": "Shale",
   "zh-Hant": "頁岩"
  },
  "香水大师": {
+  "en": "Master Perfumer",
   "zh-Hant": "香水大師"
  },
  "香水大師": {
   "zh-Hant": "香水大師"
  },
  "鳞粉结晶": {
+  "en": "Mothscale Crystal",
   "zh-Hant": "鱗粉結晶"
  },
  "鸽血红宝石": {
+  "en": "Pigeon’s Blood Ruby",
   "zh-Hant": "鴿血紅寶石"
  },
  "黄水晶": {
+  "en": "Citrine",
   "zh-Hant": "黃水晶"
  },
  "黄玉": {
+  "en": "Topaz",
   "zh-Hant": "黃玉"
  },
  "黄玻璃块": {
+  "en": "Yellow Cullet",
   "zh-Hant": "黃玻璃塊"
  },
  "黄铁矿": {
+  "en": "Pyrite",
   "zh-Hant": "黃鐵礦"
  },
  "黑曜石": {
+  "en": "Obsidian",
   "zh-Hant": "黑曜石"
  },
  "黑玉": {
+  "en": "Jet",
   "zh-Hant": "黑玉"
  },
  "黑石": {
+  "en": "Blackstone",
   "zh-Hant": "黑石"
  }
 }
