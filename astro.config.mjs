@@ -37,6 +37,7 @@ export default defineConfig({
 						{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
 						{ label: '矿物猎人', translations: { en: 'Mineral hunter' }, link: '/hunts' },
 						{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
+						{ label: '术语对照', translations: { en: 'Terminology' }, link: '/terms' },
 						{ slug: 'start-here' },
 						{ slug: 'changelog' },
 					],

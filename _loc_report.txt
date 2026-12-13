@@ -1,0 +1,174 @@
+合并条目数: 6795
+CSV 表头: ['key', 'source', 'target']
+
+=== 各语言非空条目数 ===
+  en       6795
+  zh       6795
+  zh-Hant  6795
+  pt-BR    6795
+  es       6795
+  de       6795
+  fr       6795
+  ja       6795
+  ko       6795
+  ru       6795
+
+10 种语言都有的条目: 6795
+
+=== 样例（中文条目 + 各语言）===
+--- /23E98C0180C7A13E5DA58917FAD5EF14
+    en       Round Brilliant Cut
+    zh       圆形明亮式切割法
+    zh-Hant  圓形明亮式切割法
+    pt-BR    Corte Brilhante Redondo
+    es       Talla brillante redonda
+    de       Runder Brillantschliff
+    fr       Taille brillant rond
+    ja       ラウンドブリリアントカット
+    ko       라운드 브릴리언트 컷
+    ru       Круглая бриллиантовая огранка
+--- /EBC3D69C4F3E2AACB72CCD89B4F7543F
+    en       Round Brilliant Cut
+    zh       圆形明亮式切割法
+    zh-Hant  圓形明亮式切割法
+    pt-BR    Corte Brilhante Redondo
+    es       Talla brillante redonda
+    de       Runder Brillantschliff
+    fr       Taille brillant rond
+    ja       ラウンドブリリアントカット
+    ko       라운드 브릴리언트 컷
+    ru       Круглая бриллиантовая огранка
+--- /633D87F941C5CA21AB24938F5ADAA059
+    en       Spinel
+    zh       尖晶石
+    zh-Hant  尖晶石
+    pt-BR    Espinélio
+    es       Espinela
+    de       Spinell
+    fr       Spinelle
+    ja       スピネル
+    ko       스피넬
+    ru       Шпинель
+--- /6F7A058E4F46A4FCEE6144A249A76E91
+    en       Spinel
+    zh       尖晶石
+    zh-Hant  尖晶石
+    pt-BR    Espinélio
+    es       Espinela
+    de       Spinell
+    fr       Spinelle
+    ja       スピネル
+    ko       스피넬
+    ru       Шпинель
+--- /E3C398654227A07E27F6AEB4542EEF4F
+    en       Spinel
+    zh       尖晶石
+    zh-Hant  尖晶石
+    pt-BR    Espinélio
+    es       Espinela
+    de       Spinell
+    fr       Spinelle
+    ja       スピネル
+    ko       스피넬
+    ru       Шпинель
+--- /50C4B3834D9DBAB307BC0DB5EEA7DAE2
+    en       Ore Tool Use Speed
+    zh       矿石工具使用速度
+    zh-Hant  礦石工具使用速度
+    pt-BR    Velocidade de Uso das Ferramentas de Minério
+    es       Velocidad de trabajo de las herramientas de procesamiento de menas
+    de       Arbeitstempo (Erzwerkzeuge)
+    fr       Vitesse d'utilisation des outils de traitement du minerai
+    ja       鉱石加工工具の使用速度
+    ko       광석 도구 사용 속도
+    ru       Скорость использования инструмента для руды
+--- /2CE563264F72E8BA7A0E2A8D154ED0F1
+    en       Amethyst
+    zh       紫水晶
+    zh-Hant  紫水晶
+    pt-BR    Ametista
+    es       Amatista
+    de       Amethyst
+    fr       Améthyste
+    ja       アメジスト
+    ko       자수정
+    ru       Аметист
+--- /83CA7B61461CD1F78F148B9BA8F2DF73
+    en       Amethyst
+    zh       紫水晶
+    zh-Hant  紫水晶
+    pt-BR    Ametista
+    es       Amatista
+    de       Amethyst
+    fr       Améthyste
+    ja       紫水晶
+    ko       자수정
+    ru       Аметист
+--- /B62E210C40C9627385E54CA7EBA01A19
+    en       Amethyst
+    zh       紫水晶
+    zh-Hant  紫水晶
+    pt-BR    Ametista
+    es       Amatista
+    de       Amethyst
+    fr       Améthyste
+    ja       アメジスト
+    ko       자수정
+    ru       Аметист
+--- /D7A7146A482639DA8529F6BF933F2D15
+    en       Amethyst
+    zh       紫水晶
+    zh-Hant  紫水晶
+    pt-BR    Ametista
+    es       Amatista
+    de       Amethyst
+    fr       Améthyste
+    ja       アメジスト
+    ko       자수정
+    ru       Аметист
+--- /665C04324B20D8E90A7428A9510AA21C
+    en       Diamond
+    zh       钻石
+    zh-Hant  鑽石
+    pt-BR    Diamante
+    es       Diamante
+    de       Diamant
+    fr       Diamant
+    ja       ダイヤモンド
+    ko       다이아몬드
+    ru       Алмаз
+--- /A36E930E46EC0D9EC74E12B4ED12A8E5
+    en       Diamond
+    zh       钻石
+    zh-Hant  鑽石
+    pt-BR    Diamante
+    es       diamante
+    de       Diamant
+    fr       Diamant
+    ja       ダイヤモンド
+    ko       다이아몬드
+    ru       Алмаз
+--- /B3AE7AA04244C30C6D00B9BF123F57E0
+    en       Diamond
+    zh       钻石
+    zh-Hant  鑽石
+    pt-BR    Diamante
+    es       diamante
+    de       Diamant
+    fr       Diamant
+    ja       ダイヤモンド
+    ko       다이아몬드
+    ru       алмаз
+--- DT_MineralMaterial/MotherOfCorruption_Name
+    en       Mother of Corruption
+    zh       腐化之母
+    zh-Hant  腐化之母
+    pt-BR    Mãe da Corrupção
+    es       Madre de la corrupción
+    de       Mutter der Verderbnis
+    fr       Mère de la corruption
+    ja       腐化の母
+    ko       부패의 어머니
+    ru       Мать порчи
+
+输出: F:\wiki\src\data\localization.json  (4537 KB)
