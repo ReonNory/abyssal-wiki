@@ -1,0 +1,1578 @@
+{
+ "三步成王": {
+  "descs": {
+   "de": "Ein Manuskript des Irren Blake, der behauptet, der Mensch könne in nur drei Schritten ewig werden.",
+   "en": "A manuscript left by Blake the Madman, claiming that humans need only three steps to become eternal.",
+   "es": "Manuscrito que dejó Blake el Loco. Afirma que a la humanidad le bastan tres pasos para volverse eterna.",
+   "fr": "Manuscrit laissé par Blake le Fou, selon lequel il suffirait de trois étapes pour que l'humanité devienne éternelle.",
+   "ja": "狂人ブレイクが残した手稿。人が永遠の存在となるには、わずか三つの手順を踏めばよいと説く。",
+   "ko": "광인 블레이크가 남긴 원고. 인간이 영원한 존재가 되는 데는 단 세 단계면 충분하다고 주장한다.",
+   "pt-BR": "Um manuscrito deixado por Blake, o Louco, que afirma serem necessários apenas três passos para que a humanidade se torne eterna.",
+   "ru": "Рукопись безумца Блэка, утверждающего, что человеку достаточно трёх шагов, чтобы стать вечным.",
+   "zh-Hant": "狂人布萊克留下的手稿，聲稱人類成為永恆只需三個步驟。"
+  },
+  "names": {
+   "de": "In drei Schritten zum König",
+   "en": "Three Steps to the Throne",
+   "es": "Tres pasos hacia el trono",
+   "fr": "Trois étapes pour devenir roi",
+   "ja": "『王になるための三つの手順』",
+   "ko": "왕이 되는 세 단계",
+   "pt-BR": "Três Passos para o Trono",
+   "ru": "«Три шага к трону»",
+   "zh-Hant": "三步成王"
+  }
+ },
+ "三沸黑茶": {
+  "descs": {
+   "de": "Dreimaliges Aufkochen bringt unterschiedliche Aromen hervor: Beim ersten Mal duftet es nach Blumen, beim zweiten nach Blut, beim dritten entfaltet sich ein vollmundiges Pilzaroma.",
+   "en": "Three boils produce different flavours: the first brings a floral fragrance, the second a taste of blood, and the third a rich fungal aroma.",
+   "es": "Cada uno de los tres hervores aporta un sabor distinto: el primero, un aroma floral; el segundo, un sabor a sangre; el tercero, un aroma intenso y redondo a hongos.",
+   "fr": "Trois ébullitions donnent trois saveurs différentes : la première est florale, la deuxième a un goût de sang, et la troisième révèle un riche arôme de champignon.",
+   "ja": "三度沸かすうちに風味が変わる。一度目は花の香り、二度目は血生臭さ、三度目は菌類の芳醇な香りが立つ。",
+   "ko": "세 번 끓일 때마다 다른 향이 난다. 첫 번째는 꽃향기, 두 번째는 피비린내, 세 번째는 깊고 진한 균류 향이 우러난다.",
+   "pt-BR": "Cada uma das três fervuras traz um sabor diferente: a primeira, um aroma floral; a segunda, um gosto de sangue; a terceira, um aroma encorpado de fungos.",
+   "ru": "Три кипячения дают разный вкус: первое — цветочный аромат, второе — привкус крови, третье — насыщенный грибной аромат.",
+   "zh-Hant": "三次煮沸會帶來不同的風味：第一沸是花香，第二沸帶有血腥味，第三沸則呈現醇厚的菌類香氣。"
+  },
+  "names": {
+   "de": "Dreimal aufgekochter Schwarztee",
+   "en": "Three-Boil Dark Tea",
+   "es": "Té oscuro de los tres hervores",
+   "fr": "Thé sombre aux trois ébullitions",
+   "ja": "三度煮出せる黒茶",
+   "ko": "세 번 끓일 수 있는 흑차",
+   "pt-BR": "Chá Preto de Três Fervuras",
+   "ru": "Чёрный чай тройного кипячения",
+   "zh-Hant": "三沸黑茶"
+  }
+ },
+ "九十二日茶": {
+  "descs": {
+   "de": "Starker Tee aus Zucker, Schnaps und Pilzkuchen. In Fathomholm ist er zum Jahresende ein traditionelles Familiengetränk. Meist wird gleich eine große Kanne gekocht und in eine Thermoskanne gefüllt, aus der man nach und nach trinkt.",
+   "en": "A strong tea brewed with sugar, strong liquor, and mushroom cakes, it is a traditional drink often enjoyed by Fathomholm families at the end of the year. Usually, a large pot is brewed at once and poured into a thermos to be sipped slowly.",
+   "es": "Té cargado preparado con azúcar, licor fuerte y torta de hongos. Es la bebida tradicional que las familias de Fathomholm toman a fin de año. Suele prepararse una tetera grande de una vez y se guarda en un termo para ir bebiéndolo poco a poco.",
+   "fr": "Un thé corsé préparé avec du sucre, de l’alcool fort et des galettes de champignons, que les familles de Fathomholm boivent traditionnellement en fin d’année. On en prépare souvent une grande théière d’un coup, puis on le verse dans un thermos pour le boire peu à peu.",
+   "ja": "砂糖、強い酒、菌餅で仕立てる濃い茶。ファゾムホルムの家庭で年末によく飲まれる伝統の飲み物だ。大きなやかんでまとめて煮出し、保温ポットに移して少しずつ飲むのが普通だ。",
+   "ko": "설탕과 독주, 균떡을 넣어 진하게 우린 차로, 패덤홀름의 가정에서 연말에 즐겨 마시는 전통 음료다. 보통 한 번에 큰 주전자로 한가득 끓여 보온병에 담아 두고 천천히 마신다.",
+   "pt-BR": "Um chá encorpado de açúcar, bebida destilada forte e bolos de cogumelo. É uma bebida tradicional das famílias de Fathomholm no fim do ano. Costuma-se preparar uma grande chaleira e guardar numa garrafa térmica para beber aos poucos.",
+   "ru": "Крепкий чай, приготовленный из сахара, крепкого алкоголя и грибных лепёшек, — традиционный напиток, который семьи Фатомхольма часто пьют в конце года. Обычно его варят большим чайником и наливают в термос, чтобы пить не спеша.",
+   "zh-Hant": "以糖、烈酒和菌餅調製的濃茶，是法頓霍姆家庭在年末常喝的傳統飲品。通常一次煮上一大壺，裝進保溫壺裡慢慢飲用。"
+  },
+  "names": {
+   "de": "92-Tage-Tee",
+   "en": "Ninety-Two-Day Tea",
+   "es": "Té de los noventa y dos días",
+   "fr": "Thé des quatre-vingt-douze jours",
+   "ja": "九十二日茶",
+   "ko": "92일 차",
+   "pt-BR": "Chá dos Noventa e Dois Dias",
+   "ru": "Чай «Девяносто два дня»",
+   "zh-Hant": "九十二日茶"
+  }
+ },
+ "信鼠训练手册": {
+  "descs": {
+   "de": "Das „Handbuch zur Ausbildung von Briefratten“ wurde 1768 verfasst, bevor die Kommunikation per Briefratte an Bedeutung verlor.",
+   "en": "The \"Courier Rat Training Manual\" was written in 1768, before courier rat communication had fallen into decline.",
+   "es": "El «Manual de entrenamiento de ratas mensajeras» se escribió en 1768, cuando las comunicaciones mediante estas ratas aún no habían decaído.",
+   "fr": "Le « Manuel de dressage des rats messagers » a été écrit en 1768, avant le déclin de ce moyen de communication.",
+   "ja": "『信鼠訓練マニュアル』は、信鼠による通信がまだ廃れていなかった1768年に書かれた。",
+   "ko": "『전서쥐 훈련 안내서』는 전서쥐 통신이 아직 쇠퇴하지 않았던 1768년에 쓰였다.",
+   "pt-BR": "O \"Manual de Treinamento de Ratos-Correio\" foi escrito em 1768, antes do declínio desse meio de comunicação.",
+   "ru": "«Руководство по дрессировке почтовых крыс» написано в 1768 году, когда крысиная почта ещё не пришла в упадок.",
+   "zh-Hant": "《信鼠訓練手冊》著於信鼠通訊仍未式微的1768年。"
+  },
+  "names": {
+   "de": "Handbuch zur Ausbildung von Briefratten",
+   "en": "Courier Rat Training Manual",
+   "es": "Manual de entrenamiento de ratas mensajeras",
+   "fr": "Manuel de dressage des rats messagers",
+   "ja": "『信鼠の訓練手引き』",
+   "ko": "전서쥐 훈련 안내서",
+   "pt-BR": "Manual de Treinamento de Ratos-Correio",
+   "ru": "«Руководство по дрессировке почтовых крыс»",
+   "zh-Hant": "信鼠訓練手冊"
+  }
+ },
+ "净化桩": {
+  "descs": {
+   "de": "Ein Einwegwerkzeug zum Entfernen von Verderbnis.\n\nStecke es in die Erzoberfläche und schlage dann mit einem Werkzeug auf einen beliebigen Reinigungspfahl, um die Reinigung auszulösen.\n\nDas Einstecken verursacht lokale Schäden am Erz. Zu harte Mineralien weisen den Pfahl ab. Mehrere Pfähle im selben Erzstück lösen eine Kettenreaktion aus.",
+   "en": "A single-use tool for removing corruption.\n\nInsert it into the ore’s surface, then strike any Purification Spike with a tool to trigger purification.\n\nInsertion causes local damage to the ore. It bounces off minerals that are too hard. Multiple spikes in the same piece of ore trigger a chain reaction.",
+   "es": "Herramienta de un solo uso para eliminar la corrupción.\r\n\r\nClávala en la superficie del mineral y golpea cualquiera de las estacas con una herramienta para activar la purificación.\r\n\r\nAl clavarla causas daños locales. Si el mineral es demasiado duro, la estaca rebota. Varias estacas clavadas en una misma pieza producen una reacción en cadena.",
+   "fr": "Un outil à usage unique pour éliminer la corruption.\n\nInsérez-le dans la surface du minerai, puis frappez n’importe quel pieu avec un outil pour déclencher la purification.\n\nL’insertion endommage localement le minerai. Le pieu rebondit sur les minéraux trop durs. Plusieurs pieux dans un même minerai produisent une réaction en chaîne.",
+   "ja": "腐化を取り除くための使い捨ての工具。\r\n\r\n鉱石の表面に差し込み、いずれか一つの浄化杭を工具で叩くと浄化が始まる。\r\n\r\n杭を差し込んだ箇所は損傷する。硬すぎる鉱物には弾かれる。同じ鉱石に複数の杭を差し込むと、浄化が連鎖する。",
+   "ko": "부패를 제거하는 일회용 도구입니다.\n\n광석 표면에 꽂은 후 도구로 정화 말뚝 중 하나를 치면 정화가 발동합니다.\n\n말뚝을 꽂으면 광석이 국소적으로 손상됩니다. 광물이 너무 단단하면 튕겨 나갑니다. 같은 광석에 꽂힌 여러 말뚝은 연쇄 효과를 일으킵니다.",
+   "pt-BR": "Uma ferramenta de uso único para eliminar corrupção.\n\nInsira-a na superfície do minério e bata com uma ferramenta em qualquer estaca de purificação para ativar o efeito.\n\nA inserção causa danos locais ao minério. Se o mineral for duro demais, a estaca ricocheteia. Várias estacas no mesmo minério produzem uma reação em cadeia.",
+   "ru": "Одноразовый инструмент для удаления порчи.\n\nВоткните его в поверхность руды, затем ударьте инструментом по любому очищающему колу, чтобы запустить очищение.\n\nУстановка повреждает руду в месте прокола. От слишком твёрдых минералов кол отскакивает. Несколько кольев в одном куске руды вызывают цепную реакцию.",
+   "zh-Hant": "用於滌除腐化的一次性工具。\n\n插入礦石表面後，用工具敲擊任一淨化樁即可觸發淨化。\n\n插入淨化樁時會對礦石造成局部破損。礦物過硬時會彈開。同一礦石上的數個淨化樁會產生連鎖效果。"
+  },
+  "names": {
+   "de": "Reinigungspfahl",
+   "en": "Purification Spike",
+   "es": "Estaca de purificación",
+   "fr": "Pieu de purification",
+   "ja": "浄化杭",
+   "ko": "정화 말뚝",
+   "pt-BR": "Estaca de Purificação",
+   "ru": "Очищающий кол",
+   "zh-Hant": "淨化樁"
+  }
+ },
+ "刚玉锯条": {
+  "descs": {
+   "en": "A saw blade with corundum grit set into the edge; cuts high-hardness gems but wears quickly.",
+   "zh-Hant": "刃口嵌著剛玉砂的鋸條，能切開高硬度的寶石，但磨損較快。"
+  },
+  "names": {
+   "en": "Corundum Saw Blade",
+   "zh-Hant": "剛玉鋸條"
+  }
+ },
+ "制作图纸：修补脂罐": {
+  "descs": {
+   "en": "Holding the blueprint lets you make repair grease canisters of the matching quality at the tool station, using ore that is mainly living tissue.",
+   "zh-Hant": "持有圖紙即可在工具站選用以生體組織為主的原礦，製作對應品質的修補脂罐。"
+  },
+  "names": {
+   "en": "Blueprint: Repair Grease Canister",
+   "zh-Hant": "製作圖紙：修補脂罐"
+  }
+ },
+ "制作图纸：刚玉锯条": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Corundum Saw Blade",
+   "zh-Hant": "製作圖紙：剛玉鋸條"
+  }
+ },
+ "制作图纸：大师锯条": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Master Saw Blade",
+   "zh-Hant": "製作圖紙：大師鋸條"
+  }
+ },
+ "制作图纸：安全炸药": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Safety Dynamite",
+   "zh-Hant": "製作圖紙：安全炸藥"
+  }
+ },
+ "制作图纸：扩容燃料罐": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Expanded Fuel Canister",
+   "zh-Hant": "製作圖紙：擴容燃料罐"
+  }
+ },
+ "制作图纸：扩容高温燃料罐": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Expanded High-Temperature Fuel Canister",
+   "zh-Hant": "製作圖紙：擴容高溫燃料罐"
+  }
+ },
+ "制作图纸：抑制剂液罐": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Inhibitor Canister",
+   "zh-Hant": "製作圖紙：抑制劑液罐"
+  }
+ },
+ "制作图纸：炸药": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Dynamite",
+   "zh-Hant": "製作圖紙：炸藥"
+  }
+ },
+ "制作图纸：燃料罐": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Fuel Canister",
+   "zh-Hant": "製作圖紙：燃料罐"
+  }
+ },
+ "制作图纸：精钢锯条": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Fine Steel Saw Blade",
+   "zh-Hant": "製作圖紙：精鋼鋸條"
+  }
+ },
+ "制作图纸：腐化接种针": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Corruption Inoculation Needle",
+   "zh-Hant": "製作圖紙：腐化接種針"
+  }
+ },
+ "制作图纸：透照仪核心-品质": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Fluoroscope Core - Quality",
+   "zh-Hant": "製作圖紙：透照儀核心-品質"
+  }
+ },
+ "制作图纸：透照仪核心-矿物类型": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Fluoroscope Core - Mineral Type",
+   "zh-Hant": "製作圖紙：透照儀核心-礦物類型"
+  }
+ },
+ "制作图纸：透照仪核心-破损度": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Fluoroscope Core - Damage",
+   "zh-Hant": "製作圖紙：透照儀核心-破損度"
+  }
+ },
+ "制作图纸：透照仪核心-颜色": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Fluoroscope Core - Color",
+   "zh-Hant": "製作圖紙：透照儀核心-顏色"
+  }
+ },
+ "制作图纸：酸液罐": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Acid Canister",
+   "zh-Hant": "製作圖紙：酸液罐"
+  }
+ },
+ "制作图纸：金刚石锯条": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Diamond Saw Blade",
+   "zh-Hant": "製作圖紙：金剛石鋸條"
+  }
+ },
+ "制作图纸：钢锯条": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Steel Saw Blade",
+   "zh-Hant": "製作圖紙：鋼鋸條"
+  }
+ },
+ "制作图纸：铁锯条": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Iron Saw Blade",
+   "zh-Hant": "製作圖紙：鐵鋸條"
+  }
+ },
+ "制作图纸：高温燃料罐": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: High-Temperature Fuel Canister",
+   "zh-Hant": "製作圖紙：高溫燃料罐"
+  }
+ },
+ "制作图纸：黑金刚锯条": {
+  "descs": {
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "en": "Blueprint: Black Diamond Saw Blade",
+   "zh-Hant": "製作圖紙：黑金剛鋸條"
+  }
+ },
+ "千木衣雪茄": {
+  "descs": {
+   "de": "Ein edles Genussmittel mit einem weißen Kreis als Markenzeichen auf der Schachtel. Das Deckblatt besteht aus getrockneten Blättern von Bäumen der Zweiten Stadt. Ein Tropfen Koba-Fett am Verschluss verfeinert den Geschmack.",
+   "en": "A luxury indulgence sold in a box bearing a white circle trademark. Dried leaves from Second City trees form the cigar wrapper, with a drop of Copal at the seal for flavour.",
+   "es": "Un puro de lujo cuya caja lleva una marca en forma de círculo blanco. La capa se hace con hojas secas de árboles de la Segunda Ciudad. Se pone una gota de copal en el cierre para darle sabor.",
+   "fr": "Un produit de luxe vendu dans une boîte frappée d’un cercle blanc, sa marque de fabrique. La cape du cigare est faite de feuilles séchées d’arbres de la Deuxième Cité. Une goutte de copal au niveau de la fermeture en rehausse la saveur.",
+   "ja": "白い円の商標が入った箱に収められた高級な葉巻。第二都市の高木の葉を乾かして外巻きにし、封じ目にコーパル樹脂を一滴垂らして風味を添えている。",
+   "ko": "상자에 흰색 원형 상표가 인쇄된 고급 기호품. 말린 제2도시의 교목 잎을 시가 겉잎으로 사용하고, 끝부분을 봉할 때 코팔 수지 한 방울을 떨어뜨려 풍미를 더했다.",
+   "pt-BR": "Um prazer de luxo vendido numa caixa com a marca de um círculo branco. Folhas secas das árvores da Segunda Cidade envolvem o charuto; uma gota de copal no fecho dá sabor.",
+   "ru": "Дорогой продукт для ценителей, на коробке — логотип в виде белого круга. Покровный лист сделан из высушенных листьев деревьев Второго города; капля кобского жира на конце добавляет аромата.",
+   "zh-Hant": "盒上印著白色圓圈商標的高級嗜好品。以烘乾的第二城喬木葉片作茄衣，封口處點上一滴科巴脂增添風味。"
+  },
+  "names": {
+   "de": "Tausendholzblatt-Zigarre",
+   "en": "Thousand-Coat Cigar",
+   "es": "Puro Mil Árboles",
+   "fr": "Cigare Mille-Écorces",
+   "ja": "千木衣の葉巻",
+   "ko": "천목의 시가",
+   "pt-BR": "Charuto de Mil Folhas",
+   "ru": "Сигара в листе Тысячелесья",
+   "zh-Hant": "千木衣雪茄"
+  }
+ },
+ "喷液装置": {
+  "descs": {
+   "de": "Kann mit verschiedenen Tanks bestückt werden, um Erz zu ätzen, Verderbnis zu hemmen und mehr.",
+   "en": "Load different canisters to acid-etch ore, suppress corruption, and more.",
+   "es": "Admite distintos depósitos de líquido para tratar el mineral con ácido, inhibir la corrupción y otros efectos.",
+   "fr": "Peut recevoir différentes cartouches pour attaquer le minerai à l’acide, freiner la corruption ou produire d’autres effets.",
+   "ja": "タンクを付け替えることで、鉱石を酸で侵食したり、腐化の広がりを抑えたりできる。",
+   "ko": "여러 종류의 액체 탱크를 장착해 광석에 산 부식이나 부패 억제 등의 효과를 줄 수 있다.",
+   "pt-BR": "Pode receber diferentes reservatórios para corroer o minério com ácido, suprimir corrupção e outros efeitos.",
+   "ru": "Можно устанавливать разные баллоны для кислотного травления руды, подавления порчи и других воздействий.",
+   "zh-Hant": "可裝載不同液罐，對礦石進行酸蝕、腐化抑制等處理。"
+  },
+  "names": {
+   "de": "Sprühvorrichtung",
+   "en": "Atomiser",
+   "es": "Dispositivo de pulverización",
+   "fr": "Pulvérisateur",
+   "ja": "スプレーデバイス",
+   "ko": "용액 분사 장치",
+   "pt-BR": "Atomizador",
+   "ru": "Распылитель",
+   "zh-Hant": "噴液裝置"
+  }
+ },
+ "噩梦酊剂": {
+  "descs": {
+   "de": "Ein Tropfen Blut von Vasternity.",
+   "en": "A drop of Vasternity's blood.",
+   "es": "Una gota de sangre de Vasternidad.",
+   "fr": "Une goutte de sang de Vasternité.",
+   "ja": "カンユインの血、一滴。",
+   "ko": "환인의 피 한 방울.",
+   "pt-BR": "Uma gota do sangue de Vasternity.",
+   "ru": "Капля крови Хуаньинь.",
+   "zh-Hant": "一滴寰茵的血。"
+  },
+  "names": {
+   "de": "Albtraumtinktur",
+   "en": "Nightmare Tincture",
+   "es": "Tintura de pesadillas",
+   "fr": "Teinture de cauchemar",
+   "ja": "悪夢のチンキ",
+   "ko": "악몽 팅크제",
+   "pt-BR": "Tintura de Pesadelo",
+   "ru": "Настойка кошмаров",
+   "zh-Hant": "噩夢酊劑"
+  }
+ },
+ "大师锯条": {
+  "descs": {
+   "en": "The ultimate cutting plan, with no drawbacks.",
+   "zh-Hant": "沒有缺點的終極切割方案。"
+  },
+  "names": {
+   "en": "Master Saw Blade",
+   "zh-Hant": "大師鋸條"
+  }
+ },
+ "安全炸药": {
+  "descs": {
+   "de": "Hochwertigerer Sprengstoff, der Explosionsschäden an Edelsteinen stark verringert.",
+   "en": "More advanced Dynamite that greatly reduces blast damage to gems.",
+   "es": "Dinamita más avanzada que reduce mucho el daño que la explosión causa a las gemas.",
+   "fr": "Explosif plus avancé qui réduit considérablement les dégâts infligés aux gemmes par l’explosion.",
+   "ja": "改良型の爆薬。爆発による宝石の損傷を大幅に抑える。",
+   "ko": "한층 고급인 폭약. 폭발로 보석이 입는 손상을 크게 줄인다.",
+   "pt-BR": "Uma dinamite mais avançada que reduz bastante os danos da explosão às gemas.",
+   "ru": "Усовершенствованная взрывчатка, значительно уменьшающая повреждение самоцветов при взрыве.",
+   "zh-Hant": "更高級的炸藥，大幅減少爆炸對寶石造成的損害。"
+  },
+  "names": {
+   "de": "Sicherheitssprengstoff",
+   "en": "Safety Dynamite",
+   "es": "Dinamita de seguridad",
+   "fr": "Explosif de sûreté",
+   "ja": "安全爆薬",
+   "ko": "안전 다이너마이트",
+   "pt-BR": "Dinamite Segura",
+   "ru": "Безопасная взрывчатка",
+   "zh-Hant": "安全炸藥"
+  }
+ },
+ "引擎闪电观测": {
+  "descs": {
+   "de": "Eine Broschüre, die unter Blitzbegeisterten kursiert. Verfasser unbekannt.",
+   "en": "A booklet passed around among lightning enthusiasts. Its author is unknown.",
+   "es": "Folleto que circula entre los entusiastas de los rayos. Se desconoce su autor.",
+   "fr": "Petite brochure d’auteur inconnu, qui circule parmi les passionnés d’éclairs.",
+   "ja": "稲妻に魅せられた人々の間で出回る小冊子。著者は不明。",
+   "ko": "번개에 열광하는 사람들 사이에서 도는 소책자. 저자가 누구인지는 알려져 있지 않다.",
+   "pt-BR": "Um livreto que circula entre entusiastas dos relâmpagos. Seu autor é desconhecido.",
+   "ru": "Брошюра неизвестного автора, распространённая среди страстных любителей молний.",
+   "zh-Hant": "流傳於閃電狂熱愛好者之間的小冊子，作者身分不詳。"
+  },
+  "names": {
+   "de": "Beobachtungen der Motorblitze",
+   "en": "Observations of Engine Lightning",
+   "es": "Observaciones de los relámpagos del motor",
+   "fr": "Observation des éclairs du moteur",
+   "ja": "『エンジンの稲妻観測』",
+   "ko": "엔진 번개 관측",
+   "pt-BR": "Observações dos Relâmpagos do Motor",
+   "ru": "«Наблюдения за молниями двигателя»",
+   "zh-Hant": "引擎閃電觀測"
+  }
+ },
+ "归乡": {
+  "descs": {
+   "de": "„Heimkehr“, ein Gedicht des Gelehrten Lyell von der Großen Bibliothek. Seit über hundert Jahren wird es zum Dröhnen des Stadtmotors vorgetragen.",
+   "en": "\"Homecoming\", a poem written by Lyle, a scholar of the Great Library. For over a hundred years, people have recited it to the rumble of the City Engine.",
+   "es": "«Regreso a casa», poema escrito por Lyle, estudioso de la Gran Biblioteca. Desde hace más de un siglo se recita al compás del estruendo del motor de la ciudad.",
+   "fr": "« Le Retour au pays », poème de Lyle, chercheur à la Grande Bibliothèque, est récité depuis plus d'un siècle au rythme du grondement du moteur de la ville.",
+   "ja": "大図書館の学者ライルが著した詩『帰郷』。以来百年以上にわたり、都市エンジンが轟くなかで朗読されてきた。",
+   "ko": "대도서관 학자 라일이 지은 시 「귀향」. 이후 백여 년 동안 도시 엔진의 굉음과 함께 줄곧 낭송되어 왔다.",
+   "pt-BR": "\"Regresso\", um poema escrito por Lyle, estudioso da Grande Biblioteca. Há mais de cem anos, seus versos são recitados ao som do rugido do Motor da Cidade.",
+   "ru": "«Возвращение домой» — поэма Лайла, учёного Великой библиотеки. Уже более ста лет её читают под грохот городского двигателя.",
+   "zh-Hant": "大圖書館學者萊爾寫下的詩歌《歸鄉》，此後百餘年，始終伴隨城市引擎的轟鳴被人誦讀。"
+  },
+  "names": {
+   "de": "Heimkehr",
+   "en": "Homecoming",
+   "es": "Regreso a casa",
+   "fr": "Retour au pays",
+   "ja": "『帰郷』",
+   "ko": "귀향",
+   "pt-BR": "Regresso",
+   "ru": "«Возвращение домой»",
+   "zh-Hant": "歸鄉"
+  }
+ },
+ "我们并不孤单·I": {
+  "descs": {
+   "de": "Eine Broschüre für ein breites Publikum, die einst für die Bürger von Fathomholm herausgegeben wurde. Auf dem Umschlag sind die Silhouetten einer Kuppel und hoher Bäume zu sehen.",
+   "en": "A popular pamphlet once distributed to the citizens of Fathomholm. Its cover bears the silhouette of a dome and tall trees.",
+   "es": "Un folleto divulgativo que se distribuyó en su día entre los ciudadanos de Fathomholm. En su portada figura la silueta de una cúpula y de altos árboles.",
+   "fr": "Une brochure de vulgarisation autrefois distribuée aux citoyens de Fathomholm. Sa couverture arbore la silhouette d'un dôme et de grands arbres.",
+   "ja": "かつてファゾムホルムの市民向けに刊行された、平易な小冊子。表紙にはドームとそびえ立つ木々のシルエットが刷られている。",
+   "ko": "한때 패덤홀름 시민들을 대상으로 발행된 대중 소책자. 표지에는 돔과 키 큰 교목의 실루엣이 인쇄되어 있다.",
+   "pt-BR": "Um folheto popular que já foi distribuído aos cidadãos de Fathomholm. A capa traz a silhueta de uma cúpula e de árvores altas.",
+   "ru": "Популярная брошюра, некогда издававшаяся для жителей Фатомхольма. На обложке изображены силуэты купола и высоких деревьев.",
+   "zh-Hant": "曾面向法頓霍姆市民發行的通俗小冊子。封面印有穹頂與高大喬木的剪影。"
+  },
+  "names": {
+   "de": "Wir sind nicht allein · I",
+   "en": "We Are Not Alone · I",
+   "es": "No estamos solos · I",
+   "fr": "Nous ne sommes pas seuls · I",
+   "ja": "『私たちは孤独ではない・I』",
+   "ko": "우리는 혼자가 아니다·I",
+   "pt-BR": "Não Estamos Sós I",
+   "ru": "«Мы не одни · I»",
+   "zh-Hant": "我們並不孤單·I"
+  }
+ },
+ "我们并不孤单·II": {
+  "descs": {
+   "de": "Der zweite Band von „Wir sind nicht allein“ dokumentiert die Erkundung der Zweiten Stadt und die anschließend veröffentlichten Forschungsergebnisse.",
+   "en": "The second volume of \"We Are Not Alone\" records a field expedition to the Second City and the research findings published afterwards.",
+   "es": "Segundo volumen de «No estamos solos». Recoge la exploración sobre el terreno de la Segunda Ciudad y los resultados de investigación que se publicaron después.",
+   "fr": "Deuxième volume de « Nous ne sommes pas seuls », consacré à l’exploration de la Deuxième Cité et aux résultats de recherche publiés ensuite.",
+   "ja": "『私たちは孤独ではない』の第二巻。第二都市の現地探査と、その後公開された研究結果を収めている。",
+   "ko": "『우리는 혼자가 아니다』의 제2권. 제2도시 현장 탐사와 그 뒤 공개된 연구 결과를 기록했다.",
+   "pt-BR": "O segundo volume de \"Não Estamos Sós\" relata uma expedição à Segunda Cidade e os resultados de pesquisa divulgados depois dela.",
+   "ru": "Второй том «Мы не одни» описывает полевую экспедицию во Второй город и результаты исследований, опубликованные после неё.",
+   "zh-Hant": "《我們並不孤單》的第二冊，記錄了對第二城的實地探索，以及隨後公開的研究結果。"
+  },
+  "names": {
+   "de": "Wir sind nicht allein · II",
+   "en": "We Are Not Alone · II",
+   "es": "No estamos solos · II",
+   "fr": "Nous ne sommes pas seuls · II",
+   "ja": "『私たちは孤独ではない・II』",
+   "ko": "우리는 혼자가 아니다·II",
+   "pt-BR": "Não Estamos Sós II",
+   "ru": "«Мы не одни · II»",
+   "zh-Hant": "我們並不孤單·II"
+  }
+ },
+ "手钻": {
+  "descs": {
+   "de": "Ein Werkzeug zum schnellen, präzisen Aufbrechen von Erzstrukturen. Härte- und Zähigkeitsmodus lassen sich jederzeit wechseln.",
+   "en": "A tool for breaking ore structures quickly and precisely. Switch between Hardness and Toughness modes at any time.",
+   "es": "Herramienta para romper la estructura del mineral con rapidez y precisión. Puedes alternar en todo momento entre el modo de dureza y el de tenacidad.",
+   "fr": "Un outil pour briser rapidement et précisément la structure du minerai. Alternez à tout moment entre les modes dureté et ténacité.",
+   "ja": "鉱石の構造を狙いどおりに素早く壊すための工具。硬度に対応するモードと靭度に対応するモードを、いつでも切り替えられる。",
+   "ko": "광석 구조를 빠르고 정밀하게 파괴하는 도구입니다. 경도 및 인성 처리 모드를 언제든 전환할 수 있습니다.",
+   "pt-BR": "Uma ferramenta que quebra a estrutura do minério com rapidez e precisão. Permite alternar a qualquer momento entre os modos de dureza e tenacidade.",
+   "ru": "Инструмент для быстрого и точного разрушения структуры руды. Режимы обработки по твёрдости и вязкости можно переключать в любой момент.",
+   "zh-Hant": "用於精確快速破壞礦石結構的工具，可隨時切換硬度、韌度處理模式。"
+  },
+  "names": {
+   "de": "Handbohrer",
+   "en": "Hand Drill",
+   "es": "Taladro de mano",
+   "fr": "Perceuse à main",
+   "ja": "ハンドドリル",
+   "ko": "핸드 드릴",
+   "pt-BR": "Furadeira Manual",
+   "ru": "Ручная дрель",
+   "zh-Hant": "手鑽"
+  }
+ },
+ "扩容燃料罐": {
+  "descs": {
+   "en": "A fuel canister for the fuel spray gun; once loaded it keeps the torch heating ore continuously.",
+   "zh-Hant": "與燃料噴槍配套的燃料罐，裝入後可供火槍持續加熱礦石。"
+  },
+  "names": {
+   "en": "Expanded Fuel Canister",
+   "zh-Hant": "擴容燃料罐"
+  }
+ },
+ "扩容高温燃料罐": {
+  "descs": {
+   "en": "A fuel canister for the fuel spray gun; once loaded it keeps the torch heating ore continuously.",
+   "zh-Hant": "與燃料噴槍配套的燃料罐，裝入後可供火槍持續加熱礦石。"
+  },
+  "names": {
+   "en": "Expanded High-Temperature Fuel Canister",
+   "zh-Hant": "擴容高溫燃料罐"
+  }
+ },
+ "抑制剂液罐": {
+  "descs": {
+   "en": "A canister for the liquid sprayer. It suppresses the spread of corruption but cannot reverse it.",
+   "zh-Hant": "用於噴液裝置的一種液罐。\n能抑制腐化的擴散，但不能逆轉腐化。"
+  },
+  "names": {
+   "en": "Inhibitor Canister",
+   "zh-Hant": "抑制劑液罐"
+  }
+ },
+ "抛光石": {
+  "descs": {
+   "de": "Reibe damit über das Erz, um Oberflächenschäden etwas zu mindern. Tiefere Schäden lassen sich damit nicht reparieren.",
+   "en": "Rub it back and forth over the ore's surface to take off some of the surface damage. It can do nothing for deeper damage.",
+   "es": "Frótala sobre el mineral para reducir los daños superficiales. No puede reparar daños profundos.",
+   "fr": "Frottez la surface du minerai pour atténuer ses dégâts superficiels. Les dégâts en profondeur ne peuvent pas être réparés ainsi.",
+   "ja": "鉱石の表面を前後にこすると、表面の損傷をある程度取り除ける。内部の深い損傷には効果がない。",
+   "ko": "광석 표면을 앞뒤로 문지르면 표면 손상을 어느 정도 줄일 수 있습니다. 깊은 곳의 손상에는 효과가 없습니다.",
+   "pt-BR": "Esfregue-a sobre o minério para reduzir um pouco os danos superficiais. Não repara danos profundos.",
+   "ru": "Трите поверхность руды возвратно-поступательными движениями, чтобы немного уменьшить поверхностные повреждения. Глубокие повреждения восстановить не удастся.",
+   "zh-Hant": "在礦石表面來回摩擦，能多少消除礦石表面的損傷。對深處的損傷無能為力。"
+  },
+  "names": {
+   "de": "Polierstein",
+   "en": "Polishing Stone",
+   "es": "Piedra de pulir",
+   "fr": "Pierre à polir",
+   "ja": "研磨石",
+   "ko": "연마석",
+   "pt-BR": "Pedra de Polimento",
+   "ru": "Полировальный камень",
+   "zh-Hant": "拋光石"
+  }
+ },
+ "无名歌谣考": {
+  "descs": {
+   "de": "„Untersuchung namenloser Lieder“ versammelt Kinderreime, Gassenlieder und Gutenachtverse, die einst in Fathomholm verbreitet waren, und geht ihrer Herkunft nach. Ein geheimnisvoller Kinderreim über die „Ersetzer“ ist in Zeiten des Amnesiefiebers wieder in aller Munde.",
+   "en": "\"A Study of Nameless Ballads\" collects many nursery rhymes, street songs, and bedtime poems that once circulated in Fathomholm, and examines their origins. Among them, a mysterious nursery rhyme about \"the Replacements\" has regained popularity amid the current outbreak of Lethe Fever.",
+   "es": "«Estudio sobre canciones populares anónimas» recoge canciones infantiles, coplas callejeras y poemas breves para antes de dormir que circularon en Fathomholm, e investiga sus orígenes. Entre ellos figura una inquietante canción infantil sobre «el Suplantador», que ha vuelto a popularizarse durante la epidemia de fiebre amnésica.",
+   "fr": "« Étude de chants anonymes » rassemble des comptines, des chansons de rue et de courts poèmes du soir autrefois connus à Fathomholm, et en examine les origines. L’une des comptines, qui évoque le mystérieux Remplaceur, connaît un regain de popularité alors que la fièvre amnésique se répand.",
+   "ja": "『無名歌謡考』は、かつてファゾムホルムで親しまれた童謡や街角の歌、寝る前の短い詩を集め、その由来を考証した一冊。「取って代わる者」を題材にした謎めいた童謡は、記憶喪失熱が広がる今、再び口ずさまれるようになった。",
+   "ko": "『무명가요고』는 패덤홀름에서 한때 전해지던 동요, 거리 노래, 잠자리 시를 모아 그 기원을 고증한 책이다. 그중 ‘대체자’에 관한 신비로운 동요 한 수가 실열병이 유행하는 요즘 다시금 널리 불리고 있다.",
+   "pt-BR": "\"Um Estudo das Baladas sem Nome\" reúne cantigas infantis, canções de rua e poemas de ninar que já circularam em Fathomholm, investigando suas origens. Uma cantiga misteriosa sobre \"os Substitutos\" voltou a se tornar popular em meio à atual epidemia da Febre do Esquecimento.",
+   "ru": "«Исследование безымянных песен» содержит несколько детских стишков, уличных песен и коротких стихотворений перед сном, которые когда-то были популярны в Фатомхольме, а также исследует их происхождение. Один из них, мистический стишок о «Заместителе», снова стал популярным на фоне эпидемии амнезической лихорадки.",
+   "zh-Hant": "《無名歌謠考》收錄了多首曾在法頓霍姆流傳的童謠、街巷歌與睡前短詩，並對它們的起源作出考證，其中一首有關「取代者」，神秘色彩濃厚的童謠，在失憶熱流行的當下重新流行起來。"
+  },
+  "names": {
+   "de": "Untersuchung namenloser Lieder",
+   "en": "A Study of Nameless Ballads",
+   "es": "Estudio de canciones populares anónimas",
+   "fr": "Étude de chants anonymes",
+   "ja": "無名歌謡考",
+   "ko": "무명가요고",
+   "pt-BR": "Um Estudo das Baladas sem Nome",
+   "ru": "Исследование безымянных песен",
+   "zh-Hant": "無名歌謠考"
+  }
+ },
+ "无头圣徒": {
+  "descs": {
+   "de": "Dieses Buch erzählt in Form von Fabeln vom Leben Eldriks, eines Heiligen des Organizismus.",
+   "en": "This book recounts the life of Eldrick, a saint of the Sensorium, through fables.",
+   "es": "Este libro relata en forma de parábola la vida de Eldric, santo del Culto del Órgano Consciente.",
+   "fr": "Ce livre raconte sous forme de parabole la vie d’Eldric, saint du Culte de la Connaissance des Organes.",
+   "ja": "識宮教の聖徒エルドリックの生涯を、寓話に仕立てた一冊。",
+   "ko": "식궁교 성인 엘드리크의 생애를 우화로 기록한 책.",
+   "pt-BR": "Este livro narra, em forma de fábulas, a vida de Eldrick, um santo do Sensório.",
+   "ru": "В этой книге в форме притч изложена жизнь Эльдрика, святого Культа Органознания.",
+   "zh-Hant": "此書以寓言形式記述了識宮教聖徒埃爾德里克的生平。"
+  },
+  "names": {
+   "de": "Der kopflose Heilige",
+   "en": "The Headless Saint",
+   "es": "El santo acéfalo",
+   "fr": "Le Saint sans tête",
+   "ja": "『首なき聖徒』",
+   "ko": "머리 없는 성인",
+   "pt-BR": "O Santo sem Cabeça",
+   "ru": "«Безглавый святой»",
+   "zh-Hant": "無頭聖徒"
+  }
+ },
+ "星纹冰酒": {
+  "descs": {
+   "de": "Gewürze werden schichtweise in einer durchsichtigen Eiskugel eingefroren. Während sie langsam schmilzt, entfalten sich die verschiedenen Düfte nacheinander.",
+   "en": "Spices are frozen in layers within a single clear sphere of ice. As it slowly melts, the different scents are released in turn.",
+   "es": "Las especias se congelan por capas en una sola esfera de hielo transparente. A medida que se derrite lentamente, los distintos aromas se liberan uno tras otro.",
+   "fr": "Des épices sont congelées en couches dans une sphère de glace transparente. À mesure qu’elle fond, les différents parfums se libèrent l’un après l’autre.",
+   "ja": "透明な氷の球の中に、香料を層状に凍らせたもの。氷がゆっくり溶けるにつれて、異なる香りが順に広がる。",
+   "ko": "커다란 투명 얼음 공 하나에 향신료를 층층이 넣어 얼렸다. 얼음이 천천히 녹으면서 서로 다른 향이 차례로 배어 나온다.",
+   "pt-BR": "Especiarias congeladas em camadas dentro de uma única esfera de gelo transparente. À medida que o gelo derrete, os aromas se desprendem um após outro.",
+   "ru": "Пряности слоями замораживают в прозрачном ледяном шаре. Он медленно тает, и ароматы раскрываются один за другим.",
+   "zh-Hant": "將香料分層凍結在一整顆透明冰球中。隨著冰球緩慢融化，不同的香味會依次釋放。"
+  },
+  "names": {
+   "de": "Sternmuster-Eiswein",
+   "en": "Star-Grain Icewine",
+   "es": "Vino de hielo estrellado",
+   "fr": "Vin glacé aux motifs étoilés",
+   "ja": "星紋アイスワイン",
+   "ko": "별무늬 얼음술",
+   "pt-BR": "Vinho Gelado Estelar",
+   "ru": "Ледяное вино «Звёздный узор»",
+   "zh-Hant": "星紋冰酒"
+  }
+ },
+ "普通修补脂罐": {
+  "descs": {
+   "en": "Used with the syringe.",
+   "zh-Hant": "用於注射器。"
+  },
+  "names": {
+   "en": "Basic Repair Grease Canister",
+   "zh-Hant": "普通修補脂罐"
+  }
+ },
+ "最后的跛行者·I": {
+  "descs": {
+   "de": "Die Hinkenden – ein Glaube, ein Beruf oder eine Lebensweise? Dieses halbdokumentarische Buch geht dieser Frage nach.",
+   "en": "The Limper: a faith, a profession, or a way of life? This semi-documentary attempts to answer that question.",
+   "es": "Ser un Cojo, ¿es cuestión de fe, un oficio o una forma de vida? Este libro, a medio camino entre el relato y el documental, intenta responder a esa pregunta.",
+   "fr": "Être un Boiteux, est-ce une foi, une profession ou un mode de vie ? Cet ouvrage à mi-chemin du récit et du documentaire tente de répondre à cette question.",
+   "ja": "跛行者とは、信仰か、職業か、それとも生き方か。実録を織り交ぜたこの本は、その問いに答えようとする。",
+   "ko": "절름발이란 신앙인가, 직업인가, 아니면 삶의 방식인가? 일부는 실화에 바탕을 둔 이 책은 그 물음에 답하고자 한다.",
+   "pt-BR": "Mancos: uma fé, uma profissão ou um modo de vida? Este livro semidocumental tenta responder a esta pergunta.",
+   "ru": "Кто такие хромоногие — приверженцы веры, представители профессии или те, кто избрал особый образ жизни? Эта полудокументальная книга пытается ответить на этот вопрос.",
+   "zh-Hant": "跛行者，是一種信仰，一種職業，還是一種生活方式？這本半紀實讀物試圖解答這一問題。"
+  },
+  "names": {
+   "de": "Der letzte Hinkende · I",
+   "en": "The Last Limper I",
+   "es": "El último cojo · I",
+   "fr": "Le Dernier Boiteux · I",
+   "ja": "『最後の跛行者・I』",
+   "ko": "마지막 절름발이·I",
+   "pt-BR": "O Último Manco I",
+   "ru": "«Последний хромоногий · I»",
+   "zh-Hant": "最後的跛行者·I"
+  }
+ },
+ "最后的跛行者·II": {
+  "descs": {
+   "de": "„Der letzte Hinkende · II“ erzählt von den Erlebnissen eines Hinkenden während einer Katastrophe von Vasternity.",
+   "en": "\"The Last Limper II\" tells of a Limper's encounter during a Vasternity disaster.",
+   "es": "«El último cojo · II» narra lo que vivió un Cojo durante una catástrofe de Vasternidad.",
+   "fr": "« Le Dernier Boiteux · II » raconte les épreuves d’un boiteux pris dans une catastrophe de Vasternité.",
+   "ja": "『最後の跛行者・II』は、カンユインの災害に遭った一人の跛行者の体験を描く。",
+   "ko": "『마지막 절름발이·II』는 환인 재해를 겪은 한 절름발이의 이야기를 다룬다.",
+   "pt-BR": "\"O Último Manco II\" acompanha as experiências de um Manco durante a catástrofe de Vasternity.",
+   "ru": "«Последний хромоногий · II» повествует о том, что пережил один хромоногий во время катастрофы Хуаньиня.",
+   "zh-Hant": "《最後的跛行者·II》講述一名跛行者在寰茵災害中的遭遇。"
+  },
+  "names": {
+   "de": "Der letzte Hinkende · II",
+   "en": "The Last Limper II",
+   "es": "El último cojo · II",
+   "fr": "Le Dernier Boiteux · II",
+   "ja": "『最後の跛行者・II』",
+   "ko": "마지막 절름발이·II",
+   "pt-BR": "O Último Manco II",
+   "ru": "«Последний хромоногий · II»",
+   "zh-Hant": "最後的跛行者·II"
+  }
+ },
+ "最后的跛行者·III": {
+  "descs": {
+   "de": "„Der letzte Hinkende · III“ wechselt ungewöhnlicherweise zur Ich-Erzählung. Das Buch verwirft die frühere Erklärung für die Ölflutkatastrophe und beschwört in prophetischem Ton Vasternitys Hunger und seinen Wunsch zu wachsen.",
+   "en": "\"The Last Limper III\" makes an unusual shift to the first person, rejecting the earlier explanation of the oil eruption disaster. Instead, it adopts a prophetic tone, dwelling on Vasternity’s hunger and its desire to grow.",
+   "es": "«El último cojo · III» cambia, de forma insólita, a la primera persona. Rechaza la explicación anterior, que atribuía la catástrofe a una irrupción de petróleo. Con tono profético, insiste en el hambre de Vasternidad y en su ansia de crecer.",
+   "fr": "« Le Dernier Boiteux · III » adopte, contre toute attente, la première personne. Il rejette l’explication précédente du désastre par un jaillissement de pétrole et décrit avec insistance, sur un ton prophétique, la faim de Vasternité et son désir de grandir.",
+   "ja": "『最後の跛行者・III』では、語りが一転して一人称になる。それまでに示した石油噴出災害の原因を否定し、予言者めいた口ぶりで、カンユインがいかに飢え、成長を渇望しているかを語る。",
+   "ko": "『마지막 절름발이·III』는 이례적으로 1인칭으로 바뀌어 앞권에서 제시한 석유 분출 재해의 원인을 부정한다. 대신 예언자 같은 어조로 환인의 굶주림과 성장에 대한 갈망을 강렬하게 드러낸다.",
+   "pt-BR": "\"O Último Manco III\" muda inesperadamente para a primeira pessoa, rejeitando a explicação anterior para a catástrofe da erupção de petróleo. Em tom profético, enfatiza a fome de Vasternity e seu desejo de crescer.",
+   "ru": "В «Последнем хромоногом · III» повествование неожиданно ведётся от первого лица. Автор отвергает прежнее объяснение катастрофы с выбросом нефти и пророческим тоном настойчиво описывает голод Хуаньиня и его стремление расти.",
+   "zh-Hant": "《最後的跛行者·III》反常地改用第一人稱，否定了前文將災害歸因於石油湧出的說法，轉而用先知般的語氣，極力渲染寰茵的飢餓感與成長的願望。"
+  },
+  "names": {
+   "de": "Der letzte Hinkende · III",
+   "en": "The Last Limper III",
+   "es": "El último cojo · III",
+   "fr": "Le Dernier Boiteux · III",
+   "ja": "『最後の跛行者・III』",
+   "ko": "마지막 절름발이·III",
+   "pt-BR": "O Último Manco III",
+   "ru": "«Последний хромоногий · III»",
+   "zh-Hant": "最後的跛行者·III"
+  }
+ },
+ "注射器": {
+  "descs": {
+   "de": "Setze einen Reparaturfettbehälter ein, um Schäden vom Kontaktpunkt aus bis ins Innere des Erzes zu beheben. Nur mit einem hochwertigen Behälter lassen sich alle Schäden reparieren.",
+   "en": "Load a Repair Grease Canister to repair damage inwards from the point of contact. Only a high-quality canister can repair all the damage.",
+   "es": "Carga un depósito de grasa reparadora para reparar el mineral desde el punto de contacto hacia dentro. Solo un depósito de alta calidad permite reparar todos los daños.",
+   "fr": "Installez un réservoir de graisse réparatrice pour réparer le minerai depuis le point de contact vers l’intérieur. Seul un réservoir de haute qualité permet de réparer tous les dégâts.",
+   "ja": "補修グリース缶を装着し、接触した箇所から鉱石の内側に向けて損傷を補修する。損傷を完全に直せるのは高品質の缶だけ。",
+   "ko": "보수 그리스 통을 장착해 접촉 지점에서 광석 안쪽으로 손상을 보수합니다. 손상을 완전히 복구하려면 고품질 그리스 통이 필요합니다.",
+   "pt-BR": "Instale um reservatório de graxa reparadora. O reparo avança do ponto de contato para dentro do minério. Só um reservatório de alta qualidade permite reparar todos os danos.",
+   "ru": "Установите баллон с ремонтной смазкой, чтобы восстанавливать руду от точки контакта вглубь. Полностью устранить повреждения можно только с качественным баллоном.",
+   "zh-Hant": "裝入修補脂罐，從接觸處向礦石內部修補破損。只有高品質的脂罐才能完全修復破損。"
+  },
+  "names": {
+   "de": "Spritze",
+   "en": "Syringe",
+   "es": "Jeringa",
+   "fr": "Seringue",
+   "ja": "注射器",
+   "ko": "주사기",
+   "pt-BR": "Seringa",
+   "ru": "Шприц",
+   "zh-Hant": "注射器"
+  }
+ },
+ "活化检测器": {
+  "descs": {
+   "de": "Auf die Werkbank stellen, um den Anteil belebter Mineralien im aktuellen Erz zu messen, deren Qualität bewertet werden kann. Je weiter der Zeiger nach rechts ausschlägt, desto stärker werden die Schwingungen und Geräusche des Kristalls. Der rote Bereich zeigt eine starke Belebung an.",
+   "en": "Place it on the Workbench to measure the proportion of quickened minerals whose quality can be assessed in the current ore. The further right the needle moves, the stronger the crystal's vibrations and sound; the red zone indicates intense quickening.",
+   "es": "Colócalo en el banco de trabajo para medir qué proporción del material que admite una evaluación de calidad está activada en el mineral seleccionado. Cuanto más a la derecha se desplace la aguja, más intensos serán la vibración y el sonido del cristal. La zona roja señala una activación intensa.",
+   "fr": "À poser sur l’établi pour mesurer la part activée des minéraux dont la qualité peut être évaluée dans le minerai en cours de traitement. Plus l’aiguille va vers la droite, plus le cristal vibre et résonne. La zone rouge indique une forte activation.",
+   "ja": "鉱石加工台に置いて使う。現在の鉱石に含まれる、品質を判定できる鉱物のうち、どれだけが活性化しているかを測る。針が右へ振れるほど、結晶の振動と音が強くなる。赤い範囲は強い活性化を示す。",
+   "ko": "광석 작업대에 놓으면 현재 광석에서 품질을 평가할 수 있는 광물의 활성화 비율을 측정합니다. 바늘이 오른쪽으로 갈수록 결정의 진동과 소리가 강해지며, 붉은 영역은 활성화가 강하다는 뜻입니다.",
+   "pt-BR": "Coloque-o na bancada para medir a proporção de minerais despertos cuja qualidade pode ser avaliada no minério atual. Quanto mais à direita estiver o ponteiro, mais fortes serão as vibrações e os sons dos cristais; a área vermelha indica despertar intenso.",
+   "ru": "Поставьте на верстак, чтобы измерить долю активированных минералов в текущем куске руды, качество которых можно оценить. Чем дальше вправо отклоняется стрелка, тем сильнее вибрация и звук кристалла; красная зона означает сильную активацию.",
+   "zh-Hant": "放在工作台上，檢測目前礦石中可評定品質的礦物活化比例。指針越靠右，晶體的震動和聲響越強；紅色區域表示活化強烈。"
+  },
+  "names": {
+   "de": "Belebungsdetektor",
+   "en": "Quickening Detector",
+   "es": "Detector de activación",
+   "fr": "Détecteur d’activation",
+   "ja": "活性化測定器",
+   "ko": "활성화 탐지기",
+   "pt-BR": "Detector de Despertar",
+   "ru": "Детектор активации",
+   "zh-Hant": "活化偵測器"
+  }
+ },
+ "深层奇物志": {
+  "descs": {
+   "de": "„Kuriositäten der Tiefe“ ist eine seit Jahren erscheinende Unterhaltungszeitschrift für ein breites Publikum.",
+   "en": "\"A Survey of Deep Curiosities\" is a long-running entertainment periodical for the general public.",
+   "es": "«Curiosidades de las profundidades» es una revista de entretenimiento que lleva muchos años publicándose para el gran público.",
+   "fr": "« Les Curiosités des profondeurs » est une revue de divertissement destinée au grand public depuis de nombreuses années.",
+   "ja": "『深層奇物誌』は、長年にわたり一般向けに刊行されている娯楽雑誌。",
+   "ko": "『심층 기물지』는 오랫동안 대중을 대상으로 발행해 온 오락 정기 간행물이다.",
+   "pt-BR": "\"Curiosidades das Profundezas\" é um periódico de entretenimento publicado há muitos anos para o público em geral.",
+   "ru": "«Диковины глубин» — развлекательный журнал, много лет выходящий для широкой публики.",
+   "zh-Hant": "《深層奇物誌》是長年面向大眾發行的娛樂期刊。"
+  },
+  "names": {
+   "de": "Kuriositäten der Tiefe",
+   "en": "A Survey of Deep Curiosities",
+   "es": "Curiosidades de las profundidades",
+   "fr": "Les Curiosités des profondeurs",
+   "ja": "『深層奇物誌』",
+   "ko": "심층 기물지",
+   "pt-BR": "Curiosidades das Profundezas",
+   "ru": "«Диковины глубин»",
+   "zh-Hant": "深層奇物誌"
+  }
+ },
+ "炸药": {
+  "descs": {
+   "de": "Ein Einwegwerkzeug zur großflächigen Zerstörung von Erz. Meist sprengt es Gestein und Edelsteine gleichermaßen in Stücke.",
+   "en": "A single-use tool for blasting a large area of ore. It usually destroys the gems along with the rock.",
+   "es": "Herramienta de un solo uso para destruir minerales en una zona amplia. Normalmente hace añicos tanto la roca como las gemas.",
+   "fr": "Outil à usage unique servant à détruire le minerai sur une grande zone. Il réduit généralement en miettes la roche et les gemmes qu’elle contient.",
+   "ja": "広範囲の鉱石を破壊する使い捨ての道具。たいていは岩石もろとも宝石まで吹き砕いてしまう。",
+   "ko": "넓은 범위의 광석을 파괴하는 일회용 도구. 보통은 암석과 보석을 함께 산산조각 낸다.",
+   "pt-BR": "Uma ferramenta de uso único que explode uma grande área do minério. Em geral, destrói as gemas junto com a rocha.",
+   "ru": "Одноразовый инструмент для разрушения руды на большой площади. Обычно взрывает породу вместе с самоцветами.",
+   "zh-Hant": "用於大範圍破壞礦石的一次性工具，通常會將岩石連同寶石一起炸爛。"
+  },
+  "names": {
+   "de": "Sprengstoff",
+   "en": "Dynamite",
+   "es": "Dinamita",
+   "fr": "Dynamite",
+   "ja": "ダイナマイト",
+   "ko": "폭약",
+   "pt-BR": "Dinamite",
+   "ru": "Динамит",
+   "zh-Hant": "炸藥"
+  }
+ },
+ "燃料喷枪": {
+  "descs": {
+   "de": "Setze einen Brennstoffbehälter ein und erhitze das Erz aus der Nähe. Die Flammenstärke ist einstellbar: Höhere Leistung heizt schneller, verbraucht aber mehr Brennstoff.",
+   "en": "Load a fuel canister, then hold the blowtorch close to the ore for sustained heating. The heat output is adjustable—the higher the heat, the faster the temperature climbs and the more fuel it burns.",
+   "es": "Carga un depósito de combustible y acerca la herramienta al mineral para calentarlo de forma continua. Puedes ajustar la llama: cuanto más intensa, más rápido calienta y más combustible consume.",
+   "fr": "Installez un réservoir de combustible et approchez l’outil du minerai pour le chauffer en continu. La flamme est réglable : plus elle est forte, plus la chauffe est rapide et la consommation élevée.",
+   "ja": "燃料缶を取り付け、鉱石に近づけたまま加熱する。火力は調整できる。火力が強いほど温度は早く上がるが、燃料の消費も増える。",
+   "ko": "연료통을 장착하고 광석에 가까이 대어 계속 가열합니다. 화력을 조절할 수 있으며, 화력이 높을수록 온도가 빨리 오르고 연료 소모도 늘어납니다.",
+   "pt-BR": "Instale um reservatório de combustível e aproxime a ferramenta do minério para aquecê-lo continuamente. É possível ajustar a intensidade da chama: quanto maior, mais rápido o aquecimento e maior o consumo de combustível.",
+   "ru": "Установите топливный баллон и держите инструмент у руды для непрерывного нагрева. Мощность пламени регулируется: чем она выше, тем быстрее нагрев и больше расход топлива.",
+   "zh-Hant": "裝入燃料罐，靠近礦石持續加熱。可調節火力；火力越高，升溫越快，燃料消耗越多。"
+  },
+  "names": {
+   "de": "Brennstoffbrenner",
+   "en": "Fuel Blowtorch",
+   "es": "Soplete",
+   "fr": "Chalumeau à combustible",
+   "ja": "燃料トーチ",
+   "ko": "연료 토치",
+   "pt-BR": "Maçarico a Combustível",
+   "ru": "Топливная горелка",
+   "zh-Hant": "燃料噴槍"
+  }
+ },
+ "燃料罐": {
+  "descs": {
+   "en": "A fuel canister for the fuel spray gun; once loaded it keeps the torch heating ore continuously.",
+   "zh-Hant": "與燃料噴槍配套的燃料罐，裝入後可供火槍持續加熱礦石。"
+  },
+  "names": {
+   "en": "Fuel Canister",
+   "zh-Hant": "燃料罐"
+  }
+ },
+ "盐汤力": {
+  "descs": {
+   "de": "Ein bitteres, anregendes Getränk, das in der Großen Bibliothek sehr beliebt ist.",
+   "en": "A bitter drink that sharpens the mind, popular at the Great Library.",
+   "es": "Bebida amarga y estimulante, muy apreciada en la Gran Biblioteca.",
+   "fr": "Une boisson amère et stimulante, très appréciée à la Grande Bibliothèque.",
+   "ja": "目が覚め、頭がすっきりする苦い飲み物。大図書館では人気が高い。",
+   "ko": "정신을 맑게 깨워 주는 쓴맛 음료로, 대도서관에서 큰 인기를 끌고 있다.",
+   "pt-BR": "Uma bebida amarga que desperta a mente, muito popular na Grande Biblioteca.",
+   "ru": "Бодрящий горький напиток, популярный в Великой библиотеке.",
+   "zh-Hant": "提神醒腦的苦味飲料，在大圖書館中很受歡迎。"
+  },
+  "names": {
+   "de": "Salztonikum",
+   "en": "Salt Tonic",
+   "es": "Tónica salada",
+   "fr": "Tonique salé",
+   "ja": "ソルトトニック",
+   "ko": "소금 토닉",
+   "pt-BR": "Tônico Salgado",
+   "ru": "Солёный тоник",
+   "zh-Hant": "鹽湯力"
+  }
+ },
+ "碎块回收器": {
+  "descs": {
+   "de": "Auf die Werkbank stellen, um Mineralfragmente automatisch einzusaugen.",
+   "en": "Place it on the workbench to draw in mineral fragments automatically.",
+   "es": "Colócalo en el banco de trabajo para que atraiga automáticamente los fragmentos de mineral.",
+   "fr": "Posé sur l’établi, il aspire automatiquement les fragments de minéraux.",
+   "ja": "作業台に置くと、鉱物の破片を自動で吸い込む。",
+   "ko": "작업대에 놓으면 광물 파편을 자동으로 빨아들입니다.",
+   "pt-BR": "Coloque na bancada para atrair fragmentos de mineral automaticamente.",
+   "ru": "Поставьте на верстак, чтобы устройство автоматически притягивало минеральные осколки.",
+   "zh-Hant": "放在工作台上即可自動吸入礦物碎塊。"
+  },
+  "names": {
+   "de": "Bruchstückverwerter",
+   "en": "Fragment Recycler",
+   "es": "Recuperador de fragmentos",
+   "fr": "Recycleur de fragments",
+   "ja": "破片回収機",
+   "ko": "파편 회수기",
+   "pt-BR": "Reciclador de Fragmentos",
+   "ru": "Переработчик обломков",
+   "zh-Hant": "碎塊回收器"
+  }
+ },
+ "管道红": {
+  "descs": {
+   "de": "Ein kräftiger Tee für die Bewohner, die das öffentliche Warmwassernetz nutzen. Sein intensives rauchiges, würziges Aroma überdeckt den Geruch von Eisen, Öl und Desinfektionsmitteln im Wasser.",
+   "en": "A strong tea blended for residents who use the public hot-water pipes. Its intense smoky and spicy flavours mask the taste of iron, oil and disinfectant in the water.",
+   "es": "Té cargado pensado para quienes usan las tuberías públicas de agua caliente. Sus intensas notas ahumadas y especiadas enmascaran los olores a hierro, aceite y desinfectante del agua.",
+   "fr": "Un thé corsé conçu pour les habitants qui utilisent le réseau public d’eau chaude. Son goût fumé et fortement épicé masque les odeurs de fer, d’huile et de désinfectant de l’eau.",
+   "ja": "共同給湯管の湯を使う住民のために調合された濃い茶。強い燻製香と香辛料の風味で、水の鉄臭さも油臭さも、消毒剤のにおいまで覆い隠す。",
+   "ko": "공용 온수관을 쓰는 주민들을 위해 배합한 진한 차. 훈연 향과 알싸한 향신료 향이 강해 물에 밴 쇠 냄새와 기름 냄새, 소독약 냄새를 덮기에 충분하다.",
+   "pt-BR": "Um chá forte preparado para quem usa a rede pública de água quente. O sabor defumado e as especiarias intensas encobrem o gosto de ferro, óleo e desinfetante da água.",
+   "ru": "Крепкий чай для жителей, пользующихся общими трубами горячей воды. Его сильный дымный аромат и пряный вкус заглушают привкус железа, масла и дезинфицирующих средств.",
+   "zh-Hant": "為使用公共熱水管道的居民調配的濃茶。煙燻味與辛香十分強烈，足以蓋住水中的鐵味、油味和消毒劑氣味。"
+  },
+  "names": {
+   "de": "Rohrrot",
+   "en": "Standpipe Red",
+   "es": "Rojo de tubería",
+   "fr": "Rouge des canalisations",
+   "ja": "給湯管の赤",
+   "ko": "온수관 레드",
+   "pt-BR": "Tinto da Tubulação",
+   "ru": "Красный стояк",
+   "zh-Hant": "管道紅"
+  }
+ },
+ "精密小凿": {
+  "descs": {
+   "de": "Ein Präzisionswerkzeug mit hoher Härte- und Zähigkeitsverarbeitungsstufe",
+   "en": "A precision tool with high Hardness and Toughness Ratings.",
+   "es": "Una herramienta de precisión con altos niveles de procesamiento de dureza y tenacidad.",
+   "fr": "Un outil de précision doté de capacités élevées de traitement de la dureté et de la ténacité.",
+   "ja": "精密加工用の工具。対応硬度レベルも対応靭度レベルも高い。",
+   "ko": "경도와 인성 처리 등급이 모두 높은 정밀 가공 도구입니다.",
+   "pt-BR": "Uma ferramenta de precisão com níveis altos de dureza e tenacidade.",
+   "ru": "Инструмент для точной обработки с высокими показателями обработки по твёрдости и вязкости.",
+   "zh-Hant": "精密處理的加工工具，同時有著高硬度和韌度處理等級"
+  },
+  "names": {
+   "de": "Präzisionsmeißel",
+   "en": "Precision Chisel",
+   "es": "Cincel pequeño de precisión",
+   "fr": "Petit ciseau de précision",
+   "ja": "精密小型タガネ",
+   "ko": "정밀 소형 끌",
+   "pt-BR": "Cinzel de Precisão",
+   "ru": "Малое точное зубило",
+   "zh-Hant": "精密小鑿"
+  }
+ },
+ "精钢锯条": {
+  "descs": {
+   "en": "A repeatedly forged fine steel blade; cuts nearly all rock and lasts a long time.",
+   "zh-Hant": "反覆鍛打的精鋼鋸條，能切開絕大多數岩石，且經久耐用。"
+  },
+  "names": {
+   "en": "Fine Steel Saw Blade",
+   "zh-Hant": "精鋼鋸條"
+  }
+ },
+ "红猫冰乳": {
+  "descs": {
+   "de": "Ein süßes Stärkegetränk mit rotem Sirup für Kinder. Auf dem Tassenboden ist eine Katze gemalt, die sich die Pfote leckt – man sieht sie erst, wenn man ausgetrunken hat.",
+   "en": "A starchy drink with red syrup added, made as a sweet treat for children. A cat licking its paw is drawn at the bottom of the cup, visible only once the drink is finished.",
+   "es": "Bebida dulce de almidón con sirope rojo, pensada para niños. En el fondo del vaso hay dibujado un gato lamiéndose la pata, que solo se ve al terminar la bebida.",
+   "fr": "Une boisson à base d’amidon et de sirop rouge, destinée aux enfants. Un chat qui se lèche la patte est dessiné au fond du verre ; il n’apparaît qu’une fois la boisson terminée.",
+   "ja": "赤いシロップを混ぜたでんぷん飲料。子ども向けの甘い飲み物で、飲み干すとカップの底に前足をなめる猫の絵が現れる。",
+   "ko": "붉은 시럽을 넣은 전분 음료로, 아이들이 마시는 달콤한 음료다. 잔 바닥에는 앞발을 핥는 고양이가 그려져 있어 다 마셔야만 볼 수 있다.",
+   "pt-BR": "Uma bebida de amido com xarope vermelho, um doce para as crianças. No fundo do copo há o desenho de um gato lambendo a pata, visível só depois de beber tudo.",
+   "ru": "Крахмальный напиток с красным сиропом — сладкое питьё для детей. На дне стакана нарисована кошка, лижущая лапу. Увидеть её можно, только допив.",
+   "zh-Hant": "加入紅色糖漿的澱粉飲料，是給孩子喝的甜飲。杯底畫著一隻舔爪子的貓，喝完才能看見。"
+  },
+  "names": {
+   "de": "Eismilch der roten Katze",
+   "en": "Red Cat Ice Milk",
+   "es": "Leche helada Gato Rojo",
+   "fr": "Lait glacé du Chat rouge",
+   "ja": "赤猫アイスミルク",
+   "ko": "붉은 고양이 아이스 밀크",
+   "pt-BR": "Leite Gelado Gato Vermelho",
+   "ru": "Холодное молоко «Рыжий кот»",
+   "zh-Hant": "紅貓冰乳"
+  }
+ },
+ "红血之兽": {
+  "descs": {
+   "de": "„Das rotblütige Tier“ ist eine Gedichtsammlung über das einzige rotblütige Tier in Fathomholm – die Katze.",
+   "en": "\"The Red-Blooded Beast\" is a poetry collection about the only red-blooded animal in Fathomholm—cats.",
+   "es": "«La bestia de sangre roja» es una colección de poemas sobre el único animal de sangre roja de Fathomholm: el gato.",
+   "fr": "« La Bête au sang rouge » est un recueil de poèmes consacré au seul animal au sang rouge de Fathomholm : le chat.",
+   "ja": "『紅血の獣』は、ファゾムホルムで唯一赤い血を持つ動物、猫を題材にした詩集。",
+   "ko": "《붉은 피의 짐승》은 패덤홀름 안에서 유일하게 붉은 피를 지닌 동물인 고양이에 관한 시집이다.",
+   "pt-BR": "\"A Fera de Sangue Vermelho\" é uma coletânea de poemas sobre os gatos, os únicos animais de sangue vermelho em Fathomholm.",
+   "ru": "«Зверь с красной кровью» — сборник стихов о кошке, единственном животном Фатомхольма с красной кровью.",
+   "zh-Hant": "《紅血之獸》是關於法頓霍姆內唯一的紅血動物——貓——的詩歌集。"
+  },
+  "names": {
+   "de": "Das rotblütige Tier",
+   "en": "The Red-Blooded Beast",
+   "es": "La bestia de sangre roja",
+   "fr": "La Bête au sang rouge",
+   "ja": "『紅血の獣』",
+   "ko": "붉은 피의 짐승",
+   "pt-BR": "A Fera de Sangue Vermelho",
+   "ru": "«Зверь алой крови»",
+   "zh-Hant": "紅血之獸"
+  }
+ },
+ "线锯": {
+  "descs": {
+   "de": "Ein Werkzeug, mit dem sich ebene Flächen aus Erz schneiden lassen. Für die Verwendung muss ein Sägeblatt eingesetzt werden.",
+   "en": "A tool for cutting clean, flat surfaces in ore. Requires a Fretsaw Blade to use.",
+   "es": "Herramienta para cortar superficies planas y uniformes en el mineral. Requiere una hoja de sierra instalada.",
+   "fr": "Un outil permettant de tailler des surfaces planes et régulières dans le minerai. Nécessite l’installation d’une lame de scie.",
+   "ja": "鉱石を切断して平らな面を作る工具。使うにはのこ刃を取り付ける必要がある。",
+   "ko": "광석에 반듯한 절단면을 내는 도구. 톱날을 장착해야 사용할 수 있다.",
+   "pt-BR": "Uma ferramenta para cortar planos regulares no minério. Exige uma lâmina de serra instalada.",
+   "ru": "Инструмент для ровных разрезов в руде. Для работы нужно установить пильное полотно.",
+   "zh-Hant": "用於在礦石上切出整齊平面的工具，需要安裝鋸條使用。"
+  },
+  "names": {
+   "de": "Drahtsäge",
+   "en": "Fretsaw",
+   "es": "Sierra de alambre",
+   "fr": "Scie à fil",
+   "ja": "線鋸",
+   "ko": "와이어 톱",
+   "pt-BR": "Serra de Arco",
+   "ru": "Проволочная пила",
+   "zh-Hant": "線鋸"
+  }
+ },
+ "结节检测锤": {
+  "descs": {
+   "de": "Klopfe leicht auf das Erz, um mögliche Spannungsknoten im Inneren zu ertasten.",
+   "en": "Tap the ore lightly to detect potential stress nodules inside through feel.",
+   "es": "Golpea suavemente el mineral para detectar mediante el tacto posibles nódulos de tensión en su interior.",
+   "fr": "Permet de détecter au toucher d'éventuels nodules de contrainte à l'intérieur du minerai en le tapotant.",
+   "ja": "鉱石を軽く叩き、手応えを頼りに、内部に応力結節があるか探る。",
+   "ko": "광석을 가볍게 두드리고 손의 감각으로 내부에 응력 결절이 있는지 살핍니다.",
+   "pt-BR": "Dê leves batidas no minério para sentir a resposta e detectar possíveis nódulos de tensão em seu interior.",
+   "ru": "Легко постучите по руде, чтобы на ощупь определить возможные узлы напряжений внутри.",
+   "zh-Hant": "輕敲礦石，透過手感探知礦石內部可能存在的應力結節。"
+  },
+  "names": {
+   "de": "Knotenprüfhammer",
+   "en": "Nodule Sounding Hammer",
+   "es": "Martillo detector de nódulos",
+   "fr": "Marteau détecteur de nodules",
+   "ja": "結節探知ハンマー",
+   "ko": "결절 탐지 망치",
+   "pt-BR": "Martelo Detector de Nódulos",
+   "ru": "Молоток для поиска конкреций",
+   "zh-Hant": "結節檢測錘"
+  }
+ },
+ "腐化接种针": {
+  "descs": {
+   "en": "Used with the brass piercer. Injects seeds into ore, leaving corruption that keeps spreading.",
+   "zh-Hant": "用於黃銅穿刺器。\n將種子注入礦石，留下可以繼續擴散的腐化。"
+  },
+  "names": {
+   "en": "Corruption Inoculation Needle",
+   "zh-Hant": "腐化接種針"
+  }
+ },
+ "腐化检测仪": {
+  "descs": {
+   "de": "Dieses Gerät misst Aktivität und Grad der Verderbnis von Erzen.",
+   "en": "This instrument can detect the activity and degree of corruption in ore.",
+   "es": "Este instrumento mide el grado de corrupción del mineral e indica si sigue activa.",
+   "fr": "Cet instrument détecte l'activité et le degré de corruption des minerais.",
+   "ja": "鉱石の腐化がどれほど活発か、どこまで進んでいるかを測定する。",
+   "ko": "이 장비는 광석의 부패 활성도와 부패 정도를 감지할 수 있습니다.",
+   "pt-BR": "Este instrumento detecta a atividade e o grau de corrupção do minério.",
+   "ru": "Этот прибор способен обнаруживать активность и степень Порчи руды.",
+   "zh-Hant": "這個儀器能檢測礦石腐化的活性與腐化程度。"
+  },
+  "names": {
+   "de": "Verderbnisdetektor",
+   "en": "Corruption Gauge",
+   "es": "Detector de Corrupción",
+   "fr": "Détecteur de corruption",
+   "ja": "腐化測定器",
+   "ko": "부패 감지기",
+   "pt-BR": "Medidor de Corrupção",
+   "ru": "Детектор Порчи",
+   "zh-Hant": "腐化檢測儀"
+  }
+ },
+ "芋头甜酿": {
+  "descs": {
+   "de": "Weich gekochte Tarowurzeln werden zerdrückt, mit Zuckerschimmel vermischt und eine Weile warm stehen gelassen. Dann kommen fermentierte Farnblätter hinzu. Es ist weniger ein Tee als ein süßer Brei, der satt machen soll.",
+   "en": "Mash thoroughly cooked taro, mix in sugar mould and leave it somewhere warm for a while, then add fermented fern leaves. Less a tea than a sweet gruel meant to fill the stomach.",
+   "es": "Se machaca el taro bien cocido, se mezcla con moho azucarado y se deja un tiempo en un lugar cálido. Después se añaden hojas de helecho fermentadas. Más que un té, es una papilla dulce que llena el estómago.",
+   "fr": "On écrase du taro bien cuit, on y mélange de la moisissure sucrée et on laisse reposer au chaud un moment avant d’ajouter les feuilles de fougère fermentées. C’est moins un thé qu’une bouillie sucrée qui tient au corps.",
+   "ja": "十分に煮た里芋をつぶして糖カビを混ぜ、暖かいところにしばらく置いてから、発酵させたシダの葉を加える。茶というより、腹を満たすための甘いペーストだ。",
+   "ko": "푹 삶은 토란을 으깨 설탕곰팡이와 섞고 따뜻한 곳에 한동안 둔 다음, 발효한 고사리 잎을 넣는다. 차라기보다는 배를 채우는 달콤한 죽에 가깝다.",
+   "pt-BR": "Inhame-taro bem cozido e amassado, misturado com mofo de açúcar e deixado num lugar quente por algum tempo, antes de acrescentar folhas fermentadas de samambaia. Mais do que chá, é uma papa doce para encher o estômago.",
+   "ru": "Хорошо проваренный таро разминают, смешивают с сахарной плесенью и на некоторое время оставляют в тепле, а затем добавляют ферментированные листья папоротника. Это скорее сытная сладкая кашица, чем чай.",
+   "zh-Hant": "將煮透的芋頭搗碎，拌入糖黴，在溫暖處放置一段時間，再加入發酵蕨葉。與其說是茶飲，不如說是一種用來填飽肚子的甜糊糊。"
+  },
+  "names": {
+   "de": "Süßer Tarowein",
+   "en": "Sweet Taro Brew",
+   "es": "Fermentado dulce de taro",
+   "fr": "Boisson fermentée au taro",
+   "ja": "里芋の発酵ペースト",
+   "ko": "달콤한 토란 발효죽",
+   "pt-BR": "Fermentado Doce de Taro",
+   "ru": "Сладкий напиток из таро",
+   "zh-Hant": "芋頭甜釀"
+  }
+ },
+ "蓝弧汽水": {
+  "descs": {
+   "de": "Ein Getränk im selben Blau wie die Blitze, das zur Feier des Blitzfestes getrunken wird. Den meisten ist es zu süß.",
+   "en": "A blue drink matching the colour of lightning, typically enjoyed during the Lightning Festival. It is too sweet for most people.",
+   "es": "Bebida azul del mismo color que los relámpagos que se toma para celebrar el Festival del Relámpago. Resulta demasiado dulce para la mayoría.",
+   "fr": "Une boisson bleue comme les éclairs, consommée pour célébrer la fête de la Foudre. La plupart des gens la trouvent trop sucrée.",
+   "ja": "稲妻と同じ青色の飲み物。稲妻祭を祝って飲むが、たいていの人には甘すぎる。",
+   "ko": "번개와 같은 푸른색 음료. 번개 축제를 기념하며 마신다. 대부분의 사람에게는 너무 달다.",
+   "pt-BR": "Uma bebida azul da cor dos relâmpagos, tomada para celebrar o Festival dos Relâmpagos. É doce demais para a maioria das pessoas.",
+   "ru": "Синий напиток цвета молнии. Его пьют в честь Праздника молний, но большинству он кажется слишком сладким.",
+   "zh-Hant": "與閃電同色的藍色飲料，飲用以慶賀閃電節，對大多數人來說都太甜了。"
+  },
+  "names": {
+   "de": "Blaubogen-Limonade",
+   "en": "Blue Arc Fizz",
+   "es": "Refresco Arco Azul",
+   "fr": "Soda Arc bleu",
+   "ja": "ブルーアーク・ソーダ",
+   "ko": "푸른 아크 소다",
+   "pt-BR": "Refrigerante Arco Azul",
+   "ru": "Газировка «Синяя дуга»",
+   "zh-Hant": "藍弧汽水"
+  }
+ },
+ "赤道席冷酒": {
+  "descs": {
+   "de": "Ein Getränk, das der Jahrtausendclub bei manchen Anlässen ausschenkt. Im goldgelben Wein schwimmt ein Stück künstlicher Zitrusschale – Sinnbild für Sonnenlicht und Obstgärten, die es im bewohnbaren Gürtel an der Oberfläche geben soll.",
+   "en": "A drink served at certain Millennium Club events. It is golden in colour, with an imitation citrus peel floating in the glass, symbolising the sunshine and orchards said to exist in the habitable belt on the surface.",
+   "es": "Vino que el Club Milenario sirve en algunos de sus actos. Es de color dorado y en la copa flota una piel de cítrico de imitación, símbolo del sol y los huertos que, según dicen, existen en la franja habitable de la superficie.",
+   "fr": "Une boisson servie lors de certaines réceptions du Club du Millénaire. Dorée, elle contient un morceau d’écorce d’agrume artificielle, symbole du soleil et des vergers qui existeraient dans la zone habitable de la surface.",
+   "ja": "千年クラブの一部の催しで提供される酒。黄金色の酒には模造の柑橘の皮が浮かぶ。地表の居住可能帯にあるという陽光と果樹園を象徴している。",
+   "ko": "천년 클럽의 일부 행사에서 제공하는 술. 황금빛 술 위에는 모조 감귤 껍질 한 조각이 떠 있다. 지표의 거주 가능 지대에 있다고 전해지는 햇살과 과수원을 상징한다.",
+   "pt-BR": "Uma bebida servida em certos eventos do Clube do Milênio. É dourada, com uma casca artificial de cítrico flutuando no copo, símbolo da luz do sol e dos pomares que supostamente existem na faixa habitável da superfície.",
+   "ru": "Напиток, который подают на некоторых мероприятиях Клуба Тысячелетия. В золотистой жидкости плавает кусочек искусственной цитрусовой цедры — символ солнца и садов, которые, по слухам, есть в пригодном для жизни поясе на поверхности.",
+   "zh-Hant": "千年俱樂部在某些活動中供應的酒水。酒色金黃，杯中漂著一片仿製的柑橘皮，象徵據說存在於地表宜居帶的陽光與果園。"
+  },
+  "names": {
+   "de": "Gekühlter Äquatorwein",
+   "en": "Equatorial Iced Wine",
+   "es": "Vino frío ecuatorial",
+   "fr": "Vin frais équatorial",
+   "ja": "赤道席の冷酒",
+   "ko": "적도석 냉주",
+   "pt-BR": "Vinho Gelado Equatorial",
+   "ru": "Охлаждённое вино Экваториального ложа",
+   "zh-Hant": "赤道席冷酒"
+  }
+ },
+ "跛行者鼻烟": {
+  "descs": {
+   "de": "Ursprünglich ein Notbehelf der Hinkenden, um offene Flammen zu vermeiden. Heute ein beliebtes, preiswertes Genussmittel unter den Bürgern.",
+   "en": "Originally a reluctant substitute adopted by Limpers to avoid open flames, it has become a popular, inexpensive indulgence among the citizens.",
+   "es": "Nació como un sustituto al que recurrían los Cojos para evitar las llamas abiertas cuando no tenían otra opción. Hoy es un capricho barato muy extendido entre los habitantes de la ciudad.",
+   "fr": "À l’origine, les Boiteux l’utilisaient faute de mieux pour éviter les flammes nues. C’est aujourd’hui un produit d’agrément bon marché très prisé des habitants.",
+   "ja": "もとは跛行者たちが、裸火を避けるためにやむなく用いた代用品。今では市民の間で人気の安価な嗜好品となっている。",
+   "ko": "원래는 절름발이들이 불꽃을 피하려고 어쩔 수 없이 택한 대용품이었지만, 오늘날에는 시민들 사이에서 유행하는 값싼 기호품이 되었다.",
+   "pt-BR": "Originalmente uma alternativa adotada a contragosto pelos Mancos para evitar chamas abertas. Hoje é um prazer barato e popular entre os cidadãos.",
+   "ru": "Поначалу хромоногие прибегали к нему как к вынужденной замене курению, чтобы обходиться без открытого огня. Теперь это дешёвое удовольствие популярно среди горожан.",
+   "zh-Hant": "原是跛行者為避免明火而採用的無奈替代品，如今已成為市民間流行的廉價嗜好品。"
+  },
+  "names": {
+   "de": "Schnupftabak der Hinkenden",
+   "en": "Limper’s Snuff",
+   "es": "Rapé de los Cojos",
+   "fr": "Tabac à priser du Boiteux",
+   "ja": "跛行者の嗅ぎ煙草",
+   "ko": "절름발이의 코담배",
+   "pt-BR": "Rapé do Manco",
+   "ru": "Нюхательный табак хромоногих",
+   "zh-Hant": "跛行者鼻菸"
+  }
+ },
+ "透照仪": {
+  "descs": {
+   "de": "Durchleuchtet das Erzinnere. Was erkannt wird, hängt vom eingesetzten Kern ab.",
+   "en": "Scans the interior of ore. What it detects depends on the core installed.",
+   "es": "Ilumina el interior del mineral. Lo que detecta depende del núcleo instalado.",
+   "fr": "Éclaire l’intérieur du minerai. Les éléments détectés dépendent du noyau installé.",
+   "ja": "鉱石の内部を透視する。検出できるものは装着したコアによって異なる。",
+   "ko": "광석 내부를 투과해 비춥니다. 탐지 대상은 장착한 코어에 따라 달라집니다.",
+   "pt-BR": "Examina o interior do minério. O que detecta depende do núcleo instalado.",
+   "ru": "Просвечивает руду изнутри. Обнаруживаемые объекты зависят от установленного ядра.",
+   "zh-Hant": "透照礦石內部，檢測內容由裝載的核心決定。"
+  },
+  "names": {
+   "de": "Durchleuchter",
+   "en": "Transilluminator",
+   "es": "Transiluminador",
+   "fr": "Transilluminateur",
+   "ja": "透視器",
+   "ko": "투과 관측기",
+   "pt-BR": "Transiluminador",
+   "ru": "Просвечиватель",
+   "zh-Hant": "透照儀"
+  }
+ },
+ "透照仪核心-品质": {
+  "descs": {
+   "en": "Shows the quality distribution inside the ore.",
+   "zh-Hant": "顯示礦石內部的品質分布。"
+  },
+  "names": {
+   "en": "Fluoroscope Core - Quality",
+   "zh-Hant": "透照儀核心-品質"
+  }
+ },
+ "透照仪核心-矿物类型": {
+  "descs": {
+   "en": "Shows the mineral type inside the ore.",
+   "zh-Hant": "顯示礦石內部的礦物類型。"
+  },
+  "names": {
+   "en": "Fluoroscope Core - Mineral Type",
+   "zh-Hant": "透照儀核心-礦物類型"
+  }
+ },
+ "透照仪核心-破损度": {
+  "descs": {
+   "en": "Shows the damage distribution inside the ore.",
+   "zh-Hant": "顯示礦石內部的破損度分布。"
+  },
+  "names": {
+   "en": "Fluoroscope Core - Damage",
+   "zh-Hant": "透照儀核心-破損度"
+  }
+ },
+ "透照仪核心-颜色": {
+  "descs": {
+   "en": "Shows the color distribution inside the ore.",
+   "zh-Hant": "顯示礦石內部的顏色分布。"
+  },
+  "names": {
+   "en": "Fluoroscope Core - Color",
+   "zh-Hant": "透照儀核心-顏色"
+  }
+ },
+ "通气管计划纪实": {
+  "descs": {
+   "de": "Diese von Kelvin & Sohn finanzierte Gedenkschrift dokumentiert das groß angelegte Erkundungsprojekt von 1830 bis 1848: Siebzehn bemannte Shuttles wurden nacheinander in die Gesteinsschichten über der Stadt geschickt, um einen Weg zur Oberfläche zu finden.",
+   "en": "This commemorative volume, published with funding from Kelvin & Son, records the ambitious exploration project of 1830 to 1848: seventeen crewed shuttles were sent, one after another, into the rock above the city in search of a route to the surface.",
+   "es": "Obra conmemorativa financiada por Kelvin & Sons. Narra la ambiciosa expedición de 1830 a 1848, cuando se enviaron una tras otra diecisiete lanzaderas tripuladas a los estratos rocosos sobre la ciudad en busca de una ruta hacia la superficie.",
+   "fr": "Cet ouvrage commémoratif, financé par la société Kelvin & Fils, retrace la vaste expédition menée entre 1830 et 1848 : dix-sept navettes habitées furent successivement envoyées dans les couches rocheuses surplombant la ville, à la recherche d’un passage vers la surface.",
+   "ja": "ケルビン父子社の出資で刊行された記念誌。1830年から1848年にかけての大規模な探査事業を記録している。地表への道を求め、17隻の有人シャトルが都市上方の岩層へ次々と送り込まれた。",
+   "ko": "켈빈 앤 선의 후원으로 출간된 기념 도서. 1830년부터 1848년까지 진행된 대규모 탐사 사업을 기록했다. 지표로 통하는 길을 찾기 위해 도시 위쪽 암층으로 유인 셔틀 열일곱 대를 차례로 보냈다.",
+   "pt-BR": "Este volume comemorativo, financiado pela Kelvin & Filho, registra o ambicioso projeto de exploração de 1830 a 1848: dezessete naves tripuladas foram enviadas, uma após outra, às camadas rochosas acima da cidade, em busca de um caminho até a superfície.",
+   "ru": "Памятное издание, выпущенное при поддержке компании «Кельвин и сын», рассказывает о масштабном исследовательском проекте 1830–1848 годов: семнадцать пилотируемых шаттлов один за другим отправились в толщу пород над городом на поиски пути к поверхности.",
+   "zh-Hant": "這是由開爾文父子公司資助出版的紀念讀物，記錄了1830至1848年間那場聲勢浩大的探索工程：十七艘載人穿梭機被陸續送入城市上方的岩層，尋找通往地表的道路。"
+  },
+  "names": {
+   "de": "Bericht über das Schnorchelprojekt",
+   "en": "A Record of the Snorkel Project",
+   "es": "Crónica del Proyecto Esnórquel",
+   "fr": "Chronique du projet Tuba",
+   "ja": "『通気管計画の記録』",
+   "ko": "통기관 계획 기록",
+   "pt-BR": "Relato do Projeto do Tubo de Respiração",
+   "ru": "Хроника проекта «Шноркель»",
+   "zh-Hant": "通氣管計畫紀實"
+  }
+ },
+ "遗物指南针": {
+  "descs": {
+   "de": "Halte den Kompass auf das Erz gerichtet. Ist darin ein Relikt verborgen, zittert die Nadel ununterbrochen.",
+   "en": "Hold the compass and point it at the ore. If a relic is hidden inside, the needle will keep trembling.",
+   "es": "Sostén la brújula y apúntala hacia el mineral. Si contiene una reliquia oculta, la aguja temblará sin parar.",
+   "fr": "Tenez la boussole et dirigez-la vers le minerai. Si une relique s'y cache, l'aiguille tremblera sans arrêt.",
+   "ja": "コンパスを手に持って鉱石に向ける。中に遺物が隠れていれば、針が震え続ける。",
+   "ko": "나침반을 들고 광석을 향하게 하세요. 안에 유물이 숨겨져 있으면 바늘이 계속 떨립니다.",
+   "pt-BR": "Segure a bússola e aponte-a para o minério. Se houver uma relíquia escondida, a agulha não para de tremer.",
+   "ru": "Возьмите компас и направьте его на руду. Если внутри скрыта реликвия, стрелка будет непрерывно дрожать.",
+   "zh-Hant": "手持指南針對準礦石，若礦石中藏有遺物，指針便會不停顫動。"
+  },
+  "names": {
+   "de": "Reliktkompass",
+   "en": "Relic Compass",
+   "es": "Brújula de reliquias",
+   "fr": "Boussole à reliques",
+   "ja": "遺物探しのコンパス",
+   "ko": "유물 나침반",
+   "pt-BR": "Bússola de Relíquias",
+   "ru": "Компас реликвий",
+   "zh-Hant": "遺物指南針"
+  }
+ },
+ "酸液罐": {
+  "descs": {
+   "en": "A canister for the liquid sprayer. The acid inside can treat minerals with weak acid resistance.",
+   "zh-Hant": "用於噴液裝置的一種液罐。\n其中存儲的酸液可用於處理酸抗性弱的礦物。"
+  },
+  "names": {
+   "en": "Acid Canister",
+   "zh-Hant": "酸液罐"
+  }
+ },
+ "金刚石锯条": {
+  "descs": {
+   "en": "A saw blade with diamond set into the edge; wears quickly.",
+   "zh-Hant": "刃口嵌著金剛石的鋸條，磨損較快。"
+  },
+  "names": {
+   "en": "Diamond Saw Blade",
+   "zh-Hant": "金剛石鋸條"
+  }
+ },
+ "钢锯条": {
+  "descs": {
+   "en": "A saw blade balancing hardness and lifespan; suited to working rock.",
+   "zh-Hant": "兼顧硬度與壽命的鋸條，適合加工岩石。"
+  },
+  "names": {
+   "en": "Steel Saw Blade",
+   "zh-Hant": "鋼鋸條"
+  }
+ },
+ "铁锯条": {
+  "descs": {
+   "en": "A durable standard saw blade; suited to low-hardness rock.",
+   "zh-Hant": "耐用的普通鋸條，適合加工低硬度岩石。"
+  },
+  "names": {
+   "en": "Iron Saw Blade",
+   "zh-Hant": "鐵鋸條"
+  }
+ },
+ "铆钉牌焦茶": {
+  "descs": {
+   "de": "Aus geröstetem Myzel aus Zuchtbecken und fermentierten Farnblättern werden harte Ziegel gepresst. In kochendem Wasser ergeben sie einen billigen Tee. Er schmeckt nicht besonders und hält einen gerade so wach.",
+   "en": "Toasted mycelium from cultivation vats and fermented fern leaves are pressed into hard bricks. Steeped in boiling water, they make a cheap tea. It tastes poor and barely keeps you awake.",
+   "es": "Bloques duros prensados de micelio de cultivo tostado y hojas de helecho fermentadas. Con agua hirviendo dan un té barato, de sabor mediocre y apenas estimulante.",
+   "fr": "Des filaments fongiques de cuve grillés et des feuilles de fougère fermentées sont pressés en briques. Infusés dans l’eau bouillante, ils donnent un thé bon marché. Peu agréable à boire, il aide tout juste à rester éveillé.",
+   "ja": "培養槽の菌糸を焦がし、発酵させたシダの葉と一緒にれんがのように固めたもの。熱湯に浸せば安上がりのお茶になる。味はいまひとつで、せいぜい眠気覚ましになる程度だ。",
+   "ko": "배양조에서 기른 균사와 발효 고사리 잎을 쓴다. 균사는 그을릴 만큼 볶고, 잎과 함께 단단한 벽돌 모양으로 눌러 담는다. 끓는 물에 넣으면 값싼 차가 된다. 맛은 별로고 잠을 겨우 쫓을 정도다.",
+   "pt-BR": "Micélio tostado dos tanques de cultivo e folhas de samambaia fermentadas, prensados em blocos duros. Em água fervente, viram um chá barato. O gosto não é bom, e mal ajuda a manter os olhos abertos.",
+   "ru": "Поджаренный мицелий из культивационных чанов и ферментированные листья папоротника спрессованы в твёрдые брикеты. Залив их кипятком, получают дешёвый чай. Вкус так себе, да и бодрит едва-едва.",
+   "zh-Hant": "用烘焦的培養槽菌絲與發酵蕨葉壓成硬磚，泡入開水便成了廉價茶飲。不算好喝，只能勉強提神。"
+  },
+  "names": {
+   "de": "Rösttee der Marke Niete",
+   "en": "Rivet Char Tea",
+   "es": "Té tostado marca Remache",
+   "fr": "Thé torréfié Rivet",
+   "ja": "リベット印の焦がし茶",
+   "ko": "리벳표 덖음차",
+   "pt-BR": "Chá Tostado Rebite",
+   "ru": "Обжаренный чай марки «Заклёпка»",
+   "zh-Hant": "鉚釘牌焦茶"
+  }
+ },
+ "铲子": {
+  "descs": {
+   "de": "Zum großflächigen Entfernen zäher Mineralien mit geringer Härte.",
+   "en": "Used to remove minerals with high toughness and low hardness over a large area.",
+   "es": "Sirve para retirar grandes zonas de mineral de alta tenacidad y baja dureza.",
+   "fr": "Permet de retirer sur une vaste zone les minéraux à forte ténacité et à faible dureté.",
+   "ja": "靭度が高く硬度の低い鉱物を、広範囲に削り取るための工具。",
+   "ko": "인성이 높고 경도가 낮은 광물을 넓은 범위에 걸쳐 긁어내는 데 사용한다.",
+   "pt-BR": "Para remover grandes áreas de minerais de alta tenacidade e baixa dureza.",
+   "ru": "Для удаления больших участков минералов с высокой вязкостью и низкой твёрдостью.",
+   "zh-Hant": "用於大範圍剷除韌度高、硬度低的礦物。"
+  },
+  "names": {
+   "de": "Schaufel",
+   "en": "Shovel",
+   "es": "Pala",
+   "fr": "Pelle",
+   "ja": "シャベル",
+   "ko": "삽",
+   "pt-BR": "Pá",
+   "ru": "Лопата",
+   "zh-Hant": "鏟子"
+  }
+ },
+ "银芽": {
+  "descs": {
+   "de": "Ein hochwertiger Teeziegel, angeblich nur für den Rat bestimmt. Er wird aus echten, im Gewächshaus gezogenen Teeblättern hergestellt.",
+   "en": "A luxury tea brick said to be supplied exclusively to the Council, made from real tea leaves grown in greenhouses.",
+   "es": "Bloque de té de lujo que, según dicen, se reserva para el Consejo. Está hecho con auténticas hojas de té cultivadas en invernadero.",
+   "fr": "Brique de thé haut de gamme, prétendument réservée au Conseil, fabriquée avec de véritables feuilles cultivées sous serre.",
+   "ja": "理事会御用達とされる高級な磚茶。温室で育てた本物の茶葉を使っている。",
+   "ko": "온실에서 기른 진짜 찻잎으로 만든 고급 벽돌차. 이사회 전용이라고 전해진다.",
+   "pt-BR": "Um bloco de chá de luxo, supostamente reservado ao Conselho. Feito de folhas de chá verdadeiras, cultivadas em estufas.",
+   "ru": "Элитный прессованный чай, якобы предназначенный исключительно для Совета. Сделан из настоящих чайных листьев, выращенных в теплицах.",
+   "zh-Hant": "據稱專供理事會的高級茶磚，使用溫室培育的真正茶葉製成。"
+  },
+  "names": {
+   "de": "Silberspross",
+   "en": "Silver Bud",
+   "es": "Brote de plata",
+   "fr": "Germe d’argent",
+   "ja": "銀芽",
+   "ko": "은빛 싹",
+   "pt-BR": "Broto de Prata",
+   "ru": "Серебряный росток",
+   "zh-Hant": "銀芽"
+  }
+ },
+ "锤子": {
+  "descs": {
+   "de": "Zerstört großflächig Mineralien mit hoher Härte und geringer Zähigkeit.",
+   "en": "Used for large-scale destruction of minerals with high hardness and low toughness.",
+   "es": "Se utiliza para destruir minerales de alta dureza y baja tenacidad en un área amplia.",
+   "fr": "Sert à briser sur une large zone les minéraux de forte dureté et de faible ténacité.",
+   "ja": "硬度が高く、靭度の低い鉱物を広範囲に砕く工具。",
+   "ko": "경도가 높고 인성이 낮은 광물을 넓은 범위에서 파괴하는 데 쓰입니다.",
+   "pt-BR": "Para quebrar grandes áreas de minerais de alta dureza e baixa tenacidade.",
+   "ru": "Используется для разрушения минералов с высокой твёрдостью и низкой вязкостью на большой площади.",
+   "zh-Hant": "用於大範圍破壞硬度高，韌度低的礦物。"
+  },
+  "names": {
+   "de": "Hammer",
+   "en": "Hammer",
+   "es": "Martillo",
+   "fr": "Marteau",
+   "ja": "ハンマー",
+   "ko": "망치",
+   "pt-BR": "Martelo",
+   "ru": "Молоток",
+   "zh-Hant": "錘子"
+  }
+ },
+ "馆藏陈烟": {
+  "descs": {
+   "de": "Angeblich aus alten Tabakblättern hergestellt, die im Städtekatalog der Großen Bibliothek aufbewahrt werden. Wird niemals öffentlich verkauft.",
+   "en": "Said to be made from old tobacco leaves held in the Great Library's City Catalog. Never sold to the public.",
+   "es": "Se dice que se elabora con hojas de tabaco antiguas de los fondos del Catálogo de la Ciudad de la Gran Biblioteca. Nunca se vende al público.",
+   "fr": "On dit qu’il est fabriqué avec des feuilles de tabac anciennes provenant des fonds du Catalogue des cités de la Grande Bibliothèque. Il n’est jamais vendu au public.",
+   "ja": "大図書館の都市目録に所蔵されていた古い葉たばこを使っているという。一般には販売されない。",
+   "ko": "대도서관의 도시 목록에 소장된 오래된 담뱃잎으로 만들었다고 전해지며, 공개 판매되지는 않는다.",
+   "pt-BR": "Dizem que é feito de folhas antigas de tabaco guardadas no Catálogo das Cidades da Grande Biblioteca. Nunca é vendido ao público.",
+   "ru": "Говорят, их делают из старого табака из городского каталога Великой библиотеки. В открытую их никогда не продают.",
+   "zh-Hant": "據稱使用大圖書館城市目錄收藏的舊菸葉製成，從不公開販售。"
+  },
+  "names": {
+   "de": "Alter Rauch aus der Sammlung",
+   "en": "Archive Shag",
+   "es": "Tabaco añejo de la colección",
+   "fr": "Tabac vieilli des archives",
+   "ja": "図書館蔵の熟成煙草",
+   "ko": "소장 숙성 담배",
+   "pt-BR": "Tabaco Antigo do Acervo",
+   "ru": "Выдержанный табак из архива",
+   "zh-Hant": "館藏陳煙"
+  }
+ },
+ "高温燃料罐": {
+  "descs": {
+   "en": "A fuel canister for the fuel spray gun; once loaded it keeps the torch heating ore continuously.",
+   "zh-Hant": "與燃料噴槍配套的燃料罐，裝入後可供火槍持續加熱礦石。"
+  },
+  "names": {
+   "en": "High-Temperature Fuel Canister",
+   "zh-Hant": "高溫燃料罐"
+  }
+ },
+ "黄铜穿刺器": {
+  "descs": {
+   "de": "Eine Verderbnis-Impfnadel injiziert Verderbnis; eine „Egel“-Extraktionsnadel saugt sie ab.\n\nDas Absaugen von Verderbnis erhöht das Bewusstsein.",
+   "en": "Load a Corruption Inoculation Needle to inject corruption, or a “Leech” Extraction Needle to draw it out.\n\nExtracting corruption raises Awareness.",
+   "es": "Coloca una aguja de inoculación para inyectar corrupción o una aguja extractora «Sanguijuela» para extraerla.\n\nExtraer corrupción aumenta la Conciencia.",
+   "fr": "L’aiguille d’inoculation injecte la corruption. Les aiguilles « Sangsue » l’extraient.\n\nExtraire la corruption augmente la Conscience.",
+   "ja": "腐化接種針を装着すると腐化を注入でき、「ヒル」置換針を装着すると吸い出せる。\n\n腐化を吸い出すと覚知が上昇する。",
+   "ko": "부패 접종침을 장착하면 부패를 주입하고, ‘거머리’ 치환침을 장착하면 부패를 추출합니다.\n\n부패를 추출하면 각성도가 상승합니다.",
+   "pt-BR": "Instale uma Agulha de Inoculação de Corrupção para injetar corrupção, ou uma Agulha Extratora \"Sanguessuga\" para extraí-la.\n\nExtrair corrupção aumenta a Consciência.",
+   "ru": "Игла для прививки порчи вводит порчу, а вытяжная игла «Пиявка» извлекает её.\n\nИзвлечение порчи повышает Осознание.",
+   "zh-Hant": "裝入腐化接種針可注入腐化，裝入「水蛭」置換針可抽取腐化。\n\n抽取腐化時會提高覺知。"
+  },
+  "names": {
+   "de": "Messingstecher",
+   "en": "Brass Piercer",
+   "es": "Perforador de latón",
+   "fr": "Perforateur en laiton",
+   "ja": "真鍮の穿刺器",
+   "ko": "황동 천공기",
+   "pt-BR": "Perfurador de Latão",
+   "ru": "Латунный прокалыватель",
+   "zh-Hant": "黃銅穿刺器"
+  }
+ },
+ "黑金刚锯条": {
+  "descs": {
+   "en": "A saw blade edged with black diamond grit; almost nothing it cannot cut, and it wears quickly.",
+   "zh-Hant": "刃口嵌著黑金剛碎粒，幾乎沒有切不開的寶石，磨損較快。"
+  },
+  "names": {
+   "en": "Black Diamond Saw Blade",
+   "zh-Hant": "黑金剛鋸條"
+  }
+ },
+ "黑金战争": {
+  "descs": {
+   "de": "Eine von einer Steintafel abgepauste Legende. Sie berichtet von einem uralten Krieg an der Oberfläche, den spätere Generationen den Schwarzgoldkrieg nannten.",
+   "en": "A legend copied by rubbing from a stone tablet, recounting an ancient war fought on the surface, later known as the Black Gold War.",
+   "es": "Leyenda reproducida por frotado de una losa de piedra. Relata una antigua guerra librada en la superficie que la posteridad llamó la guerra del oro negro.",
+   "fr": "Légende reproduite par estampage sur une tablette de pierre, relatant une guerre ancienne survenue à la surface et appelée depuis la guerre de l’or noir.",
+   "ja": "石板から取った拓本に残る伝承。はるか昔、地表で起きた戦いのことを伝えている。後世、この戦いは黒金戦争と呼ばれた。",
+   "ko": "석판에서 탁본을 뜬 전설. 지표에서 벌어져 후대에 흑금 전쟁이라 불리게 된 고대 전쟁을 기록한다.",
+   "pt-BR": "Uma lenda copiada por decalque de uma tabuleta de pedra. Relata uma guerra antiga travada na superfície, chamada pelas gerações posteriores de Guerra do Ouro Negro.",
+   "ru": "Легенда, скопированная с каменной плиты, повествует о древней войне на поверхности, которую позднее назвали Войной чёрного золота.",
+   "zh-Hant": "從石板上拓印的傳說，記述了一場發生於地表，被後世稱為黑金戰爭的古老戰爭。"
+  },
+  "names": {
+   "de": "Der Schwarzgoldkrieg",
+   "en": "The Black Gold War",
+   "es": "La guerra del oro negro",
+   "fr": "La Guerre de l’or noir",
+   "ja": "『黒金戦争』",
+   "ko": "흑금 전쟁",
+   "pt-BR": "A Guerra do Ouro Negro",
+   "ru": "«Война чёрного золота»",
+   "zh-Hant": "黑金戰爭"
+  }
+ }
+}

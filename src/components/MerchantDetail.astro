@@ -8,6 +8,40 @@ import consumables from '../data/consumables.json';
 import blueprints from '../data/blueprints.json';
 import books from '../data/books.json';
 import licColors from '../data/license-colors.json';
+import itemsI18n from '../data/items-i18n.json';
+import merchantsData from '../data/merchants.json';
+import mineralsI18n from '../data/minerals-i18n.json';
+
+// 矿物名（原矿商人表格里用）
+const MINERAL_NAMES: Record<string, Record<string, string>> = {};
+for (const m of (mineralsI18n as any).minerals ?? []) {
+	if (m.zh && m.names) MINERAL_NAMES[m.zh] = m.names;
+}
+function mineralName(zh: string): string {
+	if (locale === 'zh-CN' || !zh) return zh;
+	return MINERAL_NAMES[zh]?.[locale] ?? zh;
+}
+
+// 物品名/描述的多语言表（scripts/build-items-i18n.py 生成：有 locName 的取官方译名，
+// 消耗品和图纸没有 locName，用脚本里手写的英文 + zhconv 转的繁体）
+const ITEMS = itemsI18n as Record<string, { names?: Record<string, string>; descs?: Record<string, string> }>;
+function itemName(zh: string): string {
+	if (locale === 'zh-CN' || !zh) return zh;
+	return ITEMS[zh]?.names?.[locale] ?? zh;
+}
+function itemDesc(zhName: string, descZh: string): string {
+	if (locale === 'zh-CN' || !descZh) return descZh;
+	return ITEMS[zhName]?.descs?.[locale] ?? descZh;
+}
+// 商人名：merchants.json 里带官方译名
+const MERCH_NAMES: Record<string, Record<string, string>> = {};
+for (const m of (merchantsData as any).items ?? []) {
+	if (m.zh && m.names) MERCH_NAMES[m.zh] = m.names;
+}
+function merchantName(zh: string): string {
+	if (locale === 'zh-CN' || !zh) return zh;
+	return MERCH_NAMES[zh]?.[locale] ?? zh;
+}
 
 interface Props {
 	locale: string;
@@ -161,7 +195,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 
 <StarlightPage
 	frontmatter={{
-		title: zhName ?? slug,
+		title: merchantName(zhName ?? slug),
 		description: info ? (oreInfo ? ui.summary(totalOres, tiers.length) : (info.descZh || '')) : '',
 	}}
 >
@@ -196,11 +230,11 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 										data-body={it.body ? it.body.join('\n') : undefined}
 									>
 										<div class="ind-head">
-											<h3>{it.body !== undefined ? `《${it.zh}》` : it.zh}</h3>
+											<h3>{it.body !== undefined ? `《${itemName(it.zh)}》` : itemName(it.zh)}</h3>
 											{it.price ? <span class="ind-price"><span class="coin-chip"><i class="coin" style={`--coin:url('${COIN}')`}></i></span>{it.price.toLocaleString('zh-CN')}</span> : <span class="ind-price na">{ui.na}</span>}
 										</div>
 										{it.special ? <div class="tag">{it.special}</div> : null}
-										{it.descZh ? <p class="ind-desc">{it.descZh}</p> : <p class="ind-desc na">{ui.na}</p>}
+										{it.descZh ? <p class="ind-desc">{itemDesc(it.zh, it.descZh)}</p> : <p class="ind-desc na">{ui.na}</p>}
 										<div class="ind-eff">
 											{it.effects === null ? null : it.effects.length ? (
 												it.effects.map((e: any) => (
@@ -251,7 +285,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 										{t.minerals.map((m: any, i: number) => (
 											<>
 												{i > 0 && <span class="sep">、</span>}
-												<span class="ore">{m.zh}</span>
+												<span class="ore">{mineralName(m.zh)}</span>
 											</>
 										))}
 									</td>
