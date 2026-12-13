@@ -1,0 +1,16 @@
+---
+import OresIndex from '../../components/OresIndex.astro';
+import { oresUI, type LocaleKey } from '../../i18n/ores';
+
+export function getStaticPaths() {
+	const langs: LocaleKey[] = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+	return langs.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as LocaleKey;
+if (!oresUI[lang]) {
+	throw new Error(`Unknown locale: ${lang}`);
+}
+---
+
+<OresIndex locale={lang} />

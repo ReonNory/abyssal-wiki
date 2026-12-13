@@ -1,0 +1,285 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import recs from '../data/ore-sources.json';
+import oi18n from '../data/ores-i18n.json';
+import { oresUI, type LocaleKey } from '../i18n/ores';
+
+interface Props { locale: LocaleKey }
+const { locale } = Astro.props;
+const ui = oresUI[locale];
+
+function tr(group: 'kinds' | 'states' | 'venues', zh: string) {
+	if (!zh || locale === 'zh-CN') return zh;
+	return (oi18n[group] as any)[zh]?.[locale] || zh;
+}
+
+const parsed = (recs as any[]).filter((r) => r.parsed);
+const TIERS = ['R0', 'R1', 'R2', 'R3', 'R4', 'R5', 'R6', 'R7', 'R8', 'R9'];
+
+const byTier = new Map<string, any[]>();
+for (const t of TIERS) byTier.set(t, []);
+for (const r of parsed) byTier.get(r.tier)?.push(r);
+
+const gamble = parsed.filter((r) => r.kind === '赌石');
+const specials = parsed.filter((r) => r.special);
+const auctions = parsed.filter((r) => r.venue);
+
+const KIND_FAMILIES: Record<string, string> = {
+	赌石: '赌石', 小粒: '小粒', 类玉: '类玉', 晶洞: '晶洞',
+	钻芯: '钻芯', 培育: '培育', 彩料: '彩料',
+	金属矿: '金属矿', 拆料回收: '拆料回收', 遗存: '遗存',
+};
+const FAM_ORDER = ['赌石', '小粒', '类玉', '晶洞', '钻芯', '彩料', '培育', '金属矿', '拆料回收', '遗存', '场次状态货', '其他'];
+const famMap = new Map<string, any[]>();
+for (const r of parsed) famMap.set(KIND_FAMILIES[r.kind] ?? (r.kind ? '其他' : '场次状态货'), [...(famMap.get(KIND_FAMILIES[r.kind] ?? (r.kind ? '其他' : '场次状态货')) ?? []), r]);
+
+const stateCount = new Map<string, number>();
+for (const r of parsed) for (const s of r.states ?? []) stateCount.set(s, (stateCount.get(s) ?? 0) + 1);
+
+const maxCount = Math.max(...TIERS.map((t) => (byTier.get(t) ?? []).length));
+
+function fmtId(raw: string) {
+	return raw.replace('Special/Ore_', '').replace('Ore_', '');
+}
+---
+
+<StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
+	<p class="lede">{ui.lede}</p>
+
+	<h2>{ui.gambleTitle}</h2>
+	<table class="gamble-table">
+		<thead>
+			<tr>
+				<th>{ui.gambleCols.tier}</th>
+				<th>{ui.gambleCols.plain}</th>
+				<th>{ui.gambleCols.masked}</th>
+			</tr>
+		</thead>
+		<tbody>
+			{TIERS.filter((t) => gamble.some((g: any) => g.tier === t)).map((t) => {
+				const plain = gamble.find((g: any) => g.tier === t && (g.states ?? []).length === 0);
+				const masked = gamble.find((g: any) => g.tier === t && (g.states ?? []).includes('伪装'));
+				return (
+					<tr>
+						<td class="tier">{t}</td>
+						<td class="yes">{plain ? ui.yes : ui.no}</td>
+						<td class="yes">{masked ? ui.yes : ui.no}</td>
+					</tr>
+				);
+			})}
+		</tbody>
+	</table>
+	<p class="dim small">{ui.gambleNote}</p>
+
+	<h2>{ui.stateTitle}</h2>
+	<div class="state-grid">
+		{ui.states.map((s) => (
+			<div class="state-card">
+				<div class="state-head">
+					<span class="state-name">{tr('states', s.key)}</span>
+					<span class="badge">{s.badge}</span>
+					<span class="state-count">{stateCount.get(s.key) ?? 0}</span>
+				</div>
+				{s.lines.map((l) => <p>{l}</p>)}
+			</div>
+		))}
+	</div>
+
+	<h2>{ui.skinTitle}</h2>
+	<p>{ui.skinIntro}</p>
+	<div class="skin-grid">
+		{ui.skinCards.map((c) => (
+			<div class="skin-card">
+				<div class="skin-title">{c.t}</div>
+				<p>{c.b}</p>
+				{c.note && <p class="dim">{c.note}</p>}
+			</div>
+		))}
+	</div>
+	<p class="dim small">{ui.skinNote}</p>
+
+	<h2>{ui.kindTitle}</h2>
+	<p class="dim small">{ui.kindNote}</p>
+	<div class="fam-grid">
+		{FAM_ORDER.filter((f) => famMap.has(f)).map((f) => (
+			<div class="fam-card">
+				<div class="fam-head">
+					<span class="fam-name">{tr('kinds', f)}</span>
+					<span class="fam-count">{famMap.get(f)!.length}</span>
+				</div>
+				<div class="fam-kinds">
+					{[...new Set(famMap.get(f)!.map((r: any) => r.kind || '—'))].slice(0, 6).map((k: string) => (
+						<span class="kind-chip">{tr('kinds', k)}</span>
+					))}
+				</div>
+			</div>
+		))}
+	</div>
+
+	<h2>{ui.venueTitle}</h2>
+	<p class="dim small">{ui.venueNote}</p>
+	<div class="venue-grid">
+		{['内场', '外场', '拍卖会', '特邀场'].map((v) => (
+			<div class="venue-card">
+				<div class="venue-name">{tr('venues', v)}</div>
+				<div class="venue-count">{auctions.filter((a: any) => a.venue === v).length}</div>
+				<div class="venue-states">
+					{[...new Set(auctions.filter((a: any) => a.venue === v).flatMap((a: any) => a.states ?? []))].map((s: string) => (
+						<span class="state-chip">{tr('states', s)}</span>
+					))}
+				</div>
+			</div>
+		))}
+	</div>
+
+	<h2>{ui.tierTitle}</h2>
+	<div class="tier-bars">
+		{TIERS.map((t) => {
+			const n = (byTier.get(t) ?? []).length;
+			const w = maxCount ? (n / maxCount) * 100 : 0;
+			return (
+				<div class="tier-bar-row">
+					<span class="tier-label">{t}</span>
+					<div class="tier-bar-track"><div class="tier-bar-fill" style={`width:${w}%`}></div></div>
+					<span class="tier-num">{n}</span>
+				</div>
+			);
+		})}
+	</div>
+
+	<h2>{ui.specialTitle}</h2>
+	<p class="dim small">{ui.specialNote}</p>
+	<div class="special-list">
+		{specials.map((r: any) => <span class="special-chip">{fmtId(r.raw)}</span>)}
+	</div>
+
+	<details class="all-block">
+		<summary>{ui.allToggle(parsed.length)}</summary>
+		<table class="all-table">
+			<thead>
+				<tr>
+					<th>{ui.allCols.tier}</th>
+					<th>{ui.allCols.kind}</th>
+					<th>{ui.allCols.venue}</th>
+					<th>{ui.allCols.state}</th>
+					<th class="center">{ui.allCols.special}</th>
+					<th>{ui.allCols.raw}</th>
+				</tr>
+			</thead>
+			<tbody>
+				{parsed.map((r: any) => (
+					<tr>
+						<td class="tier">{r.tier}</td>
+						<td>{r.kind ? tr('kinds', r.kind) : '—'}</td>
+						<td>{r.venue ? tr('venues', r.venue) : '—'}</td>
+						<td>{(r.states ?? []).length ? (r.states as string[]).map((s) => tr('states', s)).join(' / ') : '—'}</td>
+						<td class="center">{r.special ? '●' : ''}</td>
+						<td class="raw">{r.raw}</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</details>
+
+	<p class="source-note">{ui.note}</p>
+</StarlightPage>
+
+<style>
+	.lede { color: var(--sl-color-gray-2); font-size: var(--sl-text-sm); margin-block: 0 1.5rem; max-width: 48rem; }
+	.dim { color: var(--sl-color-gray-3); }
+	.small { font-size: var(--sl-text-xs); }
+	.center { text-align: center; }
+
+	.gamble-table { border-collapse: collapse; font-size: var(--sl-text-sm); margin-block: 0.75rem; }
+	.gamble-table th, .gamble-table td {
+		padding: 0.4rem 1.5rem 0.4rem 0.6rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		text-align: left;
+	}
+	.gamble-table th { background: var(--sl-color-bg-nav); font-size: var(--sl-text-xs); }
+	.tier { font-weight: 700; color: var(--sl-color-accent-high); font-variant-numeric: tabular-nums; }
+	.yes { color: #5fd39a; }
+
+	.state-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 0.9rem; margin-block: 0.75rem; }
+	.state-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-left: 3px solid #2f9e6b;
+		border-radius: 0.5rem;
+		padding: 0.8rem 1rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.state-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem; }
+	.state-name { font-weight: 700; font-size: var(--sl-text-base); color: var(--sl-color-white); }
+	.badge { font-size: 0.68rem; padding: 0.1em 0.5em; border-radius: 0.25em; background: #2f9e6b33; color: #5fd39a; }
+	.state-count { font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); margin-inline-start: auto; }
+	.state-card p { font-size: var(--sl-text-sm); margin-block: 0.3rem 0; }
+
+	.skin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.75rem; margin-block: 0.75rem; }
+	.skin-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-left: 3px solid #3b62c0;
+		border-radius: 0.5rem;
+		padding: 0.8rem 1rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.skin-title { font-weight: 700; font-size: var(--sl-text-sm); color: var(--sl-color-white); margin-bottom: 0.3rem; }
+	.skin-card p { font-size: var(--sl-text-sm); margin-block: 0.25rem 0; }
+
+	.fam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.6rem; margin-block: 0.75rem; }
+	.fam-card { border: 1px solid var(--sl-color-gray-6); border-radius: 0.45rem; padding: 0.55rem 0.75rem; }
+	.fam-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.35rem; }
+	.fam-name { font-weight: 700; font-size: var(--sl-text-sm); }
+	.fam-count { color: var(--sl-color-accent-high); font-size: var(--sl-text-xs); font-variant-numeric: tabular-nums; }
+	.fam-kinds { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+	.kind-chip {
+		font-size: 0.68rem;
+		padding: 0.05rem 0.4rem;
+		border-radius: 0.25rem;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-gray-2);
+	}
+
+	.venue-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 0.6rem; margin-block: 0.75rem; }
+	.venue-card { border: 1px solid var(--sl-color-gray-6); border-radius: 0.45rem; padding: 0.55rem 0.75rem; }
+	.venue-name { font-weight: 700; font-size: var(--sl-text-sm); }
+	.venue-count { font-size: var(--sl-text-xs); color: var(--sl-color-gray-3); }
+	.venue-states { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-top: 0.3rem; }
+	.state-chip {
+		font-size: 0.68rem;
+		padding: 0.05rem 0.4rem;
+		border-radius: 0.25rem;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-gray-2);
+	}
+
+	.tier-bars { margin-block: 0.75rem; }
+	.tier-bar-row { display: grid; grid-template-columns: 3rem 1fr 2.5rem; gap: 0.5rem; align-items: center; margin-block: 0.15rem; font-size: var(--sl-text-xs); }
+	.tier-label { font-weight: 700; color: var(--sl-color-accent-high); }
+	.tier-bar-track { height: 0.8rem; background: var(--sl-color-gray-6); border-radius: 0.2rem; overflow: hidden; }
+	.tier-bar-fill { height: 100%; background: linear-gradient(90deg, #3b62c0, #8fd0f0); }
+	.tier-num { text-align: right; color: var(--sl-color-gray-3); font-variant-numeric: tabular-nums; }
+
+	.special-list { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-block: 0.6rem; }
+	.special-chip { font-size: 0.72rem; padding: 0.1rem 0.5rem; border-radius: 0.25rem; background: #a06fd626; color: #c9a3f0; }
+
+	.all-block { margin-block: 1.5rem 0; }
+	.all-block summary { cursor: pointer; color: var(--sl-color-accent-high); font-size: var(--sl-text-sm); }
+	.all-table { width: 100%; border-collapse: collapse; font-size: 0.75rem; margin-block: 0.5rem; }
+	.all-table th {
+		text-align: left;
+		padding: 0.35rem 0.5rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		background: var(--sl-color-bg-nav);
+		white-space: nowrap;
+	}
+	.all-table td { padding: 0.25rem 0.5rem; border-bottom: 1px solid var(--sl-color-gray-6); white-space: nowrap; }
+	.raw { color: var(--sl-color-gray-3); font-size: 0.7rem; }
+
+	.source-note {
+		margin-top: 2rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+</style>
