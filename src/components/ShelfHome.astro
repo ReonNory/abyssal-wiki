@@ -147,7 +147,7 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		background-image: var(--spine);
 		background-size: cover;
 		background-position: center;
-		filter: brightness(var(--bright, 1));
+		filter: brightness(calc(var(--bright, 1) * 0.7));
 		box-shadow:
 			inset 2px 0 0 rgba(255, 255, 255, 0.14),
 			inset -2px 0 0 rgba(0, 0, 0, 0.4),
