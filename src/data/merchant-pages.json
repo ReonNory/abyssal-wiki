@@ -152,7 +152,7 @@
   "slug": "collector",
   "group": "委托人",
   "ore": false,
-  "descZh": "外形似孩童般的陶质偶像，质地粗糙，表面残留少量烧制痕迹。据信出自红陶文明早期，用作某种祭祀或炼金仪式。虽然没有明确用途，但仍被部分收藏家视为不祥之物。",
+  "descZh": "法顿霍姆上城区的有钱人，出于个人兴趣收藏各种矿石。\n\n他的资产中，最昂贵的是矿石收藏，第二昂贵的则是存放那些矿石的仓库。",
   "descs": {
    "en": "A crude clay idol shaped like a child, with a rough texture and traces of firing on the surface. Believed to originate from the early Terracotta civilisation, used in some ritual or alchemical ceremony. Though its exact purpose is unknown, some collectors consider it an ill omen.",
    "zh-Hant": "外形似孩童般的陶質偶像，質地粗糙，表面殘留少量燒製痕跡。據信出自紅陶文明早期，用作某種祭祀或煉金儀式。雖然沒有明確用途，但仍被部分收藏家視為不祥之物。",
@@ -169,7 +169,7 @@
   "slug": "satin-white-lady",
   "group": "委托人",
   "ore": false,
-  "descZh": "缎白夫人代一位不愿留名的上城区客人订制的饰品。须以铁为主体金属，主石选用普通及以上品质的静默石，饰品种类与切法不限。",
+  "descZh": "缎白夫人是上城区某些贵族沙龙的礼仪顾问，她带来的委托往往来自那些不愿在朱红馆留下姓名、却仍需要珠宝维持体面、或完成某场社交交易的人。",
   "descs": {
    "en": "A piece commissioned by the Satin-White Lady for an anonymous client in the Upper District. Use iron as the main metal and Hushstone of Ordinary quality or better as the main stone. Any jewellery type or cut is acceptable.",
    "zh-Hant": "緞白夫人代一位不願留名的上城區客人訂製的飾品。須以鐵為主體金屬，主石選用品質普通以上的靜默石，飾品種類與切法不限。",
@@ -180,27 +180,25 @@
    "es": "La Señora Satén Blanco encarga esta joya para un cliente del distrito alto que desea permanecer en el anonimato. El metal principal debe ser hierro y la gema principal, una piedra del silencio de calidad común o superior. Tanto el tipo de joya como la talla son de libre elección.",
    "ru": "Госпожа Атласная Белизна заказала украшение для клиента из Верхнего города, который не желает называть своё имя. Основной металл — железо, главный камень — камень безмолвия обычного качества или выше. Вид украшения и огранку можно выбрать свободно.",
    "pt-BR": "A Dama Branca de Cetim encomendou uma joia para um cliente do Distrito Superior que prefere manter o anonimato. O metal principal deve ser ferro, e a pedra principal, uma Pedra do Silêncio de qualidade comum ou superior. O tipo de joia e a lapidação ficam a seu critério."
-  }
+  },
+  "quests": [
+   {
+    "descZh": "缎白夫人代一位不愿留名的上城区客人订制的饰品。须以铁为主体金属，主石选用普通及以上品质的静默石，饰品种类与切法不限。"
+   }
+  ]
  },
  "大图书馆颜料师": {
   "slug": "great-library-pigment-master",
   "group": "委托人",
   "ore": false,
-  "descZh": "",
-  "descs": {}
- },
- "莱茵霍尔德，前跛行者": {
-  "slug": "merchant-21",
-  "group": "委托人",
-  "ore": false,
-  "descZh": "",
+  "descZh": "大图书馆的颜料师，需要各类染色矿石。",
   "descs": {}
  },
  "香水大师": {
   "slug": "master-perfumer",
   "group": "委托人",
   "ore": false,
-  "descZh": "自备一颗斋戒石作为主石，为香水大师订制一条项链。",
+  "descZh": "一位转而从事香水工艺的医师。",
   "descs": {
    "en": "Supply a Lenten Stone and set it as the main stone in a necklace for the Master Perfumer.",
    "zh-Hant": "自備一顆齋戒石作為主石，替香水大師訂製一條項鍊。",
@@ -294,5 +292,12 @@
    "ru": "Сфотографируйте Вторгшийся камень на втором этаже и покажите снимок Исследователю аномалий.",
    "pt-BR": "Fotografe a Rocha Intrusa no segundo andar e leve a foto ao Pesquisador de Anomalias."
   }
+ },
+ "莱因霍尔德，前跛行者": {
+  "slug": "reinhold-former-limper",
+  "group": "委托人",
+  "ore": false,
+  "descZh": "前跛行者，有一些奇怪的矿石委托。",
+  "descs": {}
  }
 }

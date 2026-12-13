@@ -388,7 +388,7 @@
    "anchor": "收藏家",
    "oreCount": null,
    "licCount": null,
-   "descZh": "外形似孩童般的陶质偶像，质地粗糙，表面残留少量烧制痕迹。据信出自红陶文明早期，用作某种祭祀或炼金仪式。虽然没有明确用途，但仍被部分收藏家视为不祥之物。",
+   "descZh": "法顿霍姆上城区的有钱人，出于个人兴趣收藏各种矿石。\n\n他的资产中，最昂贵的是矿石收藏，第二昂贵的则是存放那些矿石的仓库。",
    "descs": {
     "en": "A crude clay idol shaped like a child, with a rough texture and traces of firing on the surface. Believed to originate from the early Terracotta civilisation, used in some ritual or alchemical ceremony. Though its exact purpose is unknown, some collectors consider it an ill omen.",
     "zh-Hant": "外形似孩童般的陶質偶像，質地粗糙，表面殘留少量燒製痕跡。據信出自紅陶文明早期，用作某種祭祀或煉金儀式。雖然沒有明確用途，但仍被部分收藏家視為不祥之物。",
@@ -448,7 +448,7 @@
    "anchor": "大图书馆颜料师",
    "oreCount": null,
    "licCount": null,
-   "descZh": "",
+   "descZh": "大图书馆的颜料师，需要各类染色矿石。",
    "descs": {}
   },
   {
@@ -468,7 +468,7 @@
    "anchor": "矿物猎人",
    "oreCount": null,
    "licCount": null,
-   "descZh": "如果你认识矿物猎人，可以向他打听。",
+   "descZh": "矿物猎人退休前在开尔文父子公司跑货。跛行者活动范围以外的矿产几乎都由这家公司开采，他至今还和几位老同事有往来：付得起钱，就能托他们从公司的矿货里留出你要的那一种，次日送到物流窗口。偶尔，他也会带来名录之外的消息。",
    "descs": {
     "en": "If you know the Mineral Hunter, you could ask him.",
     "zh-Hant": "如果你認識礦物獵人，可以向他打聽。",
@@ -483,12 +483,12 @@
   },
   {
    "group": "委托人",
-   "zh": "莱茵霍尔德，前跛行者",
+   "zh": "莱因霍尔德，前跛行者",
    "names": {},
-   "anchor": "莱茵霍尔德",
+   "anchor": "莱因霍尔德",
    "oreCount": null,
    "licCount": null,
-   "descZh": "",
+   "descZh": "前跛行者，有一些奇怪的矿石委托。",
    "descs": {}
   },
   {
@@ -508,7 +508,7 @@
    "anchor": "香水大师",
    "oreCount": null,
    "licCount": null,
-   "descZh": "自备一颗斋戒石作为主石，为香水大师订制一条项链。",
+   "descZh": "一位转而从事香水工艺的医师。",
    "descs": {
     "en": "Supply a Lenten Stone and set it as the main stone in a necklace for the Master Perfumer.",
     "zh-Hant": "自備一顆齋戒石作為主石，替香水大師訂製一條項鍊。",

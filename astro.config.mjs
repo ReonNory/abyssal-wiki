@@ -139,7 +139,7 @@ export default defineConfig({
 								{ label: '缎白夫人', link: '/merchants/satin-white-lady' },
 								{ label: '大图书馆颜料师', link: '/merchants/great-library-pigment-master' },
 								{ label: '矿物猎人', link: '/hunts' },
-								{ label: '莱茵霍尔德，前跛行者', link: '/merchants/merchant-21' },
+								{ label: '莱因霍尔德，前跛行者', link: '/merchants/reinhold-former-limper' },
 								{ label: '香水大师', link: '/merchants/master-perfumer' },
 							],
 						},
