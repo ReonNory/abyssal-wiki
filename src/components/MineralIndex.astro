@@ -2,7 +2,7 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import minerals from '../data/minerals.json';
 import i18n from '../data/minerals-i18n.json';
-import hantMap from '../data/minerals-hant.json';
+import valueMap from '../data/minerals-values.json';
 import { mineralsUI, type LocaleKey } from '../i18n/minerals';
 import { MINERAL_CATEGORIES } from '../data/mineral-categories.js';
 
@@ -15,11 +15,12 @@ interface Props {
 const { locale, category } = Astro.props;
 const ui = mineralsUI[locale];
 
-// 颜色、温度变化、获取途径里的商人名这些字段是中文原文，繁体页上要换成繁体。
-// 值级映射表由 scripts/build-minerals-hant.py 生成（整值转换比逐字准，商人名用官方译名）。
+// 颜色、温度变化、获取途径里的商人名这些字段是中文原文，非中文页面上要换成对应语言。
+// 值级映射表由 scripts/build-minerals-values.py 生成：颜色用对照表、温度用规则翻译、
+// 商人名/执照名/矿物名取游戏官方译名。
 function hv(s: string): string {
 	if (locale === 'zh-CN' || !s) return s;
-	return (hantMap as Record<string, string>)[s] ?? s;
+	return (valueMap as Record<string, Record<string, string>>)[s]?.[locale] ?? s;
 }
 
 // 分类图标：从游戏纹理里提取的白色剪影，见 scripts/extract-mineral-icons.py
@@ -98,16 +99,13 @@ function licenseShort(l: string) {
 	return l.replace('执照', '');
 }
 
-// 执照短名的繁体写法。注意 class 名（lic-xxx）必须继续用中文短名，
+// 执照短名的非中文写法。注意 class 名（lic-xxx）必须继续用中文短名，
 // 颜色样式在 CSS 里是按中文名写的，所以显示文字和 class 分开处理。
-const LIC_SHORT_HANT: Record<string, string> = {
-	铜: '銅', 银: '銀', 金: '金', 水晶: '水晶', 祖母绿: '祖母綠',
-	蓝宝石: '藍寶石', 红宝石: '紅寶石', 钻石: '鑽石', 大师: '大師',
-};
+// 映射表里「铜执照」这样的 key 对应的正好是短名（Copper / 銅）。
 function licenseLabel(l: string) {
 	const zh = licenseShort(l);
 	if (locale === 'zh-CN') return zh;
-	return LIC_SHORT_HANT[zh] ?? zh;
+	return (valueMap as Record<string, Record<string, string>>)[l]?.[locale] ?? zh;
 }
 
 function searchText(m: (typeof minerals)[number]) {

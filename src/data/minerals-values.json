@@ -1,0 +1,618 @@
+{
+ "1 级": {
+  "en": "Grade 1",
+  "zh-Hant": "1 級"
+ },
+ "10 级": {
+  "en": "Grade 10",
+  "zh-Hant": "10 級"
+ },
+ "1000°F：分解": {
+  "en": "1000°F: Decomposes",
+  "zh-Hant": "1000°F：分解"
+ },
+ "1000°F：崩解": {
+  "en": "1000°F: Disintegrates",
+  "zh-Hant": "1000°F：崩解"
+ },
+ "1000°F：物理效率变为 0.8": {
+  "en": "1000°F: Physical efficiency → 0.8",
+  "zh-Hant": "1000°F：物理效率變為 0.8"
+ },
+ "1000°F：硬度变为 4；物理效率变为 0.5": {
+  "en": "1000°F: Hardness → 4, Physical efficiency → 0.5",
+  "zh-Hant": "1000°F：硬度變為 4；物理效率變為 0.5"
+ },
+ "1000°F：韧性变为 3": {
+  "en": "1000°F: Toughness → 3",
+  "zh-Hant": "1000°F：韌性變為 3"
+ },
+ "1050°F：崩解": {
+  "en": "1050°F: Disintegrates",
+  "zh-Hant": "1050°F：崩解"
+ },
+ "1050°F：物理效率变为 0.85": {
+  "en": "1050°F: Physical efficiency → 0.85",
+  "zh-Hant": "1050°F：物理效率變為 0.85"
+ },
+ "1050°F：硬度变为 2": {
+  "en": "1050°F: Hardness → 2",
+  "zh-Hant": "1050°F：硬度變為 2"
+ },
+ "1050°F：韧性变为 1": {
+  "en": "1050°F: Toughness → 1",
+  "zh-Hant": "1050°F：韌性變為 1"
+ },
+ "1050°F：韧性变为 2": {
+  "en": "1050°F: Toughness → 2",
+  "zh-Hant": "1050°F：韌性變為 2"
+ },
+ "1050°F：韧性变为 3": {
+  "en": "1050°F: Toughness → 3",
+  "zh-Hant": "1050°F：韌性變為 3"
+ },
+ "1050°F：韧性变为 4": {
+  "en": "1050°F: Toughness → 4",
+  "zh-Hant": "1050°F：韌性變為 4"
+ },
+ "10级": {
+  "en": "Grade 10",
+  "zh-Hant": "10級"
+ },
+ "1100°F：分解": {
+  "en": "1100°F: Decomposes",
+  "zh-Hant": "1100°F：分解"
+ },
+ "1150°F：分解": {
+  "en": "1150°F: Decomposes",
+  "zh-Hant": "1150°F：分解"
+ },
+ "1150°F：崩解": {
+  "en": "1150°F: Disintegrates",
+  "zh-Hant": "1150°F：崩解"
+ },
+ "1150°F：物理效率变为 1": {
+  "en": "1150°F: Physical efficiency → 1",
+  "zh-Hant": "1150°F：物理效率變為 1"
+ },
+ "1150°F：硬度变为 3": {
+  "en": "1150°F: Hardness → 3",
+  "zh-Hant": "1150°F：硬度變為 3"
+ },
+ "1150°F：韧性变为 3": {
+  "en": "1150°F: Toughness → 3",
+  "zh-Hant": "1150°F：韌性變為 3"
+ },
+ "1150°F：韧性变为 4": {
+  "en": "1150°F: Toughness → 4",
+  "zh-Hant": "1150°F：韌性變為 4"
+ },
+ "1200°F：分解": {
+  "en": "1200°F: Decomposes",
+  "zh-Hant": "1200°F：分解"
+ },
+ "1200°F：崩解": {
+  "en": "1200°F: Disintegrates",
+  "zh-Hant": "1200°F：崩解"
+ },
+ "1200°F：硬度变为 3": {
+  "en": "1200°F: Hardness → 3",
+  "zh-Hant": "1200°F：硬度變為 3"
+ },
+ "1200°F：韧性变为 1": {
+  "en": "1200°F: Toughness → 1",
+  "zh-Hant": "1200°F：韌性變為 1"
+ },
+ "1200°F：韧性变为 3": {
+  "en": "1200°F: Toughness → 3",
+  "zh-Hant": "1200°F：韌性變為 3"
+ },
+ "1200°F：韧性变为 4": {
+  "en": "1200°F: Toughness → 4",
+  "zh-Hant": "1200°F：韌性變為 4"
+ },
+ "1200°F：韧性变为 5": {
+  "en": "1200°F: Toughness → 5",
+  "zh-Hant": "1200°F：韌性變為 5"
+ },
+ "1300°F：崩解": {
+  "en": "1300°F: Disintegrates",
+  "zh-Hant": "1300°F：崩解"
+ },
+ "1300°F：硬度变为 3": {
+  "en": "1300°F: Hardness → 3",
+  "zh-Hant": "1300°F：硬度變為 3"
+ },
+ "1300°F：硬度变为 4": {
+  "en": "1300°F: Hardness → 4",
+  "zh-Hant": "1300°F：硬度變為 4"
+ },
+ "1300°F：硬度变为 6；韧性变为 1": {
+  "en": "1300°F: Hardness → 6, Toughness → 1",
+  "zh-Hant": "1300°F：硬度變為 6；韌性變為 1"
+ },
+ "1300°F：转化为 页岩": {
+  "en": "1300°F: Turns into Shale",
+  "zh-Hant": "1300°F：轉化為 頁岩"
+ },
+ "1300°F：韧性变为 2": {
+  "en": "1300°F: Toughness → 2",
+  "zh-Hant": "1300°F：韌性變為 2"
+ },
+ "1400°F：崩解": {
+  "en": "1400°F: Disintegrates",
+  "zh-Hant": "1400°F：崩解"
+ },
+ "1400°F：硬度变为 5": {
+  "en": "1400°F: Hardness → 5",
+  "zh-Hant": "1400°F：硬度變為 5"
+ },
+ "1400°F：转化为 页岩": {
+  "en": "1400°F: Turns into Shale",
+  "zh-Hant": "1400°F：轉化為 頁岩"
+ },
+ "1400°F：韧性变为 6": {
+  "en": "1400°F: Toughness → 6",
+  "zh-Hant": "1400°F：韌性變為 6"
+ },
+ "1450°F：崩解": {
+  "en": "1450°F: Disintegrates",
+  "zh-Hant": "1450°F：崩解"
+ },
+ "1450°F：硬度变为 5": {
+  "en": "1450°F: Hardness → 5",
+  "zh-Hant": "1450°F：硬度變為 5"
+ },
+ "1450°F：硬度变为 5；物理效率变为 0.45": {
+  "en": "1450°F: Hardness → 5, Physical efficiency → 0.45",
+  "zh-Hant": "1450°F：硬度變為 5；物理效率變為 0.45"
+ },
+ "1550°F：崩解": {
+  "en": "1550°F: Disintegrates",
+  "zh-Hant": "1550°F：崩解"
+ },
+ "1600°F：崩解": {
+  "en": "1600°F: Disintegrates",
+  "zh-Hant": "1600°F：崩解"
+ },
+ "160°F：韧性变为 1": {
+  "en": "160°F: Toughness → 1",
+  "zh-Hant": "160°F：韌性變為 1"
+ },
+ "2 级": {
+  "en": "Grade 2",
+  "zh-Hant": "2 級"
+ },
+ "200°F：硬度变为 2": {
+  "en": "200°F: Hardness → 2",
+  "zh-Hant": "200°F：硬度變為 2"
+ },
+ "200°F：韧性变为 1": {
+  "en": "200°F: Toughness → 1",
+  "zh-Hant": "200°F：韌性變為 1"
+ },
+ "250°F：转化为 解冻土": {
+  "en": "250°F: Turns into Thawed soil",
+  "zh-Hant": "250°F：轉化為 解凍土"
+ },
+ "250°F：韧性变为 1": {
+  "en": "250°F: Toughness → 1",
+  "zh-Hant": "250°F：韌性變為 1"
+ },
+ "3 级": {
+  "en": "Grade 3",
+  "zh-Hant": "3 級"
+ },
+ "300°F：韧性变为 1": {
+  "en": "300°F: Toughness → 1",
+  "zh-Hant": "300°F：韌性變為 1"
+ },
+ "350°F：分解": {
+  "en": "350°F: Decomposes",
+  "zh-Hant": "350°F：分解"
+ },
+ "4 级": {
+  "en": "Grade 4",
+  "zh-Hant": "4 級"
+ },
+ "400°F：韧性变为 1": {
+  "en": "400°F: Toughness → 1",
+  "zh-Hant": "400°F：韌性變為 1"
+ },
+ "5 级": {
+  "en": "Grade 5",
+  "zh-Hant": "5 級"
+ },
+ "500°F：分解": {
+  "en": "500°F: Decomposes",
+  "zh-Hant": "500°F：分解"
+ },
+ "500°F：韧性变为 1": {
+  "en": "500°F: Toughness → 1",
+  "zh-Hant": "500°F：韌性變為 1"
+ },
+ "6 级": {
+  "en": "Grade 6",
+  "zh-Hant": "6 級"
+ },
+ "600°F：分解": {
+  "en": "600°F: Decomposes",
+  "zh-Hant": "600°F：分解"
+ },
+ "600°F：韧性变为 1": {
+  "en": "600°F: Toughness → 1",
+  "zh-Hant": "600°F：韌性變為 1"
+ },
+ "600°F：韧性变为 3；物理效率变为 0.6": {
+  "en": "600°F: Toughness → 3, Physical efficiency → 0.6",
+  "zh-Hant": "600°F：韌性變為 3；物理效率變為 0.6"
+ },
+ "650°F：分解": {
+  "en": "650°F: Decomposes",
+  "zh-Hant": "650°F：分解"
+ },
+ "650°F：崩解": {
+  "en": "650°F: Disintegrates",
+  "zh-Hant": "650°F：崩解"
+ },
+ "650°F：物理效率变为 0.8": {
+  "en": "650°F: Physical efficiency → 0.8",
+  "zh-Hant": "650°F：物理效率變為 0.8"
+ },
+ "650°F：韧性变为 1": {
+  "en": "650°F: Toughness → 1",
+  "zh-Hant": "650°F：韌性變為 1"
+ },
+ "7 级": {
+  "en": "Grade 7",
+  "zh-Hant": "7 級"
+ },
+ "750°F：崩解": {
+  "en": "750°F: Disintegrates",
+  "zh-Hant": "750°F：崩解"
+ },
+ "750°F：韧性变为 1": {
+  "en": "750°F: Toughness → 1",
+  "zh-Hant": "750°F：韌性變為 1"
+ },
+ "8 级": {
+  "en": "Grade 8",
+  "zh-Hant": "8 級"
+ },
+ "800°F：崩解": {
+  "en": "800°F: Disintegrates",
+  "zh-Hant": "800°F：崩解"
+ },
+ "800°F：硬度变为 3；物理效率变为 0.6": {
+  "en": "800°F: Hardness → 3, Physical efficiency → 0.6",
+  "zh-Hant": "800°F：硬度變為 3；物理效率變為 0.6"
+ },
+ "800°F：韧性变为 1": {
+  "en": "800°F: Toughness → 1",
+  "zh-Hant": "800°F：韌性變為 1"
+ },
+ "800°F：韧性变为 2": {
+  "en": "800°F: Toughness → 2",
+  "zh-Hant": "800°F：韌性變為 2"
+ },
+ "800°F：韧性变为 2；物理效率变为 0.7": {
+  "en": "800°F: Toughness → 2, Physical efficiency → 0.7",
+  "zh-Hant": "800°F：韌性變為 2；物理效率變為 0.7"
+ },
+ "850°F：分解": {
+  "en": "850°F: Decomposes",
+  "zh-Hant": "850°F：分解"
+ },
+ "850°F：转化为 黄水晶": {
+  "en": "850°F: Turns into Citrine",
+  "zh-Hant": "850°F：轉化為 黃水晶"
+ },
+ "9 级": {
+  "en": "Grade 9",
+  "zh-Hant": "9 級"
+ },
+ "900°F：分解": {
+  "en": "900°F: Decomposes",
+  "zh-Hant": "900°F：分解"
+ },
+ "900°F：崩解": {
+  "en": "900°F: Disintegrates",
+  "zh-Hant": "900°F：崩解"
+ },
+ "900°F：韧性变为 1": {
+  "en": "900°F: Toughness → 1",
+  "zh-Hant": "900°F：韌性變為 1"
+ },
+ "950°F：转化为 黄水晶": {
+  "en": "950°F: Turns into Citrine",
+  "zh-Hant": "950°F：轉化為 黃水晶"
+ },
+ "【事件】前跛行者": {
+  "en": "[Event] 前跛行者",
+  "zh-Hant": "【事件】前跛行者"
+ },
+ "【事件】坠落的金属块": {
+  "en": "[Event] 坠落的金属块",
+  "zh-Hant": "【事件】墜落的金屬塊"
+ },
+ "【事件】放贷人": {
+  "en": "[Event] 放贷人",
+  "zh-Hant": "【事件】放貸人"
+ },
+ "【事件】金属立方": {
+  "en": "[Event] 金属立方",
+  "zh-Hant": "【事件】金屬立方"
+ },
+ "【加热】冻土": {
+  "en": "[Heating] Permafrost",
+  "zh-Hant": "【加熱】凍土"
+ },
+ "【委托】大图书馆颜料师": {
+  "en": "[Commission] Great Library Pigment Master",
+  "zh-Hant": "【委託】大圖書館顏料師"
+ },
+ "【委托】香水大师": {
+  "en": "[Commission] Master Perfumer",
+  "zh-Hant": "【委託】香水大師"
+ },
+ "【放置】蛰金": {
+  "en": "[Placement] Dormant Gold",
+  "zh-Hant": "【放置】蟄金"
+ },
+ "【石碑】催化石碑": {
+  "en": "[Stele] 催化石碑",
+  "zh-Hant": "【石碑】催化石碑"
+ },
+ "侵入体清除工头": {
+  "en": "Intrusion Removal Foreman",
+  "zh-Hant": "侵入體清除工頭"
+ },
+ "信鼠训练师": {
+  "en": "Courier Rat Trainer",
+  "zh-Hant": "信鼠訓練師"
+ },
+ "俱乐部供货人": {
+  "en": "Club Supplier",
+  "zh-Hant": "俱樂部供貨人"
+ },
+ "内贼": {
+  "en": "Inside Man",
+  "zh-Hant": "內賊"
+ },
+ "前跛行者|特殊事件": {
+  "en": "前跛行者 (special event)",
+  "zh-Hant": "前跛行者|特殊事件"
+ },
+ "坠落的金属块|特殊事件": {
+  "en": "坠落的金属块 (special event)",
+  "zh-Hant": "墜落的金屬塊|特殊事件"
+ },
+ "大师执照": {
+  "en": "Master",
+  "zh-Hant": "大師"
+ },
+ "宝石饲育者": {
+  "en": "Gem Breeder",
+  "zh-Hant": "寶石飼育者"
+ },
+ "拍卖行|内场/外场/特邀场": {
+  "en": "拍卖行 (main hall / outer hall / invitation-only)",
+  "zh-Hant": "拍賣行|內場/外場/特邀場"
+ },
+ "拍卖行|内场/特邀场": {
+  "en": "拍卖行 (main hall / invitation-only)",
+  "zh-Hant": "拍賣行|內場/特邀場"
+ },
+ "拍卖行|特邀场": {
+  "en": "拍卖行 (invitation-only)",
+  "zh-Hant": "拍賣行|特邀場"
+ },
+ "放贷人|特殊事件": {
+  "en": "放贷人 (special event)",
+  "zh-Hant": "放貸人|特殊事件"
+ },
+ "橙色": {
+  "en": "orange",
+  "zh-Hant": "橙色"
+ },
+ "水晶商人": {
+  "en": "Crystalmonger",
+  "zh-Hant": "水晶商人"
+ },
+ "水晶执照": {
+  "en": "Crystal",
+  "zh-Hant": "水晶"
+ },
+ "浅橙色": {
+  "en": "pale orange",
+  "zh-Hant": "淺橙色"
+ },
+ "浅橙黄色": {
+  "en": "pale orange-yellow",
+  "zh-Hant": "淺橙黃色"
+ },
+ "浅紫红色": {
+  "en": "pale magenta",
+  "zh-Hant": "淺紫紅色"
+ },
+ "浅紫色": {
+  "en": "pale purple",
+  "zh-Hant": "淺紫色"
+ },
+ "浅绿色": {
+  "en": "pale green",
+  "zh-Hant": "淺綠色"
+ },
+ "浅蓝色": {
+  "en": "pale blue",
+  "zh-Hant": "淺藍色"
+ },
+ "浅青色": {
+  "en": "pale cyan",
+  "zh-Hant": "淺青色"
+ },
+ "淡紫红色": {
+  "en": "light magenta",
+  "zh-Hant": "淡紫紅色"
+ },
+ "淡紫色": {
+  "en": "light purple",
+  "zh-Hant": "淡紫色"
+ },
+ "淡红色": {
+  "en": "light red",
+  "zh-Hant": "淡紅色"
+ },
+ "淡蓝紫色": {
+  "en": "light blue-purple",
+  "zh-Hant": "淡藍紫色"
+ },
+ "淡蓝色": {
+  "en": "light blue",
+  "zh-Hant": "淡藍色"
+ },
+ "淡青绿色": {
+  "en": "light cyan-green",
+  "zh-Hant": "淡青綠色"
+ },
+ "淡黄绿色": {
+  "en": "light yellow-green",
+  "zh-Hant": "淡黃綠色"
+ },
+ "深橙红色": {
+  "en": "deep orange-red",
+  "zh-Hant": "深橙紅色"
+ },
+ "深橙色": {
+  "en": "deep orange",
+  "zh-Hant": "深橙色"
+ },
+ "深红色": {
+  "en": "deep red",
+  "zh-Hant": "深紅色"
+ },
+ "深蓝色": {
+  "en": "deep blue",
+  "zh-Hant": "深藍色"
+ },
+ "深青色": {
+  "en": "deep cyan",
+  "zh-Hant": "深青色"
+ },
+ "清垢工": {
+  "en": "Pipe Descaler",
+  "zh-Hant": "清垢工"
+ },
+ "特许供货代表": {
+  "en": "Licensed Supply Agent",
+  "zh-Hant": "特許供貨代表"
+ },
+ "玉石商人": {
+  "en": "Jademonger",
+  "zh-Hant": "玉石商人"
+ },
+ "白色": {
+  "en": "white",
+  "zh-Hant": "白色"
+ },
+ "矿工代表": {
+  "en": "Miners' Delegate",
+  "zh-Hant": "礦工代表"
+ },
+ "矿权继承人": {
+  "en": "Mining Rights Heiress",
+  "zh-Hant": "礦權繼承人"
+ },
+ "矿物猎人|特殊委托": {
+  "en": "Mineral Hunter (special commission)",
+  "zh-Hant": "礦物獵人|特殊委託"
+ },
+ "祖母绿执照": {
+  "en": "Emerald",
+  "zh-Hant": "祖母綠"
+ },
+ "神秘商人": {
+  "en": "Mystery Merchant",
+  "zh-Hant": "神秘商人"
+ },
+ "紫红色": {
+  "en": "magenta",
+  "zh-Hant": "紫紅色"
+ },
+ "紫色": {
+  "en": "purple",
+  "zh-Hant": "紫色"
+ },
+ "红宝石执照": {
+  "en": "Ruby",
+  "zh-Hant": "紅寶石"
+ },
+ "红色": {
+  "en": "red",
+  "zh-Hant": "紅色"
+ },
+ "绿色": {
+  "en": "green",
+  "zh-Hant": "綠色"
+ },
+ "考古学者": {
+  "en": "Archaeologist",
+  "zh-Hant": "考古學者"
+ },
+ "蓝宝石执照": {
+  "en": "Sapphire",
+  "zh-Hant": "藍寶石"
+ },
+ "蓝紫色": {
+  "en": "blue-purple",
+  "zh-Hant": "藍紫色"
+ },
+ "蓝色": {
+  "en": "blue",
+  "zh-Hant": "藍色"
+ },
+ "通气管样本中间人": {
+  "en": "Snorkel Sample Broker",
+  "zh-Hant": "通氣管樣本中間人"
+ },
+ "金属立方|特殊事件": {
+  "en": "金属立方 (special event)",
+  "zh-Hant": "金屬立方|特殊事件"
+ },
+ "金执照": {
+  "en": "Gold",
+  "zh-Hant": "金"
+ },
+ "钻石执照": {
+  "en": "Diamond",
+  "zh-Hant": "鑽石"
+ },
+ "铜执照": {
+  "en": "Copper",
+  "zh-Hant": "銅"
+ },
+ "银执照": {
+  "en": "Silver",
+  "zh-Hant": "銀"
+ },
+ "集市商人": {
+  "en": "Terracotta Trader",
+  "zh-Hant": "集市商人"
+ },
+ "青绿色": {
+  "en": "cyan-green",
+  "zh-Hant": "青綠色"
+ },
+ "青色": {
+  "en": "cyan",
+  "zh-Hant": "青色"
+ },
+ "黄绿色": {
+  "en": "yellow-green",
+  "zh-Hant": "黃綠色"
+ },
+ "黄色": {
+  "en": "yellow",
+  "zh-Hant": "黃色"
+ }
+}
