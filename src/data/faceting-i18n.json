@@ -1,0 +1,287 @@
+{
+ "langs": [
+  "en",
+  "zh-Hant",
+  "ja",
+  "ko",
+  "de",
+  "fr",
+  "es",
+  "ru",
+  "pt-BR"
+ ],
+ "cuts": [
+  {
+   "zh": "长方阶梯切法",
+   "names": {
+    "en": "Rectangular Step Cut",
+    "zh-Hant": "長方階梯切法",
+    "ja": "長方形ステップカット",
+    "ko": "직사각 스텝 컷",
+    "de": "Rechteckiger Treppenschliff",
+    "fr": "Taille rectangulaire à degrés",
+    "es": "Talla rectangular escalonada",
+    "ru": "Прямоугольная ступенчатая огранка",
+    "pt-BR": "Corte Retangular em Degraus"
+   },
+   "gain": 0.5,
+   "stage": 2,
+   "cls": "方"
+  },
+  {
+   "zh": "双面老式单切法",
+   "names": {
+    "en": "Double-sided Old Single Cut",
+    "zh-Hant": "雙面老式單切法",
+    "ja": "両面オールドシングルカット",
+    "ko": "양면 올드 싱글 컷",
+    "de": "Beidseitiger alter Einfachschliff",
+    "fr": "Taille ancienne simple à double face",
+    "es": "Talla simple antigua de doble cara",
+    "ru": "Двусторонняя старая одинарная огранка",
+    "pt-BR": "Corte Simples Antigo de Coroa Dupla"
+   },
+   "gain": 0.5,
+   "stage": 2,
+   "cls": "方"
+  },
+  {
+   "zh": "双面台面切法",
+   "names": {
+    "en": "Double Table Cut",
+    "zh-Hant": "雙面台面切法",
+    "ja": "両面テーブルカット",
+    "ko": "양면 테이블 컷",
+    "de": "Beidseitiger Tafelschliff",
+    "fr": "Taille en table à double face",
+    "es": "Talla tabla de doble cara",
+    "ru": "Двусторонняя табличная огранка",
+    "pt-BR": "Corte em Mesa Duplo"
+   },
+   "gain": 0.3,
+   "stage": 1,
+   "cls": "方"
+  },
+  {
+   "zh": "祖母绿切割法 I",
+   "names": {
+    "en": "Emerald Cut I",
+    "zh-Hant": "祖母綠切割法 I",
+    "ja": "エメラルドカット I",
+    "ko": "에메랄드 컷 I",
+    "de": "Smaragdschliff I",
+    "fr": "Taille émeraude I",
+    "es": "Talla esmeralda I",
+    "ru": "Изумрудная огранка I",
+    "pt-BR": "Corte Esmeralda I"
+   },
+   "gain": 0.5,
+   "stage": 2,
+   "cls": "方"
+  },
+  {
+   "zh": "菱心方切法",
+   "names": {
+    "en": "Diamond-heart Square Cut",
+    "zh-Hant": "菱心方切法",
+    "ja": "ダイヤハートスクエアカット",
+    "ko": "다이아몬드 하트 스퀘어 컷",
+    "de": "Quadratschliff mit Rautenkern",
+    "fr": "Taille carrée à cœur losangé",
+    "es": "Talla cuadrada de corazón de diamante",
+    "ru": "Квадратная огранка с ромбическим сердцем",
+    "pt-BR": "Corte Quadrado Coração de Diamante"
+   },
+   "gain": 0.5,
+   "stage": 1,
+   "cls": "方"
+  },
+  {
+   "zh": "双面菱心方切法",
+   "names": {
+    "en": "Double-sided Diamond-heart Square Cut",
+    "zh-Hant": "雙面菱心方切法",
+    "ja": "両面ダイヤハートスクエアカット",
+    "ko": "양면 다이아몬드 하트 스퀘어 컷",
+    "de": "Beidseitiger Quadratschliff mit Rautenkern",
+    "fr": "Taille carrée à cœur losangé double face",
+    "es": "Talla cuadrada de corazón de diamante de doble cara",
+    "ru": "Двусторонняя квадратная огранка с ромбическим сердцем",
+    "pt-BR": "Corte Quadrado Coração de Diamante Duplo"
+   },
+   "gain": 0.5,
+   "stage": 2,
+   "cls": "方"
+  },
+  {
+   "zh": "风筝切法",
+   "names": {
+    "en": "Kite Cut",
+    "zh-Hant": "風箏切法",
+    "ja": "カイトカット",
+    "ko": "카이트 컷",
+    "de": "Drachenschliff",
+    "fr": "Taille cerf-volant",
+    "es": "Talla cometa",
+    "ru": "Огранка «Воздушный змей»",
+    "pt-BR": "Corte Pipa"
+   },
+   "gain": 0.3,
+   "stage": 1,
+   "cls": "异"
+  },
+  {
+   "zh": "双面风筝切法",
+   "names": {
+    "en": "Double Kite Cut",
+    "zh-Hant": "雙面風箏切法",
+    "ja": "両面カイトカット",
+    "ko": "양면 카이트 컷",
+    "de": "Beidseitiger Drachenschliff",
+    "fr": "Taille cerf-volant double face",
+    "es": "Talla cometa de doble cara",
+    "ru": "Двусторонняя огранка «Воздушный змей»",
+    "pt-BR": "Corte Pipa Duplo"
+   },
+   "gain": 0.3,
+   "stage": 1,
+   "cls": "异"
+  },
+  {
+   "zh": "菱形切法",
+   "names": {
+    "en": "Lozenge Cut",
+    "zh-Hant": "菱形切法",
+    "ja": "ひし形カット",
+    "ko": "로젠지 컷",
+    "de": "Rautenschliff",
+    "fr": "Taille losange",
+    "es": "Talla romboidal",
+    "ru": "Ромбовидная огранка",
+    "pt-BR": "Corte Losango"
+   },
+   "gain": 0.3,
+   "stage": 1,
+   "cls": "异"
+  },
+  {
+   "zh": "双面菱形切法",
+   "names": {
+    "en": "Double Lozenge Cut",
+    "zh-Hant": "雙面菱形切法",
+    "ja": "両面ひし形カット",
+    "ko": "양면 로젠지 컷",
+    "de": "Beidseitiger Rautenschliff",
+    "fr": "Taille losange à double face",
+    "es": "Talla romboidal de doble cara",
+    "ru": "Двусторонняя ромбическая огранка",
+    "pt-BR": "Corte Losango Duplo"
+   },
+   "gain": 0.3,
+   "stage": 1,
+   "cls": "异"
+  },
+  {
+   "zh": "老式单切法",
+   "names": {
+    "en": "Old Single Cut",
+    "zh-Hant": "老式單切法",
+    "ja": "オールドシングルカット",
+    "ko": "올드 싱글 컷",
+    "de": "Alter Einfachschliff",
+    "fr": "Taille simple ancienne",
+    "es": "Talla simple antigua",
+    "ru": "Старая одинарная огранка",
+    "pt-BR": "Corte Simples Antigo"
+   },
+   "gain": 0.5,
+   "stage": 0,
+   "cls": "方"
+  },
+  {
+   "zh": "点切法",
+   "names": {
+    "en": "Point Cut",
+    "zh-Hant": "點切法",
+    "ja": "ポイントカット",
+    "ko": "포인트 컷",
+    "de": "Punktschliff",
+    "fr": "Taille en pointe",
+    "es": "Talla en punta",
+    "ru": "Точечная огранка",
+    "pt-BR": "Corte em Ponta"
+   },
+   "gain": 0.0,
+   "stage": 0,
+   "cls": "方"
+  },
+  {
+   "zh": "椭圆玫瑰切法",
+   "names": {
+    "en": "Oval Rose Cut",
+    "zh-Hant": "橢圓玫瑰切法",
+    "ja": "オーバルローズカット",
+    "ko": "타원형 로즈 컷",
+    "de": "Ovaler Rosenschliff",
+    "fr": "Taille rose ovale",
+    "es": "Talla rosa ovalada",
+    "ru": "Овальная огранка «роза»",
+    "pt-BR": "Corte Rosa Oval"
+   },
+   "gain": 1.0,
+   "stage": 2,
+   "cls": "圆"
+  },
+  {
+   "zh": "圆形玫瑰切法",
+   "names": {
+    "en": "Round Rose Cut",
+    "zh-Hant": "圓形玫瑰切法",
+    "ja": "ラウンドローズカット",
+    "ko": "라운드 로즈 컷",
+    "de": "Runder Rosenschliff",
+    "fr": "Taille rose ronde",
+    "es": "Talla rosa redonda",
+    "ru": "Круглая огранка «Роза»",
+    "pt-BR": "Corte Rosa Redondo"
+   },
+   "gain": 1.0,
+   "stage": 2,
+   "cls": "圆"
+  },
+  {
+   "zh": "台面切割法",
+   "names": {
+    "en": "Table Cut",
+    "zh-Hant": "枱面切割法",
+    "ja": "テーブルカット",
+    "ko": "테이블 컷",
+    "de": "Tafelschliff",
+    "fr": "Taille en table",
+    "es": "Talla tabla",
+    "ru": "Столовая огранка",
+    "pt-BR": "Corte em Mesa"
+   },
+   "gain": 0.3,
+   "stage": 0,
+   "cls": "方"
+  },
+  {
+   "zh": "梯形长阶梯切法",
+   "names": {
+    "en": "Tapered Baguette Cut",
+    "zh-Hant": "梯形長階梯切法",
+    "ja": "台形ロングステップカット",
+    "ko": "긴 사다리꼴 스텝 컷",
+    "de": "Langer trapezförmiger Treppenschliff",
+    "fr": "Taille trapézoïdale allongée à degrés",
+    "es": "Talla escalonada larga trapezoidal",
+    "ru": "Трапециевидная удлинённая ступенчатая огранка",
+    "pt-BR": "Corte Baguete Afunilado"
+   },
+   "gain": 0.5,
+   "stage": 2,
+   "cls": "异"
+  }
+ ]
+}

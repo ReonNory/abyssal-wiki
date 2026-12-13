@@ -1,0 +1,855 @@
+{
+ "langs": [
+  "en",
+  "zh-Hant",
+  "ja",
+  "ko",
+  "de",
+  "fr",
+  "es",
+  "ru",
+  "pt-BR"
+ ],
+ "relics": [
+  {
+   "zh": "万向节",
+   "names": {
+    "en": "Gimbal",
+    "zh-Hant": "萬向節",
+    "ja": "ジンバル",
+    "ko": "유니버설 조인트",
+    "de": "Kardangelenk",
+    "fr": "Monture à cardans",
+    "es": "Junta universal",
+    "ru": "Карданный шарнир",
+    "pt-BR": "Junta Universal"
+   },
+   "descZh": "由三重嵌套金属环构成的装置。学者推测，它可能是古代观测设备或导航仪器的一部分。",
+   "descs": {
+    "en": "A device made of three nested metal rings. Scholars believe it may have been part of an ancient observation or navigation instrument.",
+    "zh-Hant": "由三重巢狀金屬環構成的裝置。學者推測，它可能是古代觀測設備或導航儀器的一部分。",
+    "ja": "三重に組み合わされた金属環からなる装置。古代の観測機器か航法装置の一部ではないかと、学者たちは考えている。",
+    "ko": "금속 고리 세 개를 겹겹이 끼워 만든 장치. 학자들은 고대 관측 장비나 항법 기기의 일부였을 것으로 추정한다.",
+    "de": "Ein Gerät aus drei ineinanderliegenden Metallringen. Gelehrte vermuten, dass es Teil eines antiken Beobachtungsgeräts oder Navigationsinstruments sein könnte.",
+    "fr": "Dispositif constitué de trois anneaux métalliques emboîtés. Les chercheurs supposent qu'il pourrait avoir fait partie d'un ancien instrument d'observation ou de navigation.",
+    "es": "Dispositivo formado por tres anillos metálicos encajados unos dentro de otros. Los estudiosos creen que pudo formar parte de un antiguo instrumento de observación o de navegación.",
+    "ru": "Устройство из трёх вложенных металлических колец. Учёные предполагают, что оно могло быть частью древнего наблюдательного или навигационного прибора.",
+    "pt-BR": "Um dispositivo composto por três anéis de metal encaixados. Os estudiosos suspeitam que tenha feito parte de um antigo instrumento de observação ou navegação."
+   },
+   "attrZh": "矿石售价",
+   "attrs": {
+    "en": "Ore Sell Price",
+    "zh-Hant": "礦石售價",
+    "ja": "鉱石の売値",
+    "ko": "광석 판매가",
+    "de": "Erzverkaufspreis",
+    "fr": "Prix de vente du minerai",
+    "es": "Precio de venta de minerales",
+    "ru": "Цена продажи руды",
+    "pt-BR": "Preço de Venda de Minério"
+   },
+   "effect": "+15%",
+   "effectValue": 1.15
+  },
+  {
+   "zh": "人形陶偶",
+   "names": {
+    "en": "Clay Poppet",
+    "zh-Hant": "人形陶偶",
+    "ja": "子どもの土偶",
+    "ko": "인간형 토우",
+    "de": "Menschenförmige Tonfigur",
+    "fr": "Figurine humanoïde en terre cuite",
+    "es": "Figurilla antropomorfa de barro",
+    "ru": "Глиняная фигурка человека",
+    "pt-BR": "Ídolo de Argila"
+   },
+   "descZh": "外形似孩童般的陶质偶像，质地粗糙，表面残留少量烧制痕迹。据信出自红陶文明早期，用作某种祭祀或炼金仪式。虽然没有明确用途，但仍被部分收藏家视为不祥之物。",
+   "descs": {
+    "en": "A crude clay idol shaped like a child, with a rough texture and traces of firing on the surface. Believed to originate from the early Terracotta civilisation, used in some ritual or alchemical ceremony. Though its exact purpose is unknown, some collectors consider it an ill omen.",
+    "zh-Hant": "外形似孩童般的陶質偶像，質地粗糙，表面殘留少量燒製痕跡。據信出自紅陶文明早期，用作某種祭祀或煉金儀式。雖然沒有明確用途，但仍被部分收藏家視為不祥之物。",
+    "ja": "幼子をかたどった陶製の像。手触りは粗く、表面にはわずかに焼成の跡が残る。紅陶文明の初期に作られ、祭祀か錬金術の儀式に用いられたとされている。用途は定かでないが、不吉な品とみなす収集家もいる。",
+    "ko": "아이의 모습을 한 도기 우상. 재질이 거칠고 표면에 구운 흔적이 조금 남아 있다. 홍도 문명 초기에 만들어져 제사나 연금술 의식에 쓰였다고 여겨진다. 정확한 용도는 밝혀지지 않았으나 일부 수집가는 불길한 물건으로 여긴다.",
+    "de": "Eine grob gearbeitete Tonfigur in Gestalt eines Kindes, mit leichten Brandspuren auf der Oberfläche. Sie stammt vermutlich aus der frühen Rotton-Zivilisation und könnte einem religiösen oder alchemistischen Ritual gedient haben. Ihr genauer Zweck ist unklar, doch manche Sammler halten sie für unheilbringend.",
+    "fr": "Une idole en terre cuite à l’apparence d’un enfant. Sa texture est grossière et sa surface conserve quelques traces de cuisson. On l’attribue aux débuts de la civilisation de la poterie rouge et on suppose qu’elle servait à des rites sacrificiels ou alchimiques. Son usage précis reste inconnu, mais certains collectionneurs y voient un objet de mauvais augure.",
+    "es": "Figurilla de barro con forma de niño, de textura tosca y con restos de cocción en la superficie. Se cree que procede de los inicios de la civilización de la cerámica roja y que se usaba en algún rito sacrificial o alquímico. Aunque se desconoce su función exacta, algunos coleccionistas la consideran un objeto de mal agüero.",
+    "ru": "Грубый глиняный идол в форме ребёнка, с шероховатой поверхностью и остаточными следами обжига. Считается, что он создан на заре красноглиняной цивилизации и служил для жертвоприношений или алхимических обрядов. Хотя его точное назначение неизвестно, некоторые коллекционеры по-прежнему считают его недобрым знаком.",
+    "pt-BR": "Um ídolo de argila com forma de criança, de textura grosseira e com vestígios de queima na superfície. Acredita-se que tenha surgido no início da civilização Terracota, para algum ritual religioso ou alquímico. Embora seu uso exato seja desconhecido, alguns colecionadores ainda o consideram um mau presságio."
+   },
+   "attrZh": "委托完成奖金",
+   "attrs": {
+    "en": "Commission Completion Bonus",
+    "zh-Hant": "委託完成獎金",
+    "ja": "依頼達成ボーナス",
+    "ko": "의뢰 완료 보너스",
+    "de": "Auftragsabschlussbonus",
+    "fr": "Prime de fin de commande",
+    "es": "Bonificación por encargo completado",
+    "ru": "Бонус за выполнение поручения",
+    "pt-BR": "Bônus por Concluir Encomendas"
+   },
+   "effect": "+6%",
+   "effectValue": 1.06
+  },
+  {
+   "zh": "信鼠脚环",
+   "names": {
+    "en": "Courier Rat Band",
+    "zh-Hant": "信鼠腳環",
+    "ja": "伝書ネズミの足環",
+    "ko": "전령쥐 발목 고리",
+    "de": "Fußring einer Briefratte",
+    "fr": "Anneau de patte pour rat messager",
+    "es": "Anilla de rata mensajera",
+    "ru": "Кольцо почтовой крысы",
+    "pt-BR": "Anilha de Rato-Correio"
+   },
+   "descZh": "用于标记信鼠的黄铜环，内侧刻着某个城市区段的编号，如今也模糊不清。\\n\\n信鼠是法顿霍姆百年前最为主流的通讯手段，如今只有极少数人还会训练信鼠。",
+   "descs": {},
+   "attrZh": "限时委托额外期限",
+   "attrs": {
+    "en": "Extra Time for Timed Commissions",
+    "zh-Hant": "限時委託額外期限",
+    "ja": "期限付き依頼の追加日数",
+    "ko": "기한부 의뢰 추가 기한",
+    "de": "Zusätzliche Frist für zeitlich begrenzte Aufträge",
+    "fr": "Délai supplémentaire des commandes limitées dans le temps",
+    "es": "Plazo extra para encargos con fecha límite",
+    "ru": "Дополнительные дни для поручений со сроком",
+    "pt-BR": "Prazo Extra para Encomendas Temporárias"
+   },
+   "effect": "+1 天",
+   "effectValue": 1.0
+  },
+  {
+   "zh": "图腾·恸哭",
+   "names": {
+    "en": "Totem of Lament",
+    "zh-Hant": "圖騰·慟哭",
+    "ja": "トーテム・慟哭",
+    "ko": "토템·통곡",
+    "de": "Totem der Wehklage",
+    "fr": "Totem · Lamentation",
+    "es": "Tótem · Lamento",
+    "ru": "Тотем · Скорбь",
+    "pt-BR": "Totem do Lamento"
+   },
+   "descZh": "形似月牙的黑石图腾。它所寄生的结构将变得尤为脆弱。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，肉体的崩解是一种殊胜的消融。",
+   "descs": {},
+   "attrZh": "破坏效率",
+   "attrs": {
+    "en": "Break Efficiency",
+    "zh-Hant": "破壞效率",
+    "ja": "破壊効率",
+    "ko": "파괴 효율",
+    "de": "Zerstörungseffizienz",
+    "fr": "Efficacité de destruction",
+    "es": "Eficiencia de destrucción",
+    "ru": "Эффективность разрушения",
+    "pt-BR": "Eficiência de Quebra"
+   },
+   "effect": "+30%",
+   "effectValue": 1.3
+  },
+  {
+   "zh": "图腾·纯洁",
+   "names": {
+    "en": "Totem of Purity",
+    "zh-Hant": "圖騰·純潔",
+    "ja": "トーテム・純潔",
+    "ko": "토템·순결",
+    "de": "Totem der Reinheit",
+    "fr": "Totem · Pureté",
+    "es": "Tótem · Pureza",
+    "ru": "Тотем · Чистота",
+    "pt-BR": "Totem da Pureza"
+   },
+   "descZh": "头部裂作两半的人形图腾，能抑制矿石中腐化的传播。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，头颅的统治是一种绝望的暴政。",
+   "descs": {},
+   "attrZh": "觉知污染抗性",
+   "attrs": {
+    "en": "Awareness Taint Resistance",
+    "zh-Hant": "覺知污染抗性",
+    "ja": "覚知汚染耐性",
+    "ko": "각성도 오염 저항",
+    "de": "Resistenz gegen Bewusstseinsbelastung",
+    "fr": "Résistance à la contamination de la Conscience",
+    "es": "Resistencia a la contaminación de Conciencia",
+    "ru": "Сопротивление загрязнению осознания",
+    "pt-BR": "Resistência à Contaminação da Consciência"
+   },
+   "effect": "+25%",
+   "effectValue": 0.25
+  },
+  {
+   "zh": "嬗变核心",
+   "names": {
+    "en": "Transmutation Core",
+    "zh-Hant": "嬗變核心",
+    "ja": "変成コア",
+    "ko": "변성 코어",
+    "de": "Transmutationskern",
+    "fr": "Noyau de transmutation",
+    "es": "Núcleo de transmutación",
+    "ru": "Ядро трансмутации",
+    "pt-BR": "Núcleo de Transmutação"
+   },
+   "descZh": "这种球体被认为是某种自动嬗变装置的核心，距今至少2000年，上一次断代灾害之前。\\n\\n球体由铅合金制成，重量异常。",
+   "descs": {},
+   "attrZh": "全局售价",
+   "attrs": {
+    "en": "Overall Sale Price",
+    "zh-Hant": "全局售價",
+    "ja": "全商品の売値",
+    "ko": "전체 판매가",
+    "de": "Globaler Verkaufspreis",
+    "fr": "Prix de vente global",
+    "es": "Precio de venta global",
+    "ru": "Общий модификатор цен продажи",
+    "pt-BR": "Preço Geral de Venda"
+   },
+   "effect": "+15%",
+   "effectValue": 1.15
+  },
+  {
+   "zh": "巨大的寰椎",
+   "names": {
+    "en": "Colossal Atlas",
+    "zh-Hant": "巨大的寰椎",
+    "ja": "巨大な環椎",
+    "ko": "거대한 환추",
+    "de": "Riesiger Atlaswirbel",
+    "fr": "Atlas géant",
+    "es": "Atlas Gigante",
+    "ru": "Гигантский атлант",
+    "pt-BR": "Atlas Colossal"
+   },
+   "descZh": "有着热烈心跳的巨大类人生物寰椎，似乎在呼唤着什么。",
+   "descs": {
+    "en": "The atlas vertebra of a huge humanoid creature, beating with a fervent pulse. It seems to be calling for something.",
+    "zh-Hant": "有著熱烈心跳的巨大類人生物寰椎，似乎在呼喚著什麼。",
+    "ja": "巨大な人型生物の環椎。激しく脈打ち、何かを呼んでいるようだ。",
+    "ko": "힘차게 뛰는 심장 박동이 느껴지는 거대한 인간형 생물의 환추. 무언가를 부르는 듯하다.",
+    "de": "Der riesige Atlaswirbel eines menschenähnlichen Wesens, in dem ein heftiger Herzschlag pocht. Er scheint nach etwas zu rufen.",
+    "fr": "Atlas d'un humanoïde gigantesque, animé de vigoureux battements de cœur. Il semble appeler quelque chose.",
+    "es": "Atlas de una enorme criatura humanoide que late con fuerza. Parece llamar a algo.",
+    "ru": "Огромный атлант человекоподобного существа с горячо бьющимся сердцем. Кажется, он взывает к чему-то.",
+    "pt-BR": "A vértebra atlas de uma criatura humanoide imensa, pulsando com fervor. Parece chamar por algo."
+   },
+   "attrZh": "",
+   "attrs": {},
+   "effect": "特殊/无属性",
+   "effectValue": 0.0
+  },
+  {
+   "zh": "引擎部件",
+   "names": {
+    "en": "Engine Part",
+    "zh-Hant": "引擎部件",
+    "ja": "エンジン部品",
+    "ko": "엔진 부품",
+    "de": "Motorbauteil",
+    "fr": "Pièce du moteur",
+    "es": "Pieza del motor",
+    "ru": "Деталь двигателя",
+    "pt-BR": "Peça de Motor"
+   },
+   "descZh": "被蓝白色辐光烧蚀的陶瓷与金属混合部件，似乎是古代的引擎维护部件。",
+   "descs": {
+    "en": "A component of ceramic and metal, scorched by blue-white radiation. It seems to have been used to maintain an ancient engine.",
+    "zh-Hant": "被藍白色輻光燒蝕的陶瓷與金屬混合零件，似乎是古代的引擎維護零件。",
+    "ja": "青白い輻光で表面が焼けて削れた、陶器と金属の複合部品。古代のエンジンの整備に使われたものらしい。",
+    "ko": "청백색 방사광에 그을려 침식된 세라믹과 금속의 복합 부품. 고대의 엔진 정비 부품인 듯하다.",
+    "de": "Ein Bauteil aus Keramik und Metall, von blauweißem Strahlungslicht angefressen. Es scheint zur Wartung eines uralten Triebwerks gedient zu haben.",
+    "fr": "Un composant mêlant céramique et métal, brûlé par une Radiance blanc bleuté. Il semble s’agir d’une ancienne pièce d’entretien du moteur.",
+    "es": "Pieza de cerámica y metal abrasada por una radiancia azul y blanca. Parece un antiguo componente de mantenimiento del motor.",
+    "ru": "Деталь из керамики и металла, выжженная сине-белым сиянием. Похоже, это старинная деталь для обслуживания двигателя.",
+    "pt-BR": "Uma peça de cerâmica e metal, queimada por uma radiação branco-azulada. Parece ter sido usada na manutenção de um motor antigo."
+   },
+   "attrZh": "矿石工具使用速度",
+   "attrs": {
+    "en": "Ore Tool Use Speed",
+    "zh-Hant": "礦石工具使用速度",
+    "ja": "鉱石加工工具の使用速度",
+    "ko": "광석 도구 사용 속도",
+    "de": "Arbeitstempo (Erzwerkzeuge)",
+    "fr": "Vitesse d'utilisation des outils de traitement du minerai",
+    "es": "Velocidad de trabajo de las herramientas de procesamiento de menas",
+    "ru": "Скорость использования инструмента для руды",
+    "pt-BR": "Velocidade de Uso das Ferramentas de Minério"
+   },
+   "effect": "+22%",
+   "effectValue": 1.22
+  },
+  {
+   "zh": "心脏",
+   "names": {
+    "en": "Heart",
+    "zh-Hant": "心臟",
+    "ja": "心臓",
+    "ko": "심장",
+    "de": "Herz",
+    "fr": "Cœur",
+    "es": "Corazón",
+    "ru": "Сердце",
+    "pt-BR": "Coração"
+   },
+   "descZh": "“真正永恒、仁慈阴影、无边黑潭、万父之母，万母之父。”",
+   "descs": {
+    "en": "\"True eternity, merciful shadow, boundless black pool, mother of all fathers, father of all mothers.\"",
+    "zh-Hant": "「真正永恆、仁慈陰影、無邊黑潭、萬父之母，萬母之父。」",
+    "ja": "「真なる永遠、慈悲深き影、果てなき黒潭、万父の母にして、万母の父。」",
+    "ko": "“참된 영원, 자비로운 그림자, 끝없는 검은 못, 모든 아버지의 어머니이자 모든 어머니의 아버지.”",
+    "de": "„Wahre Ewigkeit, barmherziger Schatten, grenzenloses schwarzes Becken, Mutter aller Väter, Vater aller Mütter.“",
+    "fr": "« Véritable éternité, ombre miséricordieuse, étang noir sans fin, mère de tous les pères, père de toutes les mères. »",
+    "es": "«Verdadera eternidad, sombra misericordiosa, estanque negro sin fin, madre de todos los padres y padre de todas las madres».",
+    "ru": "«Истинная вечность, милосердная тень, безбрежный чёрный омут, мать всех отцов, отец всех матерей».",
+    "pt-BR": "\"Eternidade verdadeira, sombra misericordiosa, poço negro sem fim, mãe de todos os pais, pai de todas as mães.\""
+   },
+   "attrZh": "工具耐久节约概率",
+   "attrs": {
+    "en": "Tool durability saving chance",
+    "zh-Hant": "工具耐久節約機率",
+    "ja": "工具の耐久度を消費しない確率",
+    "ko": "도구 내구도 절약 확률",
+    "de": "Chance, Werkzeughaltbarkeit zu sparen",
+    "fr": "Probabilité de préserver la durabilité des outils",
+    "es": "Probabilidad de no consumir durabilidad de la herramienta",
+    "ru": "Вероятность экономии прочности инструмента",
+    "pt-BR": "Chance de poupar durabilidade das ferramentas"
+   },
+   "effect": "+35%",
+   "effectValue": 0.35
+  },
+  {
+   "zh": "战争利刃",
+   "names": {
+    "en": "Bellicose Fang",
+    "zh-Hant": "戰爭利刃",
+    "ja": "戦の刃",
+    "ko": "전쟁의 칼날",
+    "de": "Kriegsklinge",
+    "fr": "Lame de guerre",
+    "es": "Filo de Guerra",
+    "ru": "Боевой клинок",
+    "pt-BR": "Presa Bélica"
+   },
+   "descZh": "是灭绝动物的利齿，还是人造武器的尖端，学界至今未能得出定论。",
+   "descs": {
+    "en": "Scholars have yet to decide whether this is the fang of an extinct animal or the tip of a manufactured weapon.",
+    "zh-Hant": "究竟是滅絕動物的利齒，還是人造武器的尖端，學界至今未能得出定論。",
+    "ja": "絶滅した動物の鋭い歯か、人の手で作られた武器の切っ先か。学者の間でも、いまだ結論は出ていない。",
+    "ko": "멸종 동물의 날카로운 이빨인지, 인공 무기의 끝부분인지 학계에서는 아직 결론을 내리지 못했다.",
+    "de": "Ob es der scharfe Zahn eines ausgestorbenen Tiers oder die Spitze einer künstlichen Waffe ist, darüber ist sich die Forschung bis heute nicht einig.",
+    "fr": "Croc d'un animal éteint ou pointe d'une arme de fabrication humaine ? Les spécialistes ne sont toujours pas parvenus à trancher.",
+    "es": "¿Colmillo de un animal extinto o punta de un arma fabricada por el ser humano? Los estudiosos todavía no se han puesto de acuerdo.",
+    "ru": "Острый зуб вымершего животного или наконечник рукотворного оружия? Учёные до сих пор не пришли к единому мнению.",
+    "pt-BR": "Os estudiosos ainda não chegaram a uma conclusão: seria a presa de um animal extinto ou a ponta de uma arma fabricada?"
+   },
+   "attrZh": "矿石售价",
+   "attrs": {
+    "en": "Ore Sell Price",
+    "zh-Hant": "礦石售價",
+    "ja": "鉱石の売値",
+    "ko": "광석 판매가",
+    "de": "Erzverkaufspreis",
+    "fr": "Prix de vente du minerai",
+    "es": "Precio de venta de minerales",
+    "ru": "Цена продажи руды",
+    "pt-BR": "Preço de Venda de Minério"
+   },
+   "effect": "+7%",
+   "effectValue": 1.07
+  },
+  {
+   "zh": "标识物·I",
+   "names": {
+    "en": "Marker I",
+    "zh-Hant": "標識物·I",
+    "ja": "標識物・I",
+    "ko": "표식물·I",
+    "de": "Markierungsobjekt · I",
+    "fr": "Marqueur · I",
+    "es": "Baliza · I",
+    "ru": "Метка · I",
+    "pt-BR": "Marcador I"
+   },
+   "descZh": "大图书馆向城市外投放的第一代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体为铁合金铸造，以抵御岩层的挤压。",
+   "descs": {},
+   "attrZh": "矿石鉴定速度",
+   "attrs": {
+    "en": "Ore Appraisal Speed",
+    "zh-Hant": "礦石鑑定速度",
+    "ja": "鉱石の鑑定速度",
+    "ko": "광석 감정 속도",
+    "de": "Geschwindigkeit der Erzbestimmung",
+    "fr": "Vitesse d’identification du minerai",
+    "es": "Velocidad de identificación de menas",
+    "ru": "Скорость оценки руды",
+    "pt-BR": "Velocidade de Avaliação de Minério"
+   },
+   "effect": "+50%",
+   "effectValue": 1.5
+  },
+  {
+   "zh": "标识物·II",
+   "names": {
+    "en": "Marker II",
+    "zh-Hant": "標識物·II",
+    "ja": "標識物・II",
+    "ko": "표식물·II",
+    "de": "Markierungsobjekt · II",
+    "fr": "Marqueur · II",
+    "es": "Baliza · II",
+    "ru": "Метка · II",
+    "pt-BR": "Marcador II"
+   },
+   "descZh": "大图书馆向城市外投放的第二代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n岩层活动愈发剧烈，故较第一代重点提升了结构强度，以提高回收率。",
+   "descs": {},
+   "attrZh": "矿石鉴定速度",
+   "attrs": {
+    "en": "Ore Appraisal Speed",
+    "zh-Hant": "礦石鑑定速度",
+    "ja": "鉱石の鑑定速度",
+    "ko": "광석 감정 속도",
+    "de": "Geschwindigkeit der Erzbestimmung",
+    "fr": "Vitesse d’identification du minerai",
+    "es": "Velocidad de identificación de menas",
+    "ru": "Скорость оценки руды",
+    "pt-BR": "Velocidade de Avaliação de Minério"
+   },
+   "effect": "+100%",
+   "effectValue": 2.0
+  },
+  {
+   "zh": "标识物·III",
+   "names": {
+    "en": "Marker III",
+    "zh-Hant": "標識物·III",
+    "ja": "標識物・III",
+    "ko": "표식물·III",
+    "de": "Markierungsobjekt · III",
+    "fr": "Marqueur · III",
+    "es": "Baliza · III",
+    "ru": "Метка · III",
+    "pt-BR": "Marcador III"
+   },
+   "descZh": "大图书馆向城市外投放的第三代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体结构再度加强，并增设了水汽与震动的测量机构。",
+   "descs": {},
+   "attrZh": "矿石鉴定速度",
+   "attrs": {
+    "en": "Ore Appraisal Speed",
+    "zh-Hant": "礦石鑑定速度",
+    "ja": "鉱石の鑑定速度",
+    "ko": "광석 감정 속도",
+    "de": "Geschwindigkeit der Erzbestimmung",
+    "fr": "Vitesse d’identification du minerai",
+    "es": "Velocidad de identificación de menas",
+    "ru": "Скорость оценки руды",
+    "pt-BR": "Velocidade de Avaliação de Minério"
+   },
+   "effect": "+200%",
+   "effectValue": 3.0
+  },
+  {
+   "zh": "猫的头骨",
+   "names": {
+    "en": "Cat Skull",
+    "zh-Hant": "貓的頭骨",
+    "ja": "猫の頭蓋骨",
+    "ko": "고양이 두개골",
+    "de": "Katzenschädel",
+    "fr": "Crâne de chat",
+    "es": "Cráneo de gato",
+    "ru": "Череп кошки",
+    "pt-BR": "Crânio de Gato"
+   },
+   "descZh": "在法顿霍姆的无数种历史中，都有猫的存在。",
+   "descs": {
+    "en": "In countless histories of Fathomholm, cats have always existed.",
+    "zh-Hant": "在法頓霍姆的無數種歷史中，都有貓的存在。",
+    "ja": "ファゾムホルムには無数の歴史がある。そのどれにも、猫はいた。",
+    "ko": "패덤홀름의 무수한 역사 속 어디에나 고양이는 존재했다.",
+    "de": "In den unzähligen Geschichten Fathomholms gab es stets Katzen.",
+    "fr": "Dans les innombrables versions de l'histoire de Fathomholm, les chats ont toujours été présents.",
+    "es": "En las innumerables historias de Fathomholm, los gatos siempre han estado presentes.",
+    "ru": "В бесчисленных вариантах истории Фатомхольма кошки присутствовали всегда.",
+    "pt-BR": "Os gatos sempre existiram nas incontáveis histórias de Fathomholm."
+   },
+   "attrZh": "遗物售价",
+   "attrs": {
+    "en": "Relic Sale Price",
+    "zh-Hant": "遺物售價",
+    "ja": "遺物の売値",
+    "ko": "유물 판매가",
+    "de": "Reliktverkaufspreis",
+    "fr": "Prix de vente des reliques",
+    "es": "Precio de venta de reliquias",
+    "ru": "Цена продажи реликвии",
+    "pt-BR": "Preço de Venda de Relíquias"
+   },
+   "effect": "+16%",
+   "effectValue": 1.16
+  },
+  {
+   "zh": "老旧的戒环",
+   "names": {
+    "en": "Tarnished Band",
+    "zh-Hant": "老舊的戒環",
+    "ja": "古びた指輪の輪",
+    "ko": "낡은 반지 고리",
+    "de": "Alter Ring",
+    "fr": "Anneau ancien",
+    "es": "Aro antiguo",
+    "ru": "Старое кольцо",
+    "pt-BR": "Aro Antigo"
+   },
+   "descZh": "来自另一个时代的珠宝匠造物。",
+   "descs": {
+    "en": "A lapidary's creation from another age.",
+    "zh-Hant": "來自另一個時代的珠寶匠造物。",
+    "ja": "別の時代の宝石職人が作った品。",
+    "ko": "다른 시대의 보석 세공사가 만든 물건.",
+    "de": "Das Werk eines Juweliers aus einer anderen Zeit.",
+    "fr": "Une création d’un bijoutier d’un autre temps.",
+    "es": "Creación de un lapidario de otra época.",
+    "ru": "Изделие ювелира из другой эпохи.",
+    "pt-BR": "A criação de um lapidário de outra época."
+   },
+   "attrZh": "饰品售价",
+   "attrs": {
+    "en": "Jewellery Sale Price",
+    "zh-Hant": "飾品售價",
+    "ja": "アクセサリーの売値",
+    "ko": "장식품 판매가",
+    "de": "Schmuckverkaufspreis",
+    "fr": "Prix de vente des bijoux",
+    "es": "Precio de venta de joyas",
+    "ru": "Цена продажи украшений",
+    "pt-BR": "Preço de Venda de Joias"
+   },
+   "effect": "+11%",
+   "effectValue": 1.11
+  },
+  {
+   "zh": "蜕变蛹室",
+   "names": {
+    "en": "Chrysalis Husk",
+    "zh-Hant": "蛻變蛹室",
+    "ja": "変態の蛹室",
+    "ko": "변태 번데기실",
+    "de": "Verpuppungskammer",
+    "fr": "Loge de métamorphose",
+    "es": "Cámara de crisálida",
+    "ru": "Камера метаморфоза",
+    "pt-BR": "Casulo de Crisálida"
+   },
+   "descZh": "已经矿化的飞蛾蛹室，表面有一道深深的裂纹。",
+   "descs": {
+    "en": "A mineralised moth pupal chamber with a deep crack across its surface.",
+    "zh-Hant": "已經礦化的飛蛾蛹室，表面有一道深深的裂紋。",
+    "ja": "鉱物化した蛾の蛹室。表面には深いひびが一本走っている。",
+    "ko": "이미 광물화된 나방 번데기집. 표면에 깊은 균열이 하나 있다.",
+    "de": "Die mineralisierte Puppenkammer einer Motte mit einem tiefen Riss auf der Oberfläche.",
+    "fr": "Loge nymphale minéralisée d’un papillon de nuit, dont la surface porte une profonde fissure.",
+    "es": "Cámara de crisálida de polilla ya mineralizada, surcada por una profunda grieta.",
+    "ru": "Минерализованная камера куколки мотылька. По её поверхности проходит глубокая трещина.",
+    "pt-BR": "Um casulo de mariposa já mineralizado, com uma fenda profunda na superfície."
+   },
+   "attrZh": "消耗品使用节约概率",
+   "attrs": {
+    "en": "Chance to Save Consumables on Use",
+    "zh-Hant": "節省消耗品的機率",
+    "ja": "使用時に消耗品が減らない確率",
+    "ko": "소모품 절약 확률",
+    "de": "Chance, Verbrauchsmaterial zu sparen",
+    "fr": "Chance d’économiser des consommables",
+    "es": "Ahorro de consumibles",
+    "ru": "Вероятность сберечь расходный материал",
+    "pt-BR": "Chance de Poupar Consumíveis no Uso"
+   },
+   "effect": "+22%",
+   "effectValue": 0.22
+  },
+  {
+   "zh": "角质护符·仁慈",
+   "names": {
+    "en": "Horn Amulet of Mercy",
+    "zh-Hant": "角質護符·仁慈",
+    "ja": "角の護符・慈悲",
+    "ko": "뿔 부적·자비",
+    "de": "Hornamulett · Barmherzigkeit",
+    "fr": "Amulette en corne · Miséricorde",
+    "es": "Amuleto de cuerno · Misericordia",
+    "ru": "Роговой амулет · Милосердие",
+    "pt-BR": "Amuleto de Chifre: Misericórdia"
+   },
+   "descZh": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“仁慈”。",
+   "descs": {
+    "en": "Made from the horn of a large, extinct animal. The symbol carved into it means \"mercy\".",
+    "zh-Hant": "以某種已滅絕大型動物的角製成，其上所刻的符號意為「仁慈」。",
+    "ja": "絶滅した大型動物の角で作られている。刻まれた印は「慈悲」を意味する。",
+    "ko": "멸종한 대형 동물의 뿔로 만들었다. 새겨진 기호는 “자비”를 뜻한다.",
+    "de": "Aus dem Horn eines ausgestorbenen Großtiers gefertigt. Die eingravierten Zeichen bedeuten „Barmherzigkeit“.",
+    "fr": "Fabriquée dans la corne d'un grand animal aujourd'hui éteint. Le symbole qui y est gravé signifie « miséricorde ».",
+    "es": "Hecho con el cuerno de un gran animal extinto. El símbolo grabado significa «misericordia».",
+    "ru": "Изготовлен из рога вымершего крупного животного. Вырезанный на нём символ означает «милосердие».",
+    "pt-BR": "Feito do chifre de um grande animal extinto. O símbolo gravado nele significa \"misericórdia\"."
+   },
+   "attrZh": "工具耐久节约概率",
+   "attrs": {
+    "en": "Tool durability saving chance",
+    "zh-Hant": "工具耐久節約機率",
+    "ja": "工具の耐久度を消費しない確率",
+    "ko": "도구 내구도 절약 확률",
+    "de": "Chance, Werkzeughaltbarkeit zu sparen",
+    "fr": "Probabilité de préserver la durabilité des outils",
+    "es": "Probabilidad de no consumir durabilidad de la herramienta",
+    "ru": "Вероятность экономии прочности инструмента",
+    "pt-BR": "Chance de poupar durabilidade das ferramentas"
+   },
+   "effect": "+22%",
+   "effectValue": 0.22
+  },
+  {
+   "zh": "角质护符·消融",
+   "names": {
+    "en": "Horn Amulet of Dissolution",
+    "zh-Hant": "角質護符·消融",
+    "ja": "角の護符・溶解",
+    "ko": "뿔 부적·융해",
+    "de": "Hornamulett · Auflösung",
+    "fr": "Amulette en corne · Dissolution",
+    "es": "Amuleto de cuerno · Disolución",
+    "ru": "Роговой амулет · Растворение",
+    "pt-BR": "Amuleto de Chifre: Dissolução"
+   },
+   "descZh": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“消融”。",
+   "descs": {
+    "en": "Made from the horn of a large, extinct animal. The symbol carved into it means \"dissolution\".",
+    "zh-Hant": "以某種已滅絕大型動物的角製成，其上所刻的符號意為「消融」。",
+    "ja": "絶滅した大型動物の角で作られている。刻まれた印は「消融」を意味する。",
+    "ko": "멸종한 대형 동물의 뿔로 만들었다. 표면에 새겨진 기호는 ‘소융’을 뜻한다.",
+    "de": "Aus dem Horn eines ausgestorbenen Großtiers gefertigt. Die eingravierten Zeichen bedeuten „Auflösung“.",
+    "fr": "Fabriquée dans la corne d'un grand animal aujourd'hui éteint. Le symbole qui y est gravé signifie « dissolution ».",
+    "es": "Fabricado con el cuerno de un gran animal extinto. El símbolo grabado significa «disolución».",
+    "ru": "Изготовлен из рога вымершего крупного животного. Вырезанный на нём символ означает «Растворение».",
+    "pt-BR": "Feito do chifre de um grande animal extinto. O símbolo gravado nele significa \"dissolução\"."
+   },
+   "attrZh": "矿石工具加工范围",
+   "attrs": {
+    "en": "Ore Tool Processing Range",
+    "zh-Hant": "礦石工具加工範圍",
+    "ja": "鉱石加工工具の作用範囲",
+    "ko": "광석 도구 가공 범위",
+    "de": "Wirkungsbereich (Erzwerkzeuge)",
+    "fr": "Zone d'action des outils de traitement du minerai",
+    "es": "Alcance de las herramientas de procesamiento de menas",
+    "ru": "Диапазон обработки руды инструментом",
+    "pt-BR": "Alcance de Trabalho das Ferramentas de Minério"
+   },
+   "effect": "+18%",
+   "effectValue": 1.18
+  },
+  {
+   "zh": "角质护符·黑潭",
+   "names": {
+    "en": "Horn Amulet of the Black Pool",
+    "zh-Hant": "角質護符·黑潭",
+    "ja": "角の護符・黒い淵",
+    "ko": "뿔 부적·검은 못",
+    "de": "Hornamulett · Schwarzer Tümpel",
+    "fr": "Amulette en corne · étang noir",
+    "es": "Amuleto de cuerno · Estanque negro",
+    "ru": "Роговой амулет · Чёрный омут",
+    "pt-BR": "Amuleto de Chifre: Poço Negro"
+   },
+   "descZh": "以某种已灭绝大型动物的角制成，其上所刻的符号意为“黑潭”。",
+   "descs": {
+    "en": "Made from the horn of a large, extinct animal. The symbol carved into it means \"black pool\".",
+    "zh-Hant": "以某種已滅絕大型動物的角製成，其上所刻的符號意為「黑潭」。",
+    "ja": "絶滅した大型動物の角で作られている。刻まれた印は「黒い淵」を意味する。",
+    "ko": "멸종한 대형 동물의 뿔로 만들었다. 새겨진 기호는 ‘검은 못’을 뜻한다.",
+    "de": "Aus dem Horn eines ausgestorbenen Großtiers gefertigt. Das eingeritzte Zeichen bedeutet „Schwarzer Tümpel“.",
+    "fr": "Fabriquée dans la corne d'un grand animal aujourd'hui éteint. Le symbole qui y est gravé signifie « étang noir ».",
+    "es": "Hecho con el cuerno de un gran animal extinto. El símbolo grabado significa «estanque negro».",
+    "ru": "Изготовлен из рога вымершего крупного животного. Вырезанный на нём символ означает «Чёрный омут».",
+    "pt-BR": "Feito do chifre de um grande animal extinto. O símbolo gravado nele significa \"poço negro\"."
+   },
+   "attrZh": "加工耗时",
+   "attrs": {
+    "en": "Processing Time",
+    "zh-Hant": "加工耗時",
+    "ja": "加工時間",
+    "ko": "가공 소요 시간",
+    "de": "Bearbeitungsdauer",
+    "fr": "Temps de traitement",
+    "es": "Tiempo de procesamiento",
+    "ru": "Время обработки",
+    "pt-BR": "Tempo de Processamento"
+   },
+   "effect": "-25%",
+   "effectValue": 0.75
+  },
+  {
+   "zh": "锈蚀的钥匙",
+   "names": {
+    "en": "Rusted Key",
+    "zh-Hant": "鏽蝕的鑰匙",
+    "ja": "錆びた鍵",
+    "ko": "녹슨 열쇠",
+    "de": "Verrosteter Schlüssel",
+    "fr": "Clé rouillée",
+    "es": "Llave oxidada",
+    "ru": "Ржавый ключ",
+    "pt-BR": "Chave Enferrujada"
+   },
+   "descZh": "从未有人找到与这类遗物相配的锁，不过这似乎并不影响它们的收藏价值。",
+   "descs": {
+    "en": "No one has ever found a lock that fits these relics. That does not seem to diminish their value to collectors.",
+    "zh-Hant": "從未有人找到與這類遺物相配的鎖，不過這似乎並不影響它們的收藏價值。",
+    "ja": "こうした鍵に合う錠を見つけた者はいない。もっとも、収集品としての価値はそれで損なわれるわけでもないらしい。",
+    "ko": "이런 유물과 짝을 이루는 자물쇠를 찾은 사람은 단 한 명도 없지만, 그것이 수집 가치에 영향을 주지는 않는 듯하다.",
+    "de": "Niemand hat je ein Schloss gefunden, das zu solchen Relikten passt. Ihrem Sammlerwert scheint das jedoch keinen Abbruch zu tun.",
+    "fr": "Personne n’a jamais trouvé de serrure correspondant à ces reliques. Cela ne semble pourtant rien enlever à leur valeur de collection.",
+    "es": "Nadie ha encontrado jamás una cerradura que encaje con estas reliquias, pero eso no parece restarles valor para los coleccionistas.",
+    "ru": "Никто ещё не находил замков, к которым подходили бы эти реликвии. Впрочем, на их коллекционную ценность это, похоже, не влияет.",
+    "pt-BR": "Ninguém jamais encontrou uma fechadura que sirva para estas relíquias. Isso não parece diminuir seu valor para os colecionadores."
+   },
+   "attrZh": "刻面宝石售价",
+   "attrs": {
+    "en": "Faceted Gem Sell Price",
+    "zh-Hant": "刻面寶石售價",
+    "ja": "カット済み宝石の売値",
+    "ko": "패싯 보석 판매가",
+    "de": "Verkaufspreis facettierter Edelsteine",
+    "fr": "Prix de vente des gemmes taillées",
+    "es": "Precio de venta de gemas facetadas",
+    "ru": "Цена продажи огранённых самоцветов",
+    "pt-BR": "Preço de Venda de Gemas Lapidadas"
+   },
+   "effect": "+13%",
+   "effectValue": 1.13
+  },
+  {
+   "zh": "陶片",
+   "names": {
+    "en": "Potsherd",
+    "zh-Hant": "陶片",
+    "ja": "陶片",
+    "ko": "토기 조각",
+    "de": "Tonscherbe",
+    "fr": "Tesson de poterie",
+    "es": "Fragmento de cerámica",
+    "ru": "Керамический черепок",
+    "pt-BR": "Caco de Cerâmica"
+   },
+   "descZh": "陶器的残片，制成时间离我们并不久远。",
+   "descs": {
+    "en": "A fragment of pottery made not so long ago.",
+    "zh-Hant": "陶器的殘片，製成時間離我們並不久遠。",
+    "ja": "陶器の破片。作られたのは、それほど古い時代ではない。",
+    "ko": "도자기 파편. 만들어진 지 그리 오래되지 않았다.",
+    "de": "Scherben eines Tongefäßes, das vor nicht allzu langer Zeit gefertigt wurde.",
+    "fr": "Un tesson de poterie dont la fabrication n’est pas très ancienne.",
+    "es": "Fragmento de cerámica fabricado no hace mucho tiempo.",
+    "ru": "Черепок керамики, изготовленной не так давно.",
+    "pt-BR": "Um fragmento de cerâmica fabricada não faz tanto tempo."
+   },
+   "attrZh": "矿潮与矿荒预报天数",
+   "attrs": {
+    "en": "Ore Surge and Shortage Forecast Days",
+    "zh-Hant": "礦潮與礦荒預報天數",
+    "ja": "鉱石増潮・鉱石不足の予報日数",
+    "ko": "광석 쇄도 및 광석 부족 예보 일수",
+    "de": "Vorhersage für Erzschwemme und Erzknappheit (Tage)",
+    "fr": "Jours de prévision des afflux et pénuries de minerai",
+    "es": "Días de previsión de auge y escasez de menas",
+    "ru": "Горизонт прогноза избытка и нехватки руды",
+    "pt-BR": "Dias de Previsão de Abundância e Escassez de Minério"
+   },
+   "effect": "+1 天",
+   "effectValue": 1.0
+  },
+  {
+   "zh": "青铜铃铛",
+   "names": {
+    "en": "Bronze Bell",
+    "zh-Hant": "青銅鈴鐺",
+    "ja": "青銅の鈴",
+    "ko": "청동 방울",
+    "de": "Bronzeglöckchen",
+    "fr": "Clochette en bronze",
+    "es": "Campanilla de bronce",
+    "ru": "Бронзовый колокольчик",
+    "pt-BR": "Sino de Bronze"
+   },
+   "descZh": "钟形的小铃铛，发声的球体被泥浆糊住。",
+   "descs": {
+    "en": "A bell-shaped trinket, its clapper clogged with mud.",
+    "zh-Hant": "鐘形的小鈴鐺，發聲的球體被泥漿糊住。",
+    "ja": "小さな釣鐘形の鈴。音を鳴らす玉は泥で塞がれている。",
+    "ko": "종 모양의 작은 방울. 소리를 내는 구슬이 진흙에 붙어 움직이지 않는다.",
+    "de": "Ein kleines Glöckchen in Glockenform. Die Kugel darin ist mit Schlamm verklebt.",
+    "fr": "Un grelot en forme de cloche, dont la bille est engluée dans la boue.",
+    "es": "Un pequeño cascabel con forma de campana. La bolita que lo hace sonar está cubierta de barro.",
+    "ru": "Небольшой колокольчик. Шарик, издающий звон, облеплен грязью.",
+    "pt-BR": "Um pequeno sino cujo badalo está coberto de lama."
+   },
+   "attrZh": "矿石售价",
+   "attrs": {
+    "en": "Ore Sell Price",
+    "zh-Hant": "礦石售價",
+    "ja": "鉱石の売値",
+    "ko": "광석 판매가",
+    "de": "Erzverkaufspreis",
+    "fr": "Prix de vente du minerai",
+    "es": "Precio de venta de minerales",
+    "ru": "Цена продажи руды",
+    "pt-BR": "Preço de Venda de Minério"
+   },
+   "effect": "+9%",
+   "effectValue": 1.09
+  },
+  {
+   "zh": "齿轮",
+   "names": {
+    "en": "Cog",
+    "zh-Hant": "齒輪",
+    "ja": "歯車",
+    "ko": "톱니바퀴",
+    "de": "Zahnrad",
+    "fr": "Engrenage",
+    "es": "Engranaje",
+    "ru": "Шестерня",
+    "pt-BR": "Engrenagem"
+   },
+   "descZh": "形状完好的齿轮状金属部件。",
+   "descs": {
+    "en": "A perfectly shaped gear-like metal component.",
+    "zh-Hant": "形狀完好的齒輪狀金屬部件。",
+    "ja": "歯車状の金属部品。欠けも変形も見当たらない。",
+    "ko": "형태가 온전한 톱니바퀴 모양의 금속 부품.",
+    "de": "Ein intaktes, zahnradförmiges Metallteil.",
+    "fr": "Une pièce métallique en forme d’engrenage dont le contour est intact.",
+    "es": "Pieza metálica con forma de engranaje, con el contorno intacto.",
+    "ru": "Хорошо сохранившаяся металлическая деталь в форме шестерни.",
+    "pt-BR": "Uma peça de metal em forma de engrenagem, perfeitamente preservada."
+   },
+   "attrZh": "矿石售价",
+   "attrs": {
+    "en": "Ore Sell Price",
+    "zh-Hant": "礦石售價",
+    "ja": "鉱石の売値",
+    "ko": "광석 판매가",
+    "de": "Erzverkaufspreis",
+    "fr": "Prix de vente du minerai",
+    "es": "Precio de venta de minerales",
+    "ru": "Цена продажи руды",
+    "pt-BR": "Preço de Venda de Minério"
+   },
+   "effect": "+3%",
+   "effectValue": 1.03
+  }
+ ]
+}
