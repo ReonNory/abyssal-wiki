@@ -46,8 +46,8 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 
 <StarlightPage frontmatter={{ title: '赌石与货源', description: '赌石所在档位、货源类型，以及活化／遗物／富集三种状态与石皮包裹机制。' }}>
 	<p class="lede">
-		<strong>赌石只在 R3–R9 出现</strong>。买的是「看不见里面」的可能——外层石皮挡住内部，
-		手电筒照进去的颜色也可能骗人。这就是核心赌局。
+		<strong>赌石只在 R3–R9 出现</strong>，而且几乎所有原石都带石皮——你买到的大多是「石头」，
+		得凿掉石皮才知道里面是什么。手电筒的颜色也可能骗人，这就是核心赌局。
 	</p>
 
 	<h2>赌石速查</h2>
@@ -56,7 +56,7 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 			<tr>
 				<th>档位</th>
 				<th>普通赌石</th>
-				<th>带石皮的赌石</th>
+				<th>石皮误导版</th>
 			</tr>
 		</thead>
 		<tbody>
@@ -74,7 +74,8 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 		</tbody>
 	</table>
 	<p class="dim small">
-		R0–R2 没有赌石货源。R9 有赌石，说明高等级矿区也赌——只是单价更高。
+		R0–R2 没有赌石货源。每档的「石皮误导版」在数据里标记为 <code>伪装</code>，
+		和普通版的差异<strong>尚未确认</strong>——可能是石皮外观更像别的矿、更难判断。
 	</p>
 
 	<h2>三种状态</h2>
@@ -108,30 +109,36 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 		</div>
 	</div>
 
-	<h2>石皮包裹</h2>
+	<h2>石皮与开料</h2>
 	<p>
-		数据里有一批货源带 <code>伪装</code> 后缀，但游戏里<strong>并没有「伪装」这个 buff</strong>——
-		它指的是<strong>原石外面包着一层石皮</strong>，肉眼和手电筒都看不准里面是什么。
+		<strong>几乎所有的原石都包着石皮</strong>——这是这个游戏的基础手法，不是少数货源的特殊状态。
+		你买到的基本都是「石头」，得把石皮凿掉，才能拿到里面值钱的矿物。
 	</p>
 	<div class="skin-grid">
 		<div class="skin-card">
-			<div class="skin-title">为什么会被骗</div>
-			<p>石皮包住内部，<strong>手电筒打光进去</strong>看到的是绿色——很像玉。</p>
-			<p class="dim">实际里面可能是<strong>玻璃块</strong>。有人误判成玉，就把石头买下了。</p>
+			<div class="skin-title">为什么要凿</div>
+			<p>石皮盖住了内部，肉眼看不准。凿开才知道是货还是废料。</p>
+			<p class="dim">石皮本身不值钱，凿掉之后的矿物才是商品。</p>
+		</div>
+		<div class="skin-card">
+			<div class="skin-title">怎么判断里面</div>
+			<p><strong>手电筒打光</strong>看透出来的颜色，是判断内部的主要手段。</p>
+			<p class="dim">但颜色会骗人——石皮里包着玻璃时，透出来也是绿色，看着像玉。</p>
 		</div>
 		<div class="skin-card">
 			<div class="skin-title">陷阱：玻璃块</div>
 			<p>共 <strong>7 种</strong>：白 / 红 / 橙棕 / 黄 / 绿 / 蓝 / 紫玻璃块，归在<strong>废料</strong>类。</p>
-			<p class="dim">玻璃块不是矿物，凿开之前和真货长得像。</p>
+			<p class="dim">玻璃块不是矿物，凿开前和真货长得像，是赌局里最常见的「假货」。</p>
 		</div>
 		<div class="skin-card">
-			<div class="skin-title">哪些货会带石皮</div>
-			<p>赌石 7 个（R3–R9 每档一个）、类玉 4 个（R2–R5）、钻芯/岩芯 5 个（R5–R9 各一）、绿碧玺 1 个（R2）。</p>
-			<p class="dim">都集中在本就要靠眼力判断的品类上。</p>
+			<div class="skin-title">辅助手段</div>
+			<p>用<strong>燃烧器</strong>加热可以降低石皮的硬度 / 韧性，凿起来更省力。</p>
+			<p class="dim">具体降到多少，看该矿物各自的温度变化（在<a href="minerals">矿物总表</a>里）。</p>
 		</div>
 	</div>
 	<p class="dim small">
-		所以「带石皮」不是额外加成或减益，而是<strong>信息不完整</strong>——你买到的是一个概率。
+		数据里那批带 <code>伪装</code> 后缀的货源（赌石 7 个、类玉 4 个、钻芯/岩芯 5 个、绿碧玺 1 个），
+		应该是指石皮的<strong>视觉误导更强</strong>的那一类。游戏里没有叫「伪装」的 buff，这个后缀只是数据标记。
 	</p>
 
 	<h2>货源类型</h2>
