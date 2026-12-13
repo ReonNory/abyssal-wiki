@@ -65,13 +65,13 @@
   "zh-Hant": "其他客人"
  },
  "其他知识": {
-  "de": "Weiteres Wissen",
+  "de": "Sonstiges Wissen",
   "en": "Miscellanea",
   "es": "Otros conocimientos",
   "fr": "Autres connaissances",
   "ja": "その他の知識",
-  "ko": "기타 지식",
-  "pt-BR": "Outros Conhecimentos",
+  "ko": "그 밖의 지식",
+  "pt-BR": "Outros conhecimentos",
   "ru": "Прочие знания",
   "zh-Hant": "其他知識"
  },
@@ -98,6 +98,14 @@
   "zh-Hant": "剛玉"
  },
  "刻面加工": {
+  "de": "Facettieren",
+  "en": "Faceting",
+  "es": "Facetado",
+  "fr": "Facettage",
+  "ja": "ファセット加工",
+  "ko": "패싯 가공",
+  "pt-BR": "Facetamento",
+  "ru": "Огранка",
   "zh-Hant": "刻面加工"
  },
  "卖书的放贷人": {
@@ -233,6 +241,14 @@
   "zh-Hant": "異質"
  },
  "成就": {
+  "de": "Erfolge",
+  "en": "Achievements",
+  "es": "Logros",
+  "fr": "Succès",
+  "ja": "実績",
+  "ko": "업적",
+  "pt-BR": "Conquistas",
+  "ru": "Достижения",
   "zh-Hant": "成就"
  },
  "抱匣人": {
@@ -360,14 +376,14 @@
   "zh-Hant": "玉石商人"
  },
  "珠宝匠常识": {
-  "de": "Grundwissen für Juweliere",
+  "de": "Juwelierwissen",
   "en": "Lapidary's Lore",
-  "es": "Nociones de lapidaria",
-  "fr": "Savoirs du lapidaire",
-  "ja": "宝石職人の基礎知識",
-  "ko": "보석 세공사의 상식",
-  "pt-BR": "Conhecimentos do Lapidário",
-  "ru": "Основы ремесла огранщика",
+  "es": "Saber del lapidario",
+  "fr": "Savoir du lapidaire",
+  "ja": "ラピダリーの心得",
+  "ko": "보석공 지식",
+  "pt-BR": "Saber do Lapidário",
+  "ru": "Знания ювелира",
   "zh-Hant": "珠寶匠常識"
  },
  "生体组织": {
@@ -416,12 +432,12 @@
  },
  "矿物属性": {
   "de": "Mineraleigenschaften",
-  "en": "Mineral Properties",
-  "es": "Propiedades del Mineral",
-  "fr": "Propriétés du minéral",
-  "ja": "鉱物の特性",
+  "en": "Mineral properties",
+  "es": "Propiedades de los minerales",
+  "fr": "Propriétés des minéraux",
+  "ja": "鉱物属性",
   "ko": "광물 속성",
-  "pt-BR": "Propriedades dos Minerais",
+  "pt-BR": "Propriedades dos minerais",
   "ru": "Свойства минералов",
   "zh-Hant": "礦物屬性"
  },

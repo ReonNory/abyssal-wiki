@@ -1,13 +1,13 @@
 ---
 title: Succès
-description: 游戏的成就列表，共 31 项。
+description: La liste des succès du jeu, 31 au total.
 ---
 
-游戏共有 **31 项成就**，分为四组。
+Le jeu compte **31 succès**, en quatre groupes.
 
-## 入门与执照（10）
+## Débuts et licences（10）
 
-| 成就 | Conditions |
+| Succès | Condition |
 | --- | --- |
 | Licence de cuivre | Obtenir la licence de cuivre |
 | Licence d'argent | Obtenir la licence d'argent |
@@ -20,42 +20,42 @@ description: 游戏的成就列表，共 31 项。
 | Licence de maître | Obtenir la licence de maître |
 | À votre service | Terminer votre première commande. |
 
-## 制作与挑战（8）
+## Fabrication et défis（8）
 
-| 成就 | Conditions |
+| Succès | Condition |
 | --- | --- |
 | Mon précieux | Fabriquer une bague |
-| 留巧手册 | Enregistrer un modèle de bijou. |
+| Le savoir-faire consigné | Enregistrer un modèle de bijou. |
 | Le rouge du désir | Identifiez un minéral de qualité Exceptionnelle avec la loupe frontale. |
-| Fragile et adorable | 取出一块无杂质的磷叶石 |
+| Fragile et adorable | Extraire une phosphophyllite sans impureté |
 | Le roi des contrefaçons | Obtenir un morceau de verre de qualité « Parfait » ou supérieure. |
 | Chat noir, chat blanc | Caresser le chat dans ses deux états. |
-| Comme neuf | 将一个矿石的破损度降为 0 |
+| Comme neuf | Ramener les dommages d’un minerai à 0 |
 | Vous l'aurez voulu | Racheter son propre lot aux enchères ou le laisser invendu. |
 
-## 收集与经营（9）
+## Collection et commerce（9）
 
-| 成就 | Conditions |
+| Succès | Condition |
 | --- | --- |
 | Les outils du métier | Obtenir tous les outils |
-| 有贷无患 | Atteindre le niveau maximal de la réserve |
+| Endetté mais à l’abri | Atteindre le niveau maximal de la réserve |
 | Une maison rayonnante | Atteindre le niveau maximal d'attrait de la boutique |
-| Un petit pécule | 持有 200000 存款 |
-| Une maison pleine de richesses | 持有 2000000 存款 |
+| Un petit pécule | Posséder 200000 d’épargne |
+| Une maison pleine de richesses | Posséder 2000000 d’épargne |
 | Tout sous un même toit | Monter toutes les améliorations de la boutique au niveau maximal. |
-| Premières pierres | 矿物图鉴完成度达到 30% |
-| Un monde dans la pierre | 矿物图鉴完成度达到 60% |
+| Premières pierres | Codex des minéraux complété à 30 % |
+| Un monde dans la pierre | Codex des minéraux complété à 60 % |
 | Le livre des pierres | Compléter le codex des minéraux |
 
-## 剧情（4）
+## Histoire（4）
 
 <div class="plot-rows">
 	<div class="plot-row">
 		<div class="plot-card" data-name="Première vertèbre cervicale" data-desc="Obtenir l’Atlas géant." tabindex="0">？？？</div>
 	</div>
 	<div class="plot-row">
-		<div class="plot-card" data-name="Le bassin noir sans fin" data-desc="完成结局 1" tabindex="0">？？？</div>
-		<div class="plot-card" data-name="Ne m'oubliez pas" data-desc="完成结局 2" tabindex="0">？？？</div>
+		<div class="plot-card" data-name="Le bassin noir sans fin" data-desc="Atteindre la fin 1" tabindex="0">？？？</div>
+		<div class="plot-card" data-name="Ne m'oubliez pas" data-desc="Atteindre la fin 2" tabindex="0">？？？</div>
 	</div>
 	<div class="plot-row">
 		<div class="plot-card" data-name="Pour un roi" data-desc="Achever la couronne" tabindex="0">？？？</div>
@@ -67,10 +67,10 @@ description: 游戏的成就列表，共 31 项。
 	<div class="plot-box">
 		<h3 id="pm-title"></h3>
 		<div id="pm-confirm">
-			<p class="plot-ask">你确定要看吗？</p>
+			<p class="plot-ask">Vraiment envie de voir ?</p>
 			<div class="plot-btns">
-				<button type="button" id="pm-yes">是</button>
-				<button type="button" id="pm-no">否</button>
+				<button type="button" id="pm-yes">Oui</button>
+				<button type="button" id="pm-no">Non</button>
 			</div>
 		</div>
 		<div id="pm-content" hidden>

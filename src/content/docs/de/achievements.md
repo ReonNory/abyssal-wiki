@@ -1,13 +1,13 @@
 ---
 title: Erfolge
-description: 游戏的成就列表，共 31 项。
+description: Die Erfolgsliste des Spiels, insgesamt 31.
 ---
 
-游戏共有 **31 项成就**，分为四组。
+Das Spiel hat **31 Erfolge**, in vier Gruppen.
 
-## 入门与执照（10）
+## Einstieg & Lizenzen（10）
 
-| 成就 | Bedingungen |
+| Erfolg | Bedingung |
 | --- | --- |
 | Kupferlizenz | Die Kupferlizenz erhalten |
 | Silberlizenz | Die Silberlizenz erhalten |
@@ -20,42 +20,42 @@ description: 游戏的成就列表，共 31 项。
 | Meisterlizenz | Die Meisterlizenz erhalten |
 | Zu Diensten | Den ersten Auftrag abschließen. |
 
-## 制作与挑战（8）
+## Fertigung & Herausforderungen（8）
 
-| 成就 | Bedingungen |
+| Erfolg | Bedingung |
 | --- | --- |
 | Mein Schatz | Einen Ring herstellen |
-| 留巧手册 | Einen Schmuckentwurf speichern. |
+| Handwerk für die Ewigkeit | Einen Schmuckentwurf speichern. |
 | Das Rot der Begierde | Identifiziere mit der Kopflupe ein meisterhaftes Mineral. |
-| Zart und liebenswert | 取出一块无杂质的磷叶石 |
+| Zart und liebenswert | Einen reinen Phosphophyllit bergen |
 | König der Fälschungen | Ein Stück Glas der Qualitätsstufe „Perfekt“ oder höher erhalten. |
 | Ob schwarz, ob weiß | Die Katze in beiden Zuständen streicheln. |
-| Wie neu | 将一个矿石的破损度降为 0 |
+| Wie neu | Schaden eines Erzes auf 0 bringen |
 | Selbst eingebrockt | Das eigene Los zurückkaufen oder unverkauft lassen. |
 
-## 收集与经营（9）
+## Sammlung & Geschäft（9）
 
-| 成就 | Bedingungen |
+| Erfolg | Bedingung |
 | --- | --- |
 | Gutes Werkzeug, gute Arbeit | Alle Werkzeuge erhalten |
-| 有贷无患 | Die höchste Stufe der Rücklage erreichen |
+| Schulden, aber abgesichert | Die höchste Stufe der Rücklage erreichen |
 | Ein Haus voller Glanz | Höchste Stufe der Ladenattraktivität erreichen |
-| Ein kleines Polster | 持有 200000 存款 |
-| Ein Haus voller Reichtum | 持有 2000000 存款 |
+| Ein kleines Polster | 200000 Ersparnisse halten |
+| Ein Haus voller Reichtum | 2000000 Ersparnisse halten |
 | Rundum ausgestattet | Alle Ladenverbesserungen auf die höchste Stufe bringen. |
-| Erste Bekanntschaft mit Steinen | 矿物图鉴完成度达到 30% |
-| Die Welt im Stein | 矿物图鉴完成度达到 60% |
+| Erste Bekanntschaft mit Steinen | Mineralienkodex zu 30 % vollständig |
+| Die Welt im Stein | Mineralienkodex zu 60 % vollständig |
 | Das Buch der Steine | Den Mineralien-Codex vervollständigen |
 
-## 剧情（4）
+## Handlung（4）
 
 <div class="plot-rows">
 	<div class="plot-row">
 		<div class="plot-card" data-name="Erster Halswirbel" data-desc="Den riesigen Atlaswirbel erhalten." tabindex="0">？？？</div>
 	</div>
 	<div class="plot-row">
-		<div class="plot-card" data-name="Der grenzenlose schwarze Teich" data-desc="完成结局 1" tabindex="0">？？？</div>
-		<div class="plot-card" data-name="Vergissmeinnicht" data-desc="完成结局 2" tabindex="0">？？？</div>
+		<div class="plot-card" data-name="Der grenzenlose schwarze Teich" data-desc="Ende 1 erreichen" tabindex="0">？？？</div>
+		<div class="plot-card" data-name="Vergissmeinnicht" data-desc="Ende 2 erreichen" tabindex="0">？？？</div>
 	</div>
 	<div class="plot-row">
 		<div class="plot-card" data-name="Für einen König" data-desc="Die Krone vollenden" tabindex="0">？？？</div>
@@ -67,10 +67,10 @@ description: 游戏的成就列表，共 31 项。
 	<div class="plot-box">
 		<h3 id="pm-title"></h3>
 		<div id="pm-confirm">
-			<p class="plot-ask">你确定要看吗？</p>
+			<p class="plot-ask">Wirklich ansehen?</p>
 			<div class="plot-btns">
-				<button type="button" id="pm-yes">是</button>
-				<button type="button" id="pm-no">否</button>
+				<button type="button" id="pm-yes">Ja</button>
+				<button type="button" id="pm-no">Nein</button>
 			</div>
 		</div>
 		<div id="pm-content" hidden>

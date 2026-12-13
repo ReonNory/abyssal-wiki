@@ -1,0 +1,40 @@
+---
+title: Registro de cambios
+description: La versión del juego a la que corresponden los datos, cómo afectan las actualizaciones del juego a los datos, y los cambios estructurales del sitio.
+---
+
+## Versión de los datos
+
+| Elemento | Valor |
+| --- | --- |
+| Versión del juego | 1.0.5 |
+| Steam buildid | 27309189 |
+| Última calibración | 2026-12-13 |
+
+Los datos vienen de tres fuentes: una hoja «Referencia rápida de gemas (versión final)» preparada por un amigo, los resultados descompilados de una herramienta de consulta de la comunidad, y el desempaquetado del propio juego (textos de localización y recursos). Las tallas de facetas y las mejoras del banco de facetado se leyeron directamente de los recursos del juego.
+
+El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres dificultades — Holgado / Estándar / Ajustado — que difieren en compras de objetos, compras de mineral en bruto, cuotas de la asociación y capital inicial. Si se cambia de dificultad hay que convertir los valores.
+
+## Cómo afectan las actualizaciones del juego a los datos
+
+Solo se registran las actualizaciones que cambian cifras o invalidan conclusiones previas. Los eventos y anuncios por sí solos no se incluyen.
+
+### 1.0.5
+
+- Los datos del sitio siguen esta versión. Se revisaron uno a uno la tabla completa de minerales, las fórmulas de facetado, las pistas del cazador y los bonus de reliquias.
+- Las tallas de facetas pasan de las 16 anteriores a **42** (leídas directamente de los objetos `FacetMethod` del juego), con el número de facetas añadido para cada una.
+- Se añaden los datos de mejora del «Banco de facetado de gemas»: 7 niveles de tallas adicionales, 3 niveles de memoria y 4 niveles de recuperación de restos — con la licencia requerida, el coste en monedas del milenio, el tiempo y los materiales.
+- La matriz de utilización, la mejor talla por nivel de vóxel y las formas de mineral no se publican por ahora.
+
+## Cambios del sitio
+
+Se registran altas y bajas de páginas, cambios estructurales y correcciones de datos. Los ajustes de estilo y maquetación no se incluyen.
+
+### 2026-12-13
+
+- El sitio se publica: <https://reonnory.github.io/abyssal-wiki/>
+- «Resumen de mecánicas» pasa a «Saber del lapidario», reproduciendo las dos secciones del códice «Propiedades de los minerales» y «Otros conocimientos», cada una en su página (`/lapidary/mineral`, `/lapidary/other`); la antigua dirección `/start-here` ya no existe
+- Los minerales se dividen en 11 páginas de categoría (`/minerals/<slug>`); se mantiene la vista general `/minerals`
+- Las anomalías del mineral se corrigen a 7 según el códice, añadiendo «Ojo» y «Corazón», que faltaban
+- Nueva columna «Encargo» en la tabla de minerales, separada de «Fuentes de obtención»
+- El antiguo nombre «Mercader de jade y pigmentos» se unifica al nombre oficial del juego «Mercader de jade»

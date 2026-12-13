@@ -51,13 +51,14 @@ function attrLabel(zhAttr: string) {
 }
 
 /** effect 字段一般是「+15%」这种数值，只有两个是文字：特殊/无属性、+1 天 */
+const PLUS_ONE_DAY: Record<string, string> = {
+	'zh-CN': '+1 天', 'zh-Hant': '+1 天', en: '+1 day', ja: '+1 日', ko: '+1일',
+	de: '+1 Tag', fr: '+1 jour', es: '+1 día', ru: '+1 день', 'pt-BR': '+1 dia',
+};
 function effectText(e: string) {
 	if (!e) return '—';
 	if (e === '特殊/无属性') return locale === 'zh-CN' ? e : (ui.specialNoAttr ?? e);
-	if (e === '+1 天') {
-		if (locale === 'zh-CN' || locale === 'zh-Hant') return e;
-		return '+1 day';
-	}
+	if (e === '+1 天') return PLUS_ONE_DAY[locale] ?? e;
 	return e;
 }
 

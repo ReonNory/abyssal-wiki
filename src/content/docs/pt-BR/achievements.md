@@ -1,13 +1,13 @@
 ---
 title: Conquistas
-description: 游戏的成就列表，共 31 项。
+description: A lista de conquistas do jogo, 31 no total.
 ---
 
-游戏共有 **31 项成就**，分为四组。
+O jogo tem **31 conquistas**, em quatro grupos.
 
-## 入门与执照（10）
+## Começo e licenças（10）
 
-| 成就 | Condições |
+| Conquista | Condição |
 | --- | --- |
 | Licença de Cobre | Obtenha a Licença de Cobre |
 | Licença de Prata | Obtenha a Licença de Prata |
@@ -20,42 +20,42 @@ description: 游戏的成就列表，共 31 项。
 | Licença de Mestre | Obtenha a Licença de Mestre |
 | Agradeço a preferência | Conclua sua primeira encomenda. |
 
-## 制作与挑战（8）
+## Fabricação e desafios（8）
 
-| 成就 | Condições |
+| Conquista | Condição |
 | --- | --- |
 | Meu precioso | Fabrique um anel |
-| 留巧手册 | Salve um projeto de joia. |
+| O talento fica no papel | Salve um projeto de joia. |
 | O vermelho do desejo | Identifique um mineral de qualidade Excepcional com a Lupa de Cabeça. |
-| Frágil e adorável | 取出一块无杂质的磷叶石 |
+| Frágil e adorável | Extrair uma fosfofilita sem impurezas |
 | Rei das imitações | Obtenha um pedaço de vidro de qualidade Perfeita ou superior. |
 | Preto ou branco, tanto faz | Faça carinho no gato em seus dois estados. |
-| Inteiro outra vez | 将一个矿石的破损度降为 0 |
+| Inteiro outra vez | Reduzir o dano de um minério a 0 |
 | Por sua própria conta | Recompre um lote seu no leilão ou deixe que ele fique sem comprador. |
 
-## 收集与经营（9）
+## Coleta e negócio（9）
 
-| 成就 | Condições |
+| Conquista | Condição |
 | --- | --- |
 | As ferramentas do ofício | Obtenha todas as ferramentas |
-| 有贷无患 | Alcance o nível máximo da Reserva de Dinheiro |
+| Com dívida, mas protegido | Alcance o nível máximo da Reserva de Dinheiro |
 | Um brilho em cada canto | Alcance o nível máximo de Encanto da Loja |
-| Uma pequena reserva | 持有 200000 存款 |
-| Riqueza em cada canto | 持有 2000000 存款 |
+| Uma pequena reserva | Ter 200000 de poupança |
+| Riqueza em cada canto | Ter 2000000 de poupança |
 | Tudo em seu lugar | Eleve todas as melhorias da loja ao nível máximo. |
-| Primeiros passos entre as pedras | 矿物图鉴完成度达到 30% |
-| Um mundo em cada pedra | 矿物图鉴完成度达到 60% |
+| Primeiros passos entre as pedras | Códice de minerais em 30 % |
+| Um mundo em cada pedra | Códice de minerais em 60 % |
 | O grande livro das pedras | Complete o catálogo de minerais |
 
-## 剧情（4）
+## História（4）
 
 <div class="plot-rows">
 	<div class="plot-row">
 		<div class="plot-card" data-name="A primeira vértebra cervical" data-desc="Obtenha o Atlas Colossal." tabindex="0">？？？</div>
 	</div>
 	<div class="plot-row">
-		<div class="plot-card" data-name="Poço negro sem fim" data-desc="完成结局 1" tabindex="0">？？？</div>
-		<div class="plot-card" data-name="Não me esqueça" data-desc="完成结局 2" tabindex="0">？？？</div>
+		<div class="plot-card" data-name="Poço negro sem fim" data-desc="Alcançar o final 1" tabindex="0">？？？</div>
+		<div class="plot-card" data-name="Não me esqueça" data-desc="Alcançar o final 2" tabindex="0">？？？</div>
 	</div>
 	<div class="plot-row">
 		<div class="plot-card" data-name="Para um rei" data-desc="Conclua a coroa" tabindex="0">？？？</div>
@@ -67,10 +67,10 @@ description: 游戏的成就列表，共 31 项。
 	<div class="plot-box">
 		<h3 id="pm-title"></h3>
 		<div id="pm-confirm">
-			<p class="plot-ask">你确定要看吗？</p>
+			<p class="plot-ask">Quer mesmo ver?</p>
 			<div class="plot-btns">
-				<button type="button" id="pm-yes">是</button>
-				<button type="button" id="pm-no">否</button>
+				<button type="button" id="pm-yes">Sim</button>
+				<button type="button" id="pm-no">Não</button>
 			</div>
 		</div>
 		<div id="pm-content" hidden>

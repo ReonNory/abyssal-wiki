@@ -45,6 +45,22 @@ m_names = {m['zh']: (m.get('names') or {}) for m in merchants['items'] if m.get(
 mi18n = json.loads((DATA / 'minerals-i18n.json').read_text(encoding='utf-8'))
 cats = mi18n.get('categories') or {}
 
+# 界面词（locres 里查不到，手写 7 种非中文语言）
+UI_LABELS = {
+    '珠宝匠常识': {'en': "Lapidary's Lore", 'ja': 'ラピダリーの心得', 'ko': '보석공 지식', 'de': 'Juwelierwissen',
+                   'fr': 'Savoir du lapidaire', 'es': 'Saber del lapidario', 'ru': 'Знания ювелира', 'pt-BR': 'Saber do Lapidário'},
+    '矿物属性': {'en': 'Mineral properties', 'ja': '鉱物属性', 'ko': '광물 속성', 'de': 'Mineraleigenschaften',
+                 'fr': 'Propriétés des minéraux', 'es': 'Propiedades de los minerales', 'ru': 'Свойства минералов', 'pt-BR': 'Propriedades dos minerais'},
+    '其他知识': {'en': 'Miscellanea', 'ja': 'その他の知識', 'ko': '그 밖의 지식', 'de': 'Sonstiges Wissen',
+                 'fr': 'Autres connaissances', 'es': 'Otros conocimientos', 'ru': 'Прочие знания', 'pt-BR': 'Outros conhecimentos'},
+    '刻面加工': {'en': 'Faceting', 'ja': 'ファセット加工', 'ko': '패싯 가공', 'de': 'Facettieren',
+                 'fr': 'Facettage', 'es': 'Facetado', 'ru': 'Огранка', 'pt-BR': 'Facetamento'},
+    '成就': {'en': 'Achievements', 'ja': '実績', 'ko': '업적', 'de': 'Erfolge',
+             'fr': 'Succès', 'es': 'Logros', 'ru': 'Достижения', 'pt-BR': 'Conquistas'},
+    '更新日志': {'en': 'Changelog', 'ja': '更新履歴', 'ko': '업데이트 내역', 'de': 'Änderungsprotokoll',
+                 'fr': 'Journal des modifications', 'es': 'Registro de cambios', 'ru': 'Список изменений', 'pt-BR': 'Registro de alterações'},
+}
+
 # 从 astro.config.mjs 里抓所有字面量 label
 src = CFG.read_text(encoding='utf-8')
 labels = []
@@ -58,7 +74,7 @@ for zh in cats:
         labels.append(zh)
 
 result = {}
-stats = {'merchant': 0, 'category': 0, 'locres': 0, 'convert': 0}
+stats = {'merchant': 0, 'category': 0, 'ui': 0, 'locres': 0, 'convert': 0}
 for zh in labels:
     row = {}
     if zh in m_names and m_names[zh].get('en'):
@@ -67,6 +83,10 @@ for zh in labels:
     elif (cats.get(zh) or {}).get('en'):
         row = {L: cats[zh].get(L) for L in LANGS if cats[zh].get(L)}
         stats['category'] += 1
+    elif zh in UI_LABELS:
+        row = dict(UI_LABELS[zh])
+        row['zh-Hant'] = to_hant(zh)
+        stats['ui'] += 1
     else:
         src_row = zh_index.get(zh)
         if src_row:
@@ -84,7 +104,7 @@ for zh in labels:
 OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
 
 lines = [f'共 {len(labels)} 个 label -> {OUT.name}',
-         f"  商人名 {stats['merchant']}，矿物分类 {stats['category']}，本地化 {stats['locres']}，仅转换 {stats['convert']}",
+         f"  商人名 {stats['merchant']}，矿物分类 {stats['category']}，界面词 {stats['ui']}，本地化 {stats['locres']}，仅转换 {stats['convert']}",
          '']
 for L in LANGS:
     n = sum(1 for r in result.values() if r.get(L))

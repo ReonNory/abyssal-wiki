@@ -1,13 +1,13 @@
 ---
 title: 업적
-description: 游戏的成就列表，共 31 项。
+description: 게임 업적 목록, 총 31개.
 ---
 
-游戏共有 **31 项成就**，分为四组。
+게임에는 **31개의 업적**이 있으며 네 묶음으로 나뉩니다.
 
-## 入门与执照（10）
+## 입문과 면허（10）
 
-| 成就 | 조건 |
+| 업적 | 조건 |
 | --- | --- |
 | 동 면허증 | 동 면허증 취득 |
 | 은 면허증 | 은 면허증 취득 |
@@ -20,42 +20,42 @@ description: 游戏的成就列表，共 31 项。
 | 장인 면허 | 장인 면허 취득 |
 | 잘 부탁드립니다 | 첫 의뢰를 완료한다. |
 
-## 制作与挑战（8）
+## 제작과 도전（8）
 
-| 成就 | 조건 |
+| 업적 | 조건 |
 | --- | --- |
 | 나의 보물 | 반지 하나 제작 |
-| 留巧手册 | 장식품 디자인을 하나 저장한다. |
+| 솜씨를 기록하다 | 장식품 디자인을 하나 저장한다. |
 | 욕망의 붉은빛 | 헤드 루페로 최상품 광물을 감정하세요. |
-| 가련하고 사랑스러운 것 | 取出一块无杂质的磷叶石 |
+| 가련하고 사랑스러운 것 | 불순물 없는 인엽석 캐내기 |
 | 모조품의 왕 | 완벽 등급 이상의 유리를 획득한다. |
 | 검은 고양이든 흰 고양이든 | 두 가지 상태의 고양이를 쓰다듬는다. |
-| 처음처럼 온전하게 | 将一个矿石的破损度降为 0 |
+| 처음처럼 온전하게 | 광석의 손상도를 0으로 만들기 |
 | 자업자득 | 경매에서 자신의 출품물을 되사거나 유찰시킨다. |
 
-## 收集与经营（9）
+## 수집과 경영（9）
 
-| 成就 | 조건 |
+| 업적 | 조건 |
 | --- | --- |
 | 좋은 도구가 좋은 일을 만든다 | 모든 도구 획득 |
-| 有贷无患 | 예비금 최고 등급 달성 |
+| 빚이 있어도 걱정 없음 | 예비금 최고 등급 달성 |
 | 온 방에 가득한 빛 | 가게 매력도 최고 등급 달성 |
-| 작은 저축 | 持有 200000 存款 |
-| 금옥만당 | 持有 2000000 存款 |
+| 작은 저축 | 예금 200000 보유 |
+| 금옥만당 | 예금 2000000 보유 |
 | 없는 것 없는 가게 | 가게의 모든 업그레이드를 최고 단계까지 완료하기 |
-| 돌과의 첫 만남 | 矿物图鉴完成度达到 30% |
-| 돌 속의 만상 | 矿物图鉴完成度达到 60% |
+| 돌과의 첫 만남 | 광물 도감 완성도 30% 달성 |
+| 돌 속의 만상 | 광물 도감 완성도 60% 달성 |
 | 돌의 전서 | 광물 도감 완성 |
 
-## 剧情（4）
+## 스토리（4）
 
 <div class="plot-rows">
 	<div class="plot-row">
 		<div class="plot-card" data-name="첫 번째 경추" data-desc="거대한 환추를 획득한다." tabindex="0">？？？</div>
 	</div>
 	<div class="plot-row">
-		<div class="plot-card" data-name="끝없는 검은 못" data-desc="完成结局 1" tabindex="0">？？？</div>
-		<div class="plot-card" data-name="나를 잊지 말아요" data-desc="完成结局 2" tabindex="0">？？？</div>
+		<div class="plot-card" data-name="끝없는 검은 못" data-desc="엔딩 1 달성" tabindex="0">？？？</div>
+		<div class="plot-card" data-name="나를 잊지 말아요" data-desc="엔딩 2 달성" tabindex="0">？？？</div>
 	</div>
 	<div class="plot-row">
 		<div class="plot-card" data-name="어느 왕에게" data-desc="왕관 완성" tabindex="0">？？？</div>
@@ -67,10 +67,10 @@ description: 游戏的成就列表，共 31 项。
 	<div class="plot-box">
 		<h3 id="pm-title"></h3>
 		<div id="pm-confirm">
-			<p class="plot-ask">你确定要看吗？</p>
+			<p class="plot-ask">정말 보시겠습니까?</p>
 			<div class="plot-btns">
-				<button type="button" id="pm-yes">是</button>
-				<button type="button" id="pm-no">否</button>
+				<button type="button" id="pm-yes">예</button>
+				<button type="button" id="pm-no">아니요</button>
 			</div>
 		</div>
 		<div id="pm-content" hidden>
