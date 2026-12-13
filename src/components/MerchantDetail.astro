@@ -10,7 +10,22 @@ import books from '../data/books.json';
 import licColors from '../data/license-colors.json';
 import itemsI18n from '../data/items-i18n.json';
 import merchantsData from '../data/merchants.json';
+import merchantsValues from '../data/merchants-values.json';
+import attrsI18n from '../data/attrs-i18n.json';
 import mineralsI18n from '../data/minerals-i18n.json';
+
+// 商人描述等散装文本的多语言（scripts/build-merchants-values.py 生成：
+// 15 条描述里 12 条取游戏官方译名，3 条是我们自己写的、英文手写在脚本里）
+function merchantDesc(zh: string): string {
+	if (locale === 'zh-CN' || !zh) return zh;
+	return (merchantsValues as Record<string, Record<string, string>>)[zh]?.[locale] ?? zh;
+}
+
+// 效果属性名（饰品售价、觉知上限…），scripts/build-attrs-i18n.py 生成
+function attrLabel(zh: string): string {
+	if (locale === 'zh-CN' || !zh) return zh;
+	return (attrsI18n as Record<string, Record<string, string>>)[zh]?.[locale] ?? zh;
+}
 
 // 矿物名（原矿商人表格里用）
 const MINERAL_NAMES: Record<string, Record<string, string>> = {};
@@ -101,6 +116,32 @@ const UI: Record<string, {
 		normalNote: '随执照等级提升，茶商带来的种类会逐步增加。',
 		specialNote: '茶商偶尔带来，触发条件各不相同。',
 		none: '无效果',
+	},
+	en: {
+		back: '← All sources',
+		summary: (n, t) => `${n} minerals supplied · ${t} licence tiers`,
+		tierCol: 'Licence',
+		oreCol: 'Mineral',
+		note: "Data comes from the mineral table's sources. The same mineral may be sold at several tiers, listed separately.",
+		empty: 'Nothing recorded yet.',
+		groups: { 原矿商人: 'Ore merchants', 杂货商: 'General traders', 委托人: 'Clients', 收购商: 'Buyers', 其他客人: 'Other guests' },
+		supplies: 'Supplies',
+		suppliesTool: 'Tools',
+		suppliesConsumable: 'Consumables',
+		suppliesBlueprint: 'Blueprints',
+		suppliesBook: 'Books',
+		readConfirm: 'Do you really want to read it?',
+		yes: 'Yes',
+		no: 'No',
+		close: 'Close',
+		noBody: 'The text of this book has not been transcribed yet.',
+		na: 'TBD',
+		price: 'All prices above are at “Standard” difficulty. You pick one of three at the start: item purchase prices scale ×80% / ×100% / ×150% for Comfortable / Standard / Tight, while ore purchases and association fees have their own multipliers.',
+		normal: 'Regular',
+		special: 'Special stock',
+		normalNote: 'As your licence level rises, the tea merchant brings more varieties.',
+		specialNote: 'The tea merchant brings these occasionally, each with its own trigger.',
+		none: 'No effect',
 	},
 	'zh-Hant': {
 		back: '← 全部貨源',
@@ -196,7 +237,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 <StarlightPage
 	frontmatter={{
 		title: merchantName(zhName ?? slug),
-		description: info ? (oreInfo ? ui.summary(totalOres, tiers.length) : (info.descZh || '')) : '',
+		description: info ? (oreInfo ? ui.summary(totalOres, tiers.length) : merchantDesc(info.descZh || '')) : '',
 	}}
 >
 	<a class="back" href="/merchants">{ui.back}</a>
@@ -210,7 +251,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 			</p>
 
 			{info.descZh ? (
-				<p class="desc">{info.descZh}</p>
+				<p class="desc">{merchantDesc(info.descZh)}</p>
 			) : oreInfo || supplyTotal ? null : (
 				<p class="desc empty">{ui.empty}</p>
 			)}
@@ -239,7 +280,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 											{it.effects === null ? null : it.effects.length ? (
 												it.effects.map((e: any) => (
 													<span class="eff">
-														<span class="eff-name">{e.attr}</span>
+														<span class="eff-name">{attrLabel(e.attr)}</span>
 														{e.value ? <b class="eff-val">{e.value}</b> : null}
 													</span>
 												))

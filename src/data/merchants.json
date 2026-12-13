@@ -351,7 +351,17 @@
   {
    "group": "杂货商",
    "zh": "“茶商”卡玛拉·萨赫尼",
-   "names": {},
+   "names": {
+    "en": "\"Tea Merchant\" Kamala Sahni",
+    "zh-Hant": "「茶商」卡瑪拉·薩赫尼",
+    "ja": "「茶商」カマラ・サフニ",
+    "ko": "\"차 상인\" 카말라 사니",
+    "de": "„Teehändlerin“ Kamala Sahni",
+    "fr": "« Marchande de thé » Kamala Sahni",
+    "es": "«Comerciante de té» Kamala Sahni",
+    "ru": "«Торговка чаем» Камала Сахни",
+    "pt-BR": "Kamala Sahni, \"Comerciante de Chá\""
+   },
    "anchor": "卡玛拉",
    "oreCount": null,
    "licCount": null,
@@ -511,7 +521,17 @@
   {
    "group": "委托人",
    "zh": "莱因霍尔德，前跛行者",
-   "names": {},
+   "names": {
+    "en": "Reinhold, Former Limper",
+    "zh-Hant": "萊因霍爾德，前跛行者",
+    "ja": "ラインホルト（元跛行者）",
+    "ko": "라인홀트, 전직 절름발이",
+    "de": "Reinhold, ehemaliger Hinkender",
+    "fr": "Reinhold, ancien Boiteux",
+    "es": "Reinhold, antiguo miembro de los Cojos",
+    "ru": "Рейнгольд, бывший хромоногий",
+    "pt-BR": "Reinhold, Ex-Manco"
+   },
    "anchor": "莱因霍尔德",
    "oreCount": null,
    "licCount": null,

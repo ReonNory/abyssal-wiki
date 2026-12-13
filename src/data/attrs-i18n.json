@@ -1,0 +1,82 @@
+{
+ "全局售价": {
+  "en": "Overall Sale Price",
+  "zh-Hant": "全局售價"
+ },
+ "刻面完成加分": {
+  "en": "Facet Completion Score Bonus",
+  "zh-Hant": "刻面完成加分"
+ },
+ "加工耗时": {
+  "en": "Processing Time",
+  "zh-Hant": "加工耗時"
+ },
+ "升温效率": {
+  "en": "Heating Efficiency",
+  "zh-Hant": "升溫效率"
+ },
+ "委托声望": {
+  "en": "Commission Reputation"
+ },
+ "工具耐久节约概率": {
+  "en": "Tool durability saving chance",
+  "zh-Hant": "工具耐久節約機率"
+ },
+ "操作速度": {
+  "en": "Handling Speed",
+  "zh-Hant": "操作速度"
+ },
+ "消耗品使用节约概率": {
+  "en": "Chance to Save Consumables on Use",
+  "zh-Hant": "節省消耗品的機率"
+ },
+ "火力": {
+  "en": "Heat Output",
+  "zh-Hant": "火力"
+ },
+ "矿潮与矿荒预报天数": {
+  "en": "Ore Surge and Shortage Forecast Days",
+  "zh-Hant": "礦潮與礦荒預報天數"
+ },
+ "矿石售价": {
+  "en": "Ore Sell Price",
+  "zh-Hant": "礦石售價"
+ },
+ "矿石工具使用速度": {
+  "en": "Ore Tool Use Speed",
+  "zh-Hant": "礦石工具使用速度"
+ },
+ "矿石工具加工范围": {
+  "en": "Ore Tool Processing Range",
+  "zh-Hant": "礦石工具加工範圍"
+ },
+ "矿石收购偏好预报天数": {
+  "en": "Ore Buyer Preference Forecast Days",
+  "zh-Hant": "礦石收購偏好預報天數"
+ },
+ "矿石鉴定速度": {
+  "en": "Ore Appraisal Speed",
+  "zh-Hant": "礦石鑑定速度"
+ },
+ "经验获取速度": {
+  "en": "Experience Gain Rate",
+  "zh-Hant": "經驗獲取速度"
+ },
+ "综合破坏效率": {
+  "en": "Overall Break Efficiency",
+  "zh-Hant": "綜合破壞效率"
+ },
+ "觉知上限": {
+  "en": "Max Awareness",
+  "zh-Hant": "覺知上限"
+ },
+ "觉知条直接上涨一个档位": {},
+ "觉知污染抗性": {
+  "en": "Awareness Taint Resistance",
+  "zh-Hant": "覺知污染抗性"
+ },
+ "饰品售价": {
+  "en": "Jewellery Sale Price",
+  "zh-Hant": "飾品售價"
+ }
+}
