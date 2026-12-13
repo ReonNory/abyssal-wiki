@@ -31,6 +31,27 @@ export interface FacetingUI {
 	shapesTitle: string;
 	shapesNote: string;
 	note: string;
+	/** 刻面台升级（2026-12-13 新增）。暂时只有中文，其余语言回退中文。 */
+	forge?: {
+		title: string;
+		desc: string;
+		first: string;
+		memory: { title: string; desc: string };
+		cuts: { title: string; desc: string };
+		recovery: { title: string; desc: string };
+		memoryEffects: string[];
+		recoveryRates: string[];
+		cols: {
+			level: string;
+			licence: string;
+			coin: string;
+			time: string;
+			materials: string;
+			unlocks: string;
+			effect: string;
+			none: string;
+		};
+	};
 }
 
 export const facetingUI: Record<LocaleKey, FacetingUI> = {
@@ -79,6 +100,35 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		shapesTitle: '矿石形状',
 		shapesNote: '每种矿物在游戏里的实际矿石形态（重量 + 形状）。切法的利用率按这个形状查上面的矩阵。',
 		note: '数据来自社区查询工具反编译后的内置表。这是该工具收录的范围，游戏内可能还有更多切法。',
+		forge: {
+			title: '宝石刻面台',
+			desc: '将原石切割为透明刻面宝石的设备。首次使用要先清理堆在台面上的废木料和零件。',
+			first: '解锁刻面台使用',
+			memory: {
+				title: '记忆能力',
+				desc: '选择切法时，可以沿用该切法在同种矿物上的历史最佳成绩直接完成切割，代价是扣分——等级越高扣得越少。',
+			},
+			cuts: {
+				title: '拓展切法',
+				desc: '学会更多切法。面数更多、加成更高的切法需要更高的等级。',
+			},
+			recovery: {
+				title: '余料回收率',
+				desc: '提升切割时削下的余料回收为材料的数量。',
+			},
+			memoryEffects: ['沿用最佳成绩时扣 10 分', '扣分降为 5 分', '不再扣分'],
+			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],
+			cols: {
+				level: '等级',
+				licence: '执照',
+				coin: '千年币',
+				time: '用时',
+				materials: '材料',
+				unlocks: '解锁切法',
+				effect: '效果',
+				none: '—',
+			},
+		},
 	},
 	en: {
 		title: 'Faceting',

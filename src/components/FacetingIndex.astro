@@ -1,6 +1,7 @@
-﻿---
+---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import f from '../data/faceting-deep.json';
+import fc from '../data/faceting-cuts.json';
 import fi18n from '../data/faceting-i18n.json';
 import { facetingUI, type LocaleKey } from '../i18n/faceting';
 
@@ -11,6 +12,39 @@ const ui = facetingUI[locale];
 const cuts = f.cuts;
 const tiers = f.tiers;
 const util = f.util;
+
+// ── 刻面台升级（2026-12-13 新增数据，走 faceting-cuts.json）──
+// 该文件里的 names 用 zh 表示简体中文，其余语言键和 locale 一致
+const LANG_KEY: Record<string, string> = { 'zh-CN': 'zh' };
+function pickName(obj: any): string {
+	return obj?.[LANG_KEY[locale] ?? locale] ?? obj?.zh ?? '';
+}
+
+const forge = ui.forge;
+const allCuts = fc.cuts as any[];
+const tracks = (fc as any).upgradeUnit.tracks;
+
+// 切法批次：批次 1 是开局自带，2~7 来自资产里的 6 条「拓展切法」配置
+// （RoundBrilliant 和 RoundBrilliant_Girdle 同名，这里按名字去重，只列一次）
+const cutsInBatch = (n: number) => [
+	...new Set(allCuts.filter((c) => c.batch === n).map((c) => pickName(c.names))),
+];
+const batchRows = [
+	{ batch: 1, licence: '开局自带', millenniumCoin: null, duration: null, costs: [], opens: cutsInBatch(1) },
+	...(tracks.cuts.entries as any[]).map((e, i) => ({
+		batch: i + 2,
+		licence: e.licence ?? null,
+		millenniumCoin: e.millenniumCoin ?? null,
+		duration: e.duration ?? null,
+		costs: e.costs ?? [],
+		opens: cutsInBatch(i + 2),
+	})),
+];
+
+function materialsText(costs: any[]) {
+	if (!costs?.length) return '—';
+	return costs.map((c) => `${c.item} ${c.amount}`).join(' + ');
+}
 
 // 切法多语言
 const cutNames = new Map<string, string>();
@@ -110,24 +144,110 @@ const TIER_COL: Record<string, string> = {
 	</table>
 	<p class="warn">{ui.warn}</p>
 
-	<h2>{ui.cutsTitle(cuts.length)}</h2>
+	{forge && (
+		<section class="forge">
+			<h2>{forge.title}</h2>
+			<p class="dim small">{forge.desc}</p>
+
+			<h3>{forge.cuts.title}</h3>
+			<p class="dim small">{forge.cuts.desc}</p>
+			<table class="forge-table">
+				<thead>
+					<tr>
+						<th class="center">{forge.cols.level}</th>
+						<th>{forge.cols.licence}</th>
+						<th class="num">{forge.cols.coin}</th>
+						<th>{forge.cols.time}</th>
+						<th>{forge.cols.materials}</th>
+						<th>{forge.cols.unlocks}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{batchRows.map((b: any) => (
+						<tr>
+							<td class="center">{b.batch}</td>
+							<td>{b.licence ?? forge.cols.none}</td>
+							<td class="num">{b.millenniumCoin?.toLocaleString('en-US') ?? forge.cols.none}</td>
+							<td>{b.duration ?? forge.cols.none}</td>
+							<td class="mat-cell">{materialsText(b.costs)}</td>
+							<td class="unlock-cell">{b.opens.join('、')}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+
+			<h3>{forge.memory.title}</h3>
+			<p class="dim small">{forge.memory.desc}</p>
+			<table class="forge-table">
+				<thead>
+					<tr>
+						<th class="center">{forge.cols.level}</th>
+						<th>{forge.cols.effect}</th>
+						<th class="num">{forge.cols.coin}</th>
+						<th>{forge.cols.time}</th>
+						<th>{forge.cols.materials}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{(tracks.memory.entries as any[]).map((e, i) => (
+						<tr>
+							<td class="center">{e.level}</td>
+							<td>{forge.memoryEffects[i] ?? forge.cols.none}</td>
+							<td class="num">{e.millenniumCoin.toLocaleString('en-US')}</td>
+							<td>{e.duration}</td>
+							<td class="mat-cell">{e.materials.map((m: any) => m.amount).join(' + ')}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+
+			<h3>{forge.recovery.title}</h3>
+			<p class="dim small">{forge.recovery.desc}</p>
+			<table class="forge-table">
+				<thead>
+					<tr>
+						<th class="center">{forge.cols.level}</th>
+						<th>{forge.cols.effect}</th>
+						<th class="num">{forge.cols.coin}</th>
+						<th>{forge.cols.time}</th>
+						<th>{forge.cols.materials}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{(tracks.recovery.entries as any[]).map((e, i) => (
+						<tr>
+							<td class="center">{e.level}</td>
+							<td>{forge.recoveryRates[i] ?? forge.cols.none}</td>
+							<td class="num">{e.millenniumCoin.toLocaleString('en-US')}</td>
+							<td>{e.duration}</td>
+							<td class="mat-cell">{e.materials.map((m: any) => m.amount).join(' + ')}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</section>
+	)}
+
+	<h2>{ui.cutsTitle(allCuts.length)}</h2>
 	<table class="cut-table">
 		<thead>
 			<tr>
 				<th>{ui.cutCols.cut}</th>
 				<th class="center">{ui.cutCols.cls}</th>
+				<th class="num">面数</th>
 				<th class="num">{ui.cutCols.gain}</th>
 				<th class="center">{ui.cutCols.stage}</th>
 				<th>{ui.cutCols.id}</th>
 			</tr>
 		</thead>
 		<tbody>
-			{cuts.map((c: any) => (
+			{allCuts.map((c: any) => (
 				<tr>
-					<td class="cut-zh">{cutName(c.cn)}</td>
-					<td class="center">{c.cls}</td>
+					<td class="cut-zh">{pickName(c.names)}</td>
+					<td class="center">{c.shapeCn}</td>
+					<td class="num">{c.faceNum}</td>
 					<td class="num gain">+{Math.round(c.gain * 100)}%</td>
-					<td class="center">{ui.stageNames[c.stage] ?? c.stage}</td>
+					<td class="center">{c.batch}</td>
 					<td class="short-cell">{c.short}</td>
 				</tr>
 			))}
@@ -208,6 +328,37 @@ const TIER_COL: Record<string, string> = {
 	.small { font-size: var(--sl-text-xs); }
 	.center { text-align: center; }
 	.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+	/* ── 宝石刻面台（三条升级线）── */
+	.forge { margin-block: 2rem 2.5rem; }
+	.forge h2 { margin-block: 0 0.35rem; }
+	.forge h3 {
+		margin-block: 1.8rem 0.3rem;
+		font-size: 1.05rem;
+		color: var(--sl-color-white);
+	}
+	.forge-table {
+		width: 100%;
+		border-collapse: collapse;
+		margin-block: 0.7rem 0;
+		font-size: var(--sl-text-sm);
+	}
+	.forge-table th,
+	.forge-table td {
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		padding: 0.45rem 0.6rem;
+		vertical-align: top;
+	}
+	.forge-table th {
+		color: var(--sl-color-gray-2);
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	.forge-table tbody tr:hover { background: var(--sl-color-gray-6); }
+	.forge-table .center, .forge-table th.center { text-align: center; }
+	.forge-table .num, .forge-table th.num { text-align: right; }
+	.mat-cell { white-space: nowrap; color: var(--sl-color-gray-2); }
+	.unlock-cell { line-height: 1.7; color: var(--sl-color-gray-2); }
 
 	.limit-list {
 		margin-block: 0.75rem 1.5rem;

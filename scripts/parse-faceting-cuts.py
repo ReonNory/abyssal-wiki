@@ -45,6 +45,16 @@ BATCH_GUIDS = [
     'ABE373331C8544BB93CA0598E638FF61',
 ]
 
+# 执照要求：资产里读不出（软引用），这 6 条由用户对照游戏内界面确认（2026-12-13）
+LICENCES = {
+    2: '金执照',
+    3: '水晶执照',
+    4: '祖母绿执照',
+    5: '蓝宝石执照',
+    6: '红宝石执照',
+    7: '钻石执照',
+}
+
 # 材料种类：只有切法批次能从截图对上（2/3/5/6/7 是用户截图确认的），
 # 批次 4 按「岩石 → 贱金属 → 贵金属 → 刚玉 → 贵晶余料」的递进推断；
 # 记忆能力和余料回收率两组没有截图，只保留克数。
@@ -192,6 +202,7 @@ def main():
         ]
         batch_info[str(bi)] = {
             'text': batch_text[bi],
+            'licence': LICENCES.get(bi),
             'millenniumCoin': blk['millenniumCoin'],
             'duration': fmt_duration(blk['minutes']),
             'costs': costs,
