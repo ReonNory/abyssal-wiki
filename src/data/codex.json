@@ -39,6 +39,8 @@
    },
    "items": [
     {
+     "srcTitle": "矿石宝石术语/GemLevel",
+     "srcDesc": "/D2ADA2C941BE3613519094B8612FB5C0",
      "title": {
       "zh": "宝石等级",
       "en": "Gem Grade",
@@ -65,6 +67,8 @@
      }
     },
     {
+     "srcTitle": "矿石宝石术语/Hardness",
+     "srcDesc": "/362D72CC410D34636D03A3B1EF916C35",
      "title": {
       "zh": "硬度",
       "en": "Hardness",
@@ -91,6 +95,8 @@
      }
     },
     {
+     "srcTitle": "矿石宝石术语/Toughness",
+     "srcDesc": "/B9393A404617726BC02E9B9C091BBB57",
      "title": {
       "zh": "韧度",
       "en": "Toughness",
@@ -117,6 +123,8 @@
      }
     },
     {
+     "srcTitle": "矿石宝石术语/PhysicalMultiplier",
+     "srcDesc": "/F12F49334B9612A33061E0A904B64E39",
      "title": {
       "zh": "物理破坏效率",
       "en": "Physical Break Efficiency",
@@ -143,6 +151,8 @@
      }
     },
     {
+     "srcTitle": "矿石宝石术语/AcidMultiplier",
+     "srcDesc": "/73FDBA924FEEC13D96D4C59C50E7E0FC",
      "title": {
       "zh": "酸蚀效率",
       "en": "Etching Efficiency",
@@ -169,6 +179,8 @@
      }
     },
     {
+     "srcTitle": "矿石宝石术语/Price",
+     "srcDesc": "/56ED918641FFC0CBCE6EE1BFB13F11A2",
      "title": {
       "zh": "单位估价",
       "en": "Value per Unit",
@@ -195,6 +207,8 @@
      }
     },
     {
+     "srcTitle": "矿石宝石术语/Color",
+     "srcDesc": "/4E04DFB4466CA63F9BBE52A2127C82CE",
      "title": {
       "zh": "透光色",
       "en": "Transmitted Colour",
@@ -221,6 +235,8 @@
      }
     },
     {
+     "srcTitle": "矿石宝石术语/CanBeFacetedDemand",
+     "srcDesc": "/4B79446943CB0B15DB3604994E21D70D",
      "title": {
       "zh": "刻面条件",
       "en": "Faceting Requirements",
@@ -247,6 +263,8 @@
      }
     },
     {
+     "srcTitle": "/FAD9ABEB4D4A628231571D8BC981452D",
+     "srcDesc": "/B30894BD40E4074A852724A3319FC8A6",
      "title": {
       "zh": "矿物活化",
       "en": "Mineral Quickening",
@@ -273,6 +291,8 @@
      }
     },
     {
+     "srcTitle": "DT_CodexItems/Process_MineralProperty_MaterialMultiplier_Name",
+     "srcDesc": "/53C15E4D4D3FA32BB59103B60933C960",
      "title": {
       "zh": "材料倍率",
       "en": "Material Yield Multiplier",
@@ -299,6 +319,8 @@
      }
     },
     {
+     "srcTitle": "/B74BB82746DB094AC0A222B8BF0CA7C8",
+     "srcDesc": "/56E1562240AD92A76F42FCAE37CEB579",
      "title": {
       "zh": "矿物类型",
       "en": "Mineral Type",
@@ -325,6 +347,8 @@
      }
     },
     {
+     "srcTitle": "MineralThermal/DisintegrationName",
+     "srcDesc": "MineralThermal/DisintegrationDescription",
      "title": {
       "zh": "崩解",
       "en": "Disintegration",
@@ -368,6 +392,8 @@
    },
    "items": [
     {
+     "srcTitle": "/1CB5F35F474D7F4BA99389A848DE63ED",
+     "srcDesc": "/E08F100E4307D7D9D2CD5FBA2AF194E5",
      "title": {
       "zh": "商人矿物名录",
       "en": "Merchants' Mineral Ledger",
@@ -394,6 +420,8 @@
      }
     },
     {
+     "srcTitle": "/EFE0F5C143A6A7200F02A692B50C8310",
+     "srcDesc": "/19B84F7E401DD85F57673E841178324F",
      "title": {
       "zh": "投机性",
       "en": "Speculation",
@@ -420,6 +448,8 @@
      }
     },
     {
+     "srcTitle": "GCMC.Codex/Process_Other_Reputation.Title",
+     "srcDesc": "GCMC.Codex/Process_Other_Reputation.Description",
      "title": {
       "zh": "声誉",
       "en": "Reputation",
@@ -446,6 +476,8 @@
      }
     },
     {
+     "srcTitle": "GCMC.Codex/Process_Other_ShopAttraction.Title",
+     "srcDesc": "GCMC.Codex/Process_Other_ShopAttraction.Description",
      "title": {
       "zh": "店铺吸引力",
       "en": "Shop Allure",
@@ -472,6 +504,8 @@
      }
     },
     {
+     "srcTitle": "/GemUtilization_Name",
+     "srcDesc": "/GemUtilization_Description",
      "title": {
       "zh": "宝石利用率",
       "en": "Gem Yield",
@@ -498,6 +532,8 @@
      }
     },
     {
+     "srcTitle": "/FacetedGemWeight_Name",
+     "srcDesc": "/FacetedGemWeight_Description",
      "title": {
       "zh": "切割后重量",
       "en": "Cut Weight",
@@ -524,6 +560,8 @@
      }
     },
     {
+     "srcTitle": "/D9CDBA6B4D601638891E65A9128EDA82",
+     "srcDesc": "/86B4687643F893A768D076874D5A53D1",
      "title": {
       "zh": "饰品宝石价值",
       "en": "Jewellery Gem Value",
@@ -550,6 +588,8 @@
      }
     },
     {
+     "srcTitle": "GCMC.Codex/Process_Other_GuestSchedule.Title",
+     "srcDesc": "GCMC.Codex/Process_Other_GuestSchedule.Description",
      "title": {
       "zh": "行程变数",
       "en": "Schedule Uncertainty",
@@ -576,6 +616,8 @@
      }
     },
     {
+     "srcTitle": "GCMC.Codex/Process_Other_SupplyLine.Title",
+     "srcDesc": "GCMC.Codex/Process_Other_SupplyLine.Description",
      "title": {
       "zh": "进货渠道",
       "en": "Supply Channels",
@@ -602,6 +644,8 @@
      }
     },
     {
+     "srcTitle": "/FacetedGemEstimateValue_Name",
+     "srcDesc": "/FacetedGemEstimateValue_Description",
      "title": {
       "zh": "预估价值",
       "en": "Estimated Value",
@@ -628,6 +672,8 @@
      }
     },
     {
+     "srcTitle": "/3A74643B4EB562E33E6B2B94421E7AD3",
+     "srcDesc": "/FAB5CF81422EBBC1EF53EABB6A06A284",
      "title": {
       "zh": "切法形状",
       "en": "Cut Shape",
@@ -654,6 +700,8 @@
      }
     },
     {
+     "srcTitle": "GCMC.Codex/Process_Other_GemAbility.Title",
+     "srcDesc": "GCMC.Codex/Process_Other_GemAbility.Description",
      "title": {
       "zh": "宝石能力",
       "en": "Gem Effects",

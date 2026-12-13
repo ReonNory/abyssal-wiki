@@ -90,7 +90,8 @@ for sid, label_src, items_src in SECTIONS:
     for tsrc, dsrc in items_src:
         t = {L: clean(v) for L, v in texts(tsrc).items()}
         d = {L: clean(v) for L, v in texts(dsrc).items()}
-        items.append({'title': t, 'desc': d})
+        # 记下来源，方便核对与以后重新生成本地化
+        items.append({'srcTitle': key_of(tsrc), 'srcDesc': key_of(dsrc), 'title': t, 'desc': d})
     sections.append({'id': sid, 'label': label, 'items': items})
 
 doc = {

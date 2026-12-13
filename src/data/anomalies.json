@@ -39,6 +39,9 @@
    },
    "group": "附着",
    "codex": 4,
+   "row": "Anomaly_Ore_Flower",
+   "srcName": "/677C844E465C51B350D946BA043B7CBF",
+   "srcDesc": "/F976FE9A4D8AA3693F7F068E3045866F",
    "confirmed": true
   },
   {
@@ -69,6 +72,9 @@
    },
    "group": "附着",
    "codex": 5,
+   "row": "Anomaly_Ore_Mushroom",
+   "srcName": "/AD952ADE4C26335F930A508BA1B543C0",
+   "srcDesc": "/FF67DFD2439213D5862253A72D9F68E3",
    "confirmed": true
   },
   {
@@ -99,6 +105,9 @@
    },
    "group": "附着",
    "codex": 6,
+   "row": "Anomaly_Ore_Barnacle",
+   "srcName": "/B89619BC45927B465FF4958F908785F6",
+   "srcDesc": "/8BD60FF04425564546A961884E1A9A36",
    "confirmed": true
   },
   {
@@ -129,6 +138,9 @@
    },
    "group": "附着",
    "codex": 7,
+   "row": "Anomaly_Ore_封印",
+   "srcName": "/0E9CD5D16AC4486599D6BC98DBEAEEC7",
+   "srcDesc": "/14BD476782EA4E7DBAEB67564F9851F2",
    "confirmed": true
   },
   {
@@ -159,6 +171,9 @@
    },
    "group": "器官",
    "codex": 1,
+   "row": "Anomaly_Ore_Eye",
+   "srcName": "/4FB9E0E140EF184A3A932083867DCC65",
+   "srcDesc": "/55C0DE114BA8932DA2E0FC9AC15CC38B",
    "confirmed": true
   },
   {
@@ -189,6 +204,9 @@
    },
    "group": "器官",
    "codex": 2,
+   "row": "Anomaly_Ore_Heart",
+   "srcName": "/235BB2C144DCC648CAEA398E892ABA5C",
+   "srcDesc": "/C661DEAF48C873DDF8202D8AEEB0B1BD",
    "confirmed": true
   },
   {
@@ -219,6 +237,9 @@
    },
    "group": "赘生",
    "codex": 3,
+   "row": "Anomaly_Ore_VegetationElectric",
+   "srcName": "/0C27F91148ACD0453ADB399B53664A03",
+   "srcDesc": "/213F1472474F0E82C5E0159D63D59402",
    "confirmed": true
   }
  ]

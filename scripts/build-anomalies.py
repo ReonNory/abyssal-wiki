@@ -40,21 +40,21 @@ def texts(guid):
     return d
 
 
-# (group, codex序号, 名称GUID, 描述GUID)
+# (group, codex序号, 图鉴 RowName, 名称GUID, 描述GUID)
 # 只收图鉴里实际登记的 7 项。尖刺 / 地桩 / 电流三条虽在资产或本地化里存在，
 # 但 RowName 是 OB_ 前缀或不进图鉴表，游戏里不会出现，2026-12-13 用户确认删掉。
 SPEC = [
-    ('附着', 4, '677C844E465C51B350D946BA043B7CBF', 'F976FE9A4D8AA3693F7F068E3045866F'),  # 矿石杜鹃
-    ('附着', 5, 'AD952ADE4C26335F930A508BA1B543C0', 'FF67DFD2439213D5862253A72D9F68E3'),  # 矿石伞菌
-    ('附着', 6, 'B89619BC45927B465FF4958F908785F6', '8BD60FF04425564546A961884E1A9A36'),  # 地下河藤壶（图鉴引用的是「湖水」版描述）
-    ('附着', 7, '0E9CD5D16AC4486599D6BC98DBEAEEC7', '14BD476782EA4E7DBAEB67564F9851F2'),  # 封印桩
-    ('器官', 1, '4FB9E0E140EF184A3A932083867DCC65', '55C0DE114BA8932DA2E0FC9AC15CC38B'),  # 眼
-    ('器官', 2, '235BB2C144DCC648CAEA398E892ABA5C', 'C661DEAF48C873DDF8202D8AEEB0B1BD'),  # 心脏
-    ('赘生', 3, '0C27F91148ACD0453ADB399B53664A03', '213F1472474F0E82C5E0159D63D59402'),  # 放电赘生物
+    ('附着', 4, 'Anomaly_Ore_Flower',  '677C844E465C51B350D946BA043B7CBF', 'F976FE9A4D8AA3693F7F068E3045866F'),  # 矿石杜鹃
+    ('附着', 5, 'Anomaly_Ore_Mushroom', 'AD952ADE4C26335F930A508BA1B543C0', 'FF67DFD2439213D5862253A72D9F68E3'),  # 矿石伞菌
+    ('附着', 6, 'Anomaly_Ore_Barnacle', 'B89619BC45927B465FF4958F908785F6', '8BD60FF04425564546A961884E1A9A36'),  # 地下河藤壶（图鉴引用的是「湖水」版描述）
+    ('附着', 7, 'Anomaly_Ore_封印',      '0E9CD5D16AC4486599D6BC98DBEAEEC7', '14BD476782EA4E7DBAEB67564F9851F2'),  # 封印桩
+    ('器官', 1, 'Anomaly_Ore_Eye',      '4FB9E0E140EF184A3A932083867DCC65', '55C0DE114BA8932DA2E0FC9AC15CC38B'),  # 眼
+    ('器官', 2, 'Anomaly_Ore_Heart',    '235BB2C144DCC648CAEA398E892ABA5C', 'C661DEAF48C873DDF8202D8AEEB0B1BD'),  # 心脏
+    ('赘生', 3, 'Anomaly_Ore_VegetationElectric', '0C27F91148ACD0453ADB399B53664A03', '213F1472474F0E82C5E0159D63D59402'),  # 放电赘生物
 ]
 
 items = []
-for group, codex, ng, dg in SPEC:
+for group, codex, row, ng, dg in SPEC:
     n = texts(ng)
     d = texts(dg)
     zh = n.get('zh') or '?'
@@ -73,6 +73,9 @@ for group, codex, ng, dg in SPEC:
 
     item['group'] = group
     item['codex'] = codex
+    item['row'] = row                    # 图鉴表 RowName
+    item['srcName'] = '/' + ng           # 本地化 key（名称）
+    item['srcDesc'] = '/' + dg           # 本地化 key（描述）
     item['confirmed'] = True
     items.append(item)
 
