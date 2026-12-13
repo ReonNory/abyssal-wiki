@@ -103,13 +103,14 @@ function searchText(m: (typeof minerals)[number]) {
 <StarlightPage frontmatter={{ title: pageTitle, description: ui.lead }}>
 	<div class="mineral-page">
 	{category ? (
-		<div class="cat-hero">
-			{iconOf(category) && <img class="cat-icon" src={iconOf(category)!} alt="" width="56" height="56" />}
+		<header class="cat-header">
+			<h1 class="cat-title">{localCategory(category)}</h1>
+			{iconOf(category) && <img class="cat-icon" src={iconOf(category)!} alt="" width="52" height="52" />}
 			<div class="cat-meta">
 				<span class="cat-count">{grouped.get(category)!.length} {ui.count}</span>
 				{ui.catNote[category] && <span class="cat-note">{ui.catNote[category]}</span>}
 			</div>
-		</div>
+		</header>
 	) : (
 		<p class="lede">{ui.lead}</p>
 	)}
@@ -196,6 +197,10 @@ function searchText(m: (typeof minerals)[number]) {
 	body:has(.mineral-page) {
 		--sl-content-width: 118rem;
 	}
+	/* 分类页用自绘的 .cat-title，把 Starlight 自动生成的 h1 藏掉，避免出现两个标题 */
+	body:has(.cat-header) .sl-container > h1:not(.cat-title) {
+		display: none;
+	}
 </style>
 
 <style>
@@ -204,20 +209,34 @@ function searchText(m: (typeof minerals)[number]) {
 		font-size: var(--sl-text-sm);
 		margin-block: 0 1rem;
 	}
-	/* 分类页顶部：游戏里的分类图标 + 数量 + 备注 */
-	.cat-hero {
+	/* 分类页：自绘标题，把图标与数量并到类名同一行。
+	   Starlight 自动生成的 h1 与本组件不在同一个容器里，没法直接排成一行，所以隐藏它
+	   （隐藏规则写在文件末尾的全局样式块里，scoped 选择器碰不到那个 h1） */
+	.cat-header {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
 		gap: 0.9rem;
-		margin-block: 0.25rem 1.25rem;
+		margin-block: 0 1.25rem;
+		padding-bottom: 0.7rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+	}
+	/* Starlight 会给 img 之类的元素加 margin-top，会把图标顶偏 */
+	.cat-header > * { margin-block: 0; }
+	.cat-title {
+		margin: 0;
+		font-size: 2.6rem;
+		font-weight: 700;
+		line-height: 1.15;
+		color: var(--sl-color-white);
 	}
 	.cat-icon {
-		width: 56px;
-		height: 56px;
+		width: 52px;
+		height: 52px;
 		object-fit: contain;
 		opacity: 0.92;
 	}
-	.cat-meta { display: flex; flex-direction: column; gap: 0.25rem; }
+	.cat-meta { display: flex; flex-direction: column; gap: 0.15rem; }
 	.cat-count {
 		font-weight: 700;
 		color: var(--sl-color-white);
