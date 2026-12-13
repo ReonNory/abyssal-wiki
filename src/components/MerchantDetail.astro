@@ -6,6 +6,7 @@ import indulgences from '../data/indulgences.json';
 import tools from '../data/tools.json';
 import consumables from '../data/consumables.json';
 import blueprints from '../data/blueprints.json';
+import books from '../data/books.json';
 
 interface Props {
 	locale: string;
@@ -26,6 +27,12 @@ const UI: Record<string, {
 	suppliesTool: string;
 	suppliesConsumable: string;
 	suppliesBlueprint: string;
+	suppliesBook: string;
+	readConfirm: string;
+	yes: string;
+	no: string;
+	close: string;
+	noBody: string;
 	na: string;
 	price: string;
 	normal: string;
@@ -46,6 +53,12 @@ const UI: Record<string, {
 		suppliesTool: '工具',
 		suppliesConsumable: '消耗品',
 		suppliesBlueprint: '图纸',
+		suppliesBook: '书籍',
+		readConfirm: '真的要读吗？',
+		yes: '是',
+		no: '否',
+		close: '关闭',
+		noBody: '这本书的正文还没收录。',
 		na: '待补',
 		price: '以上均为「标准」难度下的价格。开局可选三档难度，物品购买花费的倍率为：宽裕 ×80%、标准 ×100%、拮据 ×150%，原矿购买与协会会费另有各自的倍率。',
 		normal: '常驻',
@@ -102,6 +115,11 @@ if (slug === 'merchant-16') {
 		...byGroup(consumables, ui.suppliesConsumable),
 		...byGroup(blueprints, ui.suppliesBlueprint),
 	].filter((g) => g.items.length);
+} else if (slug === 'book-selling-moneylender') {
+	supplyTitle = ui.supplies;
+	supplyGroups = [
+		{ title: ui.suppliesBook, note: '', items: (books as any[]).map((b: any) => ({ ...mapItem(b), body: b.body ?? [] })) },
+	].filter((g) => g.items.length);
 }
 const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 ---
@@ -137,9 +155,13 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 							<p class="sub-note">{g.note}</p>
 							<div class="ind-grid">
 								{g.items.map((it: any) => (
-									<article class="ind">
+									<article
+										class={`ind${it.body ? ' book' : ''}`}
+										data-title={it.body ? it.zh : undefined}
+										data-body={it.body ? it.body.join('\n') : undefined}
+									>
 										<div class="ind-head">
-											<h3>{it.zh}</h3>
+											<h3>{it.body !== undefined ? `《${it.zh}》` : it.zh}</h3>
 											{it.price ? <span class="ind-price"><span class="coin-chip"><i class="coin" style={`--coin:url('${COIN}')`}></i></span>{it.price.toLocaleString('zh-CN')}</span> : <span class="ind-price na">{ui.na}</span>}
 										</div>
 										{it.special ? <div class="tag">{it.special}</div> : null}
@@ -197,6 +219,26 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 	) : (
 		<p>{ui.empty}</p>
 	)}
+	{/* 书籍阅读弹窗 */}
+	<div class="modal" id="book-modal" data-nobody={ui.noBody} hidden>
+		<div class="modal-mask" data-close="1"></div>
+		<div class="modal-box">
+			<h3 id="bm-title"></h3>
+			<div id="bm-confirm">
+				<p class="modal-ask">{ui.readConfirm}</p>
+				<div class="modal-btns">
+					<button type="button" id="bm-yes">{ui.yes}</button>
+					<button type="button" id="bm-no">{ui.no}</button>
+				</div>
+			</div>
+			<div id="bm-content" hidden>
+				<div class="modal-text" id="bm-text"></div>
+				<div class="modal-btns">
+					<button type="button" id="bm-close">{ui.close}</button>
+				</div>
+			</div>
+		</div>
+	</div>
 </StarlightPage>
 
 <style>
@@ -368,4 +410,150 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		font-size: var(--sl-text-xs);
 		color: var(--sl-color-gray-3);
 	}
+
+	/* 书籍阅读弹窗 */
+	.ind.book { cursor: pointer; }
+	.ind.book:hover { border-color: var(--sl-color-accent-high); }
+	.modal {
+		position: fixed;
+		inset: 0;
+		z-index: 80;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		padding: 1rem;
+	}
+	.modal[hidden] { display: none; }
+	.modal-mask {
+		position: absolute;
+		inset: 0;
+		background: rgba(0, 0, 0, 0.62);
+	}
+	.modal-box {
+		position: relative;
+		width: min(34rem, 100%);
+		max-height: 80vh;
+		overflow: auto;
+		background: var(--sl-color-bg-nav);
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.6rem;
+		padding: 1.25rem 1.4rem 1.1rem;
+		box-shadow: 0 18px 60px rgba(0, 0, 0, 0.45);
+		animation: box-shake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+	}
+	@keyframes box-shake {
+		0%, 100% { transform: translateX(0); }
+		15% { transform: translateX(-7px) translateY(1px); }
+		30% { transform: translateX(6px) translateY(-1px); }
+		45% { transform: translateX(-4px); }
+		60% { transform: translateX(3px); }
+		80% { transform: translateX(-1.5px); }
+	}
+	.modal-box h3 {
+		margin: 0 0 1rem;
+		font-size: 1.15rem;
+	}
+	.modal-ask {
+		margin: 0 0 0.9rem;
+		font-size: var(--sl-text-sm);
+		color: #ff4d4f;
+		letter-spacing: 0.04em;
+		text-shadow: 0 0 10px rgba(255, 60, 60, 0.35);
+		animation: ask-pulse 2.6s ease-in-out infinite;
+	}
+	@keyframes ask-pulse {
+		0%, 100% { opacity: 1; text-shadow: 0 0 10px rgba(255, 60, 60, 0.35); }
+		50% { opacity: 0.62; text-shadow: 0 0 4px rgba(255, 60, 60, 0.18); }
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.modal-ask { animation: none; }
+		.modal-box { animation: none; }
+	}
+	.modal-btns {
+		display: flex;
+		gap: 0.6rem;
+		justify-content: flex-end;
+		margin-top: 1rem;
+	}
+	.modal-btns button {
+		font: inherit;
+		font-size: var(--sl-text-sm);
+		padding: 0.32em 1.1em;
+		border-radius: 0.4rem;
+		border: 1px solid var(--sl-color-gray-5);
+		background: var(--sl-color-gray-7, var(--sl-color-gray-6));
+		color: var(--sl-color-white);
+		cursor: pointer;
+	}
+	.modal-btns button:hover { border-color: var(--sl-color-accent-high); }
+	.modal-text p {
+		margin: 0 0 0.9rem;
+		font-size: var(--sl-text-sm);
+		line-height: 1.9;
+		color: var(--sl-color-gray-1);
+		text-indent: 2em;
+		white-space: pre-wrap;
+	}
+	.modal-text .na { color: var(--sl-color-gray-4); text-indent: 0; }
 </style>
+
+<script>
+	const modal = document.getElementById('book-modal');
+	if (modal) {
+		const titleEl = document.getElementById('bm-title');
+		const confirmEl = document.getElementById('bm-confirm');
+		const contentEl = document.getElementById('bm-content');
+		const textEl = document.getElementById('bm-text');
+
+		const close = () => {
+			modal.hidden = true;
+		};
+		const box = modal.querySelector('.modal-box');
+		const open = (title, body) => {
+			if (box instanceof HTMLElement) {
+				box.style.animation = 'none';
+				void box.offsetWidth;
+				box.style.animation = '';
+			}
+			if (titleEl) titleEl.textContent = title ? `《${title}》` : '';
+			modal.dataset.body = body;
+			if (confirmEl) confirmEl.hidden = false;
+			if (contentEl) contentEl.hidden = true;
+			modal.hidden = false;
+		};
+
+		document.addEventListener('click', (e) => {
+			const t = e.target;
+			if (!(t instanceof HTMLElement)) return;
+			const card = t.closest('.ind.book');
+			if (card) {
+				open(card.dataset.title || '', card.dataset.body || '');
+				return;
+			}
+			if (t.closest('[data-close]')) close();
+		});
+
+		document.getElementById('bm-no')?.addEventListener('click', close);
+		document.getElementById('bm-close')?.addEventListener('click', close);
+		document.getElementById('bm-yes')?.addEventListener('click', () => {
+			const paras = (modal.dataset.body || '').split('\n').filter(Boolean);
+			if (textEl) {
+				textEl.textContent = '';
+				if (paras.length) {
+					for (const p of paras) {
+						const el = document.createElement('p');
+						el.textContent = p;
+						textEl.appendChild(el);
+					}
+				} else {
+					const el = document.createElement('p');
+					el.className = 'na';
+					el.textContent = modal.dataset.nobody || '';
+					textEl.appendChild(el);
+				}
+			}
+			if (confirmEl) confirmEl.hidden = true;
+			if (contentEl) contentEl.hidden = false;
+		});
+	}
+</script>
