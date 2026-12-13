@@ -154,9 +154,10 @@ export default defineConfig({
 				},
 				{
 					label: '异物',
-					translations: { en: 'Anomalies' },
+					// 官方英文是 Oddities（游戏本地化「异物」词条），不是 Anomalies
+					translations: { en: 'Oddities' },
 					items: [
-						{ label: '矿石异象', translations: { en: 'Ore anomalies' }, link: '/anomalies' },
+						{ label: '矿石异象', translations: { en: 'Ore Anomalies' }, link: '/anomalies' },
 						{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
 					],
 				},

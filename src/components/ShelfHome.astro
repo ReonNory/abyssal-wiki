@@ -19,119 +19,114 @@ interface Shape {
 	dark: number; // 背景暗层不透明度，值越大越暗（也用来区分复用的贴图）
 }
 
-// 书的高度/厚度与语言无关，按中文版的排列固定下来
+// 书的高度/厚度与语言无关，顺序和名字都跟侧边栏的顶层分类对齐。
+// 侧边栏顶层是：珠宝匠常识 / 矿物 / 异物 / 货源 / 刻面加工 / 成就 / 更新日志
+// （其中前四个是折叠组，书脊点过去落在组里的第一个页面）
 const SHAPES: Shape[] = [
 	{ key: 'lore', href: '/lapidary/mineral', h: 246, w: 58, spine: 'spine-c', dark: 0.3 },
 	{ key: 'minerals', href: '/minerals', h: 228, w: 52, spine: 'spine-d', dark: 0.3 },
-	{ key: 'anomalies', href: '/anomalies', h: 208, w: 46, spine: 'spine-b', dark: 0.3 },
-	{ key: 'relics', href: '/relics', h: 232, w: 44, spine: 'spine-a', dark: 0.3 },
+	{ key: 'oddities', href: '/anomalies', h: 208, w: 46, spine: 'spine-b', dark: 0.3 },
 	{ key: 'sources', href: '/merchants', h: 196, w: 54, spine: 'spine-e', dark: 0.3 },
 	{ key: 'faceting', href: '/faceting', h: 220, w: 48, spine: 'spine-f', dark: 0.26 },
-	{ key: 'hunts', href: '/hunts', h: 200, w: 50, spine: 'spine-b', dark: 0.38 },
 	{ key: 'achievements', href: '/achievements', h: 216, w: 42, spine: 'spine-c', dark: 0.23 },
+	{ key: 'changelog', href: '/changelog', h: 200, w: 50, spine: 'spine-a', dark: 0.38 },
 ];
 
-// 栏目名：一律取游戏本地化里的官方译名，和侧边栏保持一致
+// 栏目名：一律取游戏本地化里的官方译名，和侧边栏的顶层分类对齐。
+// 两个需要注意的：
+//   「异物」官方英文是 Oddities（侧边栏现在写的是 Anomalies，还没统一）；
+//   「更新日志」侧边栏用这个名字，游戏里的官方词条是「更新说明 / Patch Notes」，
+//   中文跟侧边栏走，其他语言用官方译名。
 const LABELS: Record<string, Record<string, string>> = {
 	'zh-CN': {
 		lore: '珠宝匠常识',
 		minerals: '矿物',
-		anomalies: '矿石异象',
-		relics: '遗物',
+		oddities: '异物',
 		sources: '货源',
 		faceting: '刻面加工',
-		hunts: '矿物猎人',
 		achievements: '成就',
+		changelog: '更新日志',
 	},
 	en: {
 		lore: "Lapidary's Lore",
 		minerals: 'Minerals',
-		anomalies: 'Ore Anomalies',
-		relics: 'Relics',
+		oddities: 'Oddities',
 		sources: 'Sources',
 		faceting: 'Faceting',
-		hunts: 'Mineral Hunter',
 		achievements: 'Achievements',
+		changelog: 'Patch Notes',
 	},
 	'zh-Hant': {
 		lore: '珠寶匠常識',
 		minerals: '礦物',
-		anomalies: '礦石異象',
-		relics: '遺物',
+		oddities: '異物',
 		sources: '貨源',
 		faceting: '刻面加工',
-		hunts: '礦物獵人',
 		achievements: '成就',
+		changelog: '更新說明',
 	},
 	ja: {
 		lore: '宝石職人の基礎知識',
 		minerals: '鉱物',
-		anomalies: '鉱石の異象',
-		relics: '遺物',
+		oddities: '異物',
 		sources: '仕入れ先',
 		faceting: '宝石カット',
-		hunts: '鉱物ハンター',
 		achievements: '実績',
+		changelog: '更新のお知らせ',
 	},
 	ko: {
 		lore: '보석 세공사의 상식',
 		minerals: '광물',
-		anomalies: '광석 이상',
-		relics: '유물',
+		oddities: '이물질',
 		sources: '공급처',
 		faceting: '패싯 가공',
-		hunts: '광물 사냥꾼',
 		achievements: '도전 과제',
+		changelog: '업데이트 안내',
 	},
 	de: {
 		lore: 'Grundwissen für Juweliere',
 		minerals: 'Mineralien',
-		anomalies: 'Erzanomalien',
-		relics: 'Relikte',
+		oddities: 'Fremdkörper',
 		sources: 'Bezugsquellen',
 		faceting: 'Facettenschliff',
-		hunts: 'Mineralienjäger',
 		achievements: 'Erfolge',
+		changelog: 'Versionshinweise',
 	},
 	fr: {
 		lore: 'Savoirs du lapidaire',
 		minerals: 'Minéraux',
-		anomalies: 'Anomalies du minerai',
-		relics: 'Reliques',
+		oddities: 'Corps étranger',
 		sources: 'Approvisionnement',
 		faceting: 'Taille',
-		hunts: 'Chasseur de minéraux',
 		achievements: 'Succès',
+		changelog: 'Notes de version',
 	},
 	es: {
 		lore: 'Nociones de lapidaria',
 		minerals: 'Minerales',
-		anomalies: 'Anomalías de las menas',
-		relics: 'Reliquias',
+		oddities: 'Objetos extraños',
 		sources: 'Suministro',
 		faceting: 'Facetado',
-		hunts: 'Cazador de minerales',
 		achievements: 'Logros',
+		changelog: 'Notas de versión',
 	},
 	ru: {
 		lore: 'Основы ремесла огранщика',
 		minerals: 'Минералы',
-		anomalies: 'Рудные аномалии',
-		relics: 'Реликвии',
+		oddities: 'Инородный предмет',
 		sources: 'Поставка',
 		faceting: 'Огранка',
-		hunts: 'Охотник за минералами',
 		achievements: 'Достижения',
+		changelog: 'Список изменений',
 	},
 	'pt-BR': {
 		lore: 'Conhecimentos do Lapidário',
 		minerals: 'Minerais',
-		anomalies: 'Anomalias do Minério',
-		relics: 'Relíquias',
+		oddities: 'Estranhezas',
 		sources: 'Fornecimento',
 		faceting: 'Lapidação',
-		hunts: 'Caçador de Minerais',
 		achievements: 'Conquistas',
+		changelog: 'Notas de Atualização',
 	},
 };
 
