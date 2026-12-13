@@ -5,10 +5,12 @@ import fc from '../data/faceting-cuts.json';
 import licColors from '../data/license-colors.json';
 import fi18n from '../data/faceting-i18n.json';
 import { facetingUI, type LocaleKey } from '../i18n/faceting';
+import { pagerUI } from '../i18n/pager';
 
 interface Props { locale: LocaleKey }
 const { locale } = Astro.props;
 const ui = facetingUI[locale];
+const pager = pagerUI[locale];
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 // 利用率矩阵 / 每个体素档的最佳切法 / 矿石形状 这三个板块，
@@ -288,9 +290,9 @@ const TIER_COL: Record<string, string> = {
 	<nav
 		class="cut-pager"
 		id="cut-pager"
-		aria-label={ui.pager?.label ?? 'Cut table pages'}
-		data-prev={ui.pager?.prev ?? 'Prev'}
-		data-next={ui.pager?.next ?? 'Next'}
+		aria-label={pager.label}
+		data-prev={pager.prev}
+		data-next={pager.next}
 		data-arrow-left={`${BASE}/icons/arrow-left.png`}
 		data-arrow-right={`${BASE}/icons/arrow-right.png`}
 	></nav>

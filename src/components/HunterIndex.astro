@@ -4,10 +4,13 @@ import hunter from '../data/hunter-deep.json';
 import hi18n from '../data/hunter-i18n.json';
 import mi18n from '../data/minerals-i18n.json';
 import { hunterUI, type LocaleKey } from '../i18n/hunter';
+import { pagerUI } from '../i18n/pager';
 
 interface Props { locale: LocaleKey }
 const { locale } = Astro.props;
 const ui = hunterUI[locale];
+const pager = pagerUI[locale];
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 const LIC_ORDER = ['铜执照', '银执照', '金执照', '水晶执照', '祖母绿执照', '蓝宝石执照', '红宝石执照', '钻石执照', '大师执照'];
 
@@ -98,7 +101,7 @@ const canonical = hunter.minerals as any[];
 		<p class="dim small">{ui.catalogNote}</p>
 
 		<div class="canon-wrap">
-			<table class="canon-table">
+			<table class="canon-table" id="canon-table" data-per-page="10">
 				<thead>
 					<tr>
 						<th>{ui.cols.mineral}</th>
@@ -130,6 +133,16 @@ const canonical = hunter.minerals as any[];
 			</table>
 		</div>
 
+		<nav
+			class="canon-pager"
+			id="canon-pager"
+			aria-label={pager.label}
+			data-prev={pager.prev}
+			data-next={pager.next}
+			data-arrow-left={`${BASE}/icons/arrow-left.png`}
+			data-arrow-right={`${BASE}/icons/arrow-right.png`}
+		></nav>
+
 		<p class="source-note">{ui.note}</p>
 	</div>
 </StarlightPage>
@@ -140,7 +153,103 @@ const canonical = hunter.minerals as any[];
 	body:has(.hunter-page) {
 		--sl-content-width: 118rem;
 	}
+
+	/* ── 常规名录分页 ──
+	   按钮是 JS 动态创建的，必须写在全局样式里（scoped 样式靠 data-astro-cid 匹配，
+	   动态元素没有那个属性）。样式与刻面页切法表一致 */
+	.canon-pager {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		margin-block: 0.9rem 0.3rem;
+		font-size: var(--sl-text-sm);
+	}
+	.canon-pager .pager-btn {
+		font: inherit;
+		padding: 0.28rem 0.75rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.35rem;
+		background: transparent;
+		color: var(--sl-color-gray-2);
+		cursor: pointer;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5em;
+		transition: border-color 0.15s ease, color 0.15s ease;
+	}
+	.canon-pager .pager-btn:hover:not(:disabled) {
+		border-color: var(--sl-color-text-accent);
+		color: var(--sl-color-text-accent);
+	}
+	.canon-pager .pager-btn:disabled {
+		opacity: 0.35;
+		cursor: default;
+	}
+	/* 游戏里的装饰箭头（T_FancyRightArrow，左箭头是水平镜像），剪影 + currentColor 上色 */
+	.canon-pager .pager-arrow {
+		display: inline-block;
+		height: 1.05em;
+		width: calc(1.05em * 160 / 56);
+		background-color: currentColor;
+		-webkit-mask: var(--arrow) center / contain no-repeat;
+		mask: var(--arrow) center / contain no-repeat;
+	}
+	.canon-pager .pager-info {
+		color: var(--sl-color-gray-3);
+		font-variant-numeric: tabular-nums;
+	}
 </style>
+
+<script>
+	// 常规名录分页：data-per-page 行一页，按钮在 #canon-pager 里现场生成。
+	// 42 条切法表那套的翻版（见 FacetingIndex.astro）；静态 HTML 里 103 行全在，只加 hidden，
+	// 所以 Pagefind 站内搜索和 SEO 仍能拿到全部条目。
+	const canonTable = document.getElementById('canon-table');
+	const canonPager = document.getElementById('canon-pager');
+	if (canonTable && canonPager) {
+		const rows = [...canonTable.querySelectorAll('tbody tr')];
+		const perPage = Number(canonTable.dataset.perPage) || 10;
+		const totalPages = Math.max(1, Math.ceil(rows.length / perPage));
+		const prevText = canonPager.dataset.prev || 'Prev';
+		const nextText = canonPager.dataset.next || 'Next';
+		const arrowLeft = canonPager.dataset.arrowLeft || '';
+		const arrowRight = canonPager.dataset.arrowRight || '';
+		let page = 0;
+
+		const makeBtn = (text, arrow, arrowFirst, onClick, disabled) => {
+			const b = document.createElement('button');
+			b.type = 'button';
+			b.className = 'pager-btn';
+			b.disabled = disabled;
+			b.addEventListener('click', onClick);
+			const icon = document.createElement('span');
+			icon.className = 'pager-arrow';
+			icon.setAttribute('aria-hidden', 'true');
+			icon.style.setProperty('--arrow', `url('${arrow}')`);
+			const label = document.createElement('span');
+			label.textContent = text;
+			if (arrowFirst) b.append(icon, label);
+			else b.append(label, icon);
+			return b;
+		};
+
+		const render = () => {
+			rows.forEach((row, i) => {
+				row.hidden = i < page * perPage || i >= (page + 1) * perPage;
+			});
+			const info = document.createElement('span');
+			info.className = 'pager-info';
+			info.textContent = `${page + 1} / ${totalPages}`;
+			canonPager.replaceChildren(
+				makeBtn(prevText, arrowLeft, true, () => { page = Math.max(0, page - 1); render(); }, page === 0),
+				info,
+				makeBtn(nextText, arrowRight, false, () => { page = Math.min(totalPages - 1, page + 1); render(); }, page >= totalPages - 1),
+			);
+		};
+
+		render();
+	}
+</script>
 
 <style>
 	.lede {
