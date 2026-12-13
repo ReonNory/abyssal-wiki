@@ -26,7 +26,7 @@ export default defineConfig({
 				root: { label: '简体中文', lang: 'zh-CN' },
 				en: { label: 'English', lang: 'en' },
 			},
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/YOUR-USERNAME/YOUR-REPO' }],
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/ReonNory' }],
 			sidebar: [
 				{
 					label: '目录',
