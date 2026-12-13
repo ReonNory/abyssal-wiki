@@ -70,20 +70,15 @@ export default defineConfig({
 					].join('\n'),
 				},
 			],
+			// 侧边栏直接平铺，不套折叠分组
 			sidebar: [
-				{
-					label: '目录',
-					translations: { en: 'Contents' },
-					items: [
-						{ label: '矿物总表', translations: { en: 'Mineral index' }, link: '/minerals' },
-						{ label: '赌石与货源', translations: { en: 'Ore sources' }, link: '/ores' },
-						{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
-						{ label: '矿物猎人', translations: { en: 'Mineral hunter' }, link: '/hunts' },
-						{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
-						{ slug: 'start-here' },
-						{ slug: 'changelog' },
-					],
-				},
+				{ label: '矿物总表', translations: { en: 'Mineral index' }, link: '/minerals' },
+				{ label: '赌石与货源', translations: { en: 'Ore sources' }, link: '/ores' },
+				{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
+				{ label: '矿物猎人', translations: { en: 'Mineral hunter' }, link: '/hunts' },
+				{ label: '遗物', translations: { en: 'Relics' }, link: '/relics' },
+				{ slug: 'start-here' },
+				{ slug: 'changelog' },
 			],
 		}),
 	],
