@@ -265,7 +265,6 @@ const TIER_COL: Record<string, string> = {
 				<th class="num">面数</th>
 				<th class="num">{ui.cutCols.gain}</th>
 				<th class="center">{ui.cutCols.stage}</th>
-				<th>{ui.cutCols.id}</th>
 			</tr>
 		</thead>
 		<tbody>
@@ -276,7 +275,6 @@ const TIER_COL: Record<string, string> = {
 					<td class="num">{c.faceNum}</td>
 					<td class="num gain">+{Math.round(c.gain * 100)}%</td>
 					<td class="center">{c.batch}</td>
-					<td class="short-cell">{c.short}</td>
 				</tr>
 			))}
 		</tbody>

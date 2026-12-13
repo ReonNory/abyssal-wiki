@@ -246,7 +246,7 @@
     "pt-BR": "Corte em Ponta"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 8,
    "gain": 0.0,
    "batch": 1
@@ -267,7 +267,7 @@
     "pt-BR": "Corte em Mesa"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 10,
    "gain": 0.3,
    "batch": 1
@@ -288,7 +288,7 @@
     "pt-BR": "Corte Simples Antigo"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
    "batch": 1
@@ -309,7 +309,7 @@
     "pt-BR": "Corte em Mesa Duplo"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 10,
    "gain": 0.3,
    "batch": 2
@@ -330,7 +330,7 @@
     "pt-BR": "Corte Pipa"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 10,
    "gain": 0.3,
    "batch": 2
@@ -351,7 +351,7 @@
     "pt-BR": "Corte Pipa Duplo"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 10,
    "gain": 0.3,
    "batch": 2
@@ -372,7 +372,7 @@
     "pt-BR": "Corte Losango"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 10,
    "gain": 0.3,
    "batch": 2
@@ -393,7 +393,7 @@
     "pt-BR": "Corte Losango Duplo"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 10,
    "gain": 0.3,
    "batch": 2
@@ -414,7 +414,7 @@
     "pt-BR": "Corte Quadrado Coração de Diamante"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 14,
    "gain": 0.5,
    "batch": 2
@@ -435,7 +435,7 @@
     "pt-BR": "Corte Retangular em Degraus"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
    "batch": 3
@@ -456,7 +456,7 @@
     "pt-BR": "Corte Simples Antigo de Coroa Dupla"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
    "batch": 3
@@ -477,7 +477,7 @@
     "pt-BR": "Corte Esmeralda I"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
    "batch": 3
@@ -498,7 +498,7 @@
     "pt-BR": "Corte Quadrado Coração de Diamante Duplo"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
    "batch": 3
@@ -519,7 +519,7 @@
     "pt-BR": "Corte Baguete Afunilado"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 18,
    "gain": 0.5,
    "batch": 3
@@ -540,7 +540,7 @@
     "pt-BR": "Corte Rosa Oval"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 48,
    "gain": 1.0,
    "batch": 3
@@ -561,7 +561,7 @@
     "pt-BR": "Corte Rosa Redondo"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 48,
    "gain": 1.0,
    "batch": 3
@@ -582,7 +582,7 @@
     "pt-BR": "Corte Hexagonal em Degraus"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 26,
    "gain": 1.0,
    "batch": 4
@@ -603,7 +603,7 @@
     "pt-BR": "Corte Esmeralda II"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 34,
    "gain": 1.0,
    "batch": 4
@@ -624,7 +624,7 @@
     "pt-BR": "Corte Mazarin"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 38,
    "gain": 1.0,
    "batch": 4
@@ -645,7 +645,7 @@
     "pt-BR": "Corte Brilhante Trilhão"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 54,
    "gain": 1.0,
    "batch": 4
@@ -666,7 +666,7 @@
     "pt-BR": "Corte Brilhante Redondo Antigo"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 55,
    "gain": 1.0,
    "batch": 4
@@ -687,7 +687,7 @@
     "pt-BR": "Corte Mosaico"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 49,
    "gain": 1.2,
    "batch": 5
@@ -708,7 +708,7 @@
     "pt-BR": "Corte Esmeralda III"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 50,
    "gain": 1.2,
    "batch": 5
@@ -729,7 +729,7 @@
     "pt-BR": "Corte Peruzzi"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 53,
    "gain": 1.2,
    "batch": 5
@@ -750,7 +750,7 @@
     "pt-BR": "Corte Asscher"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 57,
    "gain": 1.2,
    "batch": 5
@@ -771,7 +771,7 @@
     "pt-BR": "Corte Radiante"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 59,
    "gain": 1.2,
    "batch": 5
@@ -792,7 +792,7 @@
     "pt-BR": "Corte Brilhante Trilhão Duplo"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 60,
    "gain": 1.2,
    "batch": 5
@@ -813,7 +813,7 @@
     "pt-BR": "Corte Princesa"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 61,
    "gain": 1.2,
    "batch": 5
@@ -834,7 +834,7 @@
     "pt-BR": "Corte Rosa Oval Duplo"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 64,
    "gain": 1.2,
    "batch": 6
@@ -855,7 +855,7 @@
     "pt-BR": "Corte Rosa Redondo Duplo"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 64,
    "gain": 1.2,
    "batch": 6
@@ -876,7 +876,7 @@
     "pt-BR": "Corte Pera"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 71,
    "gain": 1.2,
    "batch": 6
@@ -897,7 +897,7 @@
     "pt-BR": "Corte Brilhante Almofada"
    },
    "shape": "Square",
-   "shapeCn": "方",
+   "shapeCn": "方形类",
    "faceNum": 73,
    "gain": 1.2,
    "batch": 6
@@ -918,7 +918,7 @@
     "pt-BR": "Corte Oval"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 73,
    "gain": 1.2,
    "batch": 6
@@ -939,7 +939,7 @@
     "pt-BR": "Corte Brilhante Redondo"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 74,
    "gain": 1.2,
    "batch": 6
@@ -960,7 +960,7 @@
     "pt-BR": "Corte Brilhante Redondo"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 74,
    "gain": 1.2,
    "batch": 6
@@ -981,7 +981,7 @@
     "pt-BR": "Corte Pera Duplo"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 77,
    "gain": 1.2,
    "batch": 7
@@ -1002,7 +1002,7 @@
     "pt-BR": "Corte Oval Duplo"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 82,
    "gain": 1.2,
    "batch": 7
@@ -1023,7 +1023,7 @@
     "pt-BR": "Corte Brilhante Redondo de Coroa Dupla"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 82,
    "gain": 1.2,
    "batch": 7
@@ -1044,7 +1044,7 @@
     "pt-BR": "Corte Marquise"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 86,
    "gain": 1.2,
    "batch": 7
@@ -1065,7 +1065,7 @@
     "pt-BR": "Corte Marquise Duplo"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 104,
    "gain": 1.2,
    "batch": 7
@@ -1086,7 +1086,7 @@
     "pt-BR": "Corte Briolette em Gota"
    },
    "shape": "Other",
-   "shapeCn": "异",
+   "shapeCn": "异形",
    "faceNum": 144,
    "gain": 1.2,
    "batch": 7
@@ -1107,7 +1107,7 @@
     "pt-BR": "Corte de Anel Duplo"
    },
    "shape": "Round",
-   "shapeCn": "圆",
+   "shapeCn": "圆形",
    "faceNum": 169,
    "gain": 1.2,
    "batch": 7

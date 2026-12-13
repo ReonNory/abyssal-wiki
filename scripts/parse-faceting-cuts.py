@@ -32,7 +32,10 @@ UPGRADE = ROOT / '.tools/ueparse/out-upgrade/HouseUpgradeUnit_宝石刻面台.ua
 OUT = ROOT / 'src/data/faceting-cuts.json'
 
 LANGS = ['zh', 'en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR']
-SHAPE_CN = {'Square': '方', 'Round': '圆', 'Other': '异'}
+# 形状的中文展示名（用户 2026-12-13 要求：方→方形类、圆→圆形、异→异形）
+SHAPE_CN = {'Square': '方形类', 'Round': '圆形', 'Other': '异形'}
+# 旧数据（faceting-deep.json）里用的是短名，交叉校验时用它对比
+OLD_SHAPE_CN = {'Square': '方', 'Round': '圆', 'Other': '异'}
 
 # 7 条「已掌握 / 拓展切法」说明，按在升级单元资产里出现的先后
 BATCH_GUIDS = [
@@ -269,7 +272,7 @@ def main():
         o = old_map.get(c['names']['zh'])
         if not o:
             continue
-        if o.get('gain') != c['gain'] or o.get('cls') != c['shapeCn'] or o.get('stage') != (c['batch'] - 1):
+        if o.get('gain') != c['gain'] or o.get('cls') != OLD_SHAPE_CN.get(c['shape']) or o.get('stage') != (c['batch'] - 1):
             bad.append((c['names']['zh'], (o.get('gain'), o.get('cls'), o.get('stage')), (c['gain'], c['shapeCn'], c['batch'] - 1)))
     print()
     print(f'与旧数据交叉校验：{len(old_map)} 种匹配, 不一致 {len(bad)} 条')
