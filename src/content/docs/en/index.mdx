@@ -3,33 +3,38 @@ title: Vermilion House Bookshelf
 description: Data archive for Abyssal Lapidary — minerals, ore sources, faceting and relics.
 template: splash
 hero:
-  tagline: Player-maintained knowledge base collected during playtesting.
+  tagline: A data archive compiled during playtesting — mechanics, values and findings.
   actions:
-    - text: Start here
-      link: start-here
+    - text: Mineral index
+      link: minerals
       icon: right-arrow
-    - text: Changelog
-      link: changelog
+    - text: Overview
+      link: start-here
       icon: external
       variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## What's here
+## Data pages
 
 <CardGrid stagger>
-	<Card title="Getting started" icon="rocket">
-		First launch flow, controls and UI. See [Getting started](start-here).
+	<Card title="Mineral index" icon="add-document">
+		156 minerals with grade, hardness, toughness, unit price, facet effect, sources and temperature changes. [View](minerals)
 	</Card>
-	<Card title="Mechanics" icon="setting">
-		Core rules, numbers and hidden systems. See [Mechanics](mechanics).
+	<Card title="Ore sources" icon="rocket">
+		Where gamble ore appears, source types, the active/relic/rich states, and the stone-skin mechanic. [View](ores)
 	</Card>
-	<Card title="Changelog" icon="list-format">
-		Version-by-version changes. See [Changelog](changelog).
+	<Card title="Faceting" icon="setting">
+		16 cut types with their gains, the scoring formula, and the utilization matrix. [View](faceting)
+	</Card>
+	<Card title="Mineral hunter" icon="star">
+		14 special clues with answers, plus 103 regular catalogue entries. [View](hunts)
+	</Card>
+	<Card title="Relics" icon="open-book">
+		23 relics with their bonus values and affected attributes. [View](relics)
+	</Card>
+	<Card title="Overview" icon="list-format">
+		The four stages of the core loop and data version notes. [View](start-here)
 	</Card>
 </CardGrid>
-
-:::tip[Growing content]
-Skeleton only for now. Sections get filled in as testing progresses.
-:::

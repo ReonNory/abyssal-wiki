@@ -5,31 +5,36 @@ template: splash
 hero:
   tagline: 玩家参与测试期间整理的资料库 —— 玩法、数值、踩坑记录都在这里。
   actions:
-    - text: 从入门看起
-      link: start-here
+    - text: 矿物总表
+      link: minerals
       icon: right-arrow
-    - text: 更新日志
-      link: changelog
+    - text: 机制概览
+      link: start-here
       icon: external
       variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## 这站有什么
+## 数据页
 
 <CardGrid stagger>
-	<Card title="入门" icon="rocket">
-		第一次进游戏的流程、基础操作、界面说明。见 [入门](start-here)。
+	<Card title="矿物总表" icon="add-document">
+		156 种矿物的等级、硬度、韧度、单价、刻面效果、购买途径与温度变化。[查看](minerals)
 	</Card>
-	<Card title="机制" icon="setting">
-		核心玩法规则、数值关系、隐藏设定。见 [机制](mechanics)。
+	<Card title="赌石与货源" icon="rocket">
+		赌石所在档位、货源类型、活化 / 遗物 / 富集三种状态，以及石皮与玻璃块。[查看](ores)
 	</Card>
-	<Card title="更新日志" icon="list-format">
-		测试版本的改动追踪，改了什么、影响哪些结论。见 [更新日志](changelog)。
+	<Card title="刻面加工" icon="setting">
+		16 种切法的增益、评分公式、利用率矩阵与矿石形状。[查看](faceting)
+	</Card>
+	<Card title="矿物猎人" icon="star">
+		14 条特殊线索对照、103 条常规名录与品质价。[查看](hunts)
+	</Card>
+	<Card title="遗物" icon="open-book">
+		23 件遗物的加成数值与作用属性。[查看](relics)
+	</Card>
+	<Card title="机制概览" icon="list-format">
+		核心循环的四个环节，以及数据版本说明。[查看](start-here)
 	</Card>
 </CardGrid>
-
-:::tip[内容正在长出来]
-这是刚搭好的骨架。板块会随着测试进度补齐，先看结构、再填内容。
-:::
