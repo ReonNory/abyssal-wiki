@@ -315,9 +315,10 @@ const PAINTINGS = [
 		width: clamp(120px, 12.5vw, 260px);
 	}
 	.wp-stars {
-		top: 9%;
-		right: 3%;
-		width: clamp(70px, 11vw, 165px);
+		/* 横画，从右上角往内下挪（用户指定位置） */
+		top: 39%;
+		right: 6%;
+		width: clamp(120px, 16vw, 320px);
 	}
 	.wp-train {
 		/* 横画，往内挪并放大（用户指定位置） */
@@ -325,18 +326,31 @@ const PAINTINGS = [
 		left: 5.5%;
 		width: clamp(150px, 16vw, 320px);
 	}
-	/* 视口不够宽时，这张会压到书架最矮的那本书上，退回更靠外的小尺寸 */
+	.wp-citymap {
+		/* 横画，从右下角往内挪到书架下方（用户指定位置）。
+		   top 取 73% 是为了避开书架横板（横板底边在 920 高的视口里约 670px）；
+		   宽度再用 46vh 兜底，免得图的下沿被视口截掉 */
+		top: 73%;
+		right: 2.5%;
+		width: min(26vw, 500px, 46vh);
+	}
+	/* 视口不够宽时，这几张会压到书架，退回靠边的小尺寸 */
 	@media (max-width: 1750px) {
+		.wp-stars {
+			top: 9%;
+			right: 3%;
+			width: clamp(70px, 11vw, 165px);
+		}
 		.wp-train {
 			bottom: 22%;
 			left: 2.5%;
 			width: clamp(80px, 11vw, 190px);
 		}
-	}
-	.wp-citymap {
-		bottom: 12%;
-		right: 2.5%;
-		width: clamp(100px, 13vw, 200px);
+		.wp-citymap {
+			top: auto;
+			bottom: 12%;
+			width: clamp(100px, 13vw, 200px);
+		}
 	}
 	/* 内容区固定约 984px 宽，视口窄于 1450 时两侧空白不够挂画，直接不显示 */
 	@media (max-width: 1450px) {
