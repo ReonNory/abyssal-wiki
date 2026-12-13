@@ -21,7 +21,7 @@ export default defineConfig({
 			title: {
 				'zh-CN': '朱红馆书架',
 				en: 'Vermilion House Bookshelf',
-				'zh-Hant': '朱紅館書架',
+				'zh-TW': '朱紅館書架',
 				ja: '朱紅館本棚',
 				ko: '주홍관 책장',
 				de: 'Purpurgemach-Bücherregal',
@@ -36,7 +36,7 @@ export default defineConfig({
 				// 中文放在根路径，页面地址不带 /zh-cn 前缀
 				root: { label: '简体中文', lang: 'zh-CN' },
 				en: { label: 'English', lang: 'en' },
-				'zh-Hant': { label: '繁體中文', lang: 'zh-Hant' },
+				'zh-Hant': { label: '繁體中文', lang: 'zh-TW' },
 				ja: { label: '日本語', lang: 'ja' },
 				ko: { label: '한국어', lang: 'ko' },
 				de: { label: 'Deutsch', lang: 'de' },
