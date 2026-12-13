@@ -18,6 +18,11 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 // 数据仍原样留在 faceting-deep.json 里，改 true 就能恢复。
 const SHOW_DEV_HIDDEN = false;
 
+// 评分系数 / 价格公式 / 品质倍率 三个板块（2026-12-13 深夜，用户要求隐藏）。
+// 游戏里看不到这些具体的计算内容，不确定能不能公开，所以先整块不输出到 HTML。
+// i18n 文案仍留在 src/i18n/faceting.ts 里，改 true 即可恢复。
+const SHOW_FORMULAS = false;
+
 // 执照中文名 -> { slug, hex }，用来给「执照」列上色 + 配图标
 // 数据来自 src/data/license-colors.json（颜色取自各执照的证书大图边框）
 const LIC_BY_CN: Record<string, { slug: string; hex: string }> = {};
@@ -123,6 +128,8 @@ const TIER_COL: Record<string, string> = {
 		{ui.limits.map((l) => <li>{l}</li>)}
 	</ul>
 
+	{SHOW_FORMULAS && (
+	<>
 	<h2>{ui.scoreTitle}</h2>
 	<div class="formula-box">
 		{ui.scoreRows.map((r) => (
@@ -161,6 +168,8 @@ const TIER_COL: Record<string, string> = {
 		</tbody>
 	</table>
 	<p class="warn">{ui.warn}</p>
+	</>
+	)}
 
 	{forge && (
 		<section class="forge">

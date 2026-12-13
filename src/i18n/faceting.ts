@@ -99,7 +99,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		bestNote: '利用率最高的前三名。增益高的切法利用率未必高，要综合看。',
 		shapesTitle: '矿石形状',
 		shapesNote: '每种矿物在游戏里的实际矿石形态（重量 + 形状）。切法的利用率按这个形状查上面的矩阵。',
-		note: '切法与刻面台升级的数据直接解析自游戏资产（FacetMethod 物品、HouseUpgradeUnit_宝石刻面台）；评分系数、价格公式、品质倍率来自社区查询工具反编译后的内置表。',
+		note: '切法与刻面台升级的数据直接解析自游戏资产（FacetMethod 物品、HouseUpgradeUnit_宝石刻面台）。',
 		forge: {
 			title: '宝石刻面台',
 			desc: '将原石切割为透明刻面宝石的设备。首次使用要先清理堆在台面上的废木料和零件。',
