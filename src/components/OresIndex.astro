@@ -47,18 +47,6 @@ function tierLabel(t: string) {
 	return lic ? `${t} · ${lic}` : t;
 }
 
-const TIER_NOTE: Record<string, string> = {
-	'zh-CN': 'R1–R9 依次对应九档执照（铜 → 银 → 金 → 水晶 → 祖母绿 → 蓝宝石 → 红宝石 → 钻石 → 大师），R0 为初始。',
-	en: 'R1–R9 map to the nine licence tiers in order (Copper → Silver → Gold → Quartz → Emerald → Sapphire → Ruby → Diamond → Master); R0 is the initial tier.',
-	'zh-Hant': 'R1–R9 依次對應九檔執照（銅 → 銀 → 金 → 水晶 → 祖母綠 → 藍寶石 → 紅寶石 → 鑽石 → 大師），R0 為初始。',
-	ja: 'R1〜R9 は九段階のライセンスに順に対応します（銅 → 銀 → 金 → 水晶 → エメラルド → サファイア → ルビー → ダイヤ → マスター）。R0 は初期です。',
-	ko: 'R1~R9는 9단계 면허에 순서대로 대응합니다 (구리 → 은 → 금 → 수정 → 에메랄드 → 사파이어 → 루비 → 다이아 → 마스터). R0은 초기입니다.',
-	de: 'R1–R9 entsprechen der Reihe nach den neun Lizenzstufen (Kupfer → Silber → Gold → Quarz → Smaragd → Saphir → Rubin → Diamant → Meister); R0 ist die Anfangsstufe.',
-	fr: 'R1–R9 correspondent aux neuf paliers de licence (Cuivre → Argent → Or → Quartz → Émeraude → Saphir → Rubis → Diamant → Maître) ; R0 est le palier initial.',
-	es: 'R1–R9 corresponden a los nueve niveles de licencia (Cobre → Plata → Oro → Cuarzo → Esmeralda → Zafiro → Rubí → Diamante → Maestro); R0 es el inicial.',
-	ru: 'R1–R9 соответствуют девяти уровням лицензии по порядку (медь → серебро → золото → кварц → изумруд → сапфир → рубин → алмаз → мастер); R0 — начальный.',
-	'pt-BR': 'R1–R9 correspondem aos nove níveis de licença em ordem (Cobre → Prata → Ouro → Quartzo → Esmeralda → Safira → Rubi → Diamante → Mestre); R0 é o inicial.',
-};
 
 function fmtId(raw: string) {
 	return raw.replace('Special/Ore_', '').replace('Ore_', '');
@@ -69,7 +57,6 @@ function fmtId(raw: string) {
 	<p class="lede">{ui.lede}</p>
 
 	<h2>{ui.gambleTitle}</h2>
-	<p class="dim small">{TIER_NOTE[locale] ?? TIER_NOTE['zh-CN']}</p>
 	<table class="gamble-table">
 		<thead>
 			<tr>
@@ -84,7 +71,7 @@ function fmtId(raw: string) {
 				const masked = gamble.find((g: any) => g.tier === t && (g.states ?? []).includes('伪装'));
 				return (
 					<tr>
-						<td class="tier">{t}<span class="tier-lic">{tierLic(t)}</span></td>
+						<td class="tier" title={t}>{tierLic(t) || t}</td>
 						<td class="yes">{plain ? ui.yes : ui.no}</td>
 						<td class="yes">{masked ? ui.yes : ui.no}</td>
 					</tr>
@@ -162,7 +149,7 @@ function fmtId(raw: string) {
 			const w = maxCount ? (n / maxCount) * 100 : 0;
 			return (
 				<div class="tier-bar-row">
-					<span class="tier-label" title={tierLabel(t)}>{t}</span>
+					<span class="tier-label" title={t}>{tierLic(t) || t}</span>
 					<div class="tier-bar-track"><div class="tier-bar-fill" style={`width:${w}%`}></div></div>
 					<span class="tier-num">{n}</span>
 				</div>
@@ -192,7 +179,7 @@ function fmtId(raw: string) {
 			<tbody>
 				{parsed.map((r: any) => (
 					<tr>
-						<td class="tier">{r.tier}<span class="tier-lic">{tierLic(r.tier)}</span></td>
+						<td class="tier" title={r.tier}>{tierLic(r.tier) || r.tier}</td>
 						<td>{r.kind ? tr('kinds', r.kind) : '—'}</td>
 						<td>{r.venue ? tr('venues', r.venue) : '—'}</td>
 						<td>{(r.states ?? []).length ? (r.states as string[]).map((s) => tr('states', s)).join(' / ') : '—'}</td>
@@ -221,7 +208,6 @@ function fmtId(raw: string) {
 	}
 	.gamble-table th { background: var(--sl-color-bg-nav); font-size: var(--sl-text-xs); }
 	.tier { font-weight: 700; color: var(--sl-color-accent-high); font-variant-numeric: tabular-nums; }
-	.tier-lic { display: block; font-size: 0.62rem; font-weight: 400; color: var(--sl-color-gray-3); }
 	.yes { color: #5fd39a; }
 
 	.state-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 0.9rem; margin-block: 0.75rem; }
@@ -277,7 +263,7 @@ function fmtId(raw: string) {
 	}
 
 	.tier-bars { margin-block: 0.75rem; }
-	.tier-bar-row { display: grid; grid-template-columns: 3rem 1fr 2.5rem; gap: 0.5rem; align-items: center; margin-block: 0.15rem; font-size: var(--sl-text-xs); }
+	.tier-bar-row { display: grid; grid-template-columns: minmax(6rem, auto) 1fr 2.5rem; gap: 0.5rem; align-items: center; margin-block: 0.15rem; font-size: var(--sl-text-xs); }
 	.tier-label { font-weight: 700; color: var(--sl-color-accent-high); }
 	.tier-bar-track { height: 0.8rem; background: var(--sl-color-gray-6); border-radius: 0.2rem; overflow: hidden; }
 	.tier-bar-fill { height: 100%; background: linear-gradient(90deg, #3b62c0, #8fd0f0); }
