@@ -140,8 +140,8 @@ function searchText(m: (typeof minerals)[number]) {
 					<th>{ui.cols.color}</th>
 					<th>{ui.cols.effect}</th>
 					<th>{ui.cols.temp}</th>
-					<th>{ui.cols.sources}</th>
 					<th>{ui.cols.commission}</th>
+					<th>{ui.cols.sources}</th>
 				</tr>
 			</thead>
 			{categories.map((cat) => (
@@ -168,6 +168,11 @@ function searchText(m: (typeof minerals)[number]) {
 							<td class="temp-cell">
 								{m.tempChanges.map((t) => <div>{t}</div>)}
 							</td>
+							{/* 【委托】不是获取途径，是 NPC 需要这种矿物，单列。
+							   放在「获取途径」前面：这一列大部分是空的，放最后会让表格右侧空一大块 */}
+							<td class="commission-cell">
+								{m.commission.map((s) => <div class="commission">{s}</div>)}
+							</td>
 							<td class="src-cell">
 								{LICENSE_ORDER.filter((l) => m.sources[l]).map((l) => (
 									<div>
@@ -177,10 +182,6 @@ function searchText(m: (typeof minerals)[number]) {
 									</div>
 								))}
 								{m.special.map((s) => <div class="special">{s}</div>)}
-							</td>
-							{/* 【委托】不是获取途径，是 NPC 需要这种矿物，单列 */}
-							<td class="commission-cell">
-								{m.commission.map((s) => <div class="commission">{s}</div>)}
 							</td>
 						</tr>
 					))}
