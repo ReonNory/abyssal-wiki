@@ -84,3 +84,14 @@ button[data-open-modal] > kbd {
 	vertical-align: 0.04em;
 	opacity: 0.9;
 }
+
+/* 搜索结果的子结果标题默认和页面标题重复（「矿物 / 矿物 / 摘要」），
+   只保留摘要。Pagefind 的 showSubResults 在 Starlight 里是写死的 true，
+   配置关不掉，所以从样式上处理。 */
+#starlight__search .pagefind-ui__result-nested .pagefind-ui__result-title {
+	display: none;
+}
+/* 隐藏后给摘要留一点上边距，不要贴着页面标题 */
+#starlight__search .pagefind-ui__result-nested .pagefind-ui__result-excerpt {
+	margin-top: 0.35rem;
+}
