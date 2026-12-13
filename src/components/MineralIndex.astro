@@ -169,8 +169,9 @@ function searchText(m: (typeof minerals)[number]) {
 							<td class="src-cell">
 								{LICENSE_ORDER.filter((l) => m.sources[l]).map((l) => (
 									<div>
+										{/* 前面的执照标签已经说明了等级，数据里的「商人|铜执照」后缀重复，去掉 */}
 										<span class={`lic lic-${licenseShort(l)}`}>{licenseShort(l)}</span>
-										{m.sources[l].join('、')}
+										{m.sources[l].map((s: string) => s.split('|')[0]).join('、')}
 									</div>
 								))}
 								{m.special.map((s) => <div class="special">{s}</div>)}
