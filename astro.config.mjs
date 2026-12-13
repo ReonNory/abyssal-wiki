@@ -27,7 +27,8 @@ const SIDEBAR_ICON_CSS = MINERAL_CATEGORIES.map((c) => {
 
 // 站点标题与首页大标题旁的图标（同样需要 base 前缀，用 CSS 变量传给 custom.css）
 const ICON_VARS_CSS = `:root{--icon-document:url("${SITE_BASE || ''}/icons/document.png");` +
-	`--icon-codex:url("${SITE_BASE || ''}/icons/codex.png");}`;
+	`--icon-codex:url("${SITE_BASE || ''}/icons/codex.png");` +
+	`--icon-world:url("${SITE_BASE || ''}/icons/world.png");}`;
 
 // 首页书架的背景图。CSS 里手写 url('/xxx') 不会自动带 base 前缀（线上会 404），
 // 所以在这里统一拼好，组件通过 var(--bg-*) 引用。

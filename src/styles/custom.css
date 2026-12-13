@@ -171,6 +171,21 @@ button[data-open-modal] > kbd {
 	opacity: 0.9;
 }
 
+/* 语言选择器前面那个图标：Starlight 自带的是「文/A」的翻译符号，
+   换成游戏里的星球图标（T_Icon_World，解包见 scripts/extract-world-icon.py）。
+   做法和站名后那个书图标一致：白色剪影用 mask 上色，跟随 currentColor。 */
+starlight-lang-select .label-icon svg {
+	display: none;
+}
+starlight-lang-select .label-icon::after {
+	content: '';
+	width: 1em;
+	height: 1em;
+	background-color: currentColor;
+	-webkit-mask: var(--icon-world) center / contain no-repeat;
+	mask: var(--icon-world) center / contain no-repeat;
+}
+
 /* 搜索结果的子结果标题默认和页面标题重复（「矿物 / 矿物 / 摘要」），
    只保留摘要。Pagefind 的 showSubResults 在 Starlight 里是写死的 true，
    配置关不掉，所以从样式上处理。 */
