@@ -1,5 +1,5 @@
 ﻿/**
- * 矿物总表的多语言文案。
+ * 矿物页的多语言文案。
  * - 列头等术语优先采用游戏本地化里的官方译名
  * - wiki 自己写的说明句为人工翻译
  * key 与 astro.config.mjs 的 locale 标识一致。
@@ -58,7 +58,7 @@ const zhCat: Record<string, string> = {
 
 export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	'zh-CN': {
-		title: '矿物总表',
+		title: '矿物',
 		lead: '全部矿物的等级、硬度、韧度、单价、刻面效果与购买途径。价格与刻面效果数值正相关——价格越高，吸引力和效果数值越高。',
 		searchPlaceholder: '搜索名称、效果、商人…',
 		allCategories: '全部类别',
@@ -75,7 +75,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		count: '种',
 	},
 	en: {
-		title: 'Mineral index',
+		title: 'Minerals',
 		lead: 'Grade, hardness, toughness, unit price, facet effect and sources for every mineral. Price and facet-effect values are positively correlated — the higher the price, the stronger the effect.',
 		searchPlaceholder: 'Search name, effect, merchant…',
 		allCategories: 'All categories',
@@ -104,7 +104,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		count: 'entries',
 	},
 	'zh-Hant': {
-		title: '礦物總表',
+		title: '礦物',
 		lead: '全部礦物的等級、硬度、韌度、單價、刻面效果與購買途徑。價格與刻面效果數值正相關——價格越高，吸引力與效果數值越高。',
 		searchPlaceholder: '搜尋名稱、效果、商人…',
 		allCategories: '全部類別',
@@ -133,7 +133,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		count: '筆',
 	},
 	ja: {
-		title: '鉱物一覧',
+		title: '鉱物',
 		lead: '全鉱物の等級・硬度・靭度・単価・ファセット効果・入手経路。価格とファセット効果値は正の相関があり、価格が高いほど効果も強くなる。',
 		searchPlaceholder: '名前・効果・商人で検索…',
 		allCategories: 'すべてのカテゴリ',
@@ -162,7 +162,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		count: '件',
 	},
 	ko: {
-		title: '광물 목록',
+		title: '광물',
 		lead: '모든 광물의 등급, 경도, 인성, 단가, 면 효과와 입수 경로. 가격과 면 효과 수치는 양의 상관관계가 있어 가격이 높을수록 효과도 강하다.',
 		searchPlaceholder: '이름, 효과, 상인 검색…',
 		allCategories: '모든 분류',
@@ -191,7 +191,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		count: '개',
 	},
 	de: {
-		title: 'Mineralübersicht',
+		title: 'Mineralien',
 		lead: 'Stufe, Härte, Zähigkeit, Stückpreis, Facettenschliff-Effekt und Bezugsquellen aller Minerale. Preis und Effektwert korrelieren positiv — je teurer, desto stärker der Effekt.',
 		searchPlaceholder: 'Name, Effekt, Händler suchen…',
 		allCategories: 'Alle Kategorien',
@@ -220,7 +220,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		count: 'Einträge',
 	},
 	fr: {
-		title: 'Index des minéraux',
+		title: 'Minéraux',
 		lead: 'Niveau, dureté, ténacité, prix unitaire, effet de taille et sources de chaque minéral. Prix et effet sont corrélés positivement — plus le prix est élevé, plus l’effet est fort.',
 		searchPlaceholder: 'Rechercher un nom, un effet, un marchand…',
 		allCategories: 'Toutes les catégories',
@@ -249,7 +249,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		count: 'entrées',
 	},
 	es: {
-		title: 'Índice de minerales',
+		title: 'Minerales',
 		lead: 'Nivel, dureza, tenacidad, precio unitario, efecto de facetado y fuentes de cada mineral. Precio y efecto están correlacionados positivamente: cuanto mayor el precio, más fuerte el efecto.',
 		searchPlaceholder: 'Buscar nombre, efecto, mercader…',
 		allCategories: 'Todas las categorías',
@@ -278,7 +278,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		count: 'entradas',
 	},
 	ru: {
-		title: 'Каталог минералов',
+		title: 'Минералы',
 		lead: 'Уровень, твёрдость, вязкость, цена за единицу, эффект огранки и источники для каждого минерала. Цена и сила эффекта связаны: чем выше цена, тем сильнее эффект.',
 		searchPlaceholder: 'Поиск по названию, эффекту, торговцу…',
 		allCategories: 'Все категории',
@@ -307,7 +307,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		count: 'записей',
 	},
 	'pt-BR': {
-		title: 'Índice de minerais',
+		title: 'Minerais',
 		lead: 'Nível, dureza, tenacidade, preço unitário, efeito de lapidação e fontes de cada mineral. Preço e efeito são positivamente correlacionados — quanto maior o preço, mais forte o efeito.',
 		searchPlaceholder: 'Buscar nome, efeito, comerciante…',
 		allCategories: 'Todas as categorias',

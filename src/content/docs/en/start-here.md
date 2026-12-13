@@ -17,9 +17,8 @@ Data page for each stage:
 
 | Stage | Page |
 | --- | --- |
-| License tiers, gamble ore, stone skin and glass | [Ore sources](../ores/) |
 | Cut gains, scoring formula, utilization matrix | [Faceting](../faceting/) |
-| 156 minerals: attributes, sources, temperatures | [Mineral index](../minerals/) |
+| 156 minerals: attributes, sources, temperatures | [Minerals](../minerals/) |
 | Anomalies, attachments and excrescences on ore | [Ore anomalies](../anomalies/) |
 | Hunter clues and catalogue prices | [Mineral hunter](../hunts/) |
 | 23 relics with bonuses and attributes | [Relics](../relics/) |
@@ -30,7 +29,7 @@ Data page for each stage:
 
 Almost every rough stone is wrapped in stone skin; only chipping reveals the inside. Sources are split into nine license tiers (Copper → Silver → Gold → Quartz → Emerald → Sapphire → Ruby → Diamond → Master), and gamble ore only starts at **Gold**.
 
-Channels: market merchants, licence-gated merchants, auction houses (inner field / outer field / auction / invite-only), and mineral hunter orders. See [Ore sources](../ores/) for tiers, source types and states.
+Channels: market merchants, licence-gated merchants, auction houses (inner field / outer field / auction / invite-only), and mineral hunter orders.
 
 ### Stone skin
 

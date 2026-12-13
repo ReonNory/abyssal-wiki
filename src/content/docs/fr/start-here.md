@@ -17,9 +17,8 @@ Page de données par étape :
 
 | Étape | Page |
 | --- | --- |
-| Paliers de licence, minerai de pari, peau et verre | [Minerai de pari](../ores/) |
 | Gains de taille, formule de score, matrice de rendement | [Taille](../faceting/) |
-| 156 minéraux : attributs, sources, températures | [Index des minéraux](../minerals/) |
+| 156 minéraux : attributs, sources, températures | [Minéraux](../minerals/) |
 | Anomalies, attaches et excroissances sur le minerai | [Anomalies du minerai](../anomalies/) |
 | Indices du chasseur et prix du catalogue | [Chasseur de minéraux](../hunts/) |
 | 23 reliques avec bonus et attributs | [Reliques](../relics/) |
@@ -30,7 +29,7 @@ Page de données par étape :
 
 Presque toute pierre brute est couverte de peau de pierre ; seule l’ouverture révèle l’intérieur. Les sources se répartissent en neuf paliers de licence (Cuivre → Argent → Or → Quartz → Émeraude → Saphir → Rubis → Diamant → Maître), et le minerai de pari n’apparaît qu’à partir d’**Or**.
 
-Canaux : marchands du marché, marchands soumis à licence, maisons de vente (champ intérieur / extérieur / vente / invitation) et commandes au chasseur. Voir [Minerai de pari](../ores/).
+Canaux : marchands du marché, marchands soumis à licence, maisons de vente (champ intérieur / extérieur / vente / invitation) et commandes au chasseur.
 
 ### Peau de pierre
 

@@ -1,0 +1,256 @@
+[
+ {
+  "id": "ArchiveAgedTobacco",
+  "zh": "馆藏陈烟",
+  "en": "Archive Shag",
+  "price": 2400,
+  "descZh": "据称使用大图书馆城市目录收藏的旧烟叶制成，从不公开出售。",
+  "effects": [
+   {
+    "attr": "矿潮与矿荒预报天数",
+    "value": "+3 天"
+   },
+   {
+    "attr": "矿石收购偏好预报天数",
+    "value": "+3 天"
+   },
+   {
+    "attr": "矿石售价",
+    "value": "+20%"
+   }
+  ],
+  "special": "特殊货"
+ },
+ {
+  "id": "ThousandwoodLeafCigar",
+  "zh": "千木衣雪茄",
+  "en": "Thousand-Coat Cigar",
+  "price": 950,
+  "descZh": "盒上印着白色圆圈商标的高档嗜好品。以烘干的第二城乔木叶片作茄衣，封口处点上一滴科巴脂增添风味。",
+  "effects": [
+   {
+    "attr": "饰品售价",
+    "value": "+10%"
+   },
+   {
+    "attr": "委托声望",
+    "value": "+20%"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "SilverBud",
+  "zh": "银芽",
+  "en": "Silver Bud",
+  "price": 600,
+  "descZh": "据称专供理事会的高档茶砖，使用温室培育的真正茶叶制成。",
+  "effects": [
+   {
+    "attr": "综合破坏效率",
+    "value": "+50%"
+   },
+   {
+    "attr": "矿石工具加工范围",
+    "value": "-30%"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "StarPatternIceWine",
+  "zh": "星纹冰酒",
+  "en": "Star-Grain Icewine",
+  "price": 450,
+  "descZh": "将香料分层冻结在一整块透明冰球中。随着冰球缓慢融化，不同的香味会依次释放。",
+  "effects": [
+   {
+    "attr": "刻面完成加分",
+    "value": "+5"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "ThreeBoilBlackTea",
+  "zh": "三沸黑茶",
+  "en": "Three-Boil Dark Tea",
+  "price": 180,
+  "descZh": "三次煮沸会带来不同的风味：第一沸是花香，第二沸带有血腥味，第三沸则呈现醇厚的菌类香气。",
+  "effects": [
+   {
+    "attr": "觉知污染抗性",
+    "value": "+25%"
+   },
+   {
+    "attr": "觉知上限",
+    "value": "+30%"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "NightmareTincture",
+  "zh": "噩梦酊剂",
+  "en": "Nightmare Tincture",
+  "price": 180,
+  "descZh": "一滴寰茵的血。",
+  "effects": [
+   {
+    "attr": "觉知条直接上涨一个档位",
+    "value": "（wiki作者注）"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "SaltTonic",
+  "zh": "盐汤力",
+  "en": "Salt Tonic",
+  "price": 140,
+  "descZh": "提神醒脑的苦味饮料，在大图书馆中很受欢迎。",
+  "effects": [
+   {
+    "attr": "经验获取速度",
+    "value": "+30%"
+   },
+   {
+    "attr": "矿石鉴定速度",
+    "value": "+25%"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "PipeRed",
+  "zh": "管道红",
+  "en": "Standpipe Red",
+  "price": 90,
+  "descZh": "为使用公共热水管道的居民调配的浓茶。烟熏味与辛香十分强烈，足以盖住水中的铁味、油味和消毒剂气味。",
+  "effects": [
+   {
+    "attr": "觉知污染抗性",
+    "value": "-15%"
+   },
+   {
+    "attr": "矿石工具使用速度",
+    "value": "+25%"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "LimpersSnuff",
+  "zh": "跛行者鼻烟",
+  "en": "Limper's Snuff",
+  "price": 70,
+  "descZh": "原是跛行者为避免明火而采用的无奈替代品，如今已成为市民间流行的廉价嗜好品。",
+  "effects": [
+   {
+    "attr": "经验获取速度",
+    "value": "+15%"
+   },
+   {
+    "attr": "矿石鉴定速度",
+    "value": "+30%"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "RivetRoastTea",
+  "zh": "铆钉牌焦茶",
+  "en": "Rivet Char Tea",
+  "price": 50,
+  "descZh": "用烘焦的培养槽菌丝与发酵蕨叶压成硬砖，泡入开水便成了廉价茶饮。不算好喝，只能勉强提神。",
+  "effects": [
+   {
+    "attr": "矿石工具使用速度",
+    "value": "+10%"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "TaroSweetBrew",
+  "zh": "芋头甜酿",
+  "en": "Sweet Taro Brew",
+  "price": 45,
+  "descZh": "将煮透的芋头捣碎，拌入糖霉，在温暖处放置一段时间，再加入发酵蕨叶。与其说是茶饮，不如说是一种用于饱腹的甜味糊糊。",
+  "effects": [
+   {
+    "attr": "觉知上限",
+    "value": "+15%"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "RedCatIceMilk",
+  "zh": "红猫冰乳",
+  "en": "Red Cat Ice Milk",
+  "price": 45,
+  "descZh": "加入红色糖浆的淀粉饮料，是给孩子喝的甜饮。杯底画着一只舔爪子的猫，喝完才能看见。",
+  "effects": [
+   {
+    "attr": "工具耐久节约概率",
+    "value": "+10%"
+   },
+   {
+    "attr": "消耗品使用节约概率",
+    "value": "+20%"
+   }
+  ],
+  "special": ""
+ },
+ {
+  "id": "BlueArcSoda",
+  "zh": "蓝弧汽水",
+  "en": "Blue Arc Fizz",
+  "price": null,
+  "descZh": "与闪电同色的蓝色饮料，饮用以庆贺闪电节，对大多数人来说都太甜了。",
+  "effects": [
+   {
+    "attr": "综合破坏效率",
+    "value": "-15%"
+   },
+   {
+    "attr": "加工耗时",
+    "value": "+20%"
+   }
+  ],
+  "special": "特殊货 · 雷暴天气才有货"
+ },
+ {
+  "id": "EquatorialTableColdWine",
+  "zh": "赤道席冷酒",
+  "en": "Equatorial Iced Wine",
+  "price": null,
+  "descZh": "千年俱乐部在某些活动中供应的酒水。酒色金黄，杯中漂着一片仿制的柑橘皮，象征据说存在于地表宜居带的阳光与果园。",
+  "effects": [
+   {
+    "attr": "全局售价",
+    "value": "+15%"
+   }
+  ],
+  "special": "特殊货"
+ },
+ {
+  "id": "NinetyTwoDayTea",
+  "zh": "九十二日茶",
+  "en": "Ninety-Two-Day Tea",
+  "price": null,
+  "descZh": "以糖、烈酒和菌饼调制的浓茶，是法顿霍姆家庭在年末常喝的传统饮品。通常一次煮上一大壶，装进保温壶里慢慢饮用。",
+  "effects": [
+   {
+    "attr": "经验获取速度",
+    "value": "+15%"
+   },
+   {
+    "attr": "觉知上限",
+    "value": "+30%"
+   }
+  ],
+  "special": "特殊货 · 年末才有货"
+ }
+]

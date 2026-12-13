@@ -1,11 +1,14 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import data from '../data/merchants.json';
+import merchantOres from '../data/merchant-ores.json';
+import merchantPages from '../data/merchant-pages.json';
 
 interface Props { locale: string }
 const { locale } = Astro.props;
 
-const UI: Record<string, { title: string; lede: string; ores: (n: number) => string; lic: (n: number) => string; noDesc: string; note: string }> = {
+// detail / detailOther 先只给中文；其余语言等中文定稿后统一同步（见项目记忆「工作流」）。
+const UI: Record<string, { title: string; lede: string; ores: (n: number) => string; lic: (n: number) => string; noDesc: string; note: string; detail?: string; detailOther?: string }> = {
 	'zh-CN': {
 		title: '货源',
 		lede: '游戏里向你供货、收你东西、或者委托你做活的人。原矿商人按执照供应不同种类的矿石，其余几类不卖矿。',
@@ -13,6 +16,8 @@ const UI: Record<string, { title: string; lede: string; ores: (n: number) => str
 		lic: (n) => `${n} 档执照`,
 		noDesc: '',
 		note: '原矿商人的供应统计来自矿物表的获取途径。其余商人的描述取自游戏内对话与委托文本；没有描述的暂未收录。',
+		detail: '分档货单',
+		detailOther: '详情',
 	},
 	en: {
 		title: 'Sources',
@@ -131,6 +136,11 @@ function desc(it: any) {
 								{it.licCount ? <span class="stat">{ui.lic(it.licCount)}</span> : null}
 							</div>
 							{desc(it) && <p class="desc">{desc(it)}</p>}
+							{(merchantPages as any)[it.zh] && ui.detail ? (
+								<a class="detail" href={`/merchants/${(merchantPages as any)[it.zh].slug}`}>
+									{it.group === '原矿商人' ? ui.detail : ui.detailOther} →
+								</a>
+							) : null}
 						</article>
 					))}
 				</div>
@@ -183,6 +193,14 @@ function desc(it: any) {
 		color: var(--sl-color-gray-2);
 		line-height: 1.6;
 	}
+	.detail {
+		display: inline-block;
+		margin-top: 0.4rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-accent-high);
+		text-decoration: none;
+	}
+	.detail:hover { text-decoration: underline; }
 	.source-note {
 		margin-top: 2rem;
 		padding-top: 0.75rem;

@@ -17,9 +17,8 @@ Datenseite je Stufe:
 
 | Stufe | Seite |
 | --- | --- |
-| Lizenzstufen, Risikoerz, Steinhaut und Glas | [Risikoerz und Quellen](../ores/) |
 | Schliffgewinne, Bewertungsformel, Ausbeutematrix | [Facettenschliff](../faceting/) |
-| 156 Minerale: Attribute, Quellen, Temperaturen | [Mineralübersicht](../minerals/) |
+| 156 Minerale: Attribute, Quellen, Temperaturen | [Mineralien](../minerals/) |
 | Anomalien, Anhaftungen und Wucherungen auf Erz | [Erzanomalien](../anomalies/) |
 | Hinweise des Jägers und Katalogpreise | [Mineralienjäger](../hunts/) |
 | 23 Relikte mit Boni und Attributen | [Relikte](../relics/) |
@@ -30,7 +29,7 @@ Datenseite je Stufe:
 
 Fast jeder Rohstein ist von Steinhaut umschlossen; erst das Abtragen zeigt das Innere. Quellen sind in neun Lizenzstufen geteilt (Kupfer → Silber → Gold → Quarz → Smaragd → Saphir → Rubin → Diamant → Meister), Risikoerz beginnt erst bei **Gold**.
 
-Wege: Markthändler, lizenzgebundene Händler, Auktionshäuser (Innenfeld / Außenfeld / Auktion / Einladung) und Bestellungen beim Mineralienjäger. Stufen, Typen und Zustände auf [Risikoerz und Quellen](../ores/).
+Wege: Markthändler, lizenzgebundene Händler, Auktionshäuser (Innenfeld / Außenfeld / Auktion / Einladung) und Bestellungen beim Mineralienjäger.
 
 ### Steinhaut
 

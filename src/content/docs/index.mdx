@@ -5,7 +5,7 @@ template: splash
 hero:
   tagline: 凡以手剥离寰茵之皮壳者，必以身承受历史之余震。
   actions:
-    - text: 矿物总表
+    - text: 矿物
       link: minerals
       icon: right-arrow
     - text: 机制概览
@@ -19,11 +19,8 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 ## 数据页
 
 <CardGrid stagger>
-	<Card title="矿物总表" icon="add-document">
+	<Card title="矿物" icon="add-document">
 		156 种矿物的等级、硬度、韧度、单价、刻面效果、购买途径与温度变化。[查看](minerals)
-	</Card>
-	<Card title="赌石与货源" icon="rocket">
-		赌石所在档位、货源类型、活化 / 遗物 / 富集三种状态，以及石皮与玻璃块。[查看](ores)
 	</Card>
 	<Card title="刻面加工" icon="setting">
 		16 种切法的增益、评分公式、利用率矩阵与矿石形状。[查看](faceting)

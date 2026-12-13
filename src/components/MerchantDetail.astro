@@ -1,0 +1,371 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import pages from '../data/merchant-pages.json';
+import ores from '../data/merchant-ores.json';
+import indulgences from '../data/indulgences.json';
+import tools from '../data/tools.json';
+import consumables from '../data/consumables.json';
+import blueprints from '../data/blueprints.json';
+
+interface Props {
+	locale: string;
+	slug: string;
+}
+const { locale, slug } = Astro.props;
+
+// 先只做中文。其余语言等中文定稿后统一同步（见项目记忆「工作流」）。
+const UI: Record<string, {
+	back: string;
+	summary: (n: number, t: number) => string;
+	tierCol: string;
+	oreCol: string;
+	note: string;
+	empty: string;
+	groups: Record<string, string>;
+	supplies: string;
+	suppliesTool: string;
+	suppliesConsumable: string;
+	suppliesBlueprint: string;
+	na: string;
+	price: string;
+	normal: string;
+	special: string;
+	normalNote: string;
+	specialNote: string;
+	none: string;
+}> = {
+	'zh-CN': {
+		back: '← 全部货源',
+		summary: (n, t) => `供应 ${n} 种矿物 · ${t} 档执照`,
+		tierCol: '执照',
+		oreCol: '矿物',
+		note: '数据来自矿物表的获取途径。同一矿物可能在不同档位重复出售，按档位分开列出。',
+		empty: '暂无记录。',
+		groups: { 原矿商人: '原矿商人', 杂货商: '杂货商', 委托人: '委托人', 收购商: '收购商', 其他客人: '其他客人' },
+		supplies: '供应',
+		suppliesTool: '工具',
+		suppliesConsumable: '消耗品',
+		suppliesBlueprint: '图纸',
+		na: '待补',
+		price: '以上均为「标准」难度下的价格。开局可选三档难度，物品购买花费的倍率为：宽裕 ×80%、标准 ×100%、拮据 ×150%，原矿购买与协会会费另有各自的倍率。',
+		normal: '常驻',
+		special: '特殊货',
+		normalNote: '随执照等级提升，茶商带来的种类会逐步增加。',
+		specialNote: '茶商偶尔带来，触发条件各不相同。',
+		none: '无效果',
+	},
+};
+const ui = UI[locale] ?? UI['zh-CN'];
+
+// 千年币图标（从游戏纹理 T_Icon_Coin1 提取）
+const COIN = `${import.meta.env.BASE_URL}currency/millennial-note.png`;
+
+const entry = Object.entries(pages as any).find(([, v]: any) => v.slug === slug);
+const zhName = entry?.[0];
+const info = entry?.[1] as any;
+const oreInfo = zhName ? (ores as any)[zhName] : null;
+const tiers = oreInfo?.tiers ?? [];
+const totalOres = new Set(tiers.flatMap((t: any) => t.minerals.map((m: any) => m.zh))).size;
+
+// 商人的供应清单
+// 茶商：嗜好品（常驻 / 特殊货）；梅森：工具 / 消耗品 / 图纸
+const mapTool = (t: any) => ({
+	zh: t.zh,
+	descZh: t.descZh,
+	price: null,
+	effects: t.attrs ? t.attrs.map((a: any) => ({ attr: a.k, value: a.v })) : null,
+	special: '',
+});
+const mapItem = (t: any) => ({ zh: t.zh, descZh: t.descZh, price: null, effects: null, special: '' });
+
+let supplyTitle = ui.supplies;
+let supplyGroups: { title: string; note: string; items: any[] }[] = [];
+if (slug === 'merchant-16') {
+	supplyGroups = [
+		{ title: ui.normal, note: ui.normalNote, items: (indulgences as any[]).filter((x: any) => !x.special) },
+		{ title: ui.special, note: ui.specialNote, items: (indulgences as any[]).filter((x: any) => x.special) },
+	].filter((g) => g.items.length);
+} else if (slug === 'mason-ironmonger') {
+	supplyTitle = ui.supplies;
+	const byGroup = (items: any[], prefix: string) => {
+		const order: string[] = [];
+		const map = new Map<string, any[]>();
+		for (const it of items) {
+			const g = it.group || ui.normal;
+			if (!map.has(g)) { map.set(g, []); order.push(g); }
+			map.get(g)!.push(mapItem(it));
+		}
+		return order.map((g) => ({ title: `${prefix} · ${g}`, note: '', items: map.get(g)! }));
+	};
+	supplyGroups = [
+		{ title: ui.suppliesTool, note: '', items: (tools as any[]).map(mapTool) },
+		...byGroup(consumables, ui.suppliesConsumable),
+		...byGroup(blueprints, ui.suppliesBlueprint),
+	].filter((g) => g.items.length);
+}
+const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
+---
+
+<StarlightPage
+	frontmatter={{
+		title: zhName ?? slug,
+		description: info ? (oreInfo ? ui.summary(totalOres, tiers.length) : (info.descZh || '')) : '',
+	}}
+>
+	<a class="back" href="/merchants">{ui.back}</a>
+
+	{info ? (
+		<>
+			<p class="summary">
+				{info.group ? <span class="group">{ui.groups[info.group] ?? info.group}</span> : null}
+				{oreInfo ? <span class="stat">{ui.summary(totalOres, tiers.length)}</span> : null}
+				{supplyTotal ? <span class="stat">{supplyTitle} {supplyTotal}</span> : null}
+			</p>
+
+			{info.descZh ? (
+				<p class="desc">{info.descZh}</p>
+			) : oreInfo || supplyTotal ? null : (
+				<p class="desc empty">{ui.empty}</p>
+			)}
+
+			{supplyTotal ? (
+				<section class="supply">
+					<h2>{supplyTitle}</h2>
+					{supplyGroups.map((g) => (
+						<div class="supply-group">
+							<h3 class="supply-sub">{g.title} <span class="cnt">{g.items.length}</span></h3>
+							<p class="sub-note">{g.note}</p>
+							<div class="ind-grid">
+								{g.items.map((it: any) => (
+									<article class="ind">
+										<div class="ind-head">
+											<h3>{it.zh}</h3>
+											{it.price ? <span class="ind-price"><span class="coin-chip"><i class="coin" style={`--coin:url('${COIN}')`}></i></span>{it.price.toLocaleString('zh-CN')}</span> : <span class="ind-price na">{ui.na}</span>}
+										</div>
+										{it.special ? <div class="tag">{it.special}</div> : null}
+										{it.descZh ? <p class="ind-desc">{it.descZh}</p> : <p class="ind-desc na">{ui.na}</p>}
+										<div class="ind-eff">
+											{it.effects === null ? null : it.effects.length ? (
+												it.effects.map((e: any) => (
+													<span class="eff">
+														<span class="eff-name">{e.attr}</span>
+														{e.value ? <b class="eff-val">{e.value}</b> : null}
+													</span>
+												))
+											) : (
+												<span class="eff na">{ui.none}</span>
+											)}
+										</div>
+									</article>
+								))}
+							</div>
+						</div>
+					))}
+					<p class="note">{ui.price}</p>
+				</section>
+			) : null}
+
+			{oreInfo ? (
+				<>
+					<table class="tier-table">
+						<thead>
+							<tr>
+								<th scope="col">{ui.tierCol}</th>
+								<th scope="col">{ui.oreCol}</th>
+							</tr>
+						</thead>
+						<tbody>
+							{tiers.map((t: any) => (
+								<tr>
+									<th scope="row">{t.tier}</th>
+									<td>
+										{t.minerals.map((m: any, i: number) => (
+											<>
+												{i > 0 && <span class="sep">、</span>}
+												<span class="ore">{m.zh}</span>
+											</>
+										))}
+									</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+					<p class="note">{ui.note}</p>
+				</>
+			) : null}
+		</>
+	) : (
+		<p>{ui.empty}</p>
+	)}
+</StarlightPage>
+
+<style>
+	.back {
+		display: inline-block;
+		margin-bottom: 0.75rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+	}
+	.back:hover { color: var(--sl-color-accent-high); }
+	.summary {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.6rem;
+		align-items: baseline;
+		margin-block: 0 1rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.group {
+		font-size: var(--sl-text-xs);
+		padding: 0.08em 0.45em;
+		border-radius: 0.25em;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-accent-high);
+	}
+	.stat { color: var(--sl-color-gray-2); }
+	.desc {
+		margin-block: 0 1.5rem;
+		font-size: var(--sl-text-sm);
+		line-height: 1.75;
+		color: var(--sl-color-gray-1);
+		max-width: 44rem;
+	}
+	.desc.empty { color: var(--sl-color-gray-4); }
+
+	/* 供应清单 */
+	.supply { margin-block: 0 2rem; }
+	.supply h2 {
+		font-size: 1.05rem;
+		margin-block: 0 0.75rem;
+	}
+	.supply-group { margin-block: 0 1.75rem; }
+	.supply-sub {
+		font-size: var(--sl-text-sm);
+		font-weight: 700;
+		margin-block: 0 0.6rem;
+		color: var(--sl-color-gray-1);
+	}
+	.cnt { font-weight: 400; color: var(--sl-color-gray-4); font-size: var(--sl-text-xs); }
+	.sub-note {
+		margin: -0.35rem 0 0.7rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.tag {
+		align-self: flex-start;
+		font-size: 0.7rem;
+		padding: 0.05em 0.45em;
+		border-radius: 0.25em;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-accent-high);
+	}
+	.ind-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+		gap: 0.7rem;
+	}
+	.ind {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		padding: 0.7rem 0.85rem;
+		background: var(--sl-color-bg-nav);
+		display: flex;
+		flex-direction: column;
+		gap: 0.4rem;
+	}
+	.ind-head {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.5rem;
+	}
+	.ind-head h3 {
+		margin: 0;
+		font-size: var(--sl-text-base);
+		font-weight: 700;
+	}
+	.ind-price {
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-accent-high);
+		font-variant-numeric: tabular-nums;
+	}
+	.coin-chip {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 1.45em;
+		height: 1.45em;
+		margin-right: 0.28em;
+		border-radius: 50%;
+		background: #23262e;
+		vertical-align: -0.42em;
+	}
+	.coin {
+		display: block;
+		width: 1.02em;
+		height: 1.02em;
+		background-color: #fff;
+		-webkit-mask: var(--coin) center / contain no-repeat;
+		mask: var(--coin) center / contain no-repeat;
+	}
+	.ind-price.na { color: var(--sl-color-gray-4); }
+	.ind-desc {
+		margin: 0;
+		font-size: var(--sl-text-xs);
+		line-height: 1.65;
+		color: var(--sl-color-gray-2);
+	}
+	.ind-eff {
+		display: flex;
+		flex-direction: column;
+		gap: 0.15rem;
+		padding-top: 0.35rem;
+		border-top: 1px dashed var(--sl-color-gray-6);
+		font-size: var(--sl-text-xs);
+	}
+	.eff {
+		display: flex;
+		justify-content: space-between;
+		gap: 0.5rem;
+	}
+	.eff-name { color: var(--sl-color-gray-2); }
+	.eff-val { color: var(--sl-color-accent-high); font-variant-numeric: tabular-nums; }
+	.na { color: var(--sl-color-gray-4); }
+
+	.tier-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: var(--sl-text-sm);
+	}
+	.tier-table th,
+	.tier-table td {
+		text-align: left;
+		vertical-align: top;
+		padding: 0.55rem 0.7rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+	}
+	.tier-table thead th {
+		font-size: var(--sl-text-xs);
+		font-weight: 400;
+		color: var(--sl-color-gray-3);
+		border-bottom: 1px solid var(--sl-color-gray-6);
+	}
+	.tier-table tbody th {
+		width: 7.5rem;
+		font-weight: 700;
+		white-space: nowrap;
+		color: var(--sl-color-white);
+	}
+	.tier-table tbody tr:hover { background: var(--sl-color-bg-nav); }
+	.ore { white-space: nowrap; }
+	.sep { color: var(--sl-color-gray-3); }
+	.note {
+		margin-top: 1.75rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+</style>

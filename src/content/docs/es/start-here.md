@@ -17,9 +17,8 @@ Página de datos por etapa:
 
 | Etapa | Página |
 | --- | --- |
-| Niveles de licencia, mineral de apuesta, costra y vidrio | [Mineral de apuesta](../ores/) |
 | Ganancias de corte, fórmula de puntuación, matriz | [Facetado](../faceting/) |
-| 156 minerales: atributos, fuentes, temperaturas | [Índice de minerales](../minerals/) |
+| 156 minerales: atributos, fuentes, temperaturas | [Minerales](../minerals/) |
 | Anomalías, adherencias y excrecencias en el mineral | [Anomalías del mineral](../anomalies/) |
 | Pistas del cazador y precios del catálogo | [Cazador de minerales](../hunts/) |
 | 23 reliquias con bonificaciones y atributos | [Reliquias](../relics/) |
@@ -30,7 +29,7 @@ Página de datos por etapa:
 
 Casi toda piedra bruta va cubierta de costra; solo al abrirla se ve el interior. Las fuentes se dividen en nueve niveles de licencia (Cobre → Plata → Oro → Cuarzo → Esmeralda → Zafiro → Rubí → Diamante → Maestro), y el mineral de apuesta solo aparece desde **Oro**.
 
-Canales: mercaderes del mercado, mercaderes según licencia, casas de subastas (campo interior / exterior / subasta / invitación) y encargos al cazador. Ver [Mineral de apuesta](../ores/).
+Canales: mercaderes del mercado, mercaderes según licencia, casas de subastas (campo interior / exterior / subasta / invitación) y encargos al cazador.
 
 ### Costra de piedra
 

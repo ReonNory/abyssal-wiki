@@ -1,0 +1,116 @@
+[
+ {
+  "id": "SawBlade_Mk3",
+  "zh": "刚玉锯条",
+  "descZh": "刃口嵌着刚玉砂的锯条，能切开高硬度的宝石，但磨损较快。",
+  "group": "锯条"
+ },
+ {
+  "id": "SawBlade",
+  "zh": "铁锯条",
+  "descZh": "耐用的普通锯条，适合加工低硬度岩石。",
+  "group": "锯条"
+ },
+ {
+  "id": "SawBlade_Mk4",
+  "zh": "黑金刚锯条",
+  "descZh": "刃口嵌着黑金刚碎粒，几乎没有切不开的宝石，磨损较快。",
+  "group": "锯条"
+ },
+ {
+  "id": "SawBlade_Steel",
+  "zh": "钢锯条",
+  "descZh": "兼顾硬度与寿命的锯条，适合加工岩石。",
+  "group": "锯条"
+ },
+ {
+  "id": "SawBlade_Emery",
+  "zh": "金刚石锯条",
+  "descZh": "刃口嵌着金刚石的锯条，磨损较快。",
+  "group": "锯条"
+ },
+ {
+  "id": "SawBlade_Master",
+  "zh": "大师锯条",
+  "descZh": "没有缺点的终极切割方案。",
+  "group": "锯条"
+ },
+ {
+  "id": "SawBlade_Mk2",
+  "zh": "精钢锯条",
+  "descZh": "反复锻打的精钢锯条，能切开绝大多数岩石，且经久耐用。",
+  "group": "锯条"
+ },
+ {
+  "id": "FuelCanister_HighTemp_Mk2",
+  "zh": "扩容高温燃料罐",
+  "descZh": "与燃料喷枪配套的燃料罐，装入后可供火枪持续加热矿石。",
+  "group": "燃料罐"
+ },
+ {
+  "id": "FuelCanister_Mk2",
+  "zh": "扩容燃料罐",
+  "descZh": "与燃料喷枪配套的燃料罐，装入后可供火枪持续加热矿石。",
+  "group": "燃料罐"
+ },
+ {
+  "id": "FuelCanister_HighTemp",
+  "zh": "高温燃料罐",
+  "descZh": "与燃料喷枪配套的燃料罐，装入后可供火枪持续加热矿石。",
+  "group": "燃料罐"
+ },
+ {
+  "id": "FuelCanister",
+  "zh": "燃料罐",
+  "descZh": "与燃料喷枪配套的燃料罐，装入后可供火枪持续加热矿石。",
+  "group": "燃料罐"
+ },
+ {
+  "id": "ProbeCore_L",
+  "zh": "透照仪核心-颜色",
+  "descZh": "显示矿石内部的颜色分布。",
+  "group": "透照仪核心"
+ },
+ {
+  "id": "ProbeCore_D",
+  "zh": "透照仪核心-破损度",
+  "descZh": "显示矿石内部的破损度分布。",
+  "group": "透照仪核心"
+ },
+ {
+  "id": "ProbeCore_Q",
+  "zh": "透照仪核心-品质",
+  "descZh": "显示矿石内部的品质分布。",
+  "group": "透照仪核心"
+ },
+ {
+  "id": "ProbeCore_M",
+  "zh": "透照仪核心-矿物类型",
+  "descZh": "显示矿石内部的矿物类型。",
+  "group": "透照仪核心"
+ },
+ {
+  "id": "SprayCan_Suppress",
+  "zh": "抑制剂液罐",
+  "descZh": "用于喷液装置的一种液罐。\n能抑制腐化的扩散，但不能逆转腐化。",
+  "group": "液罐"
+ },
+ {
+  "id": "SprayCan_Acid",
+  "zh": "酸液罐",
+  "descZh": "用于喷液装置的一种液罐。\n其中存储的酸液可用于处理酸抗性弱的矿物。",
+  "group": "液罐"
+ },
+ {
+  "id": "RepairCan_Common",
+  "zh": "普通修补脂罐",
+  "descZh": "用于注射器。",
+  "group": "修补脂罐"
+ },
+ {
+  "id": "CorruptionSeedCan",
+  "zh": "腐化接种针",
+  "descZh": "用于黄铜穿刺器。\n将种子注入矿石，留下可以继续扩散的腐化。",
+  "group": "腐化穿刺"
+ }
+]

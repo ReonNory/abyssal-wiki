@@ -1,0 +1,298 @@
+{
+ "水晶商人": {
+  "slug": "crystalmonger",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "矿工代表": {
+  "slug": "miners-delegate",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "集市商人": {
+  "slug": "terracotta-trader",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "内贼": {
+  "slug": "inside-man",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "考古学者": {
+  "slug": "archaeologist",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "水晶执照能买到考古学者的小粒原石了。要是碰上旧矿权里挖出来的料，也值得看一看。",
+  "descs": {
+   "en": "With a Quartz Licence, you can buy ore with tiny crystals from the Archaeologist. If you come across ore dug up on an old mining claim, that's worth a look too.",
+   "zh-Hant": "有了水晶執照，就能向考古學者購買小粒原石了。要是碰上從舊礦權範圍裡挖出來的礦料，也值得看一看。",
+   "ja": "水晶ライセンスがあれば、考古学者から小粒の結晶を含む原石を買えるよ。古い鉱区から掘り出された鉱石を見かけたら、それも調べてみるといい。",
+   "ko": "수정 면허가 있으면 고고학자에게서 작은 결정이 박힌 원석을 살 수 있어. 옛 채굴권 구역에서 캐낸 광석이 보이면 그것도 한번 살펴봐.",
+   "de": "Mit der Kristalllizenz kannst du beim Archäologen Erz mit kleinen Kristallen kaufen. Falls du auf Erz aus einem alten Schürfgebiet stößt, sieh es dir ebenfalls an.",
+   "fr": "Avec la licence de cristal, vous pouvez acheter du minerai à petits cristaux à l’archéologue. Si vous tombez sur du minerai extrait d’une ancienne concession, il mérite aussi un coup d’œil.",
+   "es": "Con la licencia de cuarzo puedes comprarle al arqueólogo mineral con cristales pequeños. Si encuentras mineral extraído de una antigua concesión, también vale la pena examinarlo.",
+   "ru": "С кварцевой лицензией вы можете покупать у археолога руду с мелкими кристаллами. Если попадётся руда со старого горного отвода, её тоже стоит осмотреть.",
+   "pt-BR": "Com a Licença de Cristal, você pode comprar do arqueólogo minério com pequenos cristais. Se encontrar minério extraído de uma antiga concessão de mineração, também vale a pena dar uma olhada."
+  }
+ },
+ "玉石商人": {
+  "slug": "jademonger",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "通气管样本中间人": {
+  "slug": "snorkel-sample-broker",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "宝石饲育者": {
+  "slug": "gem-breeder",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "矿权继承人": {
+  "slug": "mining-rights-heiress",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "信鼠训练师": {
+  "slug": "courier-rat-trainer",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "清垢工": {
+  "slug": "pipe-descaler",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "特许供货代表": {
+  "slug": "licensed-supply-agent",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "侵入体清除工头": {
+  "slug": "intrusion-removal-foreman",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "俱乐部供货人": {
+  "slug": "club-supplier",
+  "group": "原矿商人",
+  "ore": true,
+  "descZh": "",
+  "descs": {}
+ },
+ "梅森，工具商": {
+  "slug": "mason-ironmonger",
+  "group": "杂货商",
+  "ore": false,
+  "descZh": "你好，我是梅森五金的继承人，往后店里的事就由我接手了。",
+  "descs": {
+   "en": "Hello. I'm the heir to Mason's Ironmongery. I'll be taking over the shop from now on.",
+   "zh-Hant": "你好，我是梅森五金的繼承人，往後店裡的事就由我接手了。",
+   "ja": "こんにちは。メイソン金物店の跡取りです。これから店のことは私が引き継ぎます。",
+   "ko": "안녕하세요. 메이슨 철물점의 후계자입니다. 앞으로 가게 일은 제가 맡게 됐습니다.",
+   "de": "Hallo, ich bin der Erbe von Masons Eisenwaren. Ich übernehme ab jetzt den Laden.",
+   "fr": "Bonjour, je suis l'héritier de la quincaillerie Mason. Je reprends la boutique à partir de maintenant.",
+   "es": "Hola, soy el heredero de la ferretería Mason. A partir de ahora me haré cargo de la tienda.",
+   "ru": "Здравствуйте. Я наследник скобяной лавки Мейсона. Отныне делами лавки буду заниматься я.",
+   "pt-BR": "Olá. Sou o herdeiro das Ferragens Mason. De agora em diante, vou assumir os negócios."
+  }
+ },
+ "“茶商”卡玛拉·萨赫尼": {
+  "slug": "merchant-16",
+  "group": "杂货商",
+  "ore": false,
+  "descZh": "",
+  "descs": {}
+ },
+ "卖书的放贷人": {
+  "slug": "book-selling-moneylender",
+  "group": "杂货商",
+  "ore": false,
+  "descZh": "在失忆热疫情期间愈发活跃的放贷人，平日多以一名书商的身份出现。",
+  "descs": {
+   "en": "A moneylender whose business has flourished during the Lethe Fever epidemic. Most days, he goes about as a bookseller.",
+   "zh-Hant": "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。",
+   "ja": "記憶喪失熱の流行中に商いを広げた金貸し。普段は書店主として人前に出ることが多い。",
+   "ko": "실열병이 유행하는 동안 더욱 활발히 활동한 대금업자. 평소에는 서적상으로 모습을 드러낸다.",
+   "de": "Ein Geldverleiher, der während der Amnesiefieber-Epidemie immer aktiver wurde. Meist tritt er als Buchhändler auf.",
+   "fr": "Prêteur dont l’activité s’est intensifiée pendant l’épidémie de fièvre amnésique. Il se présente le plus souvent en libraire.",
+   "es": "Prestamista cada vez más activo durante la epidemia de fiebre amnésica. Suele presentarse como librero.",
+   "ru": "Ростовщик, ставший особенно активным во время эпидемии амнезической лихорадки, обычно появляется под видом продавца книг.",
+   "pt-BR": "Um credor cujos negócios cresceram durante a epidemia da Febre do Esquecimento. No dia a dia, costuma aparecer como livreiro."
+  }
+ },
+ "收藏家": {
+  "slug": "collector",
+  "group": "委托人",
+  "ore": false,
+  "descZh": "外形似孩童般的陶质偶像，质地粗糙，表面残留少量烧制痕迹。据信出自红陶文明早期，用作某种祭祀或炼金仪式。虽然没有明确用途，但仍被部分收藏家视为不祥之物。",
+  "descs": {
+   "en": "A crude clay idol shaped like a child, with a rough texture and traces of firing on the surface. Believed to originate from the early Terracotta civilisation, used in some ritual or alchemical ceremony. Though its exact purpose is unknown, some collectors consider it an ill omen.",
+   "zh-Hant": "外形似孩童般的陶質偶像，質地粗糙，表面殘留少量燒製痕跡。據信出自紅陶文明早期，用作某種祭祀或煉金儀式。雖然沒有明確用途，但仍被部分收藏家視為不祥之物。",
+   "ja": "幼子をかたどった陶製の像。手触りは粗く、表面にはわずかに焼成の跡が残る。紅陶文明の初期に作られ、祭祀か錬金術の儀式に用いられたとされている。用途は定かでないが、不吉な品とみなす収集家もいる。",
+   "ko": "아이의 모습을 한 도기 우상. 재질이 거칠고 표면에 구운 흔적이 조금 남아 있다. 홍도 문명 초기에 만들어져 제사나 연금술 의식에 쓰였다고 여겨진다. 정확한 용도는 밝혀지지 않았으나 일부 수집가는 불길한 물건으로 여긴다.",
+   "de": "Eine grob gearbeitete Tonfigur in Gestalt eines Kindes, mit leichten Brandspuren auf der Oberfläche. Sie stammt vermutlich aus der frühen Rotton-Zivilisation und könnte einem religiösen oder alchemistischen Ritual gedient haben. Ihr genauer Zweck ist unklar, doch manche Sammler halten sie für unheilbringend.",
+   "fr": "Une idole en terre cuite à l’apparence d’un enfant. Sa texture est grossière et sa surface conserve quelques traces de cuisson. On l’attribue aux débuts de la civilisation de la poterie rouge et on suppose qu’elle servait à des rites sacrificiels ou alchimiques. Son usage précis reste inconnu, mais certains collectionneurs y voient un objet de mauvais augure.",
+   "es": "Figurilla de barro con forma de niño, de textura tosca y con restos de cocción en la superficie. Se cree que procede de los inicios de la civilización de la cerámica roja y que se usaba en algún rito sacrificial o alquímico. Aunque se desconoce su función exacta, algunos coleccionistas la consideran un objeto de mal agüero.",
+   "ru": "Грубый глиняный идол в форме ребёнка, с шероховатой поверхностью и остаточными следами обжига. Считается, что он создан на заре красноглиняной цивилизации и служил для жертвоприношений или алхимических обрядов. Хотя его точное назначение неизвестно, некоторые коллекционеры по-прежнему считают его недобрым знаком.",
+   "pt-BR": "Um ídolo de argila com forma de criança, de textura grosseira e com vestígios de queima na superfície. Acredita-se que tenha surgido no início da civilização Terracota, para algum ritual religioso ou alquímico. Embora seu uso exato seja desconhecido, alguns colecionadores ainda o consideram um mau presságio."
+  }
+ },
+ "缎白夫人": {
+  "slug": "satin-white-lady",
+  "group": "委托人",
+  "ore": false,
+  "descZh": "缎白夫人代一位不愿留名的上城区客人订制的饰品。须以铁为主体金属，主石选用普通及以上品质的静默石，饰品种类与切法不限。",
+  "descs": {
+   "en": "A piece commissioned by the Satin-White Lady for an anonymous client in the Upper District. Use iron as the main metal and Hushstone of Ordinary quality or better as the main stone. Any jewellery type or cut is acceptable.",
+   "zh-Hant": "緞白夫人代一位不願留名的上城區客人訂製的飾品。須以鐵為主體金屬，主石選用品質普通以上的靜默石，飾品種類與切法不限。",
+   "ja": "緞白夫人が、名を伏せたい上層区の客に代わって注文した宝飾品。主な金属は鉄、メインストーンは品質が普通以上のサイレンスストーンを使う。宝飾品の種類とカットは自由。",
+   "ko": "단백 부인이 이름을 밝히고 싶지 않은 상성구 손님 대신 주문한 장신구. 주 금속은 철로 하고, 메인 보석은 보통 품질 이상의 침묵석을 사용한다. 장신구 종류와 커팅 방식은 자유다.",
+   "de": "Madame Seidenweiß bestellt dieses Schmuckstück für einen Kunden aus der Oberstadt, der ungenannt bleiben möchte. Das Hauptmetall muss Eisen sein, der Hauptstein ein Stiller Stein von mindestens gewöhnlicher Qualität. Schmuckart und Schliff sind frei wählbar.",
+   "fr": "Madame Satin Blanc commande ce bijou pour un client du quartier supérieur qui souhaite rester anonyme. Le métal principal doit être le fer et la pierre principale, une pierre du silence de qualité ordinaire ou supérieure. Le type de bijou et la taille sont libres.",
+   "es": "La Señora Satén Blanco encarga esta joya para un cliente del distrito alto que desea permanecer en el anonimato. El metal principal debe ser hierro y la gema principal, una piedra del silencio de calidad común o superior. Tanto el tipo de joya como la talla son de libre elección.",
+   "ru": "Госпожа Атласная Белизна заказала украшение для клиента из Верхнего города, который не желает называть своё имя. Основной металл — железо, главный камень — камень безмолвия обычного качества или выше. Вид украшения и огранку можно выбрать свободно.",
+   "pt-BR": "A Dama Branca de Cetim encomendou uma joia para um cliente do Distrito Superior que prefere manter o anonimato. O metal principal deve ser ferro, e a pedra principal, uma Pedra do Silêncio de qualidade comum ou superior. O tipo de joia e a lapidação ficam a seu critério."
+  }
+ },
+ "大图书馆颜料师": {
+  "slug": "great-library-pigment-master",
+  "group": "委托人",
+  "ore": false,
+  "descZh": "",
+  "descs": {}
+ },
+ "莱茵霍尔德，前跛行者": {
+  "slug": "merchant-21",
+  "group": "委托人",
+  "ore": false,
+  "descZh": "",
+  "descs": {}
+ },
+ "香水大师": {
+  "slug": "master-perfumer",
+  "group": "委托人",
+  "ore": false,
+  "descZh": "自备一颗斋戒石作为主石，为香水大师订制一条项链。",
+  "descs": {
+   "en": "Supply a Lenten Stone and set it as the main stone in a necklace for the Master Perfumer.",
+   "zh-Hant": "自備一顆齋戒石作為主石，替香水大師訂製一條項鍊。",
+   "ja": "斎戒の石を自分で用意し、それを主石にして調香の名匠のためにネックレスを仕立てる。",
+   "ko": "금식석을 직접 구해 중심석으로 쓰고, 조향의 대가를 위한 목걸이를 제작한다.",
+   "de": "Besorge einen Fastenstein und fasse ihn als Hauptstein in eine Halskette für den Meisterparfümeur.",
+   "fr": "Fournissez une pierre de jeûne et sertissez-la comme pierre principale d’un collier pour le maître parfumeur.",
+   "es": "Consigue una piedra del ayuno y engástala como piedra principal en un collar para el maestro perfumista.",
+   "ru": "Раздобудьте Постный камень и вставьте его в центр ожерелья для мастера-парфюмера.",
+   "pt-BR": "Consiga uma Pedra do Jejum e use-a como pedra principal de um colar sob medida para o Mestre Perfumista."
+  }
+ },
+ "矿石收购商": {
+  "slug": "ore-buyer",
+  "group": "收购商",
+  "ore": false,
+  "descZh": "",
+  "descs": {}
+ },
+ "奥利弗，遗物收购人": {
+  "slug": "oliver-relic-buyer",
+  "group": "收购商",
+  "ore": false,
+  "descZh": "你已经把寰椎交给奥利弗，由大图书馆研究，现在只需要等待结论。",
+  "descs": {
+   "en": "You have given the atlas vertebra to Oliver for the Great Library to study. Now you need only wait for their conclusions.",
+   "zh-Hant": "你已經把寰椎交給奧利弗，由大圖書館研究，現在只需要等待結論。",
+   "ja": "環椎をオリバーに渡し、大図書館で調べてもらうことになった。あとは結果を待つだけだ。",
+   "ko": "환추를 올리버에게 넘겨 대도서관에서 연구하게 했다. 이제 결과를 기다리기만 하면 된다.",
+   "de": "Du hast Oliver den Atlaswirbel zur Untersuchung durch die Große Bibliothek übergeben. Jetzt musst du nur noch auf das Ergebnis warten.",
+   "fr": "Vous avez remis l’Atlas à Oliver pour que la Grande Bibliothèque l’étudie. Il ne reste plus qu’à attendre ses conclusions.",
+   "es": "Has entregado la Vértebra atlas a Oliver para que la estudie la Gran Biblioteca. Ahora solo queda esperar sus conclusiones.",
+   "ru": "Вы передали атлант Оливеру для изучения в Великой библиотеке. Теперь остаётся лишь ждать результатов.",
+   "pt-BR": "Você entregou o atlas a Oliver para que a Grande Biblioteca o estudasse. Agora, basta aguardar as conclusões."
+  }
+ },
+ "抱匣人": {
+  "slug": "the-case-bearer",
+  "group": "收购商",
+  "ore": false,
+  "descZh": "帮抱匣人备一块带腐化的矿石，品质需达到优良及以上，分量不能太轻。",
+  "descs": {
+   "en": "Find the Case Bearer a substantial piece of corrupted ore of Fine quality or better.",
+   "zh-Hant": "幫抱匣人準備一塊帶有腐化的礦石，品質須達到優良以上，分量不能太輕。",
+   "ja": "小箱を抱えた人のために、腐敗を帯びた鉱石をひとつ用意する。品質は優良以上で、ある程度の重さが必要。",
+   "ko": "함을 안은 사람에게 줄 부패가 깃든 광석 한 덩이를 준비하자. 품질은 우량 이상이어야 하고 무게도 너무 가벼워선 안 된다.",
+   "de": "Besorge dem Kassettenträger ein Stück verdorbenes Erz. Es darf nicht zu leicht sein und muss mindestens von guter Qualität sein.",
+   "fr": "Préparez un morceau de minerai corrompu pour le porteur de coffret. Il doit être d’un poids suffisant et de qualité excellente ou supérieure.",
+   "es": "Consigue para el portador del estuche una pieza de mineral corrompido. No debe ser demasiado ligera, y su calidad debe ser excelente o superior.",
+   "ru": "Подготовьте для Человека с ларцом кусок руды, тронутой порчей. Он должен быть достаточно тяжёлым, а его качество — хорошим или выше.",
+   "pt-BR": "Prepare para o Homem com o Estojo um pedaço de minério corrompido de qualidade boa ou superior. O pedaço precisa ter um peso razoável."
+  }
+ },
+ "威廉明娜，寰茵目录长": {
+  "slug": "wilhelmina-catalog-master-of-vasternity",
+  "group": "收购商",
+  "ore": false,
+  "descZh": "从矿石中发掘出一枚标识物·I，交给威廉明娜。",
+  "descs": {
+   "en": "Extract a Marker I from ore and bring it to Wilhelmina.",
+   "zh-Hant": "從礦石中挖出一枚標識物·I，交給威廉明娜。",
+   "ja": "鉱石から標識物・Iを一つ掘り出し、ウィルヘルミナに渡そう。",
+   "ko": "광석에서 표식물·I을 하나 발굴해 빌헬미나에게 건네자.",
+   "de": "Birg ein Markierungsobjekt · I aus dem Erz und bring es zu Wilhelmina.",
+   "fr": "Extraire un Marqueur · I du minerai et le remettre à Wilhelmine.",
+   "es": "Extrae una Baliza · I de una mena y entrégasela a Guillermina.",
+   "ru": "Извлеките из руды одну метку · I и передайте Вильгельмине.",
+   "pt-BR": "Extraia um Marcador I de um minério e entregue-o a Wilhelmina."
+  }
+ },
+ "灰衣来客": {
+  "slug": "grey-clad-visitor",
+  "group": "收购商",
+  "ore": false,
+  "descZh": "",
+  "descs": {}
+ },
+ "异象研究者": {
+  "slug": "anomaly-researcher",
+  "group": "其他客人",
+  "ore": false,
+  "descZh": "拍下二楼的侵入体，把相片带给异象研究者。",
+  "descs": {
+   "en": "Photograph the Intrusion upstairs and bring the print to the Anomaly Researcher.",
+   "zh-Hant": "拍下二樓的侵入體，把照片帶給異象研究者。",
+   "ja": "二階の貫入体を撮影し、写真を異象研究者に渡す。",
+   "ko": "2층의 침입체를 찍어 이상 연구자에게 사진을 가져가자.",
+   "de": "Fotografiere die Intrusion im Obergeschoss und bringe dem Anomalieforscher das Foto.",
+   "fr": "Photographiez l’intrusion à l’étage et apportez la photo au chercheur en anomalies.",
+   "es": "Fotografía la intrusión del piso de arriba y llévale la foto al investigador de anomalías.",
+   "ru": "Сфотографируйте Вторгшийся камень на втором этаже и покажите снимок Исследователю аномалий.",
+   "pt-BR": "Fotografe a Rocha Intrusa no segundo andar e leve a foto ao Pesquisador de Anomalias."
+  }
+ }
+}

@@ -1,0 +1,12 @@
+---
+import MerchantDetail from '../../components/MerchantDetail.astro';
+import pages from '../../data/merchant-pages.json';
+
+export function getStaticPaths() {
+	return Object.values(pages as any).map((v: any) => ({ params: { slug: v.slug } }));
+}
+
+const { slug } = Astro.params;
+---
+
+<MerchantDetail locale="zh-CN" slug={slug!} />

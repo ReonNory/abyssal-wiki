@@ -17,9 +17,8 @@ Página de dados por etapa:
 
 | Etapa | Página |
 | --- | --- |
-| Níveis de licença, minério de aposta, casca e vidro | [Minério de aposta](../ores/) |
 | Ganhos de corte, fórmula de pontuação, matriz | [Lapidação](../faceting/) |
-| 156 minerais: atributos, fontes, temperaturas | [Índice de minerais](../minerals/) |
+| 156 minerais: atributos, fontes, temperaturas | [Minerais](../minerals/) |
 | Anomalias, aderências e excrecências no minério | [Anomalias do minério](../anomalies/) |
 | Pistas do caçador e preços do catálogo | [Caçador de minerais](../hunts/) |
 | 23 relíquias com bônus e atributos | [Relíquias](../relics/) |
@@ -30,7 +29,7 @@ Página de dados por etapa:
 
 Quase toda pedra bruta vem coberta de casca; só ao abrir se vê o interior. As fontes se dividem em nove níveis de licença (Cobre → Prata → Ouro → Quartzo → Esmeralda → Safira → Rubi → Diamante → Mestre), e o minério de aposta só aparece a partir de **Ouro**.
 
-Canais: comerciantes do mercado, comerciantes por licença, casas de leilão (campo interno / externo / leilão / convite) e encomendas ao caçador. Ver [Minério de aposta](../ores/).
+Canais: comerciantes do mercado, comerciantes por licença, casas de leilão (campo interno / externo / leilão / convite) e encomendas ao caçador.
 
 ### Casca de pedra
 
