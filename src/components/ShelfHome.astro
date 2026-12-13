@@ -225,7 +225,17 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 <div class="shelf-home">
 	<header class="shelf-head">
 		<h1>{head.title}</h1>
-		<p class="tagline">{head.tagline}</p>
+		<p class="tagline">
+			<span
+				class="tagline-deco"
+				style={`--deco:url('${BASE}/icons/title-deco-left.png')`}
+				aria-hidden="true"></span>
+			<span class="tagline-text">{head.tagline}</span>
+			<span
+				class="tagline-deco"
+				style={`--deco:url('${BASE}/icons/title-deco-right.png')`}
+				aria-hidden="true"></span>
+		</p>
 	</header>
 
 	<div class="shelf">
@@ -269,8 +279,34 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		color: #c9b8a5;
 		font-size: clamp(0.9rem, 1.6vw, 1.15rem);
 		line-height: 1.9;
-		margin: 0;
+		margin: 0 0 1rem;
 		text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8);
+		/* 引言两侧挂游戏里的标题装饰（T_GCMCTitleDeco，菱形朝外） */
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: clamp(0.6rem, 1.4vw, 1.2rem);
+	}
+	.tagline-text {
+		flex: 0 1 auto;
+	}
+	/* 剪影用 mask + currentColor 上色，跟文字同色 */
+	.tagline-deco {
+		flex: 0 1 auto;
+		width: clamp(48px, 14vw, 200px);
+		aspect-ratio: 5 / 1;
+		height: auto;
+		background-color: currentColor;
+		opacity: 0.7;
+		-webkit-mask: var(--deco) center / contain no-repeat;
+		mask: var(--deco) center / contain no-repeat;
+	}
+	@media (max-width: 640px) {
+		/* 窄屏优先保文字，装饰缩到很短 */
+		.tagline-deco {
+			width: 40px;
+			opacity: 0.5;
+		}
 	}
 
 	/* 书架：书本底下压一块厚木板 */
