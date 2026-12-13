@@ -6,6 +6,35 @@
 	/* 正文与标题统一用宋体，回退链覆盖 macOS / Windows / 移动端 */
 	--sl-font: 'Source Han Serif CN', 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC',
 		'STSong', 'SimSun', serif;
+
+	/* ── 主题色改成游戏内的米黄 RGB(249, 227, 206) = #F9E3CE ──
+	   Starlight 默认是蓝色的四件套（accent / accent-low / accent-high / text-accent），
+	   站点标题、正文链接、当前页高亮、按钮和图标全靠它，所以只改这四个变量，
+	   不用逐个选择器覆盖。图标是 background-color: currentColor 画的，会自动跟随。
+	   色相取 28°（米黄的橙调），饱和度和亮度围绕 #F9E3CE 派生：
+	     accent-low  深暖褐，用作选中项/标签的背景
+	     accent      中间调，用作描边、徽标
+	     accent-high 就是游戏里那个米黄，正文链接和标题用它 */
+	--sl-color-accent-low: hsl(28, 42%, 16%);
+	--sl-color-accent: hsl(28, 72%, 62%);
+	--sl-color-accent-high: #f9e3ce;
+	--sl-color-text-accent: #f9e3ce;
+}
+
+/* 浅色主题也给一套同色相的，否则切到浅色又变回蓝的。
+   浅底上米黄看不清，所以这组反过来压暗：文字用深暖褐。 */
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(28, 60%, 88%);
+	--sl-color-accent: hsl(28, 65%, 45%);
+	--sl-color-accent-high: hsl(28, 70%, 26%);
+	--sl-color-text-accent: hsl(28, 70%, 26%);
+}
+
+/* 键盘 Tab 时出现在页首的「跳到内容」链接，默认是紫蓝色（Starlight 没走 accent 变量），
+   换成同一套米黄，免得全站只有它还是蓝的 */
+.sl-skip-link {
+	color: var(--sl-color-text-accent);
+	outline-color: var(--sl-color-text-accent);
 }
 
 /* 等宽场景（代码块、数据表里的数字）仍然保持无衬线/等宽，避免宋体数字过窄 */
