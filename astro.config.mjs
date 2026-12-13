@@ -46,6 +46,28 @@ export default defineConfig({
 				'pt-BR': { label: 'Português (BR)', lang: 'pt-BR' },
 			},
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/ReonNory' }],
+			// 字体：思源宋体（Source Han Serif），子集化后的 woff2 放在 public/fonts/
+			// @font-face 在这里注入，是为了让 URL 带上 GitHub Pages 的 base 前缀
+			customCss: ['./src/styles/custom.css'],
+			head: [
+				{
+					tag: 'link',
+					attrs: {
+						rel: 'preload',
+						href: `${SITE_BASE || ''}/fonts/SourceHanSerifCN-Regular.woff2`,
+						as: 'font',
+						type: 'font/woff2',
+						crossorigin: 'anonymous',
+					},
+				},
+				{
+					tag: 'style',
+					content: [
+						`@font-face{font-family:'Source Han Serif CN';src:url('${SITE_BASE || ''}/fonts/SourceHanSerifCN-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}`,
+						`@font-face{font-family:'Source Han Serif CN';src:url('${SITE_BASE || ''}/fonts/SourceHanSerifCN-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}`,
+					].join('\n'),
+				},
+			],
 			sidebar: [
 				{
 					label: '目录',

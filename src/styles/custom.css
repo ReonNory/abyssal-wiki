@@ -1,0 +1,24 @@
+/* 全站字体：思源宋体（Source Han Serif），与游戏内一致。
+   @font-face 定义在 astro.config.mjs 的 head 里注入，
+   因为要让字体 URL 带上 GitHub Pages 的 base 前缀。 */
+
+:root {
+	/* 正文与标题统一用宋体，回退链覆盖 macOS / Windows / 移动端 */
+	--sl-font: 'Source Han Serif CN', 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC',
+		'STSong', 'SimSun', serif;
+}
+
+/* 等宽场景（代码块、数据表里的数字）仍然保持无衬线/等宽，避免宋体数字过窄 */
+code,
+pre,
+kbd,
+samp {
+	font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo,
+		Consolas, monospace;
+}
+
+/* 数字对齐的表格列用等宽数字，宋体的 tabular 支持较弱 */
+.tabular,
+.num {
+	font-variant-numeric: tabular-nums;
+}
