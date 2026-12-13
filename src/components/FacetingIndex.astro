@@ -252,7 +252,7 @@ const TIER_COL: Record<string, string> = {
 	)}
 
 	<h2>{ui.cutsTitle(allCuts.length)}</h2>
-	<table class="cut-table">
+	<table class="cut-table" id="cut-table" data-per-page="10">
 		<thead>
 			<tr>
 				<th>{ui.cutCols.cut}</th>
@@ -276,6 +276,13 @@ const TIER_COL: Record<string, string> = {
 			))}
 		</tbody>
 	</table>
+	<nav
+		class="cut-pager"
+		id="cut-pager"
+		aria-label={ui.pager?.label ?? 'Cut table pages'}
+		data-prev={ui.pager?.prev ?? 'Prev'}
+		data-next={ui.pager?.next ?? 'Next'}
+	></nav>
 
 	<h2>{ui.matrixTitle}</h2>
 	<p class="dim small">{ui.matrixNote(maxUtil)}</p>
@@ -349,6 +356,46 @@ const TIER_COL: Record<string, string> = {
 	}
 </style>
 
+<script>
+	// 切法表分页：data-per-page 行一页，按钮在 #cut-pager 里现场生成
+	const cutTable = document.getElementById('cut-table');
+	const cutPager = document.getElementById('cut-pager');
+	if (cutTable && cutPager) {
+		const rows = [...cutTable.querySelectorAll('tbody tr')];
+		const perPage = Number(cutTable.dataset.perPage) || 10;
+		const totalPages = Math.max(1, Math.ceil(rows.length / perPage));
+		const prevText = cutPager.dataset.prev || 'Prev';
+		const nextText = cutPager.dataset.next || 'Next';
+		let page = 0;
+
+		const makeBtn = (text, onClick, disabled) => {
+			const b = document.createElement('button');
+			b.type = 'button';
+			b.className = 'pager-btn';
+			b.textContent = text;
+			b.disabled = disabled;
+			b.addEventListener('click', onClick);
+			return b;
+		};
+
+		const render = () => {
+			rows.forEach((row, i) => {
+				row.hidden = i < page * perPage || i >= (page + 1) * perPage;
+			});
+			const info = document.createElement('span');
+			info.className = 'pager-info';
+			info.textContent = `${page + 1} / ${totalPages}`;
+			cutPager.replaceChildren(
+				makeBtn(prevText, () => { page = Math.max(0, page - 1); render(); }, page === 0),
+				info,
+				makeBtn(nextText, () => { page = Math.min(totalPages - 1, page + 1); render(); }, page >= totalPages - 1),
+			);
+		};
+
+		render();
+	}
+</script>
+
 <style>
 	.lede {
 		color: var(--sl-color-gray-2);
@@ -408,6 +455,36 @@ const TIER_COL: Record<string, string> = {
 		background-color: var(--lic, currentColor);
 		-webkit-mask: var(--lic-icon) center / contain no-repeat;
 		mask: var(--lic-icon) center / contain no-repeat;
+	}
+	/* 切法表分页 */
+	.cut-pager {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		margin-block: 0.9rem 0.3rem;
+		font-size: var(--sl-text-sm);
+	}
+	.pager-btn {
+		font: inherit;
+		padding: 0.28rem 0.75rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.35rem;
+		background: transparent;
+		color: var(--sl-color-gray-2);
+		cursor: pointer;
+		transition: border-color 0.15s ease, color 0.15s ease;
+	}
+	.pager-btn:hover:not(:disabled) {
+		border-color: var(--sl-color-text-accent);
+		color: var(--sl-color-text-accent);
+	}
+	.pager-btn:disabled {
+		opacity: 0.35;
+		cursor: default;
+	}
+	.pager-info {
+		color: var(--sl-color-gray-3);
+		font-variant-numeric: tabular-nums;
 	}
 
 	.limit-list {

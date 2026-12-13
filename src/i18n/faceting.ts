@@ -31,6 +31,8 @@ export interface FacetingUI {
 	shapesTitle: string;
 	shapesNote: string;
 	note: string;
+	/** 切法表的分页按钮文案（可选，缺省用英文兜底） */
+	pager?: { prev: string; next: string; label: string };
 	/** 刻面台升级（2026-12-13 新增）。暂时只有中文，其余语言回退中文。 */
 	forge?: {
 		title: string;
@@ -100,6 +102,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		shapesTitle: '矿石形状',
 		shapesNote: '每种矿物在游戏里的实际矿石形态（重量 + 形状）。切法的利用率按这个形状查上面的矩阵。',
 		note: '数据来自社区查询工具反编译后的内置表。这是该工具收录的范围，游戏内可能还有更多切法。',
+		pager: { prev: '上一页', next: '下一页', label: '切法分页' },
 		forge: {
 			title: '宝石刻面台',
 			desc: '将原石切割为透明刻面宝石的设备。首次使用要先清理堆在台面上的废木料和零件。',
