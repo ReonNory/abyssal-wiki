@@ -27,6 +27,13 @@ MAP = [
     ('waste', 'Waste'),
 ]
 
+# 其他界面图标：文档（合着的书）与图鉴（打开带书签的书），输出到 public/icons/
+EXTRA = [
+    ('document', 'BookCover'),
+    ('codex', 'IllustrationHandbook'),
+]
+EXTRA_OUT = pathlib.Path(r'F:\wiki\public\icons')
+
 W, H = 256, 320
 SIZE = 96          # 输出边长
 PAD = 4            # 主体四周留白（相对原图）
@@ -97,3 +104,12 @@ if __name__ == '__main__':
         path = OUT / f'{slug}.png'
         icon.save(path)
         print(f'{slug:14s} <- {tex:22s} 主体 {body.size}  -> {path.name}')
+
+    EXTRA_OUT.mkdir(parents=True, exist_ok=True)
+    for slug, tex in EXTRA:
+        img = load(tex)
+        body = main_body(img)
+        icon = to_white_square(body, SIZE)
+        path = EXTRA_OUT / f'{slug}.png'
+        icon.save(path)
+        print(f'{slug:14s} <- {tex:22s} 主体 {body.size}  -> icons/{path.name}')
