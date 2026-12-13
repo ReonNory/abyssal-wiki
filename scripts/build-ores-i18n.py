@@ -71,4 +71,37 @@ VENUES = {
 
 out = {"langs": LANGS, "kinds": KINDS, "states": STATES, "venues": VENUES}
 (D / "ores-i18n.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-print("done")
+
+# ── 档位 R0–R9 与执照的对应（R1=铜执照 … R9=大师执照，由用户确认）──
+import re
+loc = json.loads((D / "localization.json").read_text(encoding="utf-8"))
+zh_index = {}
+for k, v in loc.items():
+    zh = re.sub(r"<[^>]*>", "", v.get("zh") or "").strip()
+    if zh:
+        zh_index.setdefault(zh, []).append(v)
+
+
+def lookup(text):
+    rows = zh_index.get(text)
+    if not rows:
+        return None
+    out = {}
+    for l in LANGS:
+        cands = [re.sub(r"<[^>]*>", "", r.get(l) or "").strip() for r in rows]
+        cands = [c for c in cands if c]
+        out[l] = cands[0] if cands else ""
+    return out
+
+
+LICENSES = ["铜执照", "银执照", "金执照", "水晶执照", "祖母绿执照", "蓝宝石执照", "红宝石执照", "钻石执照", "大师执照"]
+INITIAL = {"en": "Initial", "zh-Hant": "初始", "ja": "初期", "ko": "초기",
+           "de": "Anfang", "fr": "Initial", "es": "Inicial", "ru": "Начало", "pt-BR": "Inicial"}
+
+tiers = {"R0": {"zh-CN": "初始", **INITIAL}}
+for i, lic in enumerate(LICENSES, start=1):
+    tiers[f"R{i}"] = {"zh-CN": lic, **(lookup(lic) or {})}
+
+out["tiers"] = tiers
+(D / "ores-i18n.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+print("tiers:", {k: v.get("en", "") for k, v in tiers.items()})
