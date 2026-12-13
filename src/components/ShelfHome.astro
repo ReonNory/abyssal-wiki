@@ -12,20 +12,20 @@ interface Book {
 	href: string;
 	h: number; // 书脊高度，故意参差
 	w: number; // 书脊厚度
-	theme: string; // 配色
-	lede: string;
+	spine: string; // 书脊贴图（从游戏书本图集裁的书脊，见 public/books/spine-*.jpg）
+	bright: number; // 明暗微调，让复用的贴图看起来不一样
 }
 
 const BOOKS: Record<string, Book[]> = {
 	'zh-CN': [
-		{ title: '珠宝匠常识', href: '/lapidary/mineral', h: 246, w: 58, theme: 'wine', lede: '游戏图鉴的两节' },
-		{ title: '矿物', href: '/minerals', h: 228, w: 52, theme: 'sapphire', lede: '156 种矿物' },
-		{ title: '矿石异象', href: '/anomalies', h: 208, w: 46, theme: 'forest', lede: '7 项' },
-		{ title: '遗物', href: '/relics', h: 232, w: 44, theme: 'plum', lede: '23 件' },
-		{ title: '货源', href: '/merchants', h: 196, w: 54, theme: 'leather', lede: '28 位商人' },
-		{ title: '刻面加工', href: '/faceting', h: 220, w: 48, theme: 'ink', lede: '16 种切法' },
-		{ title: '矿物猎人', href: '/hunts', h: 200, w: 50, theme: 'olive', lede: '14 条线索' },
-		{ title: '成就', href: '/achievements', h: 216, w: 42, theme: 'rust', lede: '31 项' },
+		{ title: '珠宝匠常识', href: '/lapidary/mineral', h: 246, w: 58, spine: 'spine-c', bright: 1.0 },
+		{ title: '矿物', href: '/minerals', h: 228, w: 52, spine: 'spine-d', bright: 1.0 },
+		{ title: '矿石异象', href: '/anomalies', h: 208, w: 46, spine: 'spine-b', bright: 1.0 },
+		{ title: '遗物', href: '/relics', h: 232, w: 44, spine: 'spine-a', bright: 1.0 },
+		{ title: '货源', href: '/merchants', h: 196, w: 54, spine: 'spine-e', bright: 1.0 },
+		{ title: '刻面加工', href: '/faceting', h: 220, w: 48, spine: 'spine-f', bright: 0.92 },
+		{ title: '矿物猎人', href: '/hunts', h: 200, w: 50, spine: 'spine-b', bright: 1.12 },
+		{ title: '成就', href: '/achievements', h: 216, w: 42, spine: 'spine-c', bright: 1.15 },
 	],
 };
 
@@ -54,7 +54,12 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 	<div class="shelf">
 		<div class="books">
 			{books.map((b) => (
-				<a class={`book theme-${b.theme}`} href={b.href} style={`--h:${b.h}px;--w:${b.w}px`} title={b.lede}>
+				<a
+					class="book"
+					href={b.href}
+					style={`--h:${b.h}px;--w:${b.w}px;--spine:url('${BASE}/books/${b.spine}.jpg');--bright:${b.bright}`}
+					title={b.title}
+				>
 					<span class="book-cap"></span>
 					<span class="book-title">{b.title}</span>
 					<span class="book-cap"></span>
@@ -124,7 +129,7 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 			-1.2rem 0 0 -0.6rem rgba(0, 0, 0, 0.25);
 	}
 
-	/* 一本立着的书：底纹用游戏书本图集里裁下来的皮革花纹，颜色由各主题的渐变叠上去 */
+	/* 一本立着的书：书脊直接用游戏书本图集里裁下来的书脊贴图 */
 	.book {
 		position: relative;
 		display: flex;
@@ -139,14 +144,14 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		writing-mode: vertical-rl;
 		text-orientation: upright;
 		transition: transform 0.18s ease, filter 0.18s ease;
-		background-image: url('/books/leather.png'), var(--grad, linear-gradient(90deg, #4a2a2a, #5c3535));
-		background-size: 260% auto, 100% 100%;
-		background-repeat: repeat-y, no-repeat;
-		background-blend-mode: soft-light;
+		background-image: var(--spine);
+		background-size: cover;
+		background-position: center;
+		filter: brightness(var(--bright, 1));
 		box-shadow:
-			inset 2px 0 0 rgba(255, 255, 255, 0.12),
-			inset -2px 0 0 rgba(0, 0, 0, 0.35),
-			2px 0 6px rgba(0, 0, 0, 0.45);
+			inset 2px 0 0 rgba(255, 255, 255, 0.14),
+			inset -2px 0 0 rgba(0, 0, 0, 0.4),
+			2px 0 6px rgba(0, 0, 0, 0.5);
 	}
 	.book:hover {
 		transform: translateY(-10px);
@@ -172,31 +177,6 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		opacity: 0.75;
 	}
 
-	/* 书脊配色：取自游戏书本图集（T_Books02_B）里的皮革装帧 */
-	.theme-wine {
-		--grad: linear-gradient(90deg, #6d1d22 0%, #8a2830 48%, #521317 100%);
-	}
-	.theme-sapphire {
-		--grad: linear-gradient(90deg, #1d2f4d 0%, #27405f 48%, #131f33 100%);
-	}
-	.theme-forest {
-		--grad: linear-gradient(90deg, #22402f 0%, #2d5540 48%, #16281d 100%);
-	}
-	.theme-plum {
-		--grad: linear-gradient(90deg, #3f2240 0%, #523059 48%, #2a1630 100%);
-	}
-	.theme-leather {
-		--grad: linear-gradient(90deg, #6a4a2a 0%, #8a6438 48%, #4a3018 100%);
-	}
-	.theme-ink {
-		--grad: linear-gradient(90deg, #23262e 0%, #333844 48%, #171a20 100%);
-	}
-	.theme-olive {
-		--grad: linear-gradient(90deg, #454418 0%, #5d5b25 48%, #2e2d10 100%);
-	}
-	.theme-rust {
-		--grad: linear-gradient(90deg, #6b3a1c 0%, #8a4d26 48%, #4a2712 100%);
-	}
 
 	@media (max-width: 720px) {
 		.books {
