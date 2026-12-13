@@ -112,8 +112,8 @@ const auctionStateList = [...new Set(auctions.flatMap((a: any) => a.states))].jo
 				<span class="badge guess">待确认</span>
 				<span class="state-count">{stateCount.get('伪装') ?? 0} 个货源</span>
 			</div>
-			<p>只出现在赌石上（每档一个），推测是<strong>外观被伪装</strong>、更难判断里面的东西。</p>
-			<p class="dim">占位说明：未在代码里找到伪装的具体规则。</p>
+			<p>集中在<strong>容易混淆的品类</strong>上：赌石 7 个（R3–R9 每档一个）、类玉 4 个（R2–R5）、钻芯/岩芯 5 个（R5–R9 各一）、绿碧玺 1 个（R2）。</p>
+			<p class="dim">推测是「外观被伪装成别的东西」，所以只给这些本来就要靠眼力判断的货加。具体规则未在代码里找到。</p>
 		</div>
 	</div>
 
