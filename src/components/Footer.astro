@@ -46,12 +46,13 @@ const year = new Date().getFullYear();
 ---
 
 <footer class="sl-flex">
-	<p class="site-version">{text}</p>
 	<div class="meta sl-flex">
 		<EditLink />
 		<LastUpdated />
 	</div>
 	<Pagination />
+
+	<p class="site-version">{text}</p>
 
 	<div class="site-legal">
 		<p class="disclaimer">{disclaimer}</p>
@@ -88,7 +89,10 @@ const year = new Date().getFullYear();
 			gap: 1.5rem;
 		}
 		.site-version {
-			margin: 3rem 0 0;
+			/* 紧跟在那条分隔线上面（2026-12-13 用户要求：原来顶在上面太空）。
+			   负的下边距是为了抵消 footer 的 gap 和 site-legal 的 margin-top，
+			   让这行贴着分隔线，而不是悬在中间。 */
+			margin: 0 0 -2.4rem;
 			font-size: var(--sl-text-xs);
 			color: var(--sl-color-gray-3);
 		}
