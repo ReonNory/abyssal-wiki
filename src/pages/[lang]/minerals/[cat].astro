@@ -1,0 +1,16 @@
+---
+import MineralIndex from '../../../components/MineralIndex.astro';
+import { MINERAL_CATEGORIES } from '../../../data/mineral-categories.js';
+import type { LocaleKey } from '../../../i18n/minerals';
+
+export function getStaticPaths() {
+	const langs: LocaleKey[] = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+	return langs.flatMap((lang) => MINERAL_CATEGORIES.map((c) => ({ params: { lang, cat: c.slug } })));
+}
+
+const lang = Astro.params.lang as LocaleKey;
+const cat = MINERAL_CATEGORIES.find((c) => c.slug === Astro.params.cat);
+if (!cat) throw new Error(`未知的矿物大类: ${Astro.params.cat}`);
+---
+
+<MineralIndex locale={lang} category={cat.zh} />

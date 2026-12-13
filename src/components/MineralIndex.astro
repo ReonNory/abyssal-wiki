@@ -1,4 +1,4 @@
-﻿---
+---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import minerals from '../data/minerals.json';
 import i18n from '../data/minerals-i18n.json';
@@ -6,9 +6,11 @@ import { mineralsUI, type LocaleKey } from '../i18n/minerals';
 
 interface Props {
 	locale: LocaleKey;
+	/** 只看某一大类（中文名，如「贵晶」）；不传则显示全部 156 种 */
+	category?: string;
 }
 
-const { locale } = Astro.props;
+const { locale, category } = Astro.props;
 const ui = mineralsUI[locale];
 
 // 「无法打磨」有两条独立原因，页脚说明里都要讲到：
@@ -57,7 +59,17 @@ for (const m of minerals) {
 	if (!grouped.has(m.category)) grouped.set(m.category, []);
 	grouped.get(m.category)!.push(m);
 }
-const categories = CATEGORY_ORDER.filter((c) => grouped.has(c));
+const categories = CATEGORY_ORDER.filter(
+	(c) => grouped.has(c) && (!category || c === category),
+);
+
+if (category && categories.length === 0) {
+	throw new Error(`未知的矿物大类: ${category}`);
+}
+
+// 单类模式：标题用类名，隐藏分类下拉
+const pageTitle = category ? localCategory(category) : ui.title;
+const total = category ? grouped.get(category)!.length : minerals.length;
 
 const LICENSE_ORDER = ['铜执照', '银执照', '金执照', '水晶执照', '祖母绿执照', '蓝宝石执照', '红宝石执照', '钻石执照', '大师执照'];
 
@@ -82,17 +94,19 @@ function searchText(m: (typeof minerals)[number]) {
 }
 ---
 
-<StarlightPage frontmatter={{ title: ui.title, description: ui.lead }}>
-	<p class="lede">{ui.lead}</p>
+<StarlightPage frontmatter={{ title: pageTitle, description: ui.lead }}>
+	{!category && <p class="lede">{ui.lead}</p>}
 
 	<div class="mineral-toolbar">
 		<input id="mineral-search" type="search" placeholder={ui.searchPlaceholder} aria-label={ui.searchPlaceholder} />
-		<select id="mineral-category" aria-label={ui.allCategories}>
-			<option value="">{ui.allCategories}（{minerals.length}）</option>
-			{categories.map((c) => (
-				<option value={c}>{localCategory(c)}（{grouped.get(c)!.length}）</option>
-			))}
-		</select>
+		{!category && (
+			<select id="mineral-category" aria-label={ui.allCategories}>
+				<option value="">{ui.allCategories}（{minerals.length}）</option>
+				{categories.map((c) => (
+					<option value={c}>{localCategory(c)}（{grouped.get(c)!.length}）</option>
+				))}
+			</select>
+		)}
 		<span id="mineral-count" class="mineral-count"></span>
 	</div>
 
@@ -113,13 +127,23 @@ function searchText(m: (typeof minerals)[number]) {
 			</thead>
 			{categories.map((cat) => (
 				<tbody data-group={cat} id={`cat-${cat}`}>
-					<tr class="group-row">
-						<th colspan="9">
-							<span class="group-name">{localCategory(cat)}</span>
-							<span class="group-count">{grouped.get(cat)!.length} {ui.count}</span>
-							{ui.catNote[cat] && <span class="group-note">{ui.catNote[cat]}</span>}
-						</th>
-					</tr>
+					{!category && (
+						<tr class="group-row">
+							<th colspan="9">
+								<span class="group-name">{localCategory(cat)}</span>
+								<span class="group-count">{grouped.get(cat)!.length} {ui.count}</span>
+								{ui.catNote[cat] && <span class="group-note">{ui.catNote[cat]}</span>}
+							</th>
+						</tr>
+					)}
+					{category && ui.catNote[cat] && (
+						<tr class="group-row">
+							<th colspan="9">
+								<span class="group-count">{grouped.get(cat)!.length} {ui.count}</span>
+								<span class="group-note">{ui.catNote[cat]}</span>
+							</th>
+						</tr>
+					)}
 					{grouped.get(cat)!.map((m) => (
 						<tr data-category={cat} data-search={searchText(m)}>
 							<td class="sticky-col name-cell">{localName(m.name)}</td>

@@ -1,0 +1,13 @@
+---
+import MineralIndex from '../../components/MineralIndex.astro';
+import { MINERAL_CATEGORIES } from '../../data/mineral-categories.js';
+
+export function getStaticPaths() {
+	return MINERAL_CATEGORIES.map((c) => ({ params: { cat: c.slug } }));
+}
+
+const cat = MINERAL_CATEGORIES.find((c) => c.slug === Astro.params.cat);
+if (!cat) throw new Error(`未知的矿物大类: ${Astro.params.cat}`);
+---
+
+<MineralIndex locale="zh-CN" category={cat.zh} />

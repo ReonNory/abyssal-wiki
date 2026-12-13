@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import starlight from '@astrojs/starlight';
+import { MINERAL_CATEGORIES } from './src/data/mineral-categories.js';
 
 // ─────────────────────────────────────────────────────────────
 // 部署地址由环境变量控制，本地开发不用设。
@@ -91,19 +92,12 @@ export default defineConfig({
 				{
 					label: '矿物',
 					translations: { en: 'Minerals' },
-					items: [
-						{ label: '贵晶', translations: { en: 'Precious gems' }, link: '/minerals#cat-贵晶' },
-						{ label: '水晶', translations: { en: 'Quartz' }, link: '/minerals#cat-水晶' },
-						{ label: '金刚石', translations: { en: 'Diamond' }, link: '/minerals#cat-金刚石' },
-						{ label: '刚玉', translations: { en: 'Corundum' }, link: '/minerals#cat-刚玉' },
-						{ label: '类玉宝石', translations: { en: 'Jade-like' }, link: '/minerals#cat-类玉宝石' },
-						{ label: '生体组织', translations: { en: 'Organic' }, link: '/minerals#cat-生体组织' },
-						{ label: '贵金属', translations: { en: 'Noble metal' }, link: '/minerals#cat-贵金属' },
-						{ label: '贱金属', translations: { en: 'Base metal' }, link: '/minerals#cat-贱金属' },
-						{ label: '岩石', translations: { en: 'Rock' }, link: '/minerals#cat-岩石' },
-						{ label: '异质', translations: { en: 'Anomalous' }, link: '/minerals#cat-异质' },
-						{ label: '废料', translations: { en: 'Waste' }, link: '/minerals#cat-废料' },
-					],
+					// 11 个大类各自独立成页：/minerals/<slug>
+					items: MINERAL_CATEGORIES.map((c) => ({
+						label: c.zh,
+						translations: { en: c.en },
+						link: `/minerals/${c.slug}`,
+					})),
 				},
 				{
 					label: '异物',
