@@ -25,8 +25,6 @@
     "ru": "Рудная азалия",
     "pt-BR": "Azaleia do Minério"
    },
-   "group": "附着",
-   "confirmed": true,
    "descZh": "敏感的花朵，受到刺激时释放致人发狂的花粉，需要小心处理。生长有杜鹃的矿石，通常有更高的品质。",
    "descs": {
     "en": "Sensitive flowers that release madness-inducing pollen when stimulated. Handle with care. Ore with azaleas growing on it is usually of higher quality.",
@@ -38,7 +36,10 @@
     "es": "Flor sensible que libera un polen enloquecedor cuando se la estimula. Debe manipularse con cuidado. Las menas donde crecen estas azaleas suelen ser de mayor calidad.",
     "ru": "Чувствительный цветок, при раздражении выделяет сводящую с ума пыльцу, требует осторожного обращения. Руда, на которой растёт рододендрон, обычно более высокого качества.",
     "pt-BR": "Flores sensíveis que liberam um pólen capaz de causar loucura quando estimuladas. Exigem cuidado. Minérios com azaleias costumam ter qualidade mais alta."
-   }
+   },
+   "group": "附着",
+   "codex": 4,
+   "confirmed": true
   },
   {
    "zh": "矿石伞菌",
@@ -54,8 +55,6 @@
     "ru": "Рудный шляпочный гриб",
     "pt-BR": "Agárico do Minério"
    },
-   "group": "附着",
-   "confirmed": true,
    "descZh": "受到刺激时释放令人不悦的孢子，需要小心处理。生长有伞菌的矿石，通常有更高的品质。",
    "descs": {
     "en": "Releases unpleasant spores when stimulated; handle with care. Ore with agaric growth usually has higher quality.",
@@ -67,7 +66,10 @@
     "es": "Cuando se lo estimula, libera esporas desagradables. Hay que tratarlo con cuidado. Las menas donde crecen estos hongos con sombrero suelen ser de mayor calidad.",
     "ru": "При стимуляции выделяет неприятные споры, требует осторожного обращения. Руда, на которой растут грибы, обычно более высокого качества.",
     "pt-BR": "Libera esporos desagradáveis quando estimulado; exige cuidado. Minérios com agáricos costumam ter qualidade mais alta."
-   }
+   },
+   "group": "附着",
+   "codex": 5,
+   "confirmed": true
   },
   {
    "zh": "地下河藤壶",
@@ -83,8 +85,6 @@
     "ru": "Усоногий рак подземной реки",
     "pt-BR": "Craca do Rio Subterrâneo"
    },
-   "group": "附着",
-   "confirmed": true,
    "descZh": "长期浸泡在地下河水中的矿石容易附着这种藤壶，质地异常坚硬，建议先用锤子将其敲松，再以钳子拔除。",
    "descs": {
     "en": "Ores long soaked in underground river water are prone to this barnacle attachment. It is exceptionally hard; it is recommended to first loosen it with a hammer, then remove it with pliers.",
@@ -96,7 +96,10 @@
     "es": "Los minerales sumergidos durante mucho tiempo en el agua del río subterráneo tienden a adherirse a estos percebes, que son excepcionalmente duros. Se recomienda aflojarlos primero con un martillo y luego extraerlos con unas pinzas.",
     "ru": "Руда, долгое время погружённая в подземную реку, легко обрастает этими усоногими рачками. Они чрезвычайно твёрдые, поэтому рекомендуется сначала разрыхлить их молотком, а затем удалить плоскогубцами.",
     "pt-BR": "Essas cracas costumam se fixar em minérios que passam muito tempo submersos em rios subterrâneos. São excepcionalmente duras; recomenda-se soltá-las com um martelo antes de arrancá-las com um alicate."
-   }
+   },
+   "group": "附着",
+   "codex": 6,
+   "confirmed": true
   },
   {
    "zh": "封印桩",
@@ -112,8 +115,6 @@
     "ru": "Запечатывающий штырь",
     "pt-BR": "Estaca de Selamento"
    },
-   "group": "附着",
-   "confirmed": true,
    "descZh": "恒定与静滞是“铅”的契语。这种封印桩能抑制矿石中的某些异常活动。",
    "descs": {
     "en": "Constancy and stasis are the covenant words of “lead”. This Seal Stake can suppress certain abnormal activities within ore.",
@@ -125,45 +126,70 @@
     "es": "La constancia y la inmovilidad son las palabras del pacto del «plomo». Esta estaca de sellado puede inhibir ciertas actividades anómalas en la mena.",
     "ru": "Постоянство и неподвижность — таков завет «Свинца». Этот запечатывающий штырь подавляет некоторые аномальные процессы в руде.",
     "pt-BR": "Constância e estase são as palavras do pacto do \"chumbo\". Esta estaca pode suprimir certas atividades anormais no interior do minério."
-   }
+   },
+   "group": "附着",
+   "codex": 7,
+   "confirmed": true
   },
   {
-   "zh": "地桩赘生物",
-   "en": "Stake Excrescence",
+   "zh": "眼",
+   "en": "Eye",
    "names": {
-    "en": "Stake Excrescence",
-    "zh-Hant": "地樁贅生物",
-    "ja": "杭増殖物",
-    "ko": "말뚝 증식체",
-    "de": "Erdspießwucherung",
-    "fr": "Excroissance de piquet",
-    "es": "Excrecencia de estaca",
-    "ru": "Земляной нарост",
-    "pt-BR": "Excrescência em Estaca"
+    "en": "Eye",
+    "zh-Hant": "眼",
+    "ja": "目",
+    "ko": "눈",
+    "de": "Auge",
+    "fr": "Œil",
+    "es": "Ojo",
+    "ru": "Глаз",
+    "pt-BR": "Olho"
    },
-   "group": "赘生",
-   "confirmed": false,
-   "descZh": "",
-   "descs": {}
+   "descZh": "对视是一种古老的交流，人与人，人与兽，兽与兽。失忆热据信也在对视中传播。",
+   "descs": {
+    "en": "Eye contact is an ancient form of communication, human to human, human to beast, and beast to beast. Lethe Fever is believed to spread through it, too.",
+    "zh-Hant": "對視是一種古老的交流，人與人，人與獸，獸與獸。失憶熱據信也在對視中傳播。",
+    "ja": "目を合わせるのは、古くからの意思疎通の手段だ。人と人、人と獣、獣と獣。記憶喪失熱も、視線を交わすことで伝わるとされる。",
+    "ko": "눈을 마주치는 것은 오래된 소통 방식이다. 사람과 사람, 사람과 짐승, 짐승과 짐승 사이에서. 실열병도 눈맞춤으로 전염된다고 여겨진다.",
+    "de": "Blickkontakt ist eine uralte Form der Verständigung: zwischen Menschen, zwischen Mensch und Tier, zwischen Tieren. Auch das Amnesiefieber soll durch Blickkontakt übertragen werden.",
+    "fr": "Se regarder dans les yeux est une forme ancienne de communication, entre humains, entre humains et animaux, ou entre animaux. On pense que la fièvre amnésique se transmet aussi par le regard.",
+    "es": "Mirarse a los ojos es una antigua forma de comunicación: entre personas, entre personas y animales, entre animales. Se cree que la fiebre amnésica también se transmite al cruzar miradas.",
+    "ru": "Встреча взглядов — древний способ общения: человек с человеком, человек со зверем, зверь со зверем. Считается, что амнезическая лихорадка тоже передаётся при встрече взглядов.",
+    "pt-BR": "Olhar nos olhos é uma forma antiga de comunicação: entre pessoas, entre pessoas e animais, e entre animais. Acredita-se que a Febre do Esquecimento também se espalhe assim."
+   },
+   "group": "器官",
+   "codex": 1,
+   "confirmed": true
   },
   {
-   "zh": "尖刺赘生物",
-   "en": "Spined Excrescence",
+   "zh": "心脏",
+   "en": "Heart",
    "names": {
-    "en": "Spined Excrescence",
-    "zh-Hant": "尖刺贅生物",
-    "ja": "棘状増殖物",
-    "ko": "가시 증식물",
-    "de": "Stachelwucherung",
-    "fr": "Excroissance épineuse",
-    "es": "Excrecencia espinosa",
-    "ru": "Шипастый нарост",
-    "pt-BR": "Excrescência Espinhosa"
+    "en": "Heart",
+    "zh-Hant": "心臟",
+    "ja": "心臓",
+    "ko": "심장",
+    "de": "Herz",
+    "fr": "Cœur",
+    "es": "Corazón",
+    "ru": "Сердце",
+    "pt-BR": "Coração"
    },
-   "group": "赘生",
-   "confirmed": false,
-   "descZh": "",
-   "descs": {}
+   "descZh": "器官类型异象，一般认为没有直接危害。",
+   "descs": {
+    "en": "An organ-type anomaly, generally considered harmless.",
+    "zh-Hant": "器官類型異象，一般認為沒有直接危害。",
+    "ja": "器官型の異象。一般には直接的な害はないとされる。",
+    "ko": "장기형 이상 현상. 보통 직접적인 해는 없다고 여겨진다.",
+    "de": "Eine organartige Anomalie, die allgemein als ungefährlich gilt.",
+    "fr": "Anomalie de type « organe », généralement considérée comme ne présentant aucun danger direct.",
+    "es": "Anomalía de tipo órgano. Por lo general se considera que no entraña un peligro directo.",
+    "ru": "Аномалия органного типа, обычно считается безвредной.",
+    "pt-BR": "Uma anomalia do tipo órgão, geralmente considerada inofensiva."
+   },
+   "group": "器官",
+   "codex": 2,
+   "confirmed": true
   },
   {
    "zh": "放电赘生物",
@@ -179,10 +205,81 @@
     "ru": "Разрядный нарост",
     "pt-BR": "Excrescência Elétrica"
    },
+   "descZh": "周期性放电的矿石赘生物，需看好时机处理。",
+   "descs": {
+    "en": "An ore overgrowth that discharges electricity periodically; requires careful timing to handle.",
+    "zh-Hant": "週期性放電的礦石贅生物，需看好時機處理。",
+    "ja": "周期的に放電する、鉱石のこぶ。放電の間合いを見計らって処理すること。",
+    "ko": "주기적으로 방전하는 광석 증식물로, 타이밍을 잘 맞춰 처리해야 한다.",
+    "de": "Ein Auswuchs am Erz, der sich in regelmäßigen Abständen elektrisch entlädt. Bei der Bearbeitung kommt es auf den richtigen Zeitpunkt an.",
+    "fr": "Excroissance minérale qui émet périodiquement des décharges électriques. Il faut choisir le bon moment pour la traiter.",
+    "es": "Excrecencia mineral que descarga electricidad periódicamente; hay que tratarla en el momento adecuado.",
+    "ru": "Периодически разряжающийся рудный нарост, требует обработки в подходящий момент.",
+    "pt-BR": "Uma excrescência do minério que libera descargas elétricas periodicamente. É preciso escolher bem o momento de lidar com ela."
+   },
    "group": "赘生",
-   "confirmed": false,
-   "descZh": "",
-   "descs": {}
+   "codex": 3,
+   "confirmed": true
+  },
+  {
+   "zh": "尖刺赘生物",
+   "en": "Spined Excrescence",
+   "names": {
+    "en": "Spined Excrescence",
+    "zh-Hant": "尖刺贅生物",
+    "ja": "棘状増殖物",
+    "ko": "가시 증식물",
+    "de": "Stachelwucherung",
+    "fr": "Excroissance épineuse",
+    "es": "Excrecencia espinosa",
+    "ru": "Шипастый нарост",
+    "pt-BR": "Excrescência Espinhosa"
+   },
+   "descZh": "尖刺状的矿石赘生物，使用物理性工具进行处理时，易降低工具耐久。",
+   "descs": {
+    "en": "A spike-shaped ore overgrowth. Using physical tools to handle it tends to reduce tool durability.",
+    "zh-Hant": "尖刺狀的礦石贅生物，使用物理性工具進行處理時，易降低工具耐久。",
+    "ja": "尖った形状の鉱石増殖物。物理的な工具で処理すると、工具の耐久度が低下しやすい。",
+    "ko": "가시 모양의 광석 증식물로, 물리적 도구로 처리할 경우 도구 내구도가 쉽게 감소한다.",
+    "de": "Stachelartige Erzwucherung, bei Verarbeitung mit physischen Werkzeugen verringert sich deren Haltbarkeit.",
+    "fr": "Excroissance minérale en forme de pique, l'utilisation d'outils physiques pour la traiter réduit facilement leur durabilité.",
+    "es": "Excrecencia mineral con púas; al manipularla con herramientas físicas, reduce fácilmente la durabilidad de estas.",
+    "ru": "Шиповидный рудный нарост, при обработке физическими инструментами снижает их прочность.",
+    "pt-BR": "Uma excrescência do minério em forma de espinho. Tratá-la com ferramentas físicas costuma consumir mais durabilidade."
+   },
+   "group": "赘生",
+   "codex": null,
+   "confirmed": true
+  },
+  {
+   "zh": "地桩赘生物",
+   "en": "Stake Excrescence",
+   "names": {
+    "en": "Stake Excrescence",
+    "zh-Hant": "地樁贅生物",
+    "ja": "地杭の増生物",
+    "ko": "말뚝 증식체",
+    "de": "Pfahlwucherung",
+    "fr": "Excroissance de piquet",
+    "es": "Excrecencia de estaca",
+    "ru": "Нарост земного столпа",
+    "pt-BR": "Excrescência em Estaca"
+   },
+   "descZh": "坚固的矿石赘生物，通常处于休眠状态。",
+   "descs": {
+    "en": "A sturdy ore overgrowth, usually in a dormant state.",
+    "zh-Hant": "堅固的礦石贅生物，通常處於休眠狀態。",
+    "ja": "頑丈な鉱石増殖物。通常は休眠状態にある。",
+    "ko": "견고한 광석 증식체로, 일반적으로 휴면 상태에 있다.",
+    "de": "Eine feste Erzwucherung, die meist in einem Ruhezustand verharrt.",
+    "fr": "Excroissance minérale solide, généralement en état de dormance.",
+    "es": "Excrecencia mineral sólida, generalmente en estado latente.",
+    "ru": "Прочный рудный нарост, обычно находящийся в спящем состоянии.",
+    "pt-BR": "Uma excrescência resistente do minério, geralmente adormecida."
+   },
+   "group": "赘生",
+   "codex": null,
+   "confirmed": true
   },
   {
    "zh": "电流赘生物",
@@ -198,10 +295,11 @@
     "ru": "Электрический нарост",
     "pt-BR": "Excrescência Galvânica"
    },
-   "group": "赘生",
-   "confirmed": false,
    "descZh": "",
-   "descs": {}
+   "descs": {},
+   "group": "赘生",
+   "codex": null,
+   "confirmed": true
   }
  ]
 }

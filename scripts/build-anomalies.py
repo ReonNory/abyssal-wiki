@@ -1,72 +1,98 @@
-"""矿石异象数据：名称（游戏官方十语）+ 描述。
-候选来自图鉴截图 + 本地化搜索 + 游戏资源目录（Anomaly_SurfaceAttach 等）。
-未解锁的部分无法确认，数据里保留但标记。"""
-import json
-import re
-from pathlib import Path
+# -*- coding: utf-8 -*-
+"""重建 src/data/anomalies.json
 
-D = Path(r"F:\wiki\src\data")
-LANGS = ["en", "zh-Hant", "ja", "ko", "de", "fr", "es", "ru", "pt-BR"]
+依据 2026-12-13 对 DT_CodexItems 的解析结果：
+图鉴「矿石异象」实际只有 7 项（Anomaly_Ore_ 前缀），顺序为
+眼 / 心脏 / 放电赘生物 / 矿石杜鹃 / 矿石伞菌 / 地下河藤壶 / 封印桩。
+尖刺、地桩、电流三条的 RowName 是 OB_ 前缀或不存在于图鉴表，图鉴不登记。
+"""
+import csv, json, io, os
 
-loc = json.loads((D / "localization.json").read_text(encoding="utf-8"))
+ROOT = r'F:\wiki'
+LOC = os.path.join(ROOT, '.tools', 'locres')
+OUT = os.path.join(ROOT, 'src', 'data', 'anomalies.json')
+
+LANGS = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR']
+ALL = ['zh'] + LANGS
+
+# 读取本地化：{lang: {guid: text}}
+loc = {}
+for L in ALL:
+    m = {}
+    with open(os.path.join(LOC, f'{L}.csv'), encoding='utf-8-sig', newline='') as f:
+        r = csv.reader(f)
+        next(r)
+        for row in r:
+            if len(row) >= 2 and row[0].startswith('/'):
+                m[row[0][1:]] = row[1]
+    loc[L] = m
 
 
-def clean(s):
-    return re.sub(r"<[^>]*>", "", s or "").strip()
+def texts(guid):
+    """返回 {lang: text}"""
+    if guid is None:
+        return {}
+    d = {}
+    for L in ALL:
+        v = loc[L].get(guid)
+        if v:
+            d[L] = v
+    return d
 
 
-def zh(v):
-    return clean(v.get("zh"))
-
-
-def en(v):
-    return clean(v.get("en"))
-
-
-# 图鉴里已确认的 + 资源目录里存在的同类
-CANDIDATES = [
-    {"zh": "矿石杜鹃", "kw": "杜鹃", "group": "附着", "confirmed": True},
-    {"zh": "矿石伞菌", "kw": "伞菌", "group": "附着", "confirmed": True},
-    {"zh": "地下河藤壶", "kw": "藤壶", "group": "附着", "confirmed": True},
-    {"zh": "封印桩", "kw": "封印桩", "group": "附着", "confirmed": True},
-    {"zh": "地桩赘生物", "kw": "地桩赘生物", "group": "赘生", "confirmed": False},
-    {"zh": "尖刺赘生物", "kw": "尖刺赘生物", "group": "赘生", "confirmed": False},
-    {"zh": "放电赘生物", "kw": "放电赘生物", "group": "赘生", "confirmed": False},
-    {"zh": "电流赘生物", "kw": "电流赘生物", "group": "赘生", "confirmed": False},
+# (group, codex序号, 名称GUID, 描述GUID)
+SPEC = [
+    ('附着', 4, '677C844E465C51B350D946BA043B7CBF', 'F976FE9A4D8AA3693F7F068E3045866F'),  # 矿石杜鹃
+    ('附着', 5, 'AD952ADE4C26335F930A508BA1B543C0', 'FF67DFD2439213D5862253A72D9F68E3'),  # 矿石伞菌
+    ('附着', 6, 'B89619BC45927B465FF4958F908785F6', '974DF52C4182693FF7E7BB9DB698D769'),  # 地下河藤壶
+    ('附着', 7, '0E9CD5D16AC4486599D6BC98DBEAEEC7', '14BD476782EA4E7DBAEB67564F9851F2'),  # 封印桩
+    ('器官', 1, '4FB9E0E140EF184A3A932083867DCC65', '55C0DE114BA8932DA2E0FC9AC15CC38B'),  # 眼
+    ('器官', 2, '235BB2C144DCC648CAEA398E892ABA5C', 'C661DEAF48C873DDF8202D8AEEB0B1BD'),  # 心脏
+    ('赘生', 3, '0C27F91148ACD0453ADB399B53664A03', '213F1472474F0E82C5E0159D63D59402'),  # 放电赘生物
+    ('赘生', None, '2C1A025C435876F9BC7C62B936B50DA4', 'F510408B467D027692AC42989E4FE62E'),  # 尖刺赘生物
+    ('赘生', None, '8B4AABBF465D34E3F4D51FA8DFABFB0B', 'C88FCE82455B04A81D617A92FBDF833F'),  # 地桩赘生物
+    ('赘生', None, 'F4F49B8643903069381DEDA861C08688', None),                              # 电流赘生物
 ]
 
-rows = []
-for c in CANDIDATES:
-    hit = [v for v in loc.values() if zh(v) == c["zh"]]
-    names = {}
-    if hit:
-        for l in LANGS:
-            names[l] = clean(hit[0].get(l))
-    # 描述：找提到关键词的长句（优先含「通常有更高品质」「附着」「抑制」等描述性措辞）
-    desc = ""
-    descs = {}
-    for v in loc.values():
-        z = zh(v)
-        if len(z) > 15 and c["kw"] in z:
-            desc = z
-            for l in LANGS:
-                descs[l] = clean(v.get(l))
-            break
-    rows.append({
-        "zh": c["zh"],
-        "en": names.get("en", ""),
-        "names": names,
-        "group": c["group"],
-        "confirmed": c["confirmed"],
-        "descZh": desc,
-        "descs": descs,
-    })
+old = json.load(open(OUT, encoding='utf-8'))
+old_by_zh = {it['zh']: it for it in old['items']}
 
-out = {"langs": LANGS, "items": rows}
-(D / "anomalies.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+items = []
+for group, codex, ng, dg in SPEC:
+    n = texts(ng)
+    d = texts(dg)
+    zh = n.get('zh') or '?'
+    prev = old_by_zh.get(zh)
 
-rep = [f"条目: {len(rows)}"]
-for r in rows:
-    rep.append(f"  {r['zh']:<10} {r['en']:<24} 描述:{'有' if r['descZh'] else '无'}  已确认:{r['confirmed']}")
-Path(r"F:\wiki\_anom_rep.txt").write_text("\n".join(rep), encoding="utf-8")
-print("done")
+    item = {
+        'zh': zh,
+        'en': n.get('en', ''),
+        'names': {L: n[L] for L in LANGS if L in n},
+    }
+    if not item['names']:
+        raise SystemExit(f'缺少 {zh} 的名称翻译')
+    if prev and prev.get('descZh'):
+        # 已有条目的名称与描述保持原样（已核对过的内容不动）
+        item['names'] = prev['names']
+        item['en'] = prev['en']
+        item['descZh'] = prev['descZh']
+        item['descs'] = prev.get('descs', {})
+    else:
+        item['descZh'] = d.get('zh', '')
+        item['descs'] = {L: d[L] for L in LANGS if L in d}
+        if dg and not item['descZh']:
+            raise SystemExit(f'缺少 {zh} 的描述原文')
+
+    item['group'] = group
+    item['codex'] = codex
+    item['confirmed'] = True
+    items.append(item)
+
+doc = {'langs': LANGS, 'items': items}
+with open(OUT, 'w', encoding='utf-8', newline='\n') as f:
+    json.dump(doc, f, ensure_ascii=False, indent=1)
+    f.write('\n')
+
+print(f'写入 {OUT}')
+for it in items:
+    print(f"  [{it['group']}] codex={it['codex']}  {it['zh']} / {it['en']}  desc={bool(it['descZh'])}")
