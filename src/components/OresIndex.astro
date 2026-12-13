@@ -132,40 +132,6 @@ function fmtId(raw: string) {
 		})}
 	</div>
 
-	<h2>{ui.specialTitle}</h2>
-	<p class="dim small">{ui.specialNote}</p>
-	<div class="special-list">
-		{specials.map((r: any) => <span class="special-chip">{fmtId(r.raw)}</span>)}
-	</div>
-
-	<details class="all-block">
-		<summary>{ui.allToggle(parsed.length)}</summary>
-		<table class="all-table">
-			<thead>
-				<tr>
-					<th>{ui.allCols.tier}</th>
-					<th>{ui.allCols.kind}</th>
-					<th>{ui.allCols.venue}</th>
-					<th>{ui.allCols.state}</th>
-					<th class="center">{ui.allCols.special}</th>
-					<th>{ui.allCols.raw}</th>
-				</tr>
-			</thead>
-			<tbody>
-				{parsed.map((r: any) => (
-					<tr>
-						<td class="tier" title={r.tier}>{tierLic(r.tier) || r.tier}</td>
-						<td>{r.kind ? tr('kinds', r.kind) : '—'}</td>
-						<td>{r.venue ? tr('venues', r.venue) : '—'}</td>
-						<td>{(r.states ?? []).length ? (r.states as string[]).map((s) => tr('states', s)).join(' / ') : '—'}</td>
-						<td class="center">{r.special ? '●' : ''}</td>
-						<td class="raw">{r.raw}</td>
-					</tr>
-				))}
-			</tbody>
-		</table>
-	</details>
-
 	<p class="source-note">{ui.note}</p>
 </StarlightPage>
 
@@ -237,21 +203,7 @@ function fmtId(raw: string) {
 	.tier-bar-fill { height: 100%; background: linear-gradient(90deg, #3b62c0, #8fd0f0); }
 	.tier-num { text-align: right; color: var(--sl-color-gray-3); font-variant-numeric: tabular-nums; }
 
-	.special-list { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-block: 0.6rem; }
-	.special-chip { font-size: 0.72rem; padding: 0.1rem 0.5rem; border-radius: 0.25rem; background: #a06fd626; color: #c9a3f0; }
 
-	.all-block { margin-block: 1.5rem 0; }
-	.all-block summary { cursor: pointer; color: var(--sl-color-accent-high); font-size: var(--sl-text-sm); }
-	.all-table { width: 100%; border-collapse: collapse; font-size: 0.75rem; margin-block: 0.5rem; }
-	.all-table th {
-		text-align: left;
-		padding: 0.35rem 0.5rem;
-		border-bottom: 1px solid var(--sl-color-gray-5);
-		background: var(--sl-color-bg-nav);
-		white-space: nowrap;
-	}
-	.all-table td { padding: 0.25rem 0.5rem; border-bottom: 1px solid var(--sl-color-gray-6); white-space: nowrap; }
-	.raw { color: var(--sl-color-gray-3); font-size: 0.7rem; }
 
 	.source-note {
 		margin-top: 2rem;
