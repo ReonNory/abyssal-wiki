@@ -13,19 +13,19 @@ interface Book {
 	h: number; // 书脊高度，故意参差
 	w: number; // 书脊厚度
 	spine: string; // 书脊贴图（从游戏书本图集裁的书脊，见 public/books/spine-*.jpg）
-	bright: number; // 明暗微调，让复用的贴图看起来不一样
+	dark: number; // 背景暗层不透明度，值越大越暗（也用来区分复用的贴图）
 }
 
 const BOOKS: Record<string, Book[]> = {
 	'zh-CN': [
-		{ title: '珠宝匠常识', href: '/lapidary/mineral', h: 246, w: 58, spine: 'spine-c', bright: 1.0 },
-		{ title: '矿物', href: '/minerals', h: 228, w: 52, spine: 'spine-d', bright: 1.0 },
-		{ title: '矿石异象', href: '/anomalies', h: 208, w: 46, spine: 'spine-b', bright: 1.0 },
-		{ title: '遗物', href: '/relics', h: 232, w: 44, spine: 'spine-a', bright: 1.0 },
-		{ title: '货源', href: '/merchants', h: 196, w: 54, spine: 'spine-e', bright: 1.0 },
-		{ title: '刻面加工', href: '/faceting', h: 220, w: 48, spine: 'spine-f', bright: 0.92 },
-		{ title: '矿物猎人', href: '/hunts', h: 200, w: 50, spine: 'spine-b', bright: 1.12 },
-		{ title: '成就', href: '/achievements', h: 216, w: 42, spine: 'spine-c', bright: 1.15 },
+		{ title: '珠宝匠常识', href: '/lapidary/mineral', h: 246, w: 58, spine: 'spine-c', dark: 0.3 },
+		{ title: '矿物', href: '/minerals', h: 228, w: 52, spine: 'spine-d', dark: 0.3 },
+		{ title: '矿石异象', href: '/anomalies', h: 208, w: 46, spine: 'spine-b', dark: 0.3 },
+		{ title: '遗物', href: '/relics', h: 232, w: 44, spine: 'spine-a', dark: 0.3 },
+		{ title: '货源', href: '/merchants', h: 196, w: 54, spine: 'spine-e', dark: 0.3 },
+		{ title: '刻面加工', href: '/faceting', h: 220, w: 48, spine: 'spine-f', dark: 0.26 },
+		{ title: '矿物猎人', href: '/hunts', h: 200, w: 50, spine: 'spine-b', dark: 0.38 },
+		{ title: '成就', href: '/achievements', h: 216, w: 42, spine: 'spine-c', dark: 0.23 },
 	],
 };
 
@@ -57,7 +57,7 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 				<a
 					class="book"
 					href={b.href}
-					style={`--h:${b.h}px;--w:${b.w}px;--spine:url('${BASE}/books/${b.spine}.jpg');--bright:${b.bright}`}
+					style={`--h:${b.h}px;--w:${b.w}px;--spine:url('${BASE}/books/${b.spine}.jpg');--dark:${b.dark}`}
 					title={b.title}
 				>
 					<span class="book-cap"></span>
@@ -147,22 +147,38 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		background-image: var(--spine);
 		background-size: cover;
 		background-position: center;
-		filter: brightness(calc(var(--bright, 1) * 0.7));
 		box-shadow:
 			inset 2px 0 0 rgba(255, 255, 255, 0.14),
 			inset -2px 0 0 rgba(0, 0, 0, 0.4),
 			2px 0 6px rgba(0, 0, 0, 0.5);
+	}
+	/* 压暗只作用于背景：用一层暗色覆盖，而不是 filter——
+	   filter 会把整本书（包括文字）一起压暗 */
+	.book::before {
+		content: '';
+		position: absolute;
+		inset: 0;
+		border-radius: inherit;
+		background: rgba(0, 0, 0, var(--dark, 0.3));
+		pointer-events: none;
+	}
+	.book-title,
+	.book-cap {
+		position: relative;
+		z-index: 1;
 	}
 	.book:hover {
 		transform: translateY(-10px);
 		filter: brightness(1.18);
 	}
 	.book-title {
-		color: #f0dfc4;
-		font-size: 1rem;
+		color: #f8eeda;
+		font-size: 1.2rem;
 		font-weight: 700;
-		letter-spacing: 0.16em;
-		text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+		letter-spacing: 0.14em;
+		text-shadow:
+			0 2px 6px rgba(0, 0, 0, 0.95),
+			0 0 14px rgba(0, 0, 0, 0.75);
 	}
 	.book-lede {
 		color: rgba(240, 223, 196, 0.55);
