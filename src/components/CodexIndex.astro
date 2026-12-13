@@ -110,14 +110,17 @@ const pageTitle = section
 		padding-bottom: 0.4rem;
 		border-bottom: 1px solid var(--sl-color-gray-6);
 	}
+	/* 用多列流式排版，而不是网格：网格按行对齐，某个词条特别长时会把同行的
+	   另外两格往下撑开一大块空白。多列布局里各列独立流动。 */
 	.entries {
-		display: grid;
-		gap: 1.3rem 2.2rem;
-		grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr));
-		align-items: start;
+		columns: 24rem;
+		column-gap: 2.2rem;
 	}
-	/* Starlight 会给「非第一个」的块加 margin-top，网格里会导致同一行高低错开 */
-	.entries > * { margin-block: 0; }
+	/* Starlight 会给「非第一个」的块加 margin-top，清掉 */
+	.entries > .entry {
+		break-inside: avoid;
+		margin: 0 0 1.4rem;
+	}
 	.entry {
 		border-left: 2px solid var(--sl-color-gray-6);
 		padding-left: 0.9rem;
