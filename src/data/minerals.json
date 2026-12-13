@@ -60,10 +60,10 @@
     "玉石商人|金执照"
    ]
   },
-  "special": [
+  "special": [],
+  "commission": [
    "【委托】香水大师"
   ],
-  "commission": [],
   "tempChanges": [
    "1000°F：分解"
   ],
@@ -2376,10 +2376,10 @@
     "神秘商人|大师执照"
    ]
   },
-  "special": [
+  "special": [],
+  "commission": [
    "【委托】大图书馆颜料师"
   ],
-  "commission": [],
   "tempChanges": [],
   "locName": "DT_MineralMaterial/BlueChromavore_Name"
  },

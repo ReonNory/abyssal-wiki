@@ -51,6 +51,16 @@ def alias(s):
     return s
 
 
+def split_special_and_commission(special: list, commission: list):
+    """表格把「【委托】香水大师」这类混在特殊来源里，它其实是 NPC 需要这种矿，
+    不是获取途径。这类条目归到 commission。"""
+    moved = [s for s in special if s.startswith("【委托】")]
+    if moved:
+        special = [s for s in special if not s.startswith("【委托】")]
+        commission = moved + commission
+    return special, commission
+
+
 for ws in wb.worksheets:
     current_category = ""
     for row in ws.iter_rows(values_only=True):
@@ -68,6 +78,11 @@ for ws in wb.worksheets:
             if vals:
                 sources[lic] = [alias(v) for v in vals]
 
+        special, commission = split_special_and_commission(
+            [alias(v) for v in split_lines(cell(row, 17))],
+            [alias(v) for v in split_lines(cell(row, 18))],
+        )
+
         records.append({
             "sheet": ws.title,
             "category": current_category,
@@ -80,8 +95,8 @@ for ws in wb.worksheets:
             "color": cell(row, 6),
             "effect": cell(row, 7),
             "sources": sources,
-            "special": [alias(v) for v in split_lines(cell(row, 17))],
-            "commission": [alias(v) for v in split_lines(cell(row, 18))],
+            "special": special,
+            "commission": commission,
             "tempChanges": split_lines(cell(row, 19)),
         })
 

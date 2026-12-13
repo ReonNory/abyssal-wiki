@@ -141,13 +141,14 @@ function searchText(m: (typeof minerals)[number]) {
 					<th>{ui.cols.effect}</th>
 					<th>{ui.cols.temp}</th>
 					<th>{ui.cols.sources}</th>
+					<th>{ui.cols.commission}</th>
 				</tr>
 			</thead>
 			{categories.map((cat) => (
 				<tbody data-group={cat} id={`cat-${cat}`}>
 					{!category && (
 						<tr class="group-row">
-							<th colspan="9">
+							<th colspan="10">
 								{iconOf(cat) && <img class="group-icon" src={iconOf(cat)!} alt="" width="22" height="22" />}
 								<span class="group-name">{localCategory(cat)}</span>
 								<span class="group-count">{grouped.get(cat)!.length} {ui.count}</span>
@@ -176,6 +177,9 @@ function searchText(m: (typeof minerals)[number]) {
 									</div>
 								))}
 								{m.special.map((s) => <div class="special">{s}</div>)}
+							</td>
+							{/* 【委托】不是获取途径，是 NPC 需要这种矿物，单列 */}
+							<td class="commission-cell">
 								{m.commission.map((s) => <div class="commission">{s}</div>)}
 							</td>
 						</tr>
@@ -359,11 +363,18 @@ function searchText(m: (typeof minerals)[number]) {
 	}
 	/* 获取途径是玩家最关心的信息，给足宽度，不参与压缩 */
 	.src-cell {
-		min-width: 28rem;
+		min-width: 26rem;
 		font-size: 0.75rem;
 		color: var(--sl-color-gray-2);
 	}
 	.src-cell div + div { margin-top: 0.1rem; }
+	/* 【委托】：NPC 需要这种矿物，与获取途径分开 */
+	.commission-cell {
+		min-width: 12rem;
+		font-size: 0.75rem;
+		color: var(--sl-color-gray-2);
+	}
+	.commission-cell div + div { margin-top: 0.1rem; }
 	.lic {
 		display: inline-block;
 		padding: 0 0.35em;

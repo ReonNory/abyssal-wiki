@@ -37,6 +37,7 @@ export interface MineralsUI {
 		effect: string;
 		temp: string;
 		sources: string;
+		commission: string;
 	};
 	kind: string;
 	count: string;
@@ -69,7 +70,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: '名称', en: '英文名', category: '类别', grade: '等级',
 			hard: '硬', tough: '韧', price: '单价', color: '显色',
-			effect: '刻面宝石效果', temp: '温度变化', sources: '获取途径（按执照）',
+			effect: '刻面宝石效果', temp: '温度变化', sources: '获取途径（按执照）', commission: '委托',
 		},
 		kind: '种',
 		count: '种',
@@ -98,7 +99,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: 'Name', en: 'English', category: 'Category', grade: 'Grade',
 			hard: 'Hard', tough: 'Tough', price: 'Unit price', color: 'Color',
-			effect: 'Facet effect', temp: 'Temperature', sources: 'Sources (by license)',
+			effect: 'Facet effect', temp: 'Temperature', sources: 'Sources (by license)', commission: 'Commissions',
 		},
 		kind: '',
 		count: 'entries',
@@ -127,7 +128,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: '名稱', en: '英文名', category: '類別', grade: '等級',
 			hard: '硬度', tough: '韌度', price: '單價', color: '顯色',
-			effect: '刻面寶石效果', temp: '溫度變化', sources: '取得途徑（依執照）',
+			effect: '刻面寶石效果', temp: '溫度變化', sources: '取得途徑（依執照）', commission: '委託',
 		},
 		kind: '種',
 		count: '筆',
@@ -156,7 +157,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: '名称', en: '英語名', category: 'カテゴリ', grade: '等級',
 			hard: '硬度', tough: '靭度', price: '単価', color: '色',
-			effect: 'ファセット効果', temp: '温度変化', sources: '入手経路（免許別）',
+			effect: 'ファセット効果', temp: '温度変化', sources: '入手経路（免許別）', commission: '依頼',
 		},
 		kind: '種',
 		count: '件',
@@ -185,7 +186,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: '이름', en: '영문명', category: '분류', grade: '등급',
 			hard: '경도', tough: '인성', price: '단가', color: '색',
-			effect: '면 효과', temp: '온도 변화', sources: '입수 경로 (면허별)',
+			effect: '면 효과', temp: '온도 변화', sources: '입수 경로 (면허별)', commission: '의뢰',
 		},
 		kind: '종',
 		count: '개',
@@ -214,7 +215,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: 'Name', en: 'Englisch', category: 'Kategorie', grade: 'Stufe',
 			hard: 'Härte', tough: 'Zähigkeit', price: 'Stückpreis', color: 'Farbe',
-			effect: 'Schliffeffekt', temp: 'Temperatur', sources: 'Bezugsquellen (nach Lizenz)',
+			effect: 'Schliffeffekt', temp: 'Temperatur', sources: 'Bezugsquellen (nach Lizenz)', commission: 'Aufträge',
 		},
 		kind: '',
 		count: 'Einträge',
@@ -243,7 +244,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: 'Nom', en: 'Anglais', category: 'Catégorie', grade: 'Niveau',
 			hard: 'Dureté', tough: 'Ténacité', price: 'Prix unitaire', color: 'Couleur',
-			effect: 'Effet de taille', temp: 'Température', sources: 'Sources (par licence)',
+			effect: 'Effet de taille', temp: 'Température', sources: 'Sources (par licence)', commission: 'Commandes',
 		},
 		kind: '',
 		count: 'entrées',
@@ -272,7 +273,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: 'Nombre', en: 'Inglés', category: 'Categoría', grade: 'Nivel',
 			hard: 'Dureza', tough: 'Tenacidad', price: 'Precio unitario', color: 'Color',
-			effect: 'Efecto de facetado', temp: 'Temperatura', sources: 'Fuentes (por licencia)',
+			effect: 'Efecto de facetado', temp: 'Temperatura', sources: 'Fuentes (por licencia)', commission: 'Encargos',
 		},
 		kind: '',
 		count: 'entradas',
@@ -301,7 +302,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: 'Название', en: 'Англ.', category: 'Категория', grade: 'Уровень',
 			hard: 'Твёрдость', tough: 'Вязкость', price: 'Цена', color: 'Цвет',
-			effect: 'Эффект огранки', temp: 'Температура', sources: 'Источники (по лицензии)',
+			effect: 'Эффект огранки', temp: 'Температура', sources: 'Источники (по лицензии)', commission: 'Заказы',
 		},
 		kind: '',
 		count: 'записей',
@@ -330,7 +331,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		cols: {
 			name: 'Nome', en: 'Inglês', category: 'Categoria', grade: 'Nível',
 			hard: 'Dureza', tough: 'Tenacidade', price: 'Preço unitário', color: 'Cor',
-			effect: 'Efeito de lapidação', temp: 'Temperatura', sources: 'Fontes (por licença)',
+			effect: 'Efeito de lapidação', temp: 'Temperatura', sources: 'Fontes (por licença)', commission: 'Encomendas',
 		},
 		kind: '',
 		count: 'entradas',
