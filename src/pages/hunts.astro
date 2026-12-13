@@ -1,0 +1,238 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import data from '../data/from-tool.json';
+
+const hints = data.clueHints;
+
+// 线索原文 -> 推测答案。标注 guess 的是按矿物效果描述反推的，未经游戏内验证。
+const ANSWER_MAP: Record<string, { mineral: string; guess: boolean; note?: string }> = {
+	'能吞噬颜色的矿物': { mineral: '色食者系列', guess: true, note: '红／蓝／绿食色者，具体是哪一种看描述侧重' },
+	'会长出晶体的矿物': { mineral: '析晶石', guess: true },
+	'会侵染旁边矿石的矿物': { mineral: '腐化之母', guess: true, note: '「侵染」对应腐化传播' },
+	'腐化之母仅一次': { mineral: '腐化之母', guess: false, note: '谜面直接点名' },
+	'会吞掉声音的矿物': { mineral: '静默石', guess: true },
+	'挑食的、吞食颜色的矿物': { mineral: '食色者系列', guess: true, note: '「挑食」暗示只吃特定颜色' },
+	'会让岩石结晶的矿物': { mineral: '析晶石', guess: true, note: '与「会长出晶体」区分点尚不明确' },
+	'让明眼人目盲的矿物': { mineral: '识宫青', guess: true, note: '也可能对应盲者烛' },
+	'能把贱金属变成金子的矿物': { mineral: '点金石', guess: true },
+	'会让贵金属褪色的矿物': { mineral: '褪金石', guess: true },
+	'能把玻璃变成宝石的矿物': { mineral: '模仿者', guess: true },
+	'会吞食邻近宝石的矿物': { mineral: '饕餮', guess: true },
+	'能修补邻近矿石的矿物': { mineral: '弥石', guess: true },
+	'让时间难以辨认的岩石': { mineral: '错时岩', guess: true },
+	'受压会迸发强光的矿物': { mineral: '眩光晶', guess: true },
+};
+
+const rows = hints.map((h: string) => ({
+	hint: h,
+	answer: ANSWER_MAP[h] ?? { mineral: '待补', guess: true },
+}));
+
+const confirmed = rows.filter((r: any) => !r.answer.guess).length;
+---
+
+<StarlightPage frontmatter={{ title: '矿物猎人线索', description: '矿物猎人的特殊线索谜面与对应矿物。' }}>
+	<p class="lede">
+		矿物猎人会放出<strong>线索</strong>而不直接告诉你矿石名字，你得靠描述的矿物特性来猜。
+		共 {hints.length} 条，猜对才能下单。
+	</p>
+
+	<div class="stat-row">
+		<div class="stat">
+			<span class="stat-num">{hints.length}</span>
+			<span class="stat-label">特殊线索</span>
+		</div>
+		<div class="stat">
+			<span class="stat-num">{confirmed}</span>
+			<span class="stat-label">谜面已确认答案</span>
+		</div>
+		<div class="stat">
+			<span class="stat-num">{hints.length - confirmed}</span>
+			<span class="stat-label">推测答案，待游戏内验证</span>
+		</div>
+	</div>
+
+	<h2>线索对照</h2>
+	<p class="dim small">点开每一条看推测答案。标「推测」的还没有在游戏里核实过——猜错了会白花钱，建议先当参考。</p>
+
+	<div class="clue-list">
+		{rows.map((r: any, i: number) => (
+			<details class="clue-item">
+				<summary>
+					<span class="clue-index">{String(i + 1).padStart(2, '0')}</span>
+					<span class="clue-hint">{r.hint}</span>
+					<span class={`clue-badge ${r.answer.guess ? 'guess' : 'confirmed'}`}>
+						{r.answer.guess ? '推测' : '已知'}
+					</span>
+				</summary>
+				<div class="clue-answer">
+					<span class="answer-label">对应矿物</span>
+					<span class="answer-name">{r.answer.mineral}</span>
+					{r.answer.note && <p class="answer-note">{r.answer.note}</p>}
+				</div>
+			</details>
+		))}
+	</div>
+
+	<h2>下单规则</h2>
+	<div class="rule-grid">
+		<div class="rule-card">
+			<div class="rule-title">两种名录</div>
+			<p><strong>常规名录</strong>按执照列出可订购矿物、基础价与品质价；<strong>特殊线索</strong>是 14 条随机线索。</p>
+			<p class="dim">状态列只显示下单后的冷却时间。</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">冷却</div>
+			<p>按执照依次为 <strong>3 / 3 / 3 / 4 / 4 / 4 / 5 / 5 / 5 天</strong>。</p>
+			<p class="dim">与仓储联动的矿物额外 +4 天。</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">品质价</div>
+			<p>普通 <strong>+20%</strong>、优良 <strong>+50%</strong>、卓越 <strong>+100%</strong>。</p>
+			<p class="dim">未达到品质门槛时不给该档报价。</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">保底</div>
+			<p>线索分「保底出现」与「非保底」。部分标注仅一次或不可重复。</p>
+			<p class="dim">保底不等于一定出你要的那颗，只是这条线索会稳定刷出。</p>
+		</div>
+	</div>
+
+	<p class="source-note">
+		线索谜面来自社区查询工具的字符串表（2026-12-10）。除「腐化之母仅一次」外，其余答案均按矿物效果描述反推，请以游戏内实际对接结果为准。
+	</p>
+</StarlightPage>
+
+<style>
+	.lede {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		margin-block: 0 1.5rem;
+		max-width: 46rem;
+	}
+	.dim {
+		color: var(--sl-color-gray-3);
+	}
+	.small {
+		font-size: var(--sl-text-xs);
+	}
+	.stat-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.5rem;
+		margin-block: 1rem 1.5rem;
+		padding: 0.9rem 1.1rem;
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.stat {
+		display: flex;
+		flex-direction: column;
+	}
+	.stat-num {
+		font-size: 1.6rem;
+		font-weight: 700;
+		color: var(--sl-color-white);
+		line-height: 1.1;
+	}
+	.stat-label {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+
+	.clue-list {
+		display: flex;
+		flex-direction: column;
+		gap: 0.4rem;
+		margin-block: 0.75rem;
+	}
+	.clue-item {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.4rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.clue-item[open] {
+		border-color: var(--sl-color-accent);
+	}
+	.clue-item summary {
+		display: flex;
+		align-items: center;
+		gap: 0.6rem;
+		padding: 0.55rem 0.8rem;
+		cursor: pointer;
+		list-style: none;
+	}
+	.clue-item summary::-webkit-details-marker {
+		display: none;
+	}
+	.clue-index {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+		font-variant-numeric: tabular-nums;
+	}
+	.clue-hint {
+		flex: 1;
+		font-size: var(--sl-text-sm);
+	}
+	.clue-badge {
+		font-size: 0.7rem;
+		padding: 0.1em 0.5em;
+		border-radius: 0.25em;
+		white-space: nowrap;
+	}
+	.clue-badge.guess {
+		background: #b8912a33;
+		color: #e0b64a;
+	}
+	.clue-badge.confirmed {
+		background: #2f9e6b33;
+		color: #5fd39a;
+	}
+	.clue-answer {
+		padding: 0.2rem 0.8rem 0.7rem 2.4rem;
+		font-size: var(--sl-text-sm);
+	}
+	.answer-label {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+		margin-inline-end: 0.5rem;
+	}
+	.answer-name {
+		font-weight: 700;
+		color: var(--sl-color-accent-high);
+	}
+	.answer-note {
+		margin-block: 0.35rem 0;
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+
+	.rule-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+		gap: 0.9rem;
+		margin-block: 0.75rem;
+	}
+	.rule-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		padding: 0.85rem 1rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.rule-card p {
+		margin-block: 0.35rem 0;
+		font-size: var(--sl-text-sm);
+	}
+	.rule-title {
+		font-weight: 700;
+		color: var(--sl-color-white);
+	}
+	.source-note {
+		margin-top: 2rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+</style>

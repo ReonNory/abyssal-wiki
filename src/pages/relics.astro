@@ -1,0 +1,196 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import data from '../data/from-tool.json';
+
+const relics = data.relics.map((r: any) => {
+	const m = /^([+\-]?\d+(?:\.\d+)?)%$/.exec(r.bonus || '');
+	return { ...r, pct: m ? parseFloat(m[1]) : null };
+});
+const withPct = relics.filter((r: any) => r.pct !== null);
+const positive = withPct.filter((r: any) => r.pct > 0).sort((a: any, b: any) => b.pct - a.pct);
+const negative = withPct.filter((r: any) => r.pct < 0);
+const special = relics.filter((r: any) => r.pct === null);
+---
+
+<StarlightPage frontmatter={{ title: '遗物', description: '遗物一览：加成数值、来源与背景描述。' }}>
+	<p class="lede">
+		遗物是常驻的数值加成来源，多为一次性获取。同一件遗物只生效一次，加成按来源列出。
+		<strong>{relics.length}</strong> 件已收录。
+	</p>
+
+	<h2>售价加成遗物</h2>
+	<p class="dim small">按加成从高到低排列。加成作用对象需在游戏内确认——标 <span class="tag">?</span> 的表示尚不确定具体作用字段。</p>
+
+	<table class="relic-table">
+		<thead>
+			<tr>
+				<th>加成</th>
+				<th>遗物</th>
+				<th>资产 ID</th>
+				<th>描述</th>
+			</tr>
+		</thead>
+		<tbody>
+			{positive.map((r: any) => (
+				<tr>
+					<td class="bonus-cell">+{r.pct}%</td>
+					<td class="name-cell">{r.name}</td>
+					<td class="asset-cell">{r.asset}</td>
+					<td class="desc-cell">{r.desc}</td>
+				</tr>
+			))}
+		</tbody>
+	</table>
+
+	{negative.length > 0 && (
+		<>
+			<h2>负面遗物</h2>
+			<table class="relic-table">
+				<thead>
+					<tr><th>加成</th><th>遗物</th><th>资产 ID</th><th>描述</th></tr>
+				</thead>
+				<tbody>
+					{negative.map((r: any) => (
+						<tr>
+							<td class="bonus-cell neg">{r.pct}%</td>
+							<td class="name-cell">{r.name}</td>
+							<td class="asset-cell">{r.asset}</td>
+							<td class="desc-cell">{r.desc}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</>
+	)}
+
+	<h2>特殊 / 无数值</h2>
+	<table class="relic-table">
+		<thead>
+			<tr><th>类型</th><th>遗物</th><th>资产 ID</th><th>描述</th></tr>
+		</thead>
+		<tbody>
+			{special.map((r: any) => (
+				<tr>
+					<td class="bonus-cell dim">{r.bonus || '—'}</td>
+					<td class="name-cell">{r.name}</td>
+					<td class="asset-cell">{r.asset}</td>
+					<td class="desc-cell">{r.desc}</td>
+				</tr>
+			))}
+		</tbody>
+	</table>
+
+	<h2>来源与规则</h2>
+	<div class="rule-grid">
+		<div class="rule-card">
+			<div class="rule-title">来源类型</div>
+			<p>商人、拍卖行、委托、事件四类。拍卖行分内场 / 外场 / 拍卖会 / 特邀场，各场次开放的遗物不同。</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">获取限制</div>
+			<p>部分遗物标「仅一次」或「不可重复」，拿到后就再也刷不出来；其余可重复。</p>
+		</div>
+	</div>
+
+	<p class="source-note">
+		遗物数据版本：2026-12-10。整理自社区查询工具的字符串表，加成数值与作用字段可能随版本变动。
+	</p>
+</StarlightPage>
+
+<style>
+	.lede {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		margin-block: 0 1.5rem;
+		max-width: 46rem;
+	}
+	.dim {
+		color: var(--sl-color-gray-3);
+	}
+	.small {
+		font-size: var(--sl-text-xs);
+	}
+	.tag {
+		display: inline-block;
+		padding: 0 0.3em;
+		border-radius: 0.2em;
+		background: var(--sl-color-gray-6);
+		font-size: 0.9em;
+	}
+	.relic-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: var(--sl-text-sm);
+		margin-block: 0.75rem 1.5rem;
+	}
+	.relic-table th {
+		text-align: left;
+		padding: 0.45rem 0.6rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		background: var(--sl-color-bg-nav);
+		white-space: nowrap;
+	}
+	.relic-table td {
+		padding: 0.4rem 0.6rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		vertical-align: top;
+	}
+	.relic-table tbody tr:hover {
+		background: var(--sl-color-gray-6);
+	}
+	.bonus-cell {
+		font-weight: 700;
+		color: #5fd39a;
+		white-space: nowrap;
+		font-variant-numeric: tabular-nums;
+		width: 5rem;
+	}
+	.bonus-cell.neg {
+		color: #f0808c;
+	}
+	.bonus-cell.dim {
+		color: var(--sl-color-gray-3);
+		font-weight: 400;
+	}
+	.name-cell {
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	.asset-cell {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+		white-space: nowrap;
+	}
+	.desc-cell {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-xs);
+		max-width: 32rem;
+	}
+	.rule-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+		gap: 0.9rem;
+		margin-block: 0.75rem;
+	}
+	.rule-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		padding: 0.85rem 1rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.rule-card p {
+		margin-block: 0.35rem 0;
+		font-size: var(--sl-text-sm);
+	}
+	.rule-title {
+		font-weight: 700;
+		color: var(--sl-color-white);
+	}
+	.source-note {
+		margin-top: 2rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+</style>

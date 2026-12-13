@@ -1,0 +1,248 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import data from '../data/from-tool.json';
+
+const cuts = data.cuts;
+const effects = data.effects;
+
+// 与刻面直接相关的那批效果
+const FACET_KEYS = ['完美切割连击加分', '宝石切割所需时间', '宝石切割出界或失误时的分数', '刻面完成加分', '心流', '心流积累效率', '心流连击数', '起手心流', '心流自动切割', '加工精确度', '破坏效率', '失误率', '加工耗时', '硬度等级', '韧度等级', '综合破坏效率'];
+const facetEffects = effects.filter((e: { zh: string }) => FACET_KEYS.includes(e.zh));
+
+const priceEffects = effects.filter((e: { zh: string }) => e.zh.includes('售价') || e.zh.includes('价格'));
+const otherEffects = effects.filter((e: { zh: string }) =>
+	!FACET_KEYS.includes(e.zh) && !e.zh.includes('售价') && !e.zh.includes('价格')
+);
+---
+
+<StarlightPage frontmatter={{ title: '刻面加工', description: '切法一览、评分规则、品质档位与刻面相关的加成效果。' }}>
+	<p class="lede">
+		刻面是把原石变成成品的唯一手段。决定收益的不是「切不切」，而是<strong>切得好不好</strong>——
+		分数低于基准线会打折，高于基准线最高约两倍。
+	</p>
+
+	<h2>评分是怎么算的</h2>
+
+	<div class="rule-grid">
+		<div class="rule-card">
+			<div class="rule-title">基准线</div>
+			<p><strong>70 分</strong>是基准。低于 70 分按比例打折，高于 70 分最高约 <strong>2 倍</strong>。</p>
+			<p class="dim">分界分数（break-even）会告诉你「切了也不如直卖」的分界点在哪。</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">硬性限制</div>
+			<p>杂质率 <strong>&gt; 5%</strong> 或腐化率 <strong>&gt; 10%</strong> 时<strong>不能切</strong>。</p>
+			<p class="dim">重量或利用率为 0 也不能切。</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">哪些加成会抵消</div>
+			<p>单价、品质、活化、纯度（杂质 ≤ 5%）在<strong>原矿价和切后价两边同乘</strong>，只改变金额，不改变「该不该切」的结论。</p>
+			<p class="dim">全局售价同时作用于两边时也会约掉。只有矿石售价 / 刻面宝石售价<strong>单独作用于一边</strong>时，才会改变结论。</p>
+		</div>
+		<div class="rule-card">
+			<div class="rule-title">输入参数</div>
+			<p>矿石大小（g）、单价、杂质率、破损率、腐化率、是否活化、品质、最高利用率、切法。</p>
+			<p class="dim">默认：10g / 杂质 0% / 利用率 50 或 70。</p>
+		</div>
+	</div>
+
+	<h2>品质档位</h2>
+	<div class="quality-row">
+		<span class="q q-0">粗劣</span>
+		<span class="q q-1">普通 <b>+20%</b></span>
+		<span class="q q-2">优良 <b>+50%</b></span>
+		<span class="q q-3">卓越 <b>+100%</b></span>
+		<span class="q q-4">完美</span>
+		<span class="q q-5">绝品</span>
+	</div>
+	<p class="dim small">前四档的售价倍率已确认，完美 / 绝品两档的倍率尚未验证。</p>
+
+	<h2>切法一览（{cuts.length} 种）</h2>
+	<p class="dim small">
+		范围：初始 ~ 拓展Ⅱ。圆形玫瑰切与椭圆玫瑰切已下放到拓展Ⅱ，拓展Ⅲ及以上不收录。
+	</p>
+	<table class="cut-table">
+		<thead>
+			<tr>
+				<th>#</th>
+				<th>切法</th>
+				<th>英文名</th>
+			</tr>
+		</thead>
+		<tbody>
+			{cuts.map((c: { zh: string; en: string }, i: number) => (
+				<tr>
+					<td class="num">{i + 1}</td>
+					<td class="cut-zh">{c.zh}</td>
+					<td class="cut-en">{c.en}</td>
+				</tr>
+			))}
+		</tbody>
+	</table>
+
+	<h2>刻面相关效果</h2>
+	<p class="dim small">这些效果出现在矿物、遗物或饰品上时，会直接影响刻面过程或评分。</p>
+	<div class="effect-grid">
+		{facetEffects.map((e: { zh: string; en: string }) => (
+			<div class="effect-item">
+				<span class="effect-zh">{e.zh}</span>
+				<span class="effect-en">{e.en}</span>
+			</div>
+		))}
+	</div>
+
+	<h2>价格类效果</h2>
+	<p class="dim small">判断「该不该切」时，只有<strong>单边生效</strong>的价格加成才会改变结论。</p>
+	<div class="effect-grid">
+		{priceEffects.map((e: { zh: string; en: string }) => (
+			<div class="effect-item">
+				<span class="effect-zh">{e.zh}</span>
+				<span class="effect-en">{e.en}</span>
+			</div>
+		))}
+	</div>
+
+	<h2>其余效果</h2>
+	<details>
+		<summary>展开全部 {otherEffects.length} 项</summary>
+		<div class="effect-grid">
+			{otherEffects.map((e: { zh: string; en: string }) => (
+				<div class="effect-item">
+					<span class="effect-zh">{e.zh}</span>
+					<span class="effect-en">{e.en}</span>
+				</div>
+			))}
+		</div>
+	</details>
+
+	<p class="source-note">
+		切法数据版本：2026-12-07。整理自社区查询工具的字符串表，可能不完整；游戏内实际数值以刻面台显示为准。
+	</p>
+</StarlightPage>
+
+<style>
+	.lede {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		margin-block: 0 1.5rem;
+		max-width: 46rem;
+	}
+	.dim {
+		color: var(--sl-color-gray-3);
+	}
+	.small {
+		font-size: var(--sl-text-xs);
+	}
+	.rule-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+		gap: 0.9rem;
+		margin-block: 1rem 1.5rem;
+	}
+	.rule-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		padding: 0.85rem 1rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.rule-card p {
+		margin-block: 0.35rem 0;
+		font-size: var(--sl-text-sm);
+	}
+	.rule-title {
+		font-weight: 700;
+		color: var(--sl-color-white);
+		margin-bottom: 0.25rem;
+	}
+
+	.quality-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-block: 0.75rem;
+	}
+	.q {
+		padding: 0.3rem 0.7rem;
+		border-radius: 0.35rem;
+		font-size: var(--sl-text-sm);
+		background: var(--sl-color-gray-6);
+	}
+	.q b {
+		color: var(--sl-color-accent-high);
+	}
+	.q-0 { opacity: 0.7; }
+	.q-1 { border: 1px solid #9aa3ad66; }
+	.q-2 { border: 1px solid #6fb3d666; }
+	.q-3 { border: 1px solid #b8912a66; }
+	.q-4 { border: 1px solid #a06fd666; }
+	.q-5 { border: 1px solid #e0b64a; }
+
+	.cut-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: var(--sl-text-sm);
+		margin-block: 0.75rem;
+	}
+	.cut-table th {
+		text-align: left;
+		padding: 0.45rem 0.6rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		background: var(--sl-color-bg-nav);
+		white-space: nowrap;
+	}
+	.cut-table td {
+		padding: 0.35rem 0.6rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+	}
+	.cut-table tbody tr:hover {
+		background: var(--sl-color-gray-6);
+	}
+	.num {
+		color: var(--sl-color-gray-3);
+		font-variant-numeric: tabular-nums;
+		width: 3rem;
+	}
+	.cut-zh {
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	.cut-en {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+
+	.effect-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+		gap: 0.4rem 1rem;
+		margin-block: 0.75rem;
+	}
+	.effect-item {
+		display: flex;
+		flex-direction: column;
+		padding: 0.35rem 0.6rem;
+		border-left: 2px solid var(--sl-color-gray-5);
+	}
+	.effect-zh {
+		font-size: var(--sl-text-sm);
+	}
+	.effect-en {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	details {
+		margin-block: 0.75rem;
+	}
+	summary {
+		cursor: pointer;
+		color: var(--sl-color-accent-high);
+		font-size: var(--sl-text-sm);
+	}
+	.source-note {
+		margin-top: 2rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+</style>
