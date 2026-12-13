@@ -282,6 +282,8 @@ const TIER_COL: Record<string, string> = {
 		aria-label={ui.pager?.label ?? 'Cut table pages'}
 		data-prev={ui.pager?.prev ?? 'Prev'}
 		data-next={ui.pager?.next ?? 'Next'}
+		data-arrow-left={`${BASE}/icons/arrow-left.png`}
+		data-arrow-right={`${BASE}/icons/arrow-right.png`}
 	></nav>
 
 	<h2>{ui.matrixTitle}</h2>
@@ -354,6 +356,51 @@ const TIER_COL: Record<string, string> = {
 	body:has(.faceting-page) {
 		--sl-content-width: 104rem;
 	}
+
+	/* ── 切法表分页 ──
+	   按钮是 JS 动态创建的，必须写在全局样式里（scoped 样式靠 data-astro-cid 匹配，
+	   动态元素没有那个属性） */
+	.cut-pager {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		margin-block: 0.9rem 0.3rem;
+		font-size: var(--sl-text-sm);
+	}
+	.pager-btn {
+		font: inherit;
+		padding: 0.28rem 0.75rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.35rem;
+		background: transparent;
+		color: var(--sl-color-gray-2);
+		cursor: pointer;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5em;
+		transition: border-color 0.15s ease, color 0.15s ease;
+	}
+	.pager-btn:hover:not(:disabled) {
+		border-color: var(--sl-color-text-accent);
+		color: var(--sl-color-text-accent);
+	}
+	.pager-btn:disabled {
+		opacity: 0.35;
+		cursor: default;
+	}
+	/* 游戏里的装饰箭头（T_FancyRightArrow，左箭头是水平镜像），剪影 + currentColor 上色 */
+	.pager-arrow {
+		display: inline-block;
+		height: 1.05em;
+		width: calc(1.05em * 160 / 56);
+		background-color: currentColor;
+		-webkit-mask: var(--arrow) center / contain no-repeat;
+		mask: var(--arrow) center / contain no-repeat;
+	}
+	.pager-info {
+		color: var(--sl-color-gray-3);
+		font-variant-numeric: tabular-nums;
+	}
 </style>
 
 <script>
@@ -366,15 +413,24 @@ const TIER_COL: Record<string, string> = {
 		const totalPages = Math.max(1, Math.ceil(rows.length / perPage));
 		const prevText = cutPager.dataset.prev || 'Prev';
 		const nextText = cutPager.dataset.next || 'Next';
+		const arrowLeft = cutPager.dataset.arrowLeft || '';
+		const arrowRight = cutPager.dataset.arrowRight || '';
 		let page = 0;
 
-		const makeBtn = (text, onClick, disabled) => {
+		const makeBtn = (text, arrow, arrowFirst, onClick, disabled) => {
 			const b = document.createElement('button');
 			b.type = 'button';
 			b.className = 'pager-btn';
-			b.textContent = text;
 			b.disabled = disabled;
 			b.addEventListener('click', onClick);
+			const icon = document.createElement('span');
+			icon.className = 'pager-arrow';
+			icon.setAttribute('aria-hidden', 'true');
+			icon.style.setProperty('--arrow', `url('${arrow}')`);
+			const label = document.createElement('span');
+			label.textContent = text;
+			if (arrowFirst) b.append(icon, label);
+			else b.append(label, icon);
 			return b;
 		};
 
@@ -386,9 +442,9 @@ const TIER_COL: Record<string, string> = {
 			info.className = 'pager-info';
 			info.textContent = `${page + 1} / ${totalPages}`;
 			cutPager.replaceChildren(
-				makeBtn(prevText, () => { page = Math.max(0, page - 1); render(); }, page === 0),
+				makeBtn(prevText, arrowLeft, true, () => { page = Math.max(0, page - 1); render(); }, page === 0),
 				info,
-				makeBtn(nextText, () => { page = Math.min(totalPages - 1, page + 1); render(); }, page >= totalPages - 1),
+				makeBtn(nextText, arrowRight, false, () => { page = Math.min(totalPages - 1, page + 1); render(); }, page >= totalPages - 1),
 			);
 		};
 
@@ -456,36 +512,8 @@ const TIER_COL: Record<string, string> = {
 		-webkit-mask: var(--lic-icon) center / contain no-repeat;
 		mask: var(--lic-icon) center / contain no-repeat;
 	}
-	/* 切法表分页 */
-	.cut-pager {
-		display: flex;
-		align-items: center;
-		gap: 0.75rem;
-		margin-block: 0.9rem 0.3rem;
-		font-size: var(--sl-text-sm);
-	}
-	.pager-btn {
-		font: inherit;
-		padding: 0.28rem 0.75rem;
-		border: 1px solid var(--sl-color-gray-5);
-		border-radius: 0.35rem;
-		background: transparent;
-		color: var(--sl-color-gray-2);
-		cursor: pointer;
-		transition: border-color 0.15s ease, color 0.15s ease;
-	}
-	.pager-btn:hover:not(:disabled) {
-		border-color: var(--sl-color-text-accent);
-		color: var(--sl-color-text-accent);
-	}
-	.pager-btn:disabled {
-		opacity: 0.35;
-		cursor: default;
-	}
-	.pager-info {
-		color: var(--sl-color-gray-3);
-		font-variant-numeric: tabular-nums;
-	}
+	/* 切法表分页的样式写在下面的全局样式块里——按钮是 JS 动态建的，
+	   Astro 的 scoped 样式（靠 data-astro-cid 属性匹配）碰不到它们 */
 
 	.limit-list {
 		margin-block: 0.75rem 1.5rem;
