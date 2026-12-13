@@ -16,14 +16,14 @@ p = DIST / rel / 'index.html'
 html = p.read_text(encoding='utf-8', errors='ignore')
 m = re.search(r'<main\b[^>]*>(.*?)</main>', html, re.S)
 body = m.group(1) if m else html
-# 按标签切成文本片段
-pieces = [TAG.sub('\x00', x) for x in re.split(r'>', body)]
+# 先剥掉 script/style，再剥标签，剩下的才是可见文本
+body = re.sub(r'<(script|style)\b.*?</\1>', ' ', body, flags=re.S)
+plain = TAG.sub('\n', body)
 texts = []
-for chunk in pieces:
-    for t in chunk.split('\x00'):
-        t = t.strip()
-        if t and CJK.search(t):
-            texts.append(t)
+for line in plain.split('\n'):
+    t = line.strip()
+    if t and CJK.search(t):
+        texts.append(t)
 
 lines = [f'{rel}: {len(texts)} 个含汉字的文本片段']
 for t in texts[:40]:

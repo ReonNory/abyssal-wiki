@@ -328,19 +328,19 @@
   "zh-Hant": "950°F：轉化為 黃水晶"
  },
  "【事件】前跛行者": {
-  "en": "[Event] 前跛行者",
+  "en": "[Event] Limper",
   "zh-Hant": "【事件】前跛行者"
  },
  "【事件】坠落的金属块": {
-  "en": "[Event] 坠落的金属块",
+  "en": "[Event] Fallen Metal Chunk",
   "zh-Hant": "【事件】墜落的金屬塊"
  },
  "【事件】放贷人": {
-  "en": "[Event] 放贷人",
+  "en": "[Event] Moneylender",
   "zh-Hant": "【事件】放貸人"
  },
  "【事件】金属立方": {
-  "en": "[Event] 金属立方",
+  "en": "[Event] Metal Cube",
   "zh-Hant": "【事件】金屬立方"
  },
  "【加热】冻土": {
@@ -360,7 +360,7 @@
   "zh-Hant": "【放置】蟄金"
  },
  "【石碑】催化石碑": {
-  "en": "[Stele] 催化石碑",
+  "en": "[Stele] Catalyst Stele",
   "zh-Hant": "【石碑】催化石碑"
  },
  "侵入体清除工头": {
@@ -380,11 +380,11 @@
   "zh-Hant": "內賊"
  },
  "前跛行者|特殊事件": {
-  "en": "前跛行者 (special event)",
+  "en": "Limper (special event)",
   "zh-Hant": "前跛行者|特殊事件"
  },
  "坠落的金属块|特殊事件": {
-  "en": "坠落的金属块 (special event)",
+  "en": "Fallen Metal Chunk (special event)",
   "zh-Hant": "墜落的金屬塊|特殊事件"
  },
  "大师执照": {
@@ -396,19 +396,19 @@
   "zh-Hant": "寶石飼育者"
  },
  "拍卖行|内场/外场/特邀场": {
-  "en": "拍卖行 (main hall / outer hall / invitation-only)",
+  "en": "Auction house (main hall / outer hall / invitation-only)",
   "zh-Hant": "拍賣行|內場/外場/特邀場"
  },
  "拍卖行|内场/特邀场": {
-  "en": "拍卖行 (main hall / invitation-only)",
+  "en": "Auction house (main hall / invitation-only)",
   "zh-Hant": "拍賣行|內場/特邀場"
  },
  "拍卖行|特邀场": {
-  "en": "拍卖行 (invitation-only)",
+  "en": "Auction house (invitation-only)",
   "zh-Hant": "拍賣行|特邀場"
  },
  "放贷人|特殊事件": {
-  "en": "放贷人 (special event)",
+  "en": "Moneylender (special event)",
   "zh-Hant": "放貸人|特殊事件"
  },
  "橙色": {
@@ -576,7 +576,7 @@
   "zh-Hant": "通氣管樣本中間人"
  },
  "金属立方|特殊事件": {
-  "en": "金属立方 (special event)",
+  "en": "Metal Cube (special event)",
   "zh-Hant": "金屬立方|特殊事件"
  },
  "金执照": {

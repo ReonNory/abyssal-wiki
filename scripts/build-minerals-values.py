@@ -58,8 +58,16 @@ SUFFIX_EN = {'特殊事件': 'special event', '特殊委托': 'special commissio
              '内场/特邀场': 'main hall / invitation-only',
              '特邀场': 'invitation-only'}
 
-# 不在 merchants.json 名单里、但有官方译名的（取自 localization.json）
-EXTRA_EN = {'神秘商人': 'Mystery Merchant'}
+# 不在 merchants.json 名单里、但有官方译名的（取自 localization.json / 游戏术语）
+EXTRA_EN = {
+    '神秘商人': 'Mystery Merchant',
+    '放贷人': 'Moneylender',        # merchants.json 里叫「卖书的放贷人」
+    '拍卖行': 'Auction house',
+    '前跛行者': 'Limper',           # merchants.json 里叫「莱因霍尔德，前跛行者」
+    '催化石碑': 'Catalyst Stele',
+    '金属立方': 'Metal Cube',
+    '坠落的金属块': 'Fallen Metal Chunk',
+}
 
 FIX = {
     '爲': '為', '着': '著', '臺': '台', '裏': '裡', '衆': '眾',
@@ -128,20 +136,21 @@ for m in mins:
 
 def source_en(v: str) -> str:
     """翻译获取途径里的特殊写法：
-       「前跛行者|特殊事件」-> 「Reinhold, special event」
+       「前跛行者|特殊事件」-> 「Limper (special event)」
        「【委托】大图书馆颜料师」-> 「[Commission] Great Library pigment master」
     """
+    def tr(name: str) -> str:
+        return EXTRA_EN.get(name) or m_names_en.get(name) or mineral_en.get(name) or name
+
     if '|' in v:
         head, tail = [x.strip() for x in v.split('|', 1)]
-        h = m_names_en.get(head) or mineral_en.get(head) or head
         t = SUFFIX_EN.get(tail, tail)
-        return f'{h} ({t})'
+        return f'{tr(head)} ({t})'
     for pfx, pen in PREFIX_EN.items():
         if v.startswith(pfx):
             rest = v[len(pfx):]
-            r = m_names_en.get(rest) or mineral_en.get(rest) or rest
-            return pen + r
-    return m_names_en.get(v) or mineral_en.get(v) or v
+            return pen + tr(rest)
+    return tr(v)
 
 
 out = {}

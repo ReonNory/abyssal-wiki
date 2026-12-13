@@ -27,6 +27,20 @@ function attrLabel(zh: string): string {
 	return (attrsI18n as Record<string, Record<string, string>>)[zh]?.[locale] ?? zh;
 }
 
+// 梅森货架里消耗品/图纸的分组名（数据里的 group 字段是中文）
+const SUPPLY_GROUP: Record<string, Record<string, string>> = {
+	锯条: { en: 'Saw blades', 'zh-Hant': '鋸條' },
+	燃料罐: { en: 'Fuel canisters', 'zh-Hant': '燃料罐' },
+	透照仪核心: { en: 'Fluoroscope cores', 'zh-Hant': '透照儀核心' },
+	液罐: { en: 'Liquid canisters', 'zh-Hant': '液罐' },
+	修补脂罐: { en: 'Repair grease canisters', 'zh-Hant': '修補脂罐' },
+	腐化穿刺: { en: 'Corruption piercing', 'zh-Hant': '腐化穿刺' },
+};
+function supplyGroupLabel(zh: string): string {
+	if (locale === 'zh-CN' || !zh) return zh;
+	return SUPPLY_GROUP[zh]?.[locale] ?? zh;
+}
+
 // 矿物名（原矿商人表格里用）
 const MINERAL_NAMES: Record<string, Record<string, string>> = {};
 for (const m of (mineralsI18n as any).minerals ?? []) {
@@ -218,7 +232,7 @@ if (slug === 'merchant-16') {
 			if (!map.has(g)) { map.set(g, []); order.push(g); }
 			map.get(g)!.push(mapItem(it));
 		}
-		return order.map((g) => ({ title: `${prefix} · ${g}`, note: '', items: map.get(g)! }));
+		return order.map((g) => ({ title: `${prefix} · ${supplyGroupLabel(g)}`, note: '', items: map.get(g)! }));
 	};
 	supplyGroups = [
 		{ title: ui.suppliesTool, note: '', items: (tools as any[]).map(mapTool) },
