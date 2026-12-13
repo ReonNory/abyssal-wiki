@@ -50,6 +50,13 @@ function attrLabel(zhAttr: string) {
 	return zhAttr;
 }
 
+/** effect 字段一般是「+15%」这种数值，只有一个是文字「特殊/无属性」 */
+function effectText(e: string) {
+	if (!e) return '—';
+	if (e !== '特殊/无属性') return e;
+	return locale === 'zh-CN' ? e : (ui.specialNoAttr ?? e);
+}
+
 // 分组
 const groups = new Map<string, any[]>();
 for (const r of relics as any[]) {
@@ -87,7 +94,7 @@ const sortedGroups = [...groups.entries()]
 					<tbody>
 						{g.list.map((r) => (
 							<tr>
-								<td class={`bonus-cell ${(r.effectValue ?? 1) < 1 ? 'neg' : ''}`}>{r.effect || '—'}</td>
+								<td class={`bonus-cell ${(r.effectValue ?? 1) < 1 ? 'neg' : ''}`}>{effectText(r.effect)}</td>
 								<td class="name-cell">{relicName(r.name)}</td>
 								<td class="desc-cell">
 									{descLines(relicDesc(r.name, r.desc)).map((line) => <div>{line}</div>)}

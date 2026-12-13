@@ -2,6 +2,7 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import minerals from '../data/minerals.json';
 import i18n from '../data/minerals-i18n.json';
+import hantMap from '../data/minerals-hant.json';
 import { mineralsUI, type LocaleKey } from '../i18n/minerals';
 import { MINERAL_CATEGORIES } from '../data/mineral-categories.js';
 
@@ -13,6 +14,13 @@ interface Props {
 
 const { locale, category } = Astro.props;
 const ui = mineralsUI[locale];
+
+// 颜色、温度变化、获取途径里的商人名这些字段是中文原文，繁体页上要换成繁体。
+// 值级映射表由 scripts/build-minerals-hant.py 生成（整值转换比逐字准，商人名用官方译名）。
+function hv(s: string): string {
+	if (locale === 'zh-CN' || !s) return s;
+	return (hantMap as Record<string, string>)[s] ?? s;
+}
 
 // 分类图标：从游戏纹理里提取的白色剪影，见 scripts/extract-mineral-icons.py
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -90,6 +98,18 @@ function licenseShort(l: string) {
 	return l.replace('执照', '');
 }
 
+// 执照短名的繁体写法。注意 class 名（lic-xxx）必须继续用中文短名，
+// 颜色样式在 CSS 里是按中文名写的，所以显示文字和 class 分开处理。
+const LIC_SHORT_HANT: Record<string, string> = {
+	铜: '銅', 银: '銀', 金: '金', 水晶: '水晶', 祖母绿: '祖母綠',
+	蓝宝石: '藍寶石', 红宝石: '紅寶石', 钻石: '鑽石', 大师: '大師',
+};
+function licenseLabel(l: string) {
+	const zh = licenseShort(l);
+	if (locale === 'zh-CN') return zh;
+	return LIC_SHORT_HANT[zh] ?? zh;
+}
+
 function searchText(m: (typeof minerals)[number]) {
 	const src = Object.values(m.sources).flat().join(' ');
 	return [
@@ -159,29 +179,29 @@ function searchText(m: (typeof minerals)[number]) {
 					{grouped.get(cat)!.map((m) => (
 						<tr data-category={cat} data-search={searchText(m)}>
 							<td class="sticky-col name-cell">{localName(m.name)}</td>
-							<td class="center">{m.grade.replace(' 级', '')}</td>
+							<td class="center">{m.grade.replace(/\s*级$/, '')}</td>
 							<td class="center num">{m.hardness}</td>
 							<td class="center num">{m.toughness}</td>
 							<td class="num">{m.unitPrice}</td>
-							<td class="color-cell">{m.color}</td>
+							<td class="color-cell">{hv(m.color)}</td>
 							<td class="effect-cell">{localEffect(m.effect)}</td>
 							<td class="temp-cell">
-								{m.tempChanges.map((t) => <div>{t}</div>)}
+								{m.tempChanges.map((t) => <div>{hv(t)}</div>)}
 							</td>
 							{/* 【委托】不是获取途径，是 NPC 需要这种矿物，单列。
 							   放在「获取途径」前面：这一列大部分是空的，放最后会让表格右侧空一大块 */}
 							<td class="commission-cell">
-								{m.commission.map((s) => <div class="commission">{s}</div>)}
+								{m.commission.map((s) => <div class="commission">{hv(s)}</div>)}
 							</td>
 							<td class="src-cell">
 								{LICENSE_ORDER.filter((l) => m.sources[l]).map((l) => (
 									<div>
 										{/* 前面的执照标签已经说明了等级，数据里的「商人|铜执照」后缀重复，去掉 */}
-										<span class={`lic lic-${licenseShort(l)}`}>{licenseShort(l)}</span>
-										{m.sources[l].map((s: string) => s.split('|')[0]).join('、')}
+										<span class={`lic lic-${licenseShort(l)}`}>{licenseLabel(l)}</span>
+										{m.sources[l].map((s: string) => hv(s.split('|')[0])).join('、')}
 									</div>
 								))}
-								{m.special.map((s) => <div class="special">{s}</div>)}
+								{m.special.map((s) => <div class="special">{hv(s)}</div>)}
 							</td>
 						</tr>
 					))}

@@ -1,0 +1,16 @@
+---
+import MerchantDetail from '../../../components/MerchantDetail.astro';
+import pages from '../../../data/merchant-pages.json';
+
+export function getStaticPaths() {
+	// 语言数组必须写在函数内部（不能引用 frontmatter 顶层常量，Astro 的限制）
+	const langs = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+	return langs.flatMap((lang) =>
+		Object.values(pages as any).map((v: any) => ({ params: { lang, slug: v.slug } })),
+	);
+}
+
+const { lang, slug } = Astro.params;
+---
+
+<MerchantDetail locale={lang!} slug={slug!} />

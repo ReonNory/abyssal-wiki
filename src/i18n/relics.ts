@@ -19,6 +19,8 @@ export interface RelicsUI {
 	title: string;
 	lede: (n: number) => string;
 	noAttr: string;
+	/** 数据里 effect 字段为「特殊/无属性」时的显示写法（可选，缺省用中文原样） */
+	specialNoAttr?: string;
 	cols: { bonus: string; name: string; en: string; desc: string };
 	sectionTitle: string;
 	ruleTitle: string;
@@ -82,6 +84,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		title: '遺物',
 		lede: (n) => `遺物是常駐加成，取得後長期生效。已收錄 ${n} 件，依作用屬性分組——同一屬性可能疊加數件。`,
 		noAttr: '無屬性',
+		specialNoAttr: '特殊／無屬性',
 		cols: { bonus: '加成', name: '遺物', en: '英文名', desc: '描述' },
 		sectionTitle: '依作用屬性',
 		ruleTitle: '說明',

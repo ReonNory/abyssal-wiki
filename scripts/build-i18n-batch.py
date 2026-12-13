@@ -16,9 +16,28 @@ relics = json.loads((D / "relics-deep.json").read_text(encoding="utf-8"))
 hunter = json.loads((D / "hunter-deep.json").read_text(encoding="utf-8"))
 fac = json.loads((D / "faceting-deep.json").read_text(encoding="utf-8"))
 
+# 引号与其他包装字符，匹配前先剥掉
+WRAPPERS = '\u201c\u201d"\u300c\u300d\u300e\u300f\u2018\u2019\''
+
+
+def norm(s):
+    """归一化后再比对。
+
+    有些文本被我们加工过（数据里换行、locres 里是 \\r\\n；书名在 locres 里带《》），
+    不归一化就会匹配失败、整条退回中文——遗物有 7 条描述就是这么丢的。
+    """
+    if not s:
+        return ''
+    s = re.sub(r"<[^>]*>", "", s)
+    s = s.replace('\\r\\n', '\n').replace('\\n', '\n').replace('\r\n', '\n').replace('\r', '\n')
+    s = re.sub(r'[ \t]*\n[ \t\n]*', '\n', s)
+    s = s.strip().strip(WRAPPERS).strip()
+    return s
+
+
 zh_index = {}
 for k, v in loc.items():
-    zh = re.sub(r"<[^>]*>", "", v.get("zh") or "").strip()
+    zh = norm(v.get("zh") or "")
     if zh:
         zh_index.setdefault(zh, []).append(v)
 
@@ -26,13 +45,13 @@ for k, v in loc.items():
 def lookup(text, strict=True):
     if not text:
         return None
-    t = re.sub(r"<[^>]*>", "", text).strip()
+    t = norm(text)
     rows = zh_index.get(t)
     if not rows:
         return None
     out = {}
     for l in LANGS:
-        cands = [re.sub(r"<[^>]*>", "", r.get(l) or "").strip() for r in rows]
+        cands = [norm(r.get(l) or "") for r in rows]
         cands = [c for c in cands if c]
         if not cands:
             return None if strict else out
@@ -89,6 +108,12 @@ report.append(f"猎人: 线索文本命中 {sum(1 for s in sp_rows if s['clues']
               f"执照 {sum(1 for v in lic_rows.values() if v)}/{len(lic_rows)}")
 
 # ── 刻面 ──
+# quality / shapes 不是本脚本生成的（来自 parse 系列脚本），重写时必须原样带过去，
+# 否则会把刻面页依赖的数据删掉（2026-12-13 踩过一次）。
+old_fac = {}
+_p = D / "faceting-i18n.json"
+if _p.exists():
+    old_fac = json.loads(_p.read_text(encoding="utf-8"))
 cut_rows = []
 for c in fac["cuts"]:
     cut_rows.append({
@@ -97,7 +122,12 @@ for c in fac["cuts"]:
         "gain": c["gain"], "stage": c["stage"], "cls": c["cls"],
     })
 (D / "faceting-i18n.json").write_text(
-    json.dumps({"langs": LANGS, "cuts": cut_rows}, ensure_ascii=False, indent=1), encoding="utf-8")
+    json.dumps({
+        "langs": LANGS,
+        "cuts": cut_rows,
+        "quality": old_fac.get("quality", {}),
+        "shapes": old_fac.get("shapes", {}),
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
 report.append(f"刻面: 切法命中 {sum(1 for c in cut_rows if c['names'])}/{len(cut_rows)}")
 
 report.append("")

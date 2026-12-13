@@ -24,6 +24,10 @@ export interface FacetingUI {
 	warn: string;
 	cutsTitle: (n: number) => string;
 	cutCols: { cut: string; cls: string; gain: string; stage: string; id: string };
+	/** 切法表的「面数」列头（可选，缺省回退中文） */
+	faceNum?: string;
+	/** 矿石形状的显示名，键是数据里的中文名（方形类 / 圆形 / 异形） */
+	shapeNames?: Record<string, string>;
 	matrixTitle: string;
 	matrixNote: (max: string) => string;
 	bestTitle: string;
@@ -41,6 +45,13 @@ export interface FacetingUI {
 		recovery: { title: string; desc: string };
 		memoryEffects: string[];
 		recoveryRates: string[];
+		/** 批次 1（开局自带）的「执照」栏写法，缺省用中文 */
+		firstBatch?: string;
+		/** 时长的语言单位，缺省用中文「分钟」「小时」 */
+		unitMinute?: string;
+		unitHour?: string;
+		/** 分类表里查不到的材料名（如「贵晶余料」「贱金属(推断)」），按原样写中文 key */
+		materialNames?: Record<string, string>;
 		cols: {
 			level: string;
 			licence: string;
@@ -214,6 +225,8 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		warn: '注意：這是刻面計算用的倍率，和礦物獵人下單的「品質價」（普通 +20% / 優良 +50% / 卓越 +100%）不是一回事。',
 		cutsTitle: (n) => `切法（${n} 種，含增益）`,
 		cutCols: { cut: '切法', cls: '類別', gain: '增益', stage: '解鎖階段', id: '標識' },
+		faceNum: '面數',
+		shapeNames: { 方形类: '方形類', 圆形: '圓形', 异形: '異形' },
 		matrixTitle: '利用率矩陣',
 		matrixNote: (max) => `每種切法在每種礦石體素檔上的利用率（%）。高亮 = 形狀相符。最高 ${max}%。表格可橫向捲動。`,
 		bestTitle: '每個體素檔的最佳切法',
@@ -221,6 +234,39 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		shapesTitle: '礦石形狀',
 		shapesNote: '每種礦物在遊戲裡的實際礦石形態（重量 + 形狀）。切法的利用率依此形狀查上表。',
 		note: '資料來自社群查詢工具反編譯後的內建表。這是該工具收錄的範圍，遊戲內可能還有更多切法。',
+		forge: {
+			title: '寶石刻面台',
+			desc: '將原石切割為透明刻面寶石的設備。首次使用要先清理堆在台面上的廢木料和零件。',
+			first: '解鎖刻面台使用',
+			firstBatch: '開局自帶',
+			unitMinute: '分鐘',
+			unitHour: '小時',
+			materialNames: { '贱金属(推断)': '賤金屬（推斷）', '贵晶余料': '貴晶餘料' },
+			memory: {
+				title: '記憶能力',
+				desc: '選擇切法時，可以沿用該切法在同種礦物上的歷史最佳成績直接完成切割，代價是扣分——等級越高扣得越少。',
+			},
+			cuts: {
+				title: '拓展切法',
+				desc: '學會更多切法。面數更多、加成更高的切法需要更高的等級。',
+			},
+			recovery: {
+				title: '餘料回收率',
+				desc: '提升切割時削下的餘料回收為材料的數量。',
+			},
+			memoryEffects: ['沿用最佳成績時扣 10 分', '扣分降為 5 分', '不再扣分'],
+			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],
+			cols: {
+				level: '等級',
+				licence: '執照',
+				coin: '千年幣',
+				time: '用時',
+				materials: '材料',
+				unlocks: '解鎖切法',
+				effect: '效果',
+				none: '—',
+			},
+		},
 	},
 	ja: {
 		title: 'ファセット加工',

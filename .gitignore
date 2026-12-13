@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # 临时分析目录
 .tmp/
+
+# script reports (regenerated on every run)
+_*.txt

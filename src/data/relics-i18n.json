@@ -105,7 +105,17 @@
     "pt-BR": "Anilha de Rato-Correio"
    },
    "descZh": "用于标记信鼠的黄铜环，内侧刻着某个城市区段的编号，如今也模糊不清。\\n\\n信鼠是法顿霍姆百年前最为主流的通讯手段，如今只有极少数人还会训练信鼠。",
-   "descs": {},
+   "descs": {
+    "en": "A brass band used to identify courier rats. The number of a city district is engraved inside, though it is now barely legible.\nA century ago, courier rats were the main means of communication in Fathomholm. Today, very few people still know how to train them.",
+    "zh-Hant": "用來辨識信鼠的黃銅腳環。內側刻著城中某個區段的編號，如今已模糊難辨。\n百年前，信鼠是法頓霍姆最主要的通訊方式。如今仍懂得訓練信鼠的人已屈指可數。",
+    "ja": "信鼠を識別するための真鍮の足環。内側には街の区画番号が刻まれているが、今ではほとんど読み取れない。\n百年前、ファゾムホルムでは信鼠が主な通信手段だった。今も信鼠を訓練できる人はごくわずかだ。",
+    "ko": "전령쥐를 식별하는 데 쓰는 황동 발목 고리. 안쪽에 도시의 구역 번호가 새겨져 있지만 이제는 거의 알아볼 수 없다.\n백 년 전 패덤홀름에서는 전령쥐가 주된 통신 수단이었다. 지금도 전령쥐를 훈련할 줄 아는 사람은 극소수다.",
+    "de": "Ein Messingring zur Kennzeichnung von Briefratten. Auf der Innenseite ist die inzwischen kaum noch lesbare Nummer eines Stadtbezirks eingraviert.\nVor hundert Jahren waren Briefratten in Fathomholm das wichtigste Kommunikationsmittel. Heute verstehen sich nur noch sehr wenige Menschen auf ihre Ausbildung.",
+    "fr": "Anneau de laiton servant à identifier les rats messagers. Le numéro d’un secteur de la ville est gravé à l’intérieur, aujourd’hui presque illisible.\nIl y a un siècle, les rats messagers étaient le principal moyen de communication à Fathomholm. De nos jours, très peu de gens savent encore les dresser.",
+    "es": "Anilla de latón para identificar ratas mensajeras. En el interior lleva grabado el número de un sector de la ciudad, ya casi ilegible.\nHace un siglo, las ratas mensajeras eran el principal medio de comunicación en Fathomholm. Hoy son muy pocos los que aún saben adiestrarlas.",
+    "ru": "Латунное кольцо, которым метили почтовых крыс. На внутренней стороне выгравирован номер городского сектора, но теперь его почти не разобрать.\nСто лет назад почтовые крысы были главным средством связи в Фатомхольме. Сегодня лишь очень немногие ещё умеют их дрессировать.",
+    "pt-BR": "Uma anilha de latão usada para identificar ratos-correio. Na parte de dentro, o número de um setor da cidade está gravado, mas hoje mal se consegue lê-lo.\nHá cem anos, os ratos-correio eram o principal meio de comunicação em Fathomholm. Hoje, pouquíssimas pessoas ainda sabem treiná-los."
+   },
    "attrZh": "限时委托额外期限",
    "attrs": {
     "en": "Extra Time for Timed Commissions",
@@ -135,7 +145,17 @@
     "pt-BR": "Totem do Lamento"
    },
    "descZh": "形似月牙的黑石图腾。它所寄生的结构将变得尤为脆弱。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，肉体的崩解是一种殊胜的消融。",
-   "descs": {},
+   "descs": {
+    "en": "A crescent-shaped totem of black stone. Any structure it inhabits becomes exceptionally fragile.\nTotems of this kind come from a primitive faith, perhaps a precursor to the Sensorium. In the latter's teachings, the disintegration of flesh is a form of Supreme Dissolution.",
+    "zh-Hant": "形似月牙的黑石圖騰。它所寄生的結構將變得尤為脆弱。\n此類圖騰來自某種原始信仰，或許是識宮教的前身。在後者的教義中，肉體的崩解是一種殊勝的消融。",
+    "ja": "黒石でできた三日月形のトーテム。これが寄生した構造は、ひどくもろくなる。\nこうしたトーテムは、ある原始信仰に由来する。後の識宮教につながる信仰かもしれない。識宮教の教えでは、肉体の崩壊は殊勝消融とされている。",
+    "ko": "초승달 모양의 검은 돌 토템. 토템이 기생하는 구조는 유난히 약해진다.\n이런 토템은 원시 신앙에서 유래했으며, 식궁교의 전신일지도 모른다. 식궁교에서는 육체의 붕괴를 특승소융으로 여긴다.",
+    "de": "Ein halbmondförmiges Totem aus schwarzem Stein. Die Struktur, die es befällt, wird besonders brüchig.\nSolche Totems stammen aus einem urtümlichen Glauben, womöglich einem Vorläufer des Organizismus. Dessen Lehre zufolge ist der Zerfall des Fleisches eine erhabene Form der Auflösung.",
+    "fr": "Totem de pierre noire en forme de croissant. La structure qu’il parasite devient particulièrement fragile.\nCes totems sont issus d’une croyance primitive, peut-être à l’origine du Culte de la Connaissance des Organes. Dans la doctrine de ce culte, la désagrégation de la chair est une forme sublime de dissolution.",
+    "es": "Tótem de piedra negra en forma de media luna. La estructura que parasita se vuelve especialmente frágil.\nEstos tótems proceden de una creencia primitiva, quizá precursora del Culto del Órgano Consciente. En la doctrina de este último, la desintegración de la carne es una Disolución Suprema.",
+    "ru": "Тотем из чёрного камня в форме полумесяца. Структура, на которой он паразитирует, становится особенно хрупкой.\nТакие тотемы происходят из древнего верования, возможно предшествовавшего Культу Органознания. Согласно его учению, распад плоти — великое растворение.",
+    "pt-BR": "Um totem de pedra negra em forma de crescente. A estrutura que ele habita se torna extremamente frágil.\nTotens assim vêm de uma fé primitiva, talvez precursora do Sensório. Na doutrina deste último, a desintegração da carne é uma forma sublime de dissolução."
+   },
    "attrZh": "破坏效率",
    "attrs": {
     "en": "Break Efficiency",
@@ -165,7 +185,17 @@
     "pt-BR": "Totem da Pureza"
    },
    "descZh": "头部裂作两半的人形图腾，能抑制矿石中腐化的传播。\\n\\n此类图腾来自某种原始信仰，或许是识宫教的前身。在后者的教义中，头颅的统治是一种绝望的暴政。",
-   "descs": {},
+   "descs": {
+    "en": "A humanoid totem with its head split in two. It can suppress the spread of corruption through ore.\nTotems of this kind come from a primitive faith, perhaps a precursor to the Sensorium. In the latter's teachings, the rule of the head is a hopeless tyranny.",
+    "zh-Hant": "頭部裂成兩半的人形圖騰，能抑制礦石中腐化的傳播。\n此類圖騰來自某種原始信仰，或許是識宮教的前身。在後者的教義中，頭顱的統治是一種絕望的暴政。",
+    "ja": "頭部が真っ二つに割れた人型のトーテム。鉱石内部で腐化が広がるのを抑える。\nこうしたトーテムは、ある原始信仰に由来する。後の識宮教につながる信仰かもしれない。識宮教の教えでは、頭による支配は絶望の暴政とされている。",
+    "ko": "머리가 둘로 갈라진 인간형 토템으로, 광석 안에서 부패가 퍼지는 것을 억제한다.\n이런 토템은 원시 신앙에서 유래했으며, 식궁교의 전신일지도 모른다. 식궁교의 교리에서 머리의 지배는 절망적인 폭정이다.",
+    "de": "Ein menschenförmiges Totem mit zweigeteiltem Kopf. Es kann die Ausbreitung von Verderbnis im Erz hemmen.\nSolche Totems stammen aus einem urtümlichen Glauben, womöglich einem Vorläufer des Organizismus. Dessen Lehre zufolge ist die Herrschaft des Kopfes eine verzweifelte Tyrannei.",
+    "fr": "Totem humanoïde à la tête fendue en deux, qui freine la propagation de la corruption dans le minerai.\nCes totems sont issus d’une croyance primitive, peut-être à l’origine du Culte de la Connaissance des Organes. Dans la doctrine de ce culte, la domination du crâne est une tyrannie sans espoir.",
+    "es": "Tótem humanoide con la cabeza partida en dos. Frena la propagación de la corrupción en la mena.\nEstos tótems proceden de una creencia primitiva, quizá precursora del Culto del Órgano Consciente. En la doctrina de este culto, el dominio del cráneo es una tiranía desesperada.",
+    "ru": "Человекоподобный тотем с расколотой надвое головой. Подавляет распространение порчи в руде.\nТакие тотемы происходят из древней веры, возможно предшествовавшей Культу Органознания. В учении последнего власть головы — безысходная тирания.",
+    "pt-BR": "Um totem humanoide com a cabeça partida em duas, capaz de conter a propagação da corrupção no minério.\nTotens assim vêm de uma fé primitiva, talvez precursora do Sensório. Na doutrina deste último, o domínio da cabeça é uma tirania sem esperança."
+   },
    "attrZh": "觉知污染抗性",
    "attrs": {
     "en": "Awareness Taint Resistance",
@@ -195,7 +225,17 @@
     "pt-BR": "Núcleo de Transmutação"
    },
    "descZh": "这种球体被认为是某种自动嬗变装置的核心，距今至少2000年，上一次断代灾害之前。\\n\\n球体由铅合金制成，重量异常。",
-   "descs": {},
+   "descs": {
+    "en": "This sphere is thought to be the core of an automatic transmutation device, at least 2,000 years old and dating from before the last Era-ending Disaster.\nIt is made of a lead alloy and is unusually heavy.",
+    "zh-Hant": "這種球體被認為是某種自動嬗變裝置的核心，距今至少2000年，在上一次斷代災害之前。\n球體由鉛合金製成，重量異常。",
+    "ja": "この球体は、ある種の自動変成装置のコアと考えられている。少なくとも2000年前、前回の断代災害より前のものだ。\n鉛合金でできており、異常なほど重い。",
+    "ko": "이 구체는 일종의 자동 변성 장치의 핵심부였을 것으로 추정된다. 적어도 2,000년이 되었으며, 지난 단대 재해 이전의 것이다.\n납 합금으로 만들어졌고 무게가 비정상적이다.",
+    "de": "Diese Kugel gilt als Kern einer automatischen Transmutationsvorrichtung. Sie ist mindestens 2000 Jahre alt und stammt aus der Zeit vor der letzten Epochenkatastrophe.\nDie Kugel besteht aus einer Bleilegierung und ist ungewöhnlich schwer.",
+    "fr": "Cette sphère serait le noyau d'un dispositif de transmutation automatique. Elle daterait d'au moins 2 000 ans, soit d'avant la dernière catastrophe de rupture.\nComposée d'un alliage de plomb, elle présente un poids anormal.",
+    "es": "Se cree que esta esfera es el núcleo de algún mecanismo de transmutación automática. Tiene al menos 2000 años: es anterior a la última catástrofe que separó las eras.\nEstá hecha de una aleación de plomo y pesa de forma anómala.",
+    "ru": "Эту сферу считают ядром некоего устройства автоматической трансмутации. Ей не менее 2 000 лет: она старше последней катастрофы, ознаменовавшей конец эпохи.\nСфера сделана из свинцового сплава и необычайно тяжела.",
+    "pt-BR": "Acredita-se que esta esfera seja o núcleo de um dispositivo de transmutação automática. Tem pelo menos dois mil anos e é anterior à última Catástrofe de Fim de Era.\nFeita de uma liga de chumbo, é anormalmente pesada."
+   },
    "attrZh": "全局售价",
    "attrs": {
     "en": "Overall Sale Price",
@@ -296,15 +336,15 @@
    },
    "descZh": "“真正永恒、仁慈阴影、无边黑潭、万父之母，万母之父。”",
    "descs": {
-    "en": "\"True eternity, merciful shadow, boundless black pool, mother of all fathers, father of all mothers.\"",
-    "zh-Hant": "「真正永恆、仁慈陰影、無邊黑潭、萬父之母，萬母之父。」",
-    "ja": "「真なる永遠、慈悲深き影、果てなき黒潭、万父の母にして、万母の父。」",
-    "ko": "“참된 영원, 자비로운 그림자, 끝없는 검은 못, 모든 아버지의 어머니이자 모든 어머니의 아버지.”",
-    "de": "„Wahre Ewigkeit, barmherziger Schatten, grenzenloses schwarzes Becken, Mutter aller Väter, Vater aller Mütter.“",
+    "en": "True eternity, merciful shadow, boundless black pool, mother of all fathers, father of all mothers.",
+    "zh-Hant": "真正永恆、仁慈陰影、無邊黑潭、萬父之母，萬母之父。",
+    "ja": "真なる永遠、慈悲深き影、果てなき黒潭、万父の母にして、万母の父。",
+    "ko": "참된 영원, 자비로운 그림자, 끝없는 검은 못, 모든 아버지의 어머니이자 모든 어머니의 아버지.",
+    "de": "„Wahre Ewigkeit, barmherziger Schatten, grenzenloses schwarzes Becken, Mutter aller Väter, Vater aller Mütter.",
     "fr": "« Véritable éternité, ombre miséricordieuse, étang noir sans fin, mère de tous les pères, père de toutes les mères. »",
     "es": "«Verdadera eternidad, sombra misericordiosa, estanque negro sin fin, madre de todos los padres y padre de todas las madres».",
     "ru": "«Истинная вечность, милосердная тень, безбрежный чёрный омут, мать всех отцов, отец всех матерей».",
-    "pt-BR": "\"Eternidade verdadeira, sombra misericordiosa, poço negro sem fim, mãe de todos os pais, pai de todas as mães.\""
+    "pt-BR": "Eternidade verdadeira, sombra misericordiosa, poço negro sem fim, mãe de todos os pais, pai de todas as mães."
    },
    "attrZh": "工具耐久节约概率",
    "attrs": {
@@ -375,7 +415,17 @@
     "pt-BR": "Marcador I"
    },
    "descZh": "大图书馆向城市外投放的第一代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体为铁合金铸造，以抵御岩层的挤压。",
-   "descs": {},
+   "descs": {
+    "en": "The first-generation marker deployed outside the city by the Great Library, used to analyze Vasternity activity around Fathomholm.\nThe frame is cast from iron alloy to withstand the pressure of the rock strata.",
+    "zh-Hant": "大圖書館向城市外投放的第一代標識物，用於分析法頓霍姆周邊的寰茵活動。\n框體為鐵合金鑄造，以抵禦岩層的擠壓。",
+    "ja": "大図書館が都市の外へ投放した第一世代の標識物。ファゾムホルム周辺のカンユイン活動を分析するためのもの。\n筐体は鉄合金で鋳造され、岩層の圧迫に耐えるよう設計されている。",
+    "ko": "대도서관이 도시 외부에 투하한 제1세대 표식물로, 패덤홀름 주변의 환인 활동을 분석하는 데 사용된다.\n프레임은 암반의 압박을 견디기 위해 철합금으로 주조되었다.",
+    "de": "Ein Markierungsobjekt der ersten Generation, das die Große Bibliothek außerhalb der Stadt ausbrachte, um die Vasternity-Aktivität rund um Fathomholm zu untersuchen.\nDer Rahmen ist aus einer Eisenlegierung gegossen, um dem Druck der Gesteinsschichten standzuhalten.",
+    "fr": "Premier modèle de marqueur déployé hors de la ville par la Grande Bibliothèque, destiné à analyser l'activité de Vasternité aux abords de Fathomholm.\nSon cadre est coulé en alliage de fer afin de résister à la compression des strates rocheuses.",
+    "es": "Baliza de primera generación desplegado por la Gran Biblioteca fuera de la ciudad para analizar la actividad de Vasternidad en torno a Fathomholm.\nSu armazón de aleación de hierro fundido resiste la presión de los estratos rocosos.",
+    "ru": "Маркер первого поколения. Великая библиотека разместила его за пределами города для изучения активности Хуаньинь вокруг Фатомхольма.\nКаркас отлит из железного сплава, чтобы выдерживать давление пород.",
+    "pt-BR": "A primeira geração de marcadores lançados pela Grande Biblioteca fora da cidade, para analisar a atividade de Vasternity nos arredores de Fathomholm.\nA armação é fundida em liga de ferro para resistir à pressão das camadas rochosas."
+   },
    "attrZh": "矿石鉴定速度",
    "attrs": {
     "en": "Ore Appraisal Speed",
@@ -405,7 +455,17 @@
     "pt-BR": "Marcador II"
    },
    "descZh": "大图书馆向城市外投放的第二代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n岩层活动愈发剧烈，故较第一代重点提升了结构强度，以提高回收率。",
-   "descs": {},
+   "descs": {
+    "en": "The second-generation marker deployed outside the city by the Great Library, used to analyze Vasternity activity around Fathomholm.\nAs rock strata activity grew more intense, its structural strength was significantly improved over the first generation to increase the recovery rate.",
+    "zh-Hant": "大圖書館向城市外投放的第二代標識物，用於分析法頓霍姆周邊的寰茵活動。\n岩層活動愈發劇烈，故較第一代重點提升了結構強度，以提高回收率。",
+    "ja": "大図書館が街の外に投下した第二世代の標識物。ファゾムホルム周辺のカンユインの活動を分析するために用いられた。\n地層の動きが激しさを増したため、初代よりも構造を強化し、回収率の向上を図っている。",
+    "ko": "대도서관이 도시 외부에 투하한 제2세대 표식물로, 패덤홀름 주변의 환인 활동을 분석하는 데 사용된다.\n암반 활동이 점점 격렬해짐에 따라, 회수율을 높이기 위해 1세대보다 구조 강도를 중점적으로 향상시켰다.",
+    "de": "Ein Markierungsobjekt der zweiten Generation, das die Große Bibliothek außerhalb der Stadt ausbrachte, um die Vasternity-Aktivität rund um Fathomholm zu untersuchen.\nWeil die Gesteinsbewegungen immer heftiger wurden, verstärkte man gegenüber der ersten Generation vor allem die Struktur. So ließen sich mehr Exemplare bergen.",
+    "fr": "Marqueur de deuxième génération déployé par la Grande Bibliothèque hors de la ville pour analyser l’activité de Vasternité aux abords de Fathomholm.\nLes mouvements des couches rocheuses se sont intensifiés. Le cadre a donc été renforcé par rapport à la première génération afin d’améliorer les chances de récupération.",
+    "es": "Baliza de segunda generación desplegado por la Gran Biblioteca fuera de la ciudad para analizar la actividad de Vasternidad en torno a Fathomholm.\nEl movimiento de los estratos rocosos se ha intensificado. Su estructura se reforzó con respecto a la primera generación para mejorar la tasa de recuperación.",
+    "ru": "Маркер второго поколения. Великая библиотека разместила его за пределами города для изучения активности Хуаньинь вокруг Фатомхольма.\nДвижение горных пород усилилось, поэтому по сравнению с первым поколением прежде всего укрепили конструкцию. Так удавалось возвращать больше маркеров.",
+    "pt-BR": "A segunda geração de marcadores lançados pela Grande Biblioteca fora da cidade, para analisar a atividade de Vasternity nos arredores de Fathomholm.\nCom o movimento cada vez mais intenso das camadas rochosas, sua resistência estrutural foi reforçada em relação à primeira geração, para aumentar a taxa de recuperação."
+   },
    "attrZh": "矿石鉴定速度",
    "attrs": {
     "en": "Ore Appraisal Speed",
@@ -435,7 +495,17 @@
     "pt-BR": "Marcador III"
    },
    "descZh": "大图书馆向城市外投放的第三代标识物，用于分析法顿霍姆周边的寰茵活动。\\n\\n框体结构再度加强，并增设了水汽与震动的测量机构。",
-   "descs": {},
+   "descs": {
+    "en": "The third-generation marker deployed outside the city by the Great Library, used to analyse Vasternity activity around Fathomholm.\nThe frame structure was reinforced once again, and mechanisms for measuring water vapour and vibration were added.",
+    "zh-Hant": "大圖書館向城市外投放的第三代標識物，用於分析法頓霍姆周邊的寰茵活動。\n框體結構再度加強，並增設了水汽與震動的測量機構。",
+    "ja": "大図書館が街の外に投下した第三世代の標識物。ファゾムホルム周辺のカンユインの活動を分析するために用いられた。\n筐体の構造をさらに強化し、水蒸気と振動を測る機構を新たに追加している。",
+    "ko": "대도서관이 도시 외부에 투하한 제3세대 표식물로, 패덤홀름 주변의 환인 활동을 분석하는 데 사용된다.\n프레임 구조를 한층 더 보강하고 수증기와 진동을 측정하는 기구를 추가했다.",
+    "de": "Ein Markierungsobjekt der dritten Generation, das die Große Bibliothek außerhalb der Stadt ausbrachte, um die Vasternity-Aktivität rund um Fathomholm zu untersuchen.\nDer Rahmen wurde erneut verstärkt und um Messvorrichtungen für Wasserdampf und Erschütterungen ergänzt.",
+    "fr": "Marqueur de troisième génération déployé par la Grande Bibliothèque hors de la ville pour analyser l’activité de Vasternité aux abords de Fathomholm.\nLe cadre a de nouveau été renforcé. Des instruments de mesure de la vapeur d’eau et des vibrations ont été ajoutés.",
+    "es": "Baliza de tercera generación desplegada por la Gran Biblioteca fuera de la ciudad para analizar la actividad de Vasternidad en torno a Fathomholm.\nSu estructura se ha reforzado de nuevo y se han añadido mecanismos para medir la humedad y las vibraciones.",
+    "ru": "Маркер третьего поколения. Великая библиотека разместила его за пределами города для изучения активности Хуаньинь вокруг Фатомхольма.\nКаркас снова укрепили. В него добавили приборы для измерения водяного пара и сейсмических колебаний.",
+    "pt-BR": "A terceira geração de marcadores lançados pela Grande Biblioteca fora da cidade, para analisar a atividade de Vasternity nos arredores de Fathomholm.\nA armação foi reforçada novamente e recebeu mecanismos para medir vapor d’água e vibrações."
+   },
    "attrZh": "矿石鉴定速度",
    "attrs": {
     "en": "Ore Appraisal Speed",

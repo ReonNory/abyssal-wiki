@@ -3,6 +3,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import data from '../data/merchants.json';
 import merchantOres from '../data/merchant-ores.json';
 import merchantPages from '../data/merchant-pages.json';
+import hantMap from '../data/merchants-hant.json';
 
 interface Props { locale: string }
 const { locale } = Astro.props;
@@ -114,7 +115,9 @@ function nm(it: any) {
 	return locale === 'zh-CN' ? it.zh : (it.names?.[locale] || it.zh);
 }
 function desc(it: any) {
-	return locale === 'zh-CN' ? it.descZh : (it.descs?.[locale] || it.descZh);
+	if (locale === 'zh-CN') return it.descZh;
+	// descs 目前是空的（这些说明是我们自己录的，游戏本地化里没有），繁体查值映射表
+	return it.descs?.[locale] || (hantMap as Record<string, string>)[it.descZh] || it.descZh;
 }
 ---
 

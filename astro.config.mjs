@@ -3,6 +3,22 @@ import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import starlight from '@astrojs/starlight';
 import { MINERAL_CATEGORIES } from './src/data/mineral-categories.js';
+import sidebarHant from './src/data/sidebar-labels.json';
+
+// 侧边栏的中文 label -> 繁体写法（scripts/build-sidebar-labels.py 生成，优先取游戏官方译名）。
+// Starlight 的 sidebar 只支持逐条写 translations，这里在定义完数组后统一套一层，
+// 省得 54 条各写一遍。以后加了新条目，重跑那个脚本就会带上。
+function withHant(items) {
+	return items.map((it) => {
+		const out = { ...it };
+		const hant = it.label ? sidebarHant[it.label] : undefined;
+		// 注意 key 用 'zh-TW'：Starlight 的 translations 是按 locales 里的 lang 字段匹配的，
+		// 而繁体的 lang 是 zh-TW（locale key 才是 zh-Hant）
+		if (hant) out.translations = { ...(it.translations ?? {}), 'zh-TW': hant };
+		if (Array.isArray(it.items)) out.items = withHant(it.items);
+		return out;
+	});
+}
 
 // ─────────────────────────────────────────────────────────────
 // 部署地址由环境变量控制，本地开发不用设。
@@ -146,7 +162,7 @@ export default defineConfig({
 				},
 			],
 			// 侧边栏：珠宝匠常识（复刻游戏内图鉴，两节各自独立成页），矿物展开为分类
-			sidebar: [
+			sidebar: withHant([
 				{
 					label: '珠宝匠常识',
 					translations: { en: "Lapidary's Lore" },
@@ -250,7 +266,7 @@ export default defineConfig({
 				{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
 				{ label: '成就', translations: { en: 'Achievements' }, link: '/achievements' },
 				{ slug: 'changelog' },
-			],
+			]),
 		}),
 	],
 });

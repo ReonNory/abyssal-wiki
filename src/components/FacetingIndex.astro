@@ -4,6 +4,8 @@ import f from '../data/faceting-deep.json';
 import fc from '../data/faceting-cuts.json';
 import licColors from '../data/license-colors.json';
 import fi18n from '../data/faceting-i18n.json';
+import hi18n from '../data/hunter-i18n.json';
+import mi18n from '../data/minerals-i18n.json';
 import { facetingUI, type LocaleKey } from '../i18n/faceting';
 import { pagerUI } from '../i18n/pager';
 
@@ -42,6 +44,26 @@ function pickName(obj: any): string {
 	return obj?.[LANG_KEY[locale] ?? locale] ?? obj?.zh ?? '';
 }
 
+// 执照名 / 材料分类名：直接复用矿物猎人页和矿物页已有的多语言数据，不在这里再抄一份。
+// 数据里的 key 一律是中文，只有显示时才按语言换。
+const licLabel = (zh?: string | null) =>
+	!zh ? '' : locale === 'zh-CN' ? zh : ((hi18n.licenses as any)[zh]?.[locale] ?? zh);
+const matLabel = (zh?: string | null) => {
+	if (!zh) return '';
+	if (locale === 'zh-CN') return zh;
+	const special = ui.forge?.materialNames?.[zh];
+	if (special) return special;
+	return (mi18n.categories as any)[zh]?.[locale] ?? zh;
+};
+// 资产的时长写成「30分钟」「1小时」，只换单位两个字
+const durationLabel = (s?: string | null) => {
+	if (!s) return '';
+	if (locale === 'zh-CN') return s;
+	return s
+		.replace('分钟', ui.forge?.unitMinute ?? '分鐘')
+		.replace('小时', ui.forge?.unitHour ?? '小時');
+};
+
 const forge = ui.forge;
 const allCuts = fc.cuts as any[];
 const tracks = (fc as any).upgradeUnit.tracks;
@@ -52,7 +74,15 @@ const cutsInBatch = (n: number) => [
 	...new Set(allCuts.filter((c) => c.batch === n).map((c) => pickName(c.names))),
 ];
 const batchRows = [
-	{ batch: 1, licence: '开局自带', millenniumCoin: null, duration: null, costs: [], opens: cutsInBatch(1) },
+	{
+		batch: 1,
+		// 批次 1 的「执照」栏不是执照，是「开局自带」，按语言取（licOf 查不到颜色，走 else 分支）
+		licence: ui.forge?.firstBatch ?? '开局自带',
+		millenniumCoin: null,
+		duration: null,
+		costs: [],
+		opens: cutsInBatch(1),
+	},
 	...(tracks.cuts.entries as any[]).map((e, i) => ({
 		batch: i + 2,
 		licence: e.licence ?? null,
@@ -65,7 +95,7 @@ const batchRows = [
 
 function materialsText(costs: any[]) {
 	if (!costs?.length) return '—';
-	return costs.map((c) => `${c.item} ${c.amount}`).join(' + ');
+	return costs.map((c) => `${matLabel(c.item)} ${c.amount}`).join(' + ');
 }
 
 // 切法多语言
@@ -205,15 +235,15 @@ const TIER_COL: Record<string, string> = {
 										class="lic"
 										style={`--lic:${licOf(b.licence)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
 									>
-										{b.licence}
+										{licLabel(b.licence)}
 										<i class="lic-icon" aria-hidden="true" />
 									</span>
 								) : (
-									b.licence ?? forge.cols.none
+									licLabel(b.licence) || forge.cols.none
 								)}
 							</td>
 							<td class="num">{b.millenniumCoin?.toLocaleString('en-US') ?? forge.cols.none}</td>
-							<td class="time-cell">{b.duration ?? forge.cols.none}</td>
+							<td class="time-cell">{durationLabel(b.duration) || forge.cols.none}</td>
 							<td class="mat-cell">{materialsText(b.costs)}</td>
 							<td class="unlock-cell">{b.opens.join('、')}</td>
 						</tr>
@@ -239,7 +269,7 @@ const TIER_COL: Record<string, string> = {
 							<td class="center">{e.level}</td>
 							<td>{forge.memoryEffects[i] ?? forge.cols.none}</td>
 							<td class="num">{e.millenniumCoin.toLocaleString('en-US')}</td>
-							<td>{e.duration}</td>
+							<td>{durationLabel(e.duration)}</td>
 							<td class="mat-cell">{e.materials.map((m: any) => m.amount).join(' + ')}</td>
 						</tr>
 					))}
@@ -264,7 +294,7 @@ const TIER_COL: Record<string, string> = {
 							<td class="center">{e.level}</td>
 							<td>{forge.recoveryRates[i] ?? forge.cols.none}</td>
 							<td class="num">{e.millenniumCoin.toLocaleString('en-US')}</td>
-							<td>{e.duration}</td>
+							<td>{durationLabel(e.duration)}</td>
 							<td class="mat-cell">{e.materials.map((m: any) => m.amount).join(' + ')}</td>
 						</tr>
 					))}
@@ -279,7 +309,7 @@ const TIER_COL: Record<string, string> = {
 			<tr>
 				<th>{ui.cutCols.cut}</th>
 				<th class="center">{ui.cutCols.cls}</th>
-				<th class="num">面数</th>
+				<th class="num">{ui.faceNum ?? '面数'}</th>
 				<th class="num">{ui.cutCols.gain}</th>
 				<th class="center">{ui.cutCols.stage}</th>
 			</tr>
@@ -288,7 +318,7 @@ const TIER_COL: Record<string, string> = {
 			{allCuts.map((c: any) => (
 				<tr>
 					<td class="cut-zh">{pickName(c.names)}</td>
-					<td class="center">{c.shapeCn}</td>
+					<td class="center">{ui.shapeNames?.[c.shapeCn] ?? c.shapeCn}</td>
 					<td class="num">{c.faceNum}</td>
 					<td class="num gain">+{Math.round(c.gain * 100)}%</td>
 					<td class="center">{c.batch}</td>
