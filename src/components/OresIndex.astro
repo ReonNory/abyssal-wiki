@@ -56,31 +56,6 @@ function fmtId(raw: string) {
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
 	<p class="lede">{ui.lede}</p>
 
-	<h2>{ui.gambleTitle}</h2>
-	<table class="gamble-table">
-		<thead>
-			<tr>
-				<th>{ui.gambleCols.tier}</th>
-				<th>{ui.gambleCols.plain}</th>
-				<th>{ui.gambleCols.masked}</th>
-			</tr>
-		</thead>
-		<tbody>
-			{TIERS.filter((t) => gamble.some((g: any) => g.tier === t)).map((t) => {
-				const plain = gamble.find((g: any) => g.tier === t && (g.states ?? []).length === 0);
-				const masked = gamble.find((g: any) => g.tier === t && (g.states ?? []).includes('伪装'));
-				return (
-					<tr>
-						<td class="tier" title={t}>{tierLic(t) || t}</td>
-						<td class="yes">{plain ? ui.yes : ui.no}</td>
-						<td class="yes">{masked ? ui.yes : ui.no}</td>
-					</tr>
-				);
-			})}
-		</tbody>
-	</table>
-	<p class="dim small">{ui.gambleNote}</p>
-
 	<h2>{ui.stateTitle}</h2>
 	<div class="state-grid">
 		{ui.states.map((s) => (
@@ -200,13 +175,6 @@ function fmtId(raw: string) {
 	.small { font-size: var(--sl-text-xs); }
 	.center { text-align: center; }
 
-	.gamble-table { border-collapse: collapse; font-size: var(--sl-text-sm); margin-block: 0.75rem; }
-	.gamble-table th, .gamble-table td {
-		padding: 0.4rem 1.5rem 0.4rem 0.6rem;
-		border-bottom: 1px solid var(--sl-color-gray-6);
-		text-align: left;
-	}
-	.gamble-table th { background: var(--sl-color-bg-nav); font-size: var(--sl-text-xs); }
 	.tier { font-weight: 700; color: var(--sl-color-accent-high); font-variant-numeric: tabular-nums; }
 	.yes { color: #5fd39a; }
 

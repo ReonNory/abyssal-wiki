@@ -36,7 +36,7 @@ export interface OresUI {
 export const oresUI: Record<LocaleKey, OresUI> = {
 	'zh-CN': {
 		title: '赌石与货源',
-		lede: '赌石只在 R3–R9 出现，而且几乎所有原石都带石皮——你买到的大多是「石头」，得凿掉石皮才知道里面是什么。手电筒的颜色也可能骗人，这就是核心赌局。',
+		lede: '几乎所有原石都带石皮——你买到的大多是「石头」，得凿掉石皮才知道里面是什么。手电筒的颜色也可能骗人，这就是核心赌局。',
 		gambleTitle: '赌石速查',
 		gambleCols: { tier: '档位', plain: '普通赌石', masked: '石皮误导版' },
 		yes: '有', no: '—',
@@ -70,7 +70,7 @@ export const oresUI: Record<LocaleKey, OresUI> = {
 	},
 	en: {
 		title: 'Gamble ore and sources',
-		lede: 'Gamble ore only appears at R3–R9, and almost every rough stone is covered in stone skin — what you buy is usually a rock, and you have to chip the skin off to learn what is inside. Even the flashlight can lie. That is the core bet.',
+		lede: 'Almost every rough stone is covered in stone skin — what you buy is usually a rock, and you have to chip the skin off to learn what is inside. Even the flashlight can lie. That is the core bet.',
 		gambleTitle: 'Gamble ore at a glance',
 		gambleCols: { tier: 'Tier', plain: 'Plain', masked: 'Misleading skin' },
 		yes: 'Yes', no: '—',
@@ -104,7 +104,7 @@ export const oresUI: Record<LocaleKey, OresUI> = {
 	},
 	'zh-Hant': {
 		title: '賭石與貨源',
-		lede: '賭石只在 R3–R9 出現，而且幾乎所有原石都帶石皮——你買到的大多是「石頭」，得鑿掉石皮才知道裡面是什麼。手電筒的顏色也可能騙人，這就是核心賭局。',
+		lede: '幾乎所有原石都帶石皮——你買到的大多是「石頭」，得鑿掉石皮才知道裡面是什麼。手電筒的顏色也可能騙人，這就是核心賭局。',
 		gambleTitle: '賭石速查',
 		gambleCols: { tier: '檔位', plain: '普通賭石', masked: '石皮誤導版' },
 		yes: '有', no: '—',
@@ -138,7 +138,7 @@ export const oresUI: Record<LocaleKey, OresUI> = {
 	},
 	ja: {
 		title: '賭け石と入手先',
-		lede: '賭け石は R3〜R9 にのみ出現し、ほとんどすべての原石が石皮に包まれています。買うのはたいてい「石」で、石皮を削って初めて中身が分かります。懐中電灯の色も嘘をつきます。これが核心の賭けです。',
+		lede: 'ほとんどすべての原石が石皮に包まれています。買うのはたいてい「石」で、石皮を削って初めて中身が分かります。懐中電灯の色も嘘をつきます。これが核心の賭けです。',
 		gambleTitle: '賭け石の早見表',
 		gambleCols: { tier: '段階', plain: '通常', masked: '石皮の誤導版' },
 		yes: 'あり', no: '—',
@@ -172,7 +172,7 @@ export const oresUI: Record<LocaleKey, OresUI> = {
 	},
 	ko: {
 		title: '도박 원석과 입수처',
-		lede: '도박 원석은 R3~R9에만 나오고, 거의 모든 원석이 석피에 싸여 있습니다. 사는 것은 대개 「돌」이며 석피를 깎아야 안을 알 수 있습니다. 손전등 색도 거짓말을 합니다. 이것이 핵심 도박입니다.',
+		lede: '거의 모든 원석이 석피에 싸여 있습니다. 사는 것은 대개 「돌」이며 석피를 깎아야 안을 알 수 있습니다. 손전등 색도 거짓말을 합니다. 이것이 핵심 도박입니다.',
 		gambleTitle: '도박 원석 한눈에',
 		gambleCols: { tier: '단계', plain: '일반', masked: '석피 오도판' },
 		yes: '있음', no: '—',
@@ -206,7 +206,7 @@ export const oresUI: Record<LocaleKey, OresUI> = {
 	},
 	de: {
 		title: 'Risikoerz und Bezugsquellen',
-		lede: 'Risikoerz erscheint nur bei R3–R9, und fast jeder Rohstein ist von Steinhaut umschlossen — was Sie kaufen, ist meist ein Stein, und erst nach dem Abtragen der Haut zeigt sich der Inhalt. Auch die Taschenlampe kann täuschen. Das ist der Kern der Wette.',
+		lede: 'Fast jeder Rohstein ist von Steinhaut umschlossen — was Sie kaufen, ist meist ein Stein, und erst nach dem Abtragen der Haut zeigt sich der Inhalt. Auch die Taschenlampe kann täuschen. Das ist der Kern der Wette.',
 		gambleTitle: 'Risikoerz auf einen Blick',
 		gambleCols: { tier: 'Stufe', plain: 'Normal', masked: 'Irreführende Haut' },
 		yes: 'Ja', no: '—',
@@ -240,7 +240,7 @@ export const oresUI: Record<LocaleKey, OresUI> = {
 	},
 	fr: {
 		title: 'Minerai de pari et sources',
-		lede: 'Le minerai de pari n’apparaît qu’à R3–R9, et presque toute pierre brute est couverte de peau de pierre — ce que vous achetez est généralement une roche, et il faut en retirer la peau pour savoir ce qu’il y a dedans. La lampe elle-même peut tromper. C’est le cœur du pari.',
+		lede: 'Presque toute pierre brute est couverte de peau de pierre — ce que vous achetez est généralement une roche, et il faut en retirer la peau pour savoir ce qu’il y a dedans. La lampe elle-même peut tromper. C’est le cœur du pari.',
 		gambleTitle: 'Minerai de pari en bref',
 		gambleCols: { tier: 'Palier', plain: 'Normal', masked: 'Peau trompeuse' },
 		yes: 'Oui', no: '—',
@@ -274,7 +274,7 @@ export const oresUI: Record<LocaleKey, OresUI> = {
 	},
 	es: {
 		title: 'Mineral de apuesta y fuentes',
-		lede: 'El mineral de apuesta solo aparece en R3–R9, y casi toda piedra bruta está cubierta de costra de piedra: lo que compras suele ser una roca, y hay que quitar la costra para saber qué hay dentro. Incluso la linterna engaña. Esa es la apuesta.',
+		lede: 'Casi toda piedra bruta está cubierta de costra de piedra: lo que compras suele ser una roca, y hay que quitar la costra para saber qué hay dentro. Incluso la linterna engaña. Esa es la apuesta.',
 		gambleTitle: 'Mineral de apuesta de un vistazo',
 		gambleCols: { tier: 'Nivel', plain: 'Normal', masked: 'Costra engañosa' },
 		yes: 'Sí', no: '—',
@@ -308,7 +308,7 @@ export const oresUI: Record<LocaleKey, OresUI> = {
 	},
 	ru: {
 		title: 'Азартная руда и источники',
-		lede: 'Азартная руда встречается только на R3–R9, и почти каждый сырой камень покрыт каменной коркой — вы покупаете камень и лишь после снятия корки узнаёте, что внутри. Даже фонарь может обмануть. В этом и суть ставки.',
+		lede: 'Почти каждый сырой камень покрыт каменной коркой — вы покупаете камень и лишь после снятия корки узнаёте, что внутри. Даже фонарь может обмануть. В этом и суть ставки.',
 		gambleTitle: 'Азартная руда кратко',
 		gambleCols: { tier: 'Уровень', plain: 'Обычная', masked: 'Обманная корка' },
 		yes: 'Есть', no: '—',
@@ -342,7 +342,7 @@ export const oresUI: Record<LocaleKey, OresUI> = {
 	},
 	'pt-BR': {
 		title: 'Minério de aposta e fontes',
-		lede: 'O minério de aposta só aparece em R3–R9, e quase toda pedra bruta vem coberta por casca de pedra — o que você compra geralmente é uma pedra, e é preciso remover a casca para saber o que há dentro. Até a lanterna engana. Esse é o cerne da aposta.',
+		lede: 'Quase toda pedra bruta vem coberta por casca de pedra — o que você compra geralmente é uma pedra, e é preciso remover a casca para saber o que há dentro. Até a lanterna engana. Esse é o cerne da aposta.',
 		gambleTitle: 'Minério de aposta em resumo',
 		gambleCols: { tier: 'Nível', plain: 'Normal', masked: 'Casca enganosa' },
 		yes: 'Sim', no: '—',
