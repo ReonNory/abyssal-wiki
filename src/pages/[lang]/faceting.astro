@@ -1,0 +1,16 @@
+---
+import FacetingIndex from '../../components/FacetingIndex.astro';
+import { facetingUI, type LocaleKey } from '../../i18n/faceting';
+
+export function getStaticPaths() {
+	const langs: LocaleKey[] = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+	return langs.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as LocaleKey;
+if (!facetingUI[lang]) {
+	throw new Error(`Unknown locale: ${lang}`);
+}
+---
+
+<FacetingIndex locale={lang} />

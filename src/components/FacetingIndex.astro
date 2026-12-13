@@ -1,0 +1,377 @@
+﻿---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import f from '../data/faceting-deep.json';
+import fi18n from '../data/faceting-i18n.json';
+import { facetingUI, type LocaleKey } from '../i18n/faceting';
+
+interface Props { locale: LocaleKey }
+const { locale } = Astro.props;
+const ui = facetingUI[locale];
+
+const cuts = f.cuts;
+const tiers = f.tiers;
+const util = f.util;
+
+// 切法多语言
+const cutNames = new Map<string, string>();
+for (const c of fi18n.cuts as any[]) {
+	cutNames.set(c.zh, c.names?.[locale] || c.zh);
+}
+function cutName(zh: string) {
+	return locale === 'zh-CN' ? zh : (cutNames.get(zh) ?? zh);
+}
+
+// 品质多语言
+function qualityName(zh: string) {
+	if (locale === 'zh-CN') return zh;
+	return (fi18n.quality as any)[zh]?.[locale] || zh;
+}
+
+// 形状多语言
+function shapeName(zh: string) {
+	if (!zh || locale === 'zh-CN') return zh;
+	return (fi18n.shapes as any)[zh]?.[locale] || zh;
+}
+
+const bestByTier = tiers.map((t: any, ti: number) => {
+	const arr = cuts.map((c: any, ci: number) => ({
+		cn: c.cn,
+		gain: c.gain,
+		v: util[ci]?.[ti]?.v ?? 0,
+		m: util[ci]?.[ti]?.m ?? false,
+	}));
+	arr.sort((a: any, b: any) => b.v - a.v);
+	return { ...t, top: arr.slice(0, 3) };
+});
+
+const maxUtil = Math.max(...util.flat().map((c: any) => c.v)).toFixed(2);
+const QUAL = ['粗劣', '普通', '优良', '卓越', '完美', '绝品'];
+const QUAL_MULT = [0.8, 1.0, 1.3, 1.8, 2.5, 6.0];
+
+// 矩阵首列表头
+const TIER_COL: Record<string, string> = {
+	'zh-CN': '矿石形态',
+	en: 'Ore form',
+	'zh-Hant': '礦石形態',
+	ja: '鉱石形状',
+	ko: '광석 형태',
+	de: 'Erzform',
+	fr: 'Forme du minerai',
+	es: 'Forma del mineral',
+	ru: 'Форма руды',
+	'pt-BR': 'Forma do minério',
+};
+---
+
+<StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
+	<p class="lede">{ui.lede}</p>
+
+	<h2>{ui.limitsTitle}</h2>
+	<ul class="limit-list">
+		{ui.limits.map((l) => <li>{l}</li>)}
+	</ul>
+
+	<h2>{ui.scoreTitle}</h2>
+	<div class="formula-box">
+		{ui.scoreRows.map((r) => (
+			<div class="formula-line"><span class="f-label">{r.label}</span><code>{r.formula}</code></div>
+		))}
+	</div>
+	<div class="score-table">
+		{ui.scoreTable.map((s, i) => {
+			const vals = ['0.10', '0.55', '1.00', '≈1.53', '≈2.00'];
+			return <div><span>{s}</span><b>{vals[i]}</b></div>;
+		})}
+	</div>
+
+	<h2>{ui.priceTitle}</h2>
+	<details open>
+		<summary>{ui.priceToggle}</summary>
+		<div class="formula-box">
+			{ui.priceRows.map((r) => (
+				<div class="formula-line"><span class="f-label">{r.label}</span><code>{r.formula}</code></div>
+			))}
+		</div>
+		<ul class="note-list">
+			{ui.notes.map((n) => <li>{n}</li>)}
+		</ul>
+	</details>
+
+	<h2>{ui.qualityTitle}</h2>
+	<table class="mini-table">
+		<thead>
+			<tr><th>{ui.qualityCols.q}</th><th>{ui.qualityCols.m}</th></tr>
+		</thead>
+		<tbody>
+			{QUAL.map((q, i) => (
+				<tr><td>{qualityName(q)}</td><td class="num">×{QUAL_MULT[i].toFixed(1)}</td></tr>
+			))}
+		</tbody>
+	</table>
+	<p class="warn">{ui.warn}</p>
+
+	<h2>{ui.cutsTitle(cuts.length)}</h2>
+	<table class="cut-table">
+		<thead>
+			<tr>
+				<th>{ui.cutCols.cut}</th>
+				<th class="center">{ui.cutCols.cls}</th>
+				<th class="num">{ui.cutCols.gain}</th>
+				<th class="center">{ui.cutCols.stage}</th>
+				<th>{ui.cutCols.id}</th>
+			</tr>
+		</thead>
+		<tbody>
+			{cuts.map((c: any) => (
+				<tr>
+					<td class="cut-zh">{cutName(c.cn)}</td>
+					<td class="center">{c.cls}</td>
+					<td class="num gain">+{Math.round(c.gain * 100)}%</td>
+					<td class="center">{ui.stageNames[c.stage] ?? c.stage}</td>
+					<td class="short-cell">{c.short}</td>
+				</tr>
+			))}
+		</tbody>
+	</table>
+
+	<h2>{ui.matrixTitle}</h2>
+	<p class="dim small">{ui.matrixNote(maxUtil)}</p>
+	<div class="matrix-wrap">
+		<table class="matrix">
+			<thead>
+				<tr>
+					<th class="sticky-first">{TIER_COL[locale] ?? TIER_COL['zh-CN']}</th>
+					{cuts.map((c: any) => (
+						<th class="vhead" title={cutName(c.cn)}>{cutName(c.cn).replace('切法', '').replace('切割法', '')}</th>
+					))}
+				</tr>
+			</thead>
+			<tbody>
+				{tiers.map((t: any, ti: number) => (
+					<tr>
+						<td class="sticky-first tier-cell">{t.g}g {shapeName(t.shape)}</td>
+						{cuts.map((c: any, ci: number) => {
+							const cell = util[ci]?.[ti];
+							return <td class={`num ${cell?.m ? 'm-on' : ''}`}>{cell ? cell.v.toFixed(1) : '—'}</td>;
+						})}
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</div>
+
+	<h2>{ui.bestTitle}</h2>
+	<p class="dim small">{ui.bestNote}</p>
+	<div class="best-grid">
+		{bestByTier.map((b: any) => (
+			<div class="best-card">
+				<div class="best-tier">{b.g}g {shapeName(b.shape)}</div>
+				<ol class="best-list">
+					{b.top.map((t: any) => (
+						<li>
+							<span class="best-name">{cutName(t.cn)}</span>
+							<span class="best-v">{t.v.toFixed(1)}%</span>
+							<span class="best-gain">+{Math.round(t.gain * 100)}%</span>
+						</li>
+					))}
+				</ol>
+			</div>
+		))}
+	</div>
+
+	<h2>{ui.shapesTitle}</h2>
+	<p class="dim small">{ui.shapesNote}</p>
+	<div class="shape-grid">
+		{f.mineralsShape.map((m: any) => (
+			<div class="shape-card">
+				<div class="shape-name">{m.cn}</div>
+				<div class="shape-ores">
+					{m.ores.map((o: any) => (
+						<span class="ore-chip">{o.g}g · {shapeName(o.shape)}</span>
+					))}
+				</div>
+			</div>
+		))}
+	</div>
+
+	<p class="source-note">{ui.note}</p>
+</StarlightPage>
+
+<style>
+	.lede {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		margin-block: 0 1.25rem;
+		max-width: 48rem;
+	}
+	.dim { color: var(--sl-color-gray-3); }
+	.small { font-size: var(--sl-text-xs); }
+	.center { text-align: center; }
+	.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+	.limit-list {
+		margin-block: 0.75rem 1.5rem;
+		padding-inline-start: 1.25rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.limit-list li { margin-block: 0.25rem; }
+
+	.formula-box {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		background: var(--sl-color-bg-nav);
+		padding: 0.75rem 1rem;
+		margin-block: 0.75rem;
+		overflow-x: auto;
+	}
+	.formula-line {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 0.75rem;
+		align-items: baseline;
+		padding-block: 0.3rem;
+	}
+	.f-label {
+		min-width: 5rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.formula-line code { font-size: 0.78rem; background: transparent; padding: 0; }
+	.score-table {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-block: 0.5rem 1rem;
+	}
+	.score-table div {
+		display: flex;
+		flex-direction: column;
+		padding: 0.4rem 0.75rem;
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.35rem;
+		background: var(--sl-color-bg-nav);
+		font-size: var(--sl-text-xs);
+	}
+	.score-table b {
+		font-size: var(--sl-text-base);
+		color: var(--sl-color-accent-high);
+		font-variant-numeric: tabular-nums;
+	}
+	.note-list {
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.note-list li { margin-block: 0.25rem; }
+
+	.mini-table { border-collapse: collapse; font-size: var(--sl-text-sm); margin-block: 0.5rem; }
+	.mini-table th, .mini-table td {
+		padding: 0.3rem 0.9rem 0.3rem 0.5rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		text-align: left;
+	}
+	.mini-table th { background: var(--sl-color-bg-nav); font-size: var(--sl-text-xs); }
+	.warn {
+		margin-block: 0.5rem 1rem;
+		padding: 0.6rem 0.9rem;
+		border-left: 3px solid #b8912a;
+		background: #b8912a14;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+
+	.cut-table { width: 100%; border-collapse: collapse; font-size: var(--sl-text-sm); margin-block: 0.5rem 1.5rem; }
+	.cut-table th {
+		text-align: left;
+		padding: 0.45rem 0.55rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		background: var(--sl-color-bg-nav);
+		white-space: nowrap;
+		font-size: var(--sl-text-xs);
+	}
+	.cut-table td { padding: 0.35rem 0.55rem; border-bottom: 1px solid var(--sl-color-gray-6); }
+	.cut-table tbody tr:hover { background: var(--sl-color-gray-6); }
+	.cut-zh { font-weight: 600; white-space: nowrap; }
+	.gain { color: #5fd39a; font-weight: 700; }
+	.short-cell { color: var(--sl-color-gray-3); font-size: 0.72rem; white-space: nowrap; }
+
+	.matrix-wrap {
+		overflow-x: auto;
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		max-height: 40rem;
+	}
+	.matrix { border-collapse: collapse; font-size: 0.7rem; }
+	.matrix th, .matrix td {
+		padding: 0.2rem 0.35rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		white-space: nowrap;
+	}
+	.matrix thead th {
+		position: sticky;
+		top: 0;
+		background: var(--sl-color-bg-nav);
+		z-index: 2;
+		font-weight: 600;
+	}
+	.matrix .vhead {
+		writing-mode: vertical-rl;
+		text-orientation: mixed;
+		height: 8rem;
+		font-size: 0.68rem;
+	}
+	.sticky-first {
+		position: sticky;
+		left: 0;
+		z-index: 1;
+		background: var(--sl-color-bg);
+		box-shadow: inset -1px 0 0 var(--sl-color-gray-6);
+	}
+	.matrix thead .sticky-first { z-index: 3; background: var(--sl-color-bg-nav); }
+	.tier-cell { font-size: 0.7rem; font-weight: 600; color: var(--sl-color-gray-2); }
+	.m-on { background: #2f9e6b26; color: #8ee0b8; }
+
+	.best-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+		gap: 0.6rem;
+		margin-block: 0.75rem;
+	}
+	.best-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		padding: 0.5rem 0.7rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.best-tier { font-size: var(--sl-text-xs); font-weight: 700; color: var(--sl-color-white); margin-bottom: 0.3rem; }
+	.best-list { margin: 0; padding-inline-start: 1.1rem; font-size: var(--sl-text-xs); }
+	.best-list li { margin-block: 0.15rem; }
+	.best-name { color: var(--sl-color-gray-2); }
+	.best-v { margin-inline-start: 0.4rem; font-variant-numeric: tabular-nums; color: #8fd0f0; }
+	.best-gain { margin-inline-start: 0.4rem; color: #5fd39a; font-size: 0.72rem; }
+
+	.shape-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+		gap: 0.6rem;
+		margin-block: 0.75rem;
+	}
+	.shape-card { border: 1px solid var(--sl-color-gray-6); border-radius: 0.5rem; padding: 0.5rem 0.7rem; }
+	.shape-name { font-size: var(--sl-text-sm); font-weight: 600; margin-bottom: 0.3rem; }
+	.shape-ores { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+	.ore-chip {
+		font-size: 0.68rem;
+		padding: 0.05rem 0.4rem;
+		border-radius: 0.25rem;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-gray-2);
+		white-space: nowrap;
+	}
+	.source-note {
+		margin-top: 2rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-6);
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+	}
+</style>
