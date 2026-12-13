@@ -1,0 +1,40 @@
+---
+title: "Книжная полка Алого павильона"
+description: "Сборник данных по Abyssal Lapidary — минералы, азартная руда, огранка и реликвии."
+template: splash
+hero:
+  tagline: "Кто своими руками сдирает оболочку Хуаньинь, тот испытает на себе отголоски истории."
+  actions:
+    - text: Каталог минералов
+      link: minerals
+      icon: right-arrow
+    - text: Обзор системы
+      link: start-here
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Страницы данных
+
+<CardGrid stagger>
+	<Card title="Каталог минералов" icon="add-document">
+		156 минералов: уровень, твёрдость, вязкость, цена, эффект огранки, источники и температуры.
+	</Card>
+	<Card title="Азартная руда" icon="rocket">
+		Уровни лицензии, типы источников, три состояния и каменная корка.
+	</Card>
+	<Card title="Огранка" icon="setting">
+		Прирост 16 огранок, формула оценки, матрица выхода и формы руды.
+	</Card>
+	<Card title="Охотник за минералами" icon="star">
+		14 сопоставлений подсказок и 103 записи каталога.
+	</Card>
+	<Card title="Реликвии" icon="open-book">
+		Бонусы и затрагиваемые параметры 23 реликвий.
+	</Card>
+	<Card title="Обзор системы" icon="list-format">
+		Четыре этапа основного цикла и версия данных.
+	</Card>
+</CardGrid>

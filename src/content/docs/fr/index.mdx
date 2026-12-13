@@ -1,0 +1,40 @@
+---
+title: "Bibliothèque de la Maison Écarlate"
+description: "Archive de données pour Abyssal Lapidary — minéraux, minerai de pari, taille et reliques."
+template: splash
+hero:
+  tagline: "Quiconque arrache de ses mains l’écorce de Vasternité devra subir dans sa chair les répliques de l’histoire."
+  actions:
+    - text: Index des minéraux
+      link: minerals
+      icon: right-arrow
+    - text: Vue d’ensemble
+      link: start-here
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Pages de données
+
+<CardGrid stagger>
+	<Card title="Index des minéraux" icon="add-document">
+		156 minéraux avec niveau, dureté, ténacité, prix, effet de taille, sources et températures.
+	</Card>
+	<Card title="Minerai de pari" icon="rocket">
+		Paliers de licence, types de sources, trois états et la peau de pierre.
+	</Card>
+	<Card title="Taille" icon="setting">
+		Gains des 16 tailles, formule de score, matrice de rendement et formes de minerai.
+	</Card>
+	<Card title="Chasseur de minéraux" icon="star">
+		14 indices associés et 103 entrées de catalogue.
+	</Card>
+	<Card title="Reliques" icon="open-book">
+		Valeurs de bonus et attributs concernés des 23 reliques.
+	</Card>
+	<Card title="Vue d’ensemble" icon="list-format">
+		Les quatre étapes de la boucle principale et la version des données.
+	</Card>
+</CardGrid>

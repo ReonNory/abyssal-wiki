@@ -1,0 +1,40 @@
+---
+title: "Estante da Casa Vermelha"
+description: "Arquivo de dados de Abyssal Lapidary — minerais, minério de aposta, lapidação e relíquias."
+template: splash
+hero:
+  tagline: "Quem arrancar com as mãos a pele de Vasternity suportará no corpo os tremores da história."
+  actions:
+    - text: Índice de minerais
+      link: minerals
+      icon: right-arrow
+    - text: Visão geral
+      link: start-here
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Páginas de dados
+
+<CardGrid stagger>
+	<Card title="Índice de minerais" icon="add-document">
+		156 minerais com nível, dureza, tenacidade, preço, efeito de lapidação, fontes e temperaturas.
+	</Card>
+	<Card title="Minério de aposta" icon="rocket">
+		Níveis de licença, tipos de fonte, três estados e a casca de pedra.
+	</Card>
+	<Card title="Lapidação" icon="setting">
+		Ganhos dos 16 cortes, fórmula de pontuação, matriz de aproveitamento e formas.
+	</Card>
+	<Card title="Caçador de minerais" icon="star">
+		14 pistas associadas e 103 entradas de catálogo.
+	</Card>
+	<Card title="Relíquias" icon="open-book">
+		Valores de bônus e atributos afetados das 23 relíquias.
+	</Card>
+	<Card title="Visão geral" icon="list-format">
+		As quatro etapas do ciclo principal e a versão dos dados.
+	</Card>
+</CardGrid>

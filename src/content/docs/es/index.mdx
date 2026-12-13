@@ -1,0 +1,40 @@
+---
+title: "Estantería de la Mansión Escarlata"
+description: "Archivo de datos de Abyssal Lapidary: minerales, mineral de apuesta, facetado y reliquias."
+template: splash
+hero:
+  tagline: "Quien desprenda con sus propias manos la corteza de Vasternidad soportará en su propia carne las réplicas de la historia."
+  actions:
+    - text: Índice de minerales
+      link: minerals
+      icon: right-arrow
+    - text: Resumen del sistema
+      link: start-here
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Páginas de datos
+
+<CardGrid stagger>
+	<Card title="Índice de minerales" icon="add-document">
+		156 minerales con nivel, dureza, tenacidad, precio, efecto de facetado, fuentes y temperaturas.
+	</Card>
+	<Card title="Mineral de apuesta" icon="rocket">
+		Niveles de licencia, tipos de fuente, tres estados y la costra de piedra.
+	</Card>
+	<Card title="Facetado" icon="setting">
+		Ganancias de los 16 cortes, fórmula de puntuación, matriz de rendimiento y formas.
+	</Card>
+	<Card title="Cazador de minerales" icon="star">
+		14 pistas asociadas y 103 entradas de catálogo.
+	</Card>
+	<Card title="Reliquias" icon="open-book">
+		Valores de bonificación y atributos afectados de las 23 reliquias.
+	</Card>
+	<Card title="Resumen del sistema" icon="list-format">
+		Las cuatro etapas del bucle principal y la versión de los datos.
+	</Card>
+</CardGrid>
