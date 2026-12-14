@@ -21,7 +21,7 @@ export interface RelicsUI {
 	noAttr: string;
 	/** 数据里 effect 字段为「特殊/无属性」时的显示写法（可选，缺省用中文原样） */
 	specialNoAttr?: string;
-	cols: { effect: string; name: string; en: string; desc: string };
+	cols: { effect: string; name: string; en: string; desc: string; source: string };
 	/** 下面这几个是原来「说明」段落用的，用户 2026-12-14 要求删掉，页面已不渲染，字段保留以便恢复 */
 	sectionTitle: string;
 	ruleTitle: string;
@@ -37,7 +37,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		title: '遗物',
 		lede: (n) => `${n} 件已收录，按游戏内图鉴顺序排列。`,
 		noAttr: '无属性',
-		cols: { effect: '作用', name: '遗物', en: '英文名', desc: '描述' },
+		cols: { effect: '作用', name: '遗物', en: '英文名', desc: '描述', source: '获取途径' },
 		sectionTitle: '按作用属性',
 		ruleTitle: '说明',
 		rule1: {
@@ -62,7 +62,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		lede: (n) => `${n} entries, in the same order as the in-game codex.`,
 		noAttr: 'No attribute',
 		specialNoAttr: 'Special / no attribute',
-		cols: { effect: 'Effect', name: 'Relic', en: 'English', desc: 'Description' },
+		cols: { effect: 'Effect', name: 'Relic', en: 'English', desc: 'Description', source: 'Sources' },
 		sectionTitle: 'By affected attribute',
 		ruleTitle: 'Notes',
 		rule1: {
@@ -87,7 +87,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		lede: (n) => `已收錄 ${n} 件，依遊戲內圖鑑順序排列。`,
 		noAttr: '無屬性',
 		specialNoAttr: '特殊／無屬性',
-		cols: { effect: '作用', name: '遺物', en: '英文名', desc: '描述' },
+		cols: { effect: '作用', name: '遺物', en: '英文名', desc: '描述', source: '取得途徑' },
 		sectionTitle: '依作用屬性',
 		ruleTitle: '說明',
 		rule1: {
@@ -112,7 +112,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		lede: (n) => `${n} 件を収録、ゲーム内図鑑と同じ順序で並べています。`,
 		noAttr: '属性なし',
 		specialNoAttr: '特殊／属性なし',
-		cols: { effect: '効果', name: '遺物', en: '英語名', desc: '説明' },
+		cols: { effect: '効果', name: '遺物', en: '英語名', desc: '説明', source: '入手先' },
 		sectionTitle: '属性別',
 		ruleTitle: '補足',
 		rule1: {
@@ -137,7 +137,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		lede: (n) => `${n}개를 수록했으며 게임 내 도감과 같은 순서로 배열했습니다.`,
 		noAttr: '능력치 없음',
 		specialNoAttr: '특수／속성 없음',
-		cols: { effect: '효과', name: '유물', en: '영문명', desc: '설명' },
+		cols: { effect: '효과', name: '유물', en: '영문명', desc: '설명', source: '획득처' },
 		sectionTitle: '능력치별',
 		ruleTitle: '참고',
 		rule1: {
@@ -162,7 +162,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		lede: (n) => `${n} Einträge, in der Reihenfolge des Spiel-Dex.`,
 		noAttr: 'Kein Attribut',
 		specialNoAttr: 'Besonders / kein Attribut',
-		cols: { effect: 'Wirkung', name: 'Relikt', en: 'Englisch', desc: 'Beschreibung' },
+		cols: { effect: 'Wirkung', name: 'Relikt', en: 'Englisch', desc: 'Beschreibung', source: 'Bezugsquellen' },
 		sectionTitle: 'Nach Attribut',
 		ruleTitle: 'Hinweise',
 		rule1: {
@@ -187,7 +187,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		lede: (n) => `${n} entrées, dans l’ordre du codex du jeu.`,
 		noAttr: 'Sans attribut',
 		specialNoAttr: 'Spécial / sans attribut',
-		cols: { effect: 'Effet', name: 'Relique', en: 'Anglais', desc: 'Description' },
+		cols: { effect: 'Effet', name: 'Relique', en: 'Anglais', desc: 'Description', source: 'Obtention' },
 		sectionTitle: 'Par attribut',
 		ruleTitle: 'Remarques',
 		rule1: {
@@ -212,7 +212,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		lede: (n) => `${n} entradas, en el mismo orden que el códice del juego.`,
 		noAttr: 'Sin atributo',
 		specialNoAttr: 'Especial / sin atributo',
-		cols: { effect: 'Efecto', name: 'Reliquia', en: 'Inglés', desc: 'Descripción' },
+		cols: { effect: 'Efecto', name: 'Reliquia', en: 'Inglés', desc: 'Descripción', source: 'Obtención' },
 		sectionTitle: 'Por atributo',
 		ruleTitle: 'Notas',
 		rule1: {
@@ -237,7 +237,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		lede: (n) => `Записей: ${n}, в порядке игрового кодекса.`,
 		noAttr: 'Без параметра',
 		specialNoAttr: 'Особое / без параметра',
-		cols: { effect: 'Эффект', name: 'Реликвия', en: 'Англ.', desc: 'Описание' },
+		cols: { effect: 'Эффект', name: 'Реликвия', en: 'Англ.', desc: 'Описание', source: 'Источники' },
 		sectionTitle: 'По параметру',
 		ruleTitle: 'Примечания',
 		rule1: {
@@ -262,7 +262,7 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 		lede: (n) => `${n} entradas, na mesma ordem do códice do jogo.`,
 		noAttr: 'Sem atributo',
 		specialNoAttr: 'Especial / sem atributo',
-		cols: { effect: 'Efeito', name: 'Relíquia', en: 'Inglês', desc: 'Descrição' },
+		cols: { effect: 'Efeito', name: 'Relíquia', en: 'Inglês', desc: 'Descrição', source: 'Obtenção' },
 		sectionTitle: 'Por atributo',
 		ruleTitle: 'Observações',
 		rule1: {

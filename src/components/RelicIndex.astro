@@ -3,6 +3,10 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import CategoryHeader from './CategoryHeader.astro';
 import relics from '../data/relics-deep.json';
 import i18n from '../data/relics-i18n.json';
+import relicSources from '../data/relic-sources.json';
+import licColors from '../data/license-colors.json';
+import hi18n from '../data/hunter-i18n.json';
+import merchantsData from '../data/merchants.json';
 import { relicsUI, type LocaleKey } from '../i18n/relics';
 
 interface Props {
@@ -10,6 +14,71 @@ interface Props {
 }
 const { locale } = Astro.props;
 const ui = relicsUI[locale];
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// ── 获取途径（2026-12-15 从社区查询工具反编译的 RelicData.cs 里 Sources[].Routes 提取）──
+// 显示方式和工具一样：列出最低执照那一档的商人 +「等 N 家」、拍卖行场次、事件。
+const MERCHANT_ALIAS: Record<string, string> = { 玉石与颜料商人: '玉石商人' };
+const MERCHANT_NAMES: Record<string, Record<string, string>> = {};
+for (const it of (merchantsData as any).items) MERCHANT_NAMES[it.zh] = it.names ?? {};
+function merchantName(zh: string) {
+	const key = MERCHANT_ALIAS[zh] ?? zh;
+	if (locale === 'zh-CN') return key;
+	return MERCHANT_NAMES[key]?.[locale] || key;
+}
+const LIC_BY_CN: Record<string, string> = {};
+for (const v of Object.values(licColors as any)) LIC_BY_CN[(v as any).cn] = (v as any).hex;
+const licColor = (zh: string) => LIC_BY_CN[zh];
+function licLabel(zh: string) {
+	if (locale === 'zh-CN') return zh;
+	return (hi18n as any).licenses?.[zh]?.[locale] || zh;
+}
+
+// 拍卖行场次 / 事件名：界面文案，参照 relics.ts 里每语言 rule3 已有译法（手译）
+const AUCTION_NAMES: Record<string, Record<string, string>> = {
+	内场: { 'zh-Hant': '內場', en: 'Inner Field', ja: '内場', ko: '내장', de: 'Innenfeld', fr: 'Champ intérieur', es: 'Campo interior', ru: 'Внутреннее поле', 'pt-BR': 'Campo interno' },
+	外场: { 'zh-Hant': '外場', en: 'Outer Field', ja: '外場', ko: '외장', de: 'Außenfeld', fr: 'Champ extérieur', es: 'Campo exterior', ru: 'Внешнее поле', 'pt-BR': 'Campo externo' },
+	拍卖会: { 'zh-Hant': '拍賣會', en: 'Auction', ja: 'オークション', ko: '경매회', de: 'Auktion', fr: 'Vente', es: 'Subasta', ru: 'Аукцион', 'pt-BR': 'Leilão' },
+	特邀场: { 'zh-Hant': '特邀場', en: 'Invite-only', ja: '招待場', ko: '초대장', de: 'Exklusive Einladung', fr: 'Invitation', es: 'Invitación', ru: 'По приглашению', 'pt-BR': 'Convite' },
+};
+const EVENT_NAMES: Record<string, Record<string, string>> = {
+	放贷人: { 'zh-Hant': '放貸人', en: 'Moneylender', ja: '貸金業者', ko: '대출업자', de: 'Geldverleiher', fr: 'Prêteur', es: 'Prestamista', ru: 'Ростовщик', 'pt-BR': 'Agiota' },
+	共同的熟人: { 'zh-Hant': '共同的熟人', en: 'Mutual Acquaintance', ja: '共通の知人', ko: '공통으로 아는 지인', de: 'Gemeinsamer Bekannter', fr: 'Connaissance commune', es: 'Conocido común', ru: 'Общий знакомый', 'pt-BR': 'Conhecido em comum' },
+};
+const auctionName = (zh: string) => locale === 'zh-CN' ? zh : AUCTION_NAMES[zh]?.[locale] || zh;
+const eventName = (zh: string) => locale === 'zh-CN' ? zh : EVENT_NAMES[zh]?.[locale] || zh;
+
+const LIST_JOIN = locale === 'zh-CN' || locale === 'zh-Hant' || locale === 'ja' ? '、' : ', ';
+const SOURCE_UI: Record<string, { auction: string; event: string; more: (total: number, listed: number) => string }> = {
+	'zh-CN': { auction: '拍卖行', event: '事件', more: (t, l) => t > l ? ` 等 ${t} 家` : '' },
+	en: { auction: 'Auction house', event: 'Event', more: (t, l) => t > l ? ` +${t - l}` : '' },
+	'zh-Hant': { auction: '拍賣行', event: '事件', more: (t, l) => t > l ? ` 等 ${t} 家` : '' },
+	ja: { auction: 'オークション会場', event: 'イベント', more: (t, l) => t > l ? ` ほか${t - l}店` : '' },
+	ko: { auction: '경매장', event: '이벤트', more: (t, l) => t > l ? ` 외 ${t - l}곳` : '' },
+	de: { auction: 'Auktionshaus', event: 'Ereignis', more: (t, l) => t > l ? ` +${t - l}` : '' },
+	fr: { auction: 'Salle des ventes', event: 'Événement', more: (t, l) => t > l ? ` +${t - l}` : '' },
+	es: { auction: 'Casa de subastas', event: 'Evento', more: (t, l) => t > l ? ` +${t - l}` : '' },
+	ru: { auction: 'Аукционный дом', event: 'Событие', more: (t, l) => t > l ? ` +${t - l}` : '' },
+	'pt-BR': { auction: 'Casa de leilões', event: 'Evento', more: (t, l) => t > l ? ` +${t - l}` : '' },
+};
+const sourceUi = SOURCE_UI[locale] ?? SOURCE_UI['zh-CN'];
+const SOURCES = (relicSources as any).relics ?? {};
+
+function sourceOf(zh: string) {
+	const s = SOURCES[zh];
+	if (!s) return null;
+	const groups = (s.licences ?? []) as any[];
+	const all = new Set<string>();
+	for (const g of groups) for (const m of g.merchants) all.add(m);
+	const first = groups[0];
+	return {
+		minLic: (first?.lic ?? '') as string,
+		merchants: (first?.merchants ?? []) as string[],
+		total: all.size,
+		auctions: (s.auctions ?? []) as string[],
+		events: (s.events ?? []) as string[],
+	};
+}
 
 // 按中文名索引多语言数据
 const byZh = new Map<string, any>();
@@ -97,21 +166,62 @@ function effectLabel(r: any): string {
 					<tr>
 						<th>{ui.cols.name}</th>
 						<th>{ui.cols.effect}</th>
+						<th>{ui.cols.source}</th>
 						<th>{ui.cols.desc}</th>
 					</tr>
 				</thead>
 				<tbody>
-					{rows.map((r) => (
+					{rows.map((r) => {
+						const src = sourceOf(r.name);
+						return (
 						<tr>
 							<td class="name-cell">{relicName(r.name)}</td>
 							<td class="effect-cell">
 								{effectLabel(r)}
 							</td>
+							<td class="source-cell">
+								{src ? (
+									<>
+										{src.minLic && src.merchants.length ? (
+											<div class="src-row">
+												{licColor(src.minLic) ? (
+													<span
+														class="lic"
+														style={`--lic:${licColor(src.minLic)};--lic-icon:url('${BASE}/icons/license.png')`}
+													>
+														{licLabel(src.minLic)}
+														<i class="lic-icon" aria-hidden="true"></i>
+													</span>
+												) : (
+													<b>{licLabel(src.minLic)}</b>
+												)}{' '}
+												<span>
+													{src.merchants.map((m) => merchantName(m)).join(LIST_JOIN)}
+													<span class="src-more">{sourceUi.more(src.total, src.merchants.length)}</span>
+												</span>
+											</div>
+										) : null}
+										{src.auctions.length ? (
+											<div class="src-row">
+												<b class="src-label">{sourceUi.auction}</b>{' '}
+												<span>{src.auctions.map((x) => auctionName(x)).join(LIST_JOIN)}</span>
+											</div>
+										) : null}
+										{src.events.length ? (
+											<div class="src-row">
+												<b class="src-label">{sourceUi.event}</b>{' '}
+												<span>{src.events.map((x) => eventName(x)).join(LIST_JOIN)}</span>
+											</div>
+										) : null}
+									</>
+								) : '—'}
+							</td>
 							<td class="desc-cell">
 								{descLines(relicDesc(r.name, r.desc)).map((line) => <div>{line}</div>)}
 							</td>
 						</tr>
-					))}
+						);
+					})}
 				</tbody>
 			</table>
 		</section>
@@ -149,7 +259,7 @@ function effectLabel(r: any): string {
 	/* 窄屏给表格保底宽度：否则描述列会被挤成一字一行。
 	   宽度不足时由 .relic-section 横向滚动 */
 	@media (max-width: 48rem) {
-		.relic-table { min-width: 36rem; }
+		.relic-table { min-width: 44rem; }
 	}
 	.relic-table th {
 		text-align: left;
@@ -159,11 +269,13 @@ function effectLabel(r: any): string {
 		white-space: nowrap;
 		font-size: var(--sl-text-xs);
 	}
-	/* 列宽：名称固定、作用固定、描述吃掉剩下的空间 */
+	/* 列宽按百分比分：加获取途径列后固定 rem 会在 1440 视口把描述挤成窄条 */
 	.relic-table th:nth-child(1),
-	.relic-table td:nth-child(1) { width: 13rem; }
+	.relic-table td:nth-child(1) { width: 13%; }
 	.relic-table th:nth-child(2),
-	.relic-table td:nth-child(2) { width: 17rem; }
+	.relic-table td:nth-child(2) { width: 16%; }
+	.relic-table th:nth-child(3),
+	.relic-table td:nth-child(3) { width: 27%; }
 	.relic-table td {
 		padding: 0.4rem 0.55rem;
 		border-bottom: 1px solid var(--sl-color-gray-6);
@@ -181,5 +293,33 @@ function effectLabel(r: any): string {
 	.desc-cell {
 		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-xs);
+	}
+	/* 获取途径列：每行一类（最低执照档的商人 / 拍卖行 / 事件），执照用执照色 + 图标 */
+	.source-cell {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-2);
+		line-height: 1.7;
+	}
+	.src-row {
+		margin-block: 0 0.2rem;
+	}
+	.src-row:last-child { margin-bottom: 0; }
+	.src-label { color: var(--sl-color-gray-1); font-weight: 600; white-space: nowrap; }
+	.src-more { white-space: nowrap; }
+	.lic {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35em;
+		color: var(--lic, inherit);
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	.lic-icon {
+		display: inline-block;
+		width: 1.1em;
+		height: 1.1em;
+		background-color: var(--lic, currentColor);
+		-webkit-mask: var(--lic-icon) center / contain no-repeat;
+		mask: var(--lic-icon) center / contain no-repeat;
 	}
 </style>
