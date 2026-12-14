@@ -195,6 +195,11 @@ export default defineConfig({
 							translations: { en: 'Miscellanea' },
 							link: '/lapidary/other',
 						},
+						{
+							label: '设定整理',
+							translations: { en: 'Lore notes' },
+							link: '/lapidary/lore',
+						},
 					],
 				},
 				{

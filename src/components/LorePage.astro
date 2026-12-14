@@ -1,0 +1,24 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { LORE_TITLES, LORE_PENDING, type LocaleKey } from '../i18n/lore';
+
+interface Props {
+	locale: LocaleKey;
+}
+const { locale } = Astro.props;
+const title = LORE_TITLES[locale];
+const pending = LORE_PENDING[locale];
+---
+
+<StarlightPage frontmatter={{ title }}>
+	<div class="lore-page">
+		<p class="pending">{pending}</p>
+	</div>
+</StarlightPage>
+
+<style>
+	.pending {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+	}
+</style>
