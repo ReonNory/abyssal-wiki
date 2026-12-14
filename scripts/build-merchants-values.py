@@ -23,8 +23,19 @@ FIX = {'爲': '為', '着': '著', '臺': '台', '裏': '裡', '衆': '眾',
        '祕': '秘', '巖': '岩', '蹟': '跡', '賬': '帳', '檯': '台'}
 WRAPPERS = '\u201c\u201d"\u300c\u300d\u300e\u300f\u2018\u2019\''
 
-# 这 3 条游戏里没有，手写 9 种
+# 这 4 条游戏里没有，手写 9 种
 MANUAL = {
+    # 用户指认用「开尔文父子公司」（台词口径），不是 locres 人物介绍里的「开尔文父子石化」
+    '开尔文父子公司的雇佣摄影师，对矿石中出现的异象很感兴趣。': {
+        'en': 'A hired photographer for Kelvin & Son, very interested in anomalies appearing in ore.',
+        'zh-Hant': '開爾文父子公司的僱用攝影師，對礦石中出現的異象很感興趣。',
+        'ja': 'ケルビン父子社に雇われている写真家。鉱石に現れる異象に強い関心を抱いている。',
+        'ko': '켈빈 앤 선에 고용된 사진사. 광석 속에서 나타나는 이상 현상에 관심이 많다.',
+        'de': 'Ein angestellter Fotograf bei Kelvin & Sohn, der sich sehr für Anomalien in Erzen interessiert.',
+        'fr': 'Photographe salarié chez Kelvin & Fils, très intéressé par les anomalies qui apparaissent dans le minerai.',
+        'es': 'Fotógrafo contratado por Kelvin & Sons, muy interesado en las anomalías que aparecen en los minerales.',
+        'ru': 'Наёмный фотограф компании «Кельвин и сын», интересуется аномалиями в руде.',
+        'pt-BR': 'Fotógrafo contratado da Kelvin & Filho, muito interessado nas anomalias que aparecem no minério.'},
     '收购加工后的各种矿石，价格公道。': {
         'en': 'Buys various processed ores at a fair price.',
         'zh-Hant': '收購加工後的各種礦石，價格公道。',

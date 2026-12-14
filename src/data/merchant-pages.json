@@ -280,17 +280,17 @@
   "slug": "anomaly-researcher",
   "group": "其他客人",
   "ore": false,
-  "descZh": "开尔文父子石化的摄影师，对矿石中出现的异象很感兴趣。",
+  "descZh": "开尔文父子公司的雇佣摄影师，对矿石中出现的异象很感兴趣。",
   "descs": {
-   "en": "Photograph the Intrusion upstairs and bring the print to the Anomaly Researcher.",
-   "zh-Hant": "拍下二樓的侵入體，把照片帶給異象研究者。",
-   "ja": "二階の貫入体を撮影し、写真を異象研究者に渡す。",
-   "ko": "2층의 침입체를 찍어 이상 연구자에게 사진을 가져가자.",
-   "de": "Fotografiere die Intrusion im Obergeschoss und bringe dem Anomalieforscher das Foto.",
-   "fr": "Photographiez l’intrusion à l’étage et apportez la photo au chercheur en anomalies.",
-   "es": "Fotografía la intrusión del piso de arriba y llévale la foto al investigador de anomalías.",
-   "ru": "Сфотографируйте Вторгшийся камень на втором этаже и покажите снимок Исследователю аномалий.",
-   "pt-BR": "Fotografe a Rocha Intrusa no segundo andar e leve a foto ao Pesquisador de Anomalias."
+   "en": "A hired photographer for Kelvin & Son, very interested in anomalies appearing in ore.",
+   "zh-Hant": "開爾文父子公司的僱用攝影師，對礦石中出現的異象很感興趣。",
+   "ja": "ケルビン父子社に雇われている写真家。鉱石に現れる異象に強い関心を抱いている。",
+   "ko": "켈빈 앤 선에 고용된 사진사. 광석 속에서 나타나는 이상 현상에 관심이 많다.",
+   "de": "Ein angestellter Fotograf bei Kelvin & Sohn, der sich sehr für Anomalien in Erzen interessiert.",
+   "fr": "Photographe salarié chez Kelvin & Fils, très intéressé par les anomalies qui apparaissent dans le minerai.",
+   "es": "Fotógrafo contratado por Kelvin & Sons, muy interesado en las anomalías que aparecen en los minerales.",
+   "ru": "Наёмный фотограф компании «Кельвин и сын», интересуется аномалиями в руде.",
+   "pt-BR": "Fotógrafo contratado da Kelvin & Filho, muito interessado nas anomalias que aparecem no minério."
   }
  },
  "神秘商人": {

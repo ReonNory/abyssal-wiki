@@ -139,6 +139,22 @@ HAND_DESC = {
         "ru": "Торговец неизвестного происхождения.",
         "pt-BR": "Um mercador de origem desconhecida.",
     },
+    # locres 里的人物介绍（/0BC9C44C…）写的是「开尔文父子石化的摄影师」，
+    # 但用户给出游戏内台词「我是开尔文父子公司的雇佣摄影师」——本地化里这家公司
+    # 有 Petrochemical / 无 Petrochemical 两种写法，按用户指认取后者。
+    # 注意：merchants.json 里已有 descZh 时第 175 行的沿用逻辑优先，这段是重建时的兜底。
+    "异象研究者": {
+        "zh-CN": "开尔文父子公司的雇佣摄影师，对矿石中出现的异象很感兴趣。",
+        "en": "A hired photographer for Kelvin & Son, very interested in anomalies appearing in ore.",
+        "zh-Hant": "開爾文父子公司的僱用攝影師，對礦石中出現的異象很感興趣。",
+        "ja": "ケルビン父子社に雇われている写真家。鉱石に現れる異象に強い関心を抱いている。",
+        "ko": "켈빈 앤 선에 고용된 사진사. 광석 속에서 나타나는 이상 현상에 관심이 많다.",
+        "de": "Ein angestellter Fotograf bei Kelvin & Sohn, der sich sehr für Anomalien in Erzen interessiert.",
+        "fr": "Photographe salarié chez Kelvin & Fils, très intéressé par les anomalies qui apparaissent dans le minerai.",
+        "es": "Fotógrafo contratado por Kelvin & Sons, muy interesado en las anomalías que aparecen en los minerales.",
+        "ru": "Наёмный фотограф компании «Кельвин и сын», интересуется аномалиями в руде.",
+        "pt-BR": "Fotógrafo contratado da Kelvin & Filho, muito interessado nas anomalias que aparecem no minério.",
+    },
 }
 
 # 已有数据里的人工描述要保住：重跑只更新名单与统计，不覆盖descZh / descs / locName / names。

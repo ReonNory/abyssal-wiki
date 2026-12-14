@@ -511,16 +511,16 @@
  "幫抱匣人準備一塊帶有腐化的礦石，品質須達到優良以上，分量不能太輕。": {
   "zh-Hant": "幫抱匣人準備一塊帶有腐化的礦石，品質須達到優良以上，分量不能太輕。"
  },
- "开尔文父子石化的摄影师，对矿石中出现的异象很感兴趣。": {
-  "de": "Ein Fotograf von Kelvin & Sohn Petrochemie, der sich sehr für Anomalien in Erzen interessiert.",
-  "en": "A photographer from Kelvin & Son Petrochemical, very interested in anomalies appearing in ore.",
-  "es": "Fotógrafo de Kelvin & Sons Petroquímica, muy interesado en las anomalías que aparecen en los minerales.",
-  "fr": "Photographe de Kelvin & Fils Pétrochimie, très intéressé par les anomalies qui apparaissent dans le minerai.",
-  "ja": "ケルビン父子石油化学に勤める写真家。鉱石に現れる異象に強い関心を抱いている。",
-  "ko": "켈빈 앤 선 석유화학 소속 사진사. 광석 속에서 나타나는 이상 현상에 관심이 많다.",
-  "pt-BR": "Um fotógrafo da Petroquímica Kelvin & Filho, muito interessado nas anomalias que aparecem no minério.",
-  "ru": "Фотограф компании «Кельвин и сын — Петрохимия», интересуется аномалиями в руде.",
-  "zh-Hant": "開爾文父子石化的攝影師，對礦石中出現的異象很感興趣。"
+ "开尔文父子公司的雇佣摄影师，对矿石中出现的异象很感兴趣。": {
+  "de": "Ein angestellter Fotograf bei Kelvin & Sohn, der sich sehr für Anomalien in Erzen interessiert.",
+  "en": "A hired photographer for Kelvin & Son, very interested in anomalies appearing in ore.",
+  "es": "Fotógrafo contratado por Kelvin & Sons, muy interesado en las anomalías que aparecen en los minerales.",
+  "fr": "Photographe salarié chez Kelvin & Fils, très intéressé par les anomalies qui apparaissent dans le minerai.",
+  "ja": "ケルビン父子社に雇われている写真家。鉱石に現れる異象に強い関心を抱いている。",
+  "ko": "켈빈 앤 선에 고용된 사진사. 광석 속에서 나타나는 이상 현상에 관심이 많다.",
+  "pt-BR": "Fotógrafo contratado da Kelvin & Filho, muito interessado nas anomalias que aparecem no minério.",
+  "ru": "Наёмный фотограф компании «Кельвин и сын», интересуется аномалиями в руде.",
+  "zh-Hant": "開爾文父子公司的僱用攝影師，對礦石中出現的異象很感興趣。"
  },
  "开尔文石": {
   "de": "Kelvinit",
@@ -557,9 +557,6 @@
   "pt-BR": "Homem com o Estojo",
   "ru": "Человек с ларцом",
   "zh-Hant": "抱匣人"
- },
- "拍下二樓的侵入體，把照片帶給異象研究者。": {
-  "zh-Hant": "拍下二樓的侵入體，把照片帶給異象研究者。"
  },
  "摩根石": {
   "de": "Morganit",
@@ -2064,6 +2061,9 @@
   "pt-BR": "Espessartita",
   "ru": "Спессартин",
   "zh-Hant": "錳鋁榴石"
+ },
+ "開爾文父子公司的僱用攝影師，對礦石中出現的異象很感興趣。": {
+  "zh-Hant": "開爾文父子公司的僱用攝影師，對礦石中出現的異象很感興趣。"
  },
  "雄黄": {
   "de": "Realgar",
