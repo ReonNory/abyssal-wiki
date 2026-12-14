@@ -3,6 +3,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import hunter from '../data/hunter-deep.json';
 import hi18n from '../data/hunter-i18n.json';
 import mi18n from '../data/minerals-i18n.json';
+import licColors from '../data/license-colors.json';
 import { hunterUI, type LocaleKey } from '../i18n/hunter';
 import { pagerUI } from '../i18n/pager';
 
@@ -38,6 +39,12 @@ function licName(n: number) {
 	if (!zh) return String(n);
 	if (locale === 'zh-CN') return zh;
 	return (hi18n.licenses as any)[zh]?.[locale] || zh;
+}
+// 执照色（和原矿货单表 / 协会会费表的 .lic 一套）+ icons/license.png 的 mask 图标
+const LIC_BY_CN: Record<string, string> = {};
+for (const v of Object.values(licColors as any)) LIC_BY_CN[(v as any).cn] = (v as any).hex;
+function licHex(n: number): string | undefined {
+	return LIC_BY_CN[LIC_ORDER[n - 1] ?? ''];
 }
 
 function catName(zh: string) {
@@ -93,7 +100,20 @@ const canonical = hunter.minerals as any[];
 							<span class="answer-name">{s.nameText}</span>
 						</div>
 						<div class="answer-meta">
-							<span><b>{ui.meta.license}</b> {licName(s.license)}</span>
+							<span>
+								<b>{ui.meta.license}</b>{' '}
+								{licHex(s.license) ? (
+									<span
+										class="lic"
+										style={`--lic:${licHex(s.license)};--lic-icon:url('${BASE}/icons/license.png')`}
+									>
+										{licName(s.license)}
+										<i class="lic-icon" aria-hidden="true"></i>
+									</span>
+								) : (
+									licName(s.license)
+								)}
+							</span>
 							<span><b>{ui.meta.price}</b> {s.price.toLocaleString()}</span>
 							<span><b>{ui.meta.cooldown}</b> {ui.days(s.cooldownDays)}</span>
 							<span><b>{ui.meta.weight}</b> {s.weight} g</span>
@@ -140,7 +160,19 @@ const canonical = hunter.minerals as any[];
 							<td class="name-cell">{mineralName(m.name)}</td>
 							<td class="dim-cell">{catName(m.cat)}</td>
 							<td class="center">{String(m.lv).replace(/[^\d]/g, '')}</td>
-							<td class="center">{licName(m.license)}</td>
+							<td class="center">
+								{licHex(m.license) ? (
+									<span
+										class="lic"
+										style={`--lic:${licHex(m.license)};--lic-icon:url('${BASE}/icons/license.png')`}
+									>
+										{licName(m.license)}
+										<i class="lic-icon" aria-hidden="true"></i>
+									</span>
+								) : (
+									licName(m.license)
+								)}
+							</td>
 							<td class="num">{m.basePrice.toLocaleString()}</td>
 							<td class="num">{m.qualityPrices[0]?.toLocaleString() ?? '—'}</td>
 							<td class="num">{m.qualityPrices[1]?.toLocaleString() ?? '—'}</td>
@@ -403,6 +435,23 @@ const canonical = hunter.minerals as any[];
 	.canon-table tbody tr:hover { background: var(--sl-color-gray-6); }
 	.name-cell { font-weight: 600; white-space: nowrap; }
 	.dim-cell { color: var(--sl-color-gray-3); white-space: nowrap; }
+	/* 执照：按执照上色 + 执照图标（和其它页面的 .lic 统一样式） */
+	.lic {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4em;
+		color: var(--lic, inherit);
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	.lic-icon {
+		display: inline-block;
+		width: 1.15em;
+		height: 1.15em;
+		background-color: var(--lic, currentColor);
+		-webkit-mask: var(--lic-icon) center / contain no-repeat;
+		mask: var(--lic-icon) center / contain no-repeat;
+	}
 	.source-note {
 		margin-top: 2rem;
 		padding-top: 0.75rem;
