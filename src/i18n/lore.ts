@@ -28,6 +28,20 @@ export const LORE_TITLES: Record<LocaleKey, string> = {
 	'pt-BR': 'Notas de ambientação',
 };
 
+/** 难度说明：小标题（中文按用户给的说法「难度选择」，其余语言取 locres 的「选择难度」译名） */
+export const DIFFICULTY_TITLE: Record<LocaleKey, string> = {
+	'zh-CN': '难度选择',
+	en: 'Select Difficulty',
+	'zh-Hant': '選擇難度',
+	ja: '難易度を選ぶ',
+	ko: '난이도 선택',
+	de: 'Schwierigkeit wählen',
+	fr: 'Choisir la difficulté',
+	es: 'Elegir dificultad',
+	ru: 'Выберите сложность',
+	'pt-BR': 'Selecionar Dificuldade',
+};
+
 /** 难度说明：顶部那句（游戏原文） */
 export const DIFFICULTY_INTRO: Record<LocaleKey, string> = {
 	'zh-CN': '难度不影响成就。进入游戏后，仍可在「设置 · 游戏性」中调整或锁定。',

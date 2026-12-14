@@ -2,6 +2,7 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import {
 	LORE_TITLES,
+	DIFFICULTY_TITLE,
 	DIFFICULTY_INTRO,
 	DIFFICULTY_NAMES,
 	DIFFICULTY_LABELS,
@@ -15,6 +16,7 @@ interface Props {
 }
 const { locale } = Astro.props;
 const title = LORE_TITLES[locale];
+const sectionTitle = DIFFICULTY_TITLE[locale];
 const intro = DIFFICULTY_INTRO[locale];
 const names = DIFFICULTY_NAMES[locale];
 const labels = DIFFICULTY_LABELS[locale];
@@ -25,7 +27,9 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 <StarlightPage frontmatter={{ title }}>
 	<div class="lore-page">
+		<h2>{sectionTitle}</h2>
 		<p class="lede">{intro}</p>
+		<p class="footnote">{footnote}</p>
 
 		<div class="diff-grid">
 			{difficulties.map((d: any) => (
@@ -58,8 +62,6 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 				</figure>
 			))}
 		</div>
-
-		<p class="footnote">{footnote}</p>
 	</div>
 </StarlightPage>
 
