@@ -684,7 +684,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 											licLabel(f.lic)
 										)}
 									</th>
-									<td>{f.rep == null ? '—' : f.rep}</td>
+									<td>{f.rep == null ? '—' : f.rep === 0 ? feeUi.noneLabel : f.rep}</td>
 									<td>{f.allure == null ? '—' : f.allure === 0 ? feeUi.noneLabel : f.allure}</td>
 								</tr>
 							))}

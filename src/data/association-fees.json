@@ -2,8 +2,8 @@
  {
   "lic": "铜执照",
   "fee": 50,
-  "rep": null,
-  "allure": null
+  "rep": 0,
+  "allure": 0
  },
  {
   "lic": "银执照",
