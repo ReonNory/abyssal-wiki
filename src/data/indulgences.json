@@ -124,16 +124,18 @@
   "effects": [
    {
     "attr": "经验获取速度",
-    "value": "+30%"
+    "value": "+25%"
    },
    {
     "attr": "矿石鉴定速度",
-    "value": "+25%"
+    "value": "+30%"
    }
   ],
   "special": "",
   "locName": "/5A0B530548CC2F3975CE7485F98B7590",
-  "locDesc": "/A850E4B5489EF5F500D9AF9E6369A6D8"
+  "locDesc": "/A850E4B5489EF5F500D9AF9E6369A6D8",
+  "count": 2,
+  "license": "银执照"
  },
  {
   "id": "PipeRed",
