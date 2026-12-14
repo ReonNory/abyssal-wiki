@@ -1,0 +1,852 @@
+{
+ "langs": [
+  "zh",
+  "en",
+  "zh-Hant",
+  "ja",
+  "ko",
+  "de",
+  "fr",
+  "es",
+  "ru",
+  "pt-BR"
+ ],
+ "items": [
+  {
+   "id": "Ginkgo",
+   "cut": "Ginkgo",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Crescent",
+   "cut": "Crescent",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Swallowtail",
+   "cut": "Swallowtail",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Heart",
+   "cut": "Heart",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Hourglass",
+   "cut": "Hourglass",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Coronet",
+   "cut": "Coronet",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Butterfly",
+   "cut": "Butterfly",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Arrowhead",
+   "cut": "Arrowhead",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "SnowCrystal",
+   "cut": "SnowCrystal",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Sunburst",
+   "cut": "Sunburst",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "FivePointStar",
+   "cut": "FivePointStar",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Clover",
+   "cut": "Clover",
+   "group": "concave",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_PointCut",
+   "cut": "PointCut",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_TableCut",
+   "cut": "TableCut",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_OldSingleCut",
+   "cut": "OldSingleCut",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Kite",
+   "cut": "Kite",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Lozenge",
+   "cut": "Lozenge",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_French",
+   "cut": "French",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Baguette_Shallow",
+   "cut": "Baguette_Shallow",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_EmeraldSimple",
+   "cut": "EmeraldSimple",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Rose_Oval_Pavilion",
+   "cut": "Rose_Oval_Pavilion",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Rose_Round_Pavilion",
+   "cut": "Rose_Round_Pavilion",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Hexagon_Step_Shallow",
+   "cut": "Hexagon_Step_Shallow",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_EmeraldMedium",
+   "cut": "EmeraldMedium",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Mazarin",
+   "cut": "Mazarin",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Trillion",
+   "cut": "Trillion",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_OldEuropeanCut",
+   "cut": "OldEuropeanCut",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Emerald",
+   "cut": "Emerald",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Peruzzi",
+   "cut": "Peruzzi",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Asscher",
+   "cut": "Asscher",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Radiant",
+   "cut": "Radiant",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Princess",
+   "cut": "Princess",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Pear",
+   "cut": "Pear",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_CushionBrilliant",
+   "cut": "CushionBrilliant",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Oval",
+   "cut": "Oval",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_RoundBrilliant",
+   "cut": "RoundBrilliant",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Marquise",
+   "cut": "Marquise",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  },
+  {
+   "id": "Fit_Portuguese2Bands",
+   "cut": "Portuguese2Bands",
+   "group": "fitted",
+   "names": {
+    "zh": "镶座",
+    "en": "Setting",
+    "zh-Hant": "鑲座",
+    "ja": "石座",
+    "ko": "보석 받침",
+    "de": "Fassung",
+    "fr": "Sertissure",
+    "es": "Engaste",
+    "ru": "Оправа",
+    "pt-BR": "Engaste"
+   },
+   "variants": [
+    "Prong",
+    "Bezel",
+    "HalfBezel"
+   ]
+  }
+ ]
+}

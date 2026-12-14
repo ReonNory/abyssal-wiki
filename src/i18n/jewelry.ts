@@ -66,3 +66,86 @@ export const JEWELRY_UNLOCKS: Record<LocaleKey, Record<string, string>> = {
 	ru: { jewelryType: 'Открывает изготовление ожерелий.', componentAtlas: 'Добавлено 28 видов компонентов.' },
 	'pt-BR': { jewelryType: 'Desbloqueia a fabricação de colares.', componentAtlas: 'Adiciona 28 tipos de componentes.' },
 };
+
+/** 镶座（1.0.6 新增；数据来自 parse-jewelry-settings.py 生成的 jewelry-settings.json） */
+export const JEWELRY_SETTINGS: Record<
+	LocaleKey,
+	{
+		title: string;
+		desc: string;
+		cols: { cut: string; kind: string; variants: string };
+		groups: { concave: string; fitted: string };
+		variants: { Prong: string; Bezel: string; HalfBezel: string };
+	}
+> = {
+	'zh-CN': {
+		title: '镶座',
+		desc: '每款镶座对应一种切法，有三种镶法：爪镶、包镶、半包镶。凹面切法的镶座随「凹面切割」解锁（1.0.6 新增）。',
+		cols: { cut: '切法', kind: '类别', variants: '款式' },
+		groups: { concave: '凹面切法', fitted: '适配切法' },
+		variants: { Prong: '爪镶', Bezel: '包镶', HalfBezel: '半包镶' },
+	},
+	en: {
+		title: 'Settings',
+		desc: 'Each setting matches one cut and comes in three types: prongs, bezel and half bezel. Concave-cut settings unlock through the Concave Cutting line (added in 1.0.6).',
+		cols: { cut: 'Cut', kind: 'Group', variants: 'Types' },
+		groups: { concave: 'Concave cuts', fitted: 'Fitted cuts' },
+		variants: { Prong: 'Prongs', Bezel: 'Bezel', HalfBezel: 'Half bezel' },
+	},
+	'zh-Hant': {
+		title: '鑲座',
+		desc: '每款鑲座對應一種切法，有三種鑲法：爪鑲、包鑲、半包鑲。凹面切法的鑲座隨「凹面切割」解鎖（1.0.6 新增）。',
+		cols: { cut: '切法', kind: '類別', variants: '款式' },
+		groups: { concave: '凹面切法', fitted: '適配切法' },
+		variants: { Prong: '爪鑲', Bezel: '包鑲', HalfBezel: '半包鑲' },
+	},
+	ja: {
+		title: '石座',
+		desc: '各石座は 1 つのカットに対応し、留め方は 3 種類（爪留め・ベゼル・ハーフベゼル）。コンケーブカット用の石座は「コンケーブカット」の強化で解放される（1.0.6 追加）。',
+		cols: { cut: 'カット', kind: '区分', variants: '留め方' },
+		groups: { concave: 'コンケーブカット', fitted: '対応カット' },
+		variants: { Prong: '爪留め', Bezel: 'ベゼル', HalfBezel: 'ハーフベゼル' },
+	},
+	ko: {
+		title: '보석 받침',
+		desc: '받침 하나는 커팅 하나에 대응하며, 고정 방식은 프롱·베젤·하프 베젤의 3가지입니다. 오목 커팅용 받침은 "오목 커팅" 강화로 해금됩니다(1.0.6 추가).',
+		cols: { cut: '커팅', kind: '구분', variants: '고정 방식' },
+		groups: { concave: '오목 커팅', fitted: '호환 커팅' },
+		variants: { Prong: '프롱', Bezel: '베젤', HalfBezel: '하프 베젤' },
+	},
+	de: {
+		title: 'Fassungen',
+		desc: 'Jede Fassung gehört zu einem Schnitt und gibt es in drei Varianten: Krappen, Zarge und Halbzarge. Fassungen für Konkavschnitte werden über „Konkavschliff" freigeschaltet (in 1.0.6 hinzugefügt).',
+		cols: { cut: 'Schnitt', kind: 'Gruppe', variants: 'Varianten' },
+		groups: { concave: 'Konkavschnitte', fitted: 'Passende Schnitte' },
+		variants: { Prong: 'Krappen', Bezel: 'Zarge', HalfBezel: 'Halbzarge' },
+	},
+	fr: {
+		title: 'Sertissures',
+		desc: 'Chaque sertissure correspond à une taille et existe en trois variantes : griffes, serti clos et demi-serti clos. Celles des tailles concaves se débloquent via « Taille concave » (ajouté en 1.0.6).',
+		cols: { cut: 'Taille', kind: 'Groupe', variants: 'Variantes' },
+		groups: { concave: 'Tailles concaves', fitted: 'Tailles adaptées' },
+		variants: { Prong: 'Griffes', Bezel: 'Serti clos', HalfBezel: 'Demi-serti clos' },
+	},
+	es: {
+		title: 'Engastes',
+		desc: 'Cada engaste corresponde a una talla y tiene tres variantes: garras, bisel y semibisel. Los de talla cóncava se desbloquean con «Talla cóncava» (añadido en 1.0.6).',
+		cols: { cut: 'Talla', kind: 'Grupo', variants: 'Variantes' },
+		groups: { concave: 'Tallas cóncavas', fitted: 'Tallas adaptadas' },
+		variants: { Prong: 'Garras', Bezel: 'Bisel', HalfBezel: 'Semibisel' },
+	},
+	ru: {
+		title: 'Оправа',
+		desc: 'Каждая оправа соответствует одной огранке и бывает трёх видов: крепы, безель и полубезель. Оправа для вогнутых огранок открывается в линии «Вогнутая огранка» (добавлено в 1.0.6).',
+		cols: { cut: 'Огранка', kind: 'Категория', variants: 'Варианты' },
+		groups: { concave: 'Вогнутые огранки', fitted: 'Подходящие огранки' },
+		variants: { Prong: 'Крепы', Bezel: 'Безель', HalfBezel: 'Полубезель' },
+	},
+	'pt-BR': {
+		title: 'Engastes',
+		desc: 'Cada engaste corresponde a um corte e tem três variações: garras, engaste contínuo e meio engaste. Os engastes de corte côncavo são liberados pela linha "Corte Côncavo" (adicionado na 1.0.6).',
+		cols: { cut: 'Corte', kind: 'Grupo', variants: 'Variações' },
+		groups: { concave: 'Cortes côncavos', fitted: 'Cortes compatíveis' },
+		variants: { Prong: 'Garras', Bezel: 'Engaste contínuo', HalfBezel: 'Meio engaste' },
+	},
+};

@@ -1,8 +1,10 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { JEWELRY_TITLE, JEWELRY_DESC, JEWELRY_GROUPS, JEWELRY_UNLOCKS, type LocaleKey } from '../i18n/jewelry';
+import { JEWELRY_TITLE, JEWELRY_DESC, JEWELRY_GROUPS, JEWELRY_UNLOCKS, JEWELRY_SETTINGS, type LocaleKey } from '../i18n/jewelry';
 import { STELE_TABLE, STELE_MATERIALS } from '../i18n/stele';
 import jewelryData from '../data/jewelry-upgrades.json';
+import jewelrySettings from '../data/jewelry-settings.json';
+import facetingCuts from '../data/faceting-cuts.json';
 import minValues from '../data/minerals-values.json';
 
 interface Props {
@@ -16,6 +18,14 @@ const unlocks = JEWELRY_UNLOCKS[locale];
 const ui = STELE_TABLE[locale];
 const matNames = STELE_MATERIALS[locale];
 const groups = (jewelryData as any).groups;
+const st = JEWELRY_SETTINGS[locale];
+const settingItems = (jewelrySettings as any).items as any[];
+const CUT_NAMES: Record<string, any> = {};
+for (const c of (facetingCuts as any).cuts) CUT_NAMES[c.short] = c.names;
+const cutLabel = (short: string) => {
+	const n = CUT_NAMES[short];
+	return n?.[locale === 'zh-CN' ? 'zh' : locale] ?? n?.zh ?? short;
+};
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -104,6 +114,31 @@ function matText(lv: any): string {
 				</div>
 			</section>
 		))}
+
+		<section class="upgrade settings-section">
+			<h2>{st.title}</h2>
+			<p class="unlock-note">{st.desc}</p>
+			<div class="table-wrap">
+				<table class="upg-table settings-table">
+					<thead>
+						<tr>
+							<th>{st.cols.cut}</th>
+							<th>{st.cols.kind}</th>
+							<th>{st.cols.variants}</th>
+						</tr>
+					</thead>
+					<tbody>
+						{settingItems.map((it: any) => (
+							<tr>
+								<td>{cutLabel(it.cut)}</td>
+								<td>{st.groups[it.group as 'concave' | 'fitted'] ?? it.group}</td>
+								<td>{it.variants.map((v: string) => st.variants[v as 'Prong' | 'Bezel' | 'HalfBezel'] ?? v).join(' / ')}</td>
+							</tr>
+						))}
+					</tbody>
+				</table>
+			</div>
+		</section>
 	</div>
 </StarlightPage>
 
@@ -207,6 +242,15 @@ function matText(lv: any): string {
 	.upg-table td:nth-child(3) { width: 18%; }
 	.upg-table th:nth-child(4),
 	.upg-table td:nth-child(4) { width: 54%; }
+	.settings-section h2 {
+		font-size: 1.25rem;
+	}
+	.settings-table th:nth-child(1),
+	.settings-table td:nth-child(1) { width: 34%; }
+	.settings-table th:nth-child(2),
+	.settings-table td:nth-child(2) { width: 20%; }
+	.settings-table th:nth-child(3),
+	.settings-table td:nth-child(3) { width: 46%; }
 	.num {
 		font-variant-numeric: tabular-nums;
 		text-align: right;
