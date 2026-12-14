@@ -234,6 +234,11 @@ function matText(lv: any): string {
 	.upg-table tbody tr:hover {
 		background: var(--sl-color-gray-6);
 	}
+	/* 数值列表头/单元格统一右对齐（.upg-table th 的 left 比 .num 更具体，会错位） */
+	.upg-table th.num,
+	.upg-table td.num {
+		text-align: right;
+	}
 	.upg-table th:nth-child(1),
 	.upg-table td:nth-child(1) { width: 12%; }
 	.upg-table th:nth-child(2),

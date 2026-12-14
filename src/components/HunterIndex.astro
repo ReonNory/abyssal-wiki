@@ -385,6 +385,16 @@ const canonical = hunter.minerals as any[];
 		top: 0;
 		font-size: var(--sl-text-xs);
 	}
+	/* .canon-table th 的 left 比 .num / .center 更具体，会让表头左对齐、数值却右对齐 → 看着错位
+	   （2026-12-15 用户报常规名录没对齐）；表头和单元格统一按列对齐 */
+	.canon-table th.num,
+	.canon-table td.num {
+		text-align: right;
+	}
+	.canon-table th.center,
+	.canon-table td.center {
+		text-align: center;
+	}
 	.canon-table td {
 		padding: 0.35rem 0.55rem;
 		border-bottom: 1px solid var(--sl-color-gray-6);
