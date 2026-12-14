@@ -153,7 +153,9 @@
   ],
   "special": "",
   "locName": "/6BC6893742055CC26EA099A9B1CFD942",
-  "locDesc": "/19BEF1A04297D0BCCF85C8BAE184F295"
+  "locDesc": "/19BEF1A04297D0BCCF85C8BAE184F295",
+  "count": 3,
+  "license": "铜执照"
  },
  {
   "id": "LimpersSnuff",
@@ -173,7 +175,9 @@
   ],
   "special": "",
   "locName": "/1F7AB2344C835167331C54A4EE596427",
-  "locDesc": "/82AB6C86448B067AC548D881FA699C0E"
+  "locDesc": "/82AB6C86448B067AC548D881FA699C0E",
+  "count": 2,
+  "license": "铜执照"
  },
  {
   "id": "RivetRoastTea",
@@ -189,7 +193,9 @@
   ],
   "special": "",
   "locName": "/042741C1452AE51DFB5D7897FD44A893",
-  "locDesc": "/6FE796EC4A1D0CDB9819C8AFA8FFE934"
+  "locDesc": "/6FE796EC4A1D0CDB9819C8AFA8FFE934",
+  "count": 3,
+  "license": "铜执照"
  },
  {
   "id": "TaroSweetBrew",
@@ -205,7 +211,9 @@
   ],
   "special": "",
   "locName": "/F291127441C6A9F725B2C6822F5BDA54",
-  "locDesc": "/6E48E79947FFCF79C83170B2BC162E22"
+  "locDesc": "/6E48E79947FFCF79C83170B2BC162E22",
+  "count": 3,
+  "license": "铜执照"
  },
  {
   "id": "RedCatIceMilk",
@@ -216,16 +224,18 @@
   "effects": [
    {
     "attr": "工具耐久节约概率",
-    "value": "+10%"
+    "value": "+20%"
    },
    {
     "attr": "消耗品使用节约概率",
-    "value": "+20%"
+    "value": "+10%"
    }
   ],
   "special": "",
   "locName": "/D6D044DA497BA6C5851F93A8E003C677",
-  "locDesc": "/A05CED164F048F36550816AAF988A045"
+  "locDesc": "/A05CED164F048F36550816AAF988A045",
+  "count": 3,
+  "license": "铜执照"
  },
  {
   "id": "BlueArcSoda",
