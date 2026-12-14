@@ -70,7 +70,10 @@ const SIDEBAR_ICON_CSS = SIDEBAR_ICONS.map(({ href, icon }) => {
 		`-webkit-mask:url("${url}") center / contain no-repeat;` +
 		`mask:url("${url}") center / contain no-repeat}`
 	);
-}).join('\n');
+}).join('\n') +
+	// 选中项（当前页）背景是米黄、文字是 --sl-color-text-invert，
+	// 光靠 currentColor 在这条链接上不稳定（图标会和背景糊在一起），这里显式钉死。
+	'\nnav a[aria-current="page"]::after{background-color:var(--sl-color-text-invert);opacity:1}';
 
 // 站点标题与首页大标题旁的图标（同样需要 base 前缀，用 CSS 变量传给 custom.css）
 const ICON_VARS_CSS = `:root{--icon-document:url("${SITE_BASE || ''}/icons/document.png");` +
