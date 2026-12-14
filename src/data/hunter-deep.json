@@ -1395,7 +1395,7 @@
    "locName": "DT_MineralMaterial/Savorbane_Name"
   },
   {
-   "name": "硅硼镁铝矿",
+   "name": "硅硼镁铝石",
    "en": "Grandidierite",
    "cat": "贵晶",
    "lv": "7级",
@@ -1410,7 +1410,7 @@
    "locName": "DT_MineralMaterial/Grandidierite_Name"
   },
   {
-   "name": "铍镁晶石",
+   "name": "铍铝镁锌石",
    "en": "Musgravite",
    "cat": "贵晶",
    "lv": "7级",
@@ -1545,7 +1545,7 @@
    "locName": "DT_MineralMaterial/Abyssmaw_Name"
   },
   {
-   "name": "水硅钾锂石",
+   "name": "硅硼钾钠石",
    "en": "Poudretteite",
    "cat": "贵晶",
    "lv": "8级",

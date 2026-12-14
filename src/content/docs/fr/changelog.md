@@ -7,9 +7,9 @@ description: La version du jeu à laquelle correspondent les données, l'effet d
 
 | Élément | Valeur |
 | --- | --- |
-| Version du jeu | 1.0.5 |
-| Steam buildid | 27309189 |
-| Dernier calage | 2026-12-13 |
+| Version du jeu | 1.0.6 |
+| Steam buildid | 27371074 |
+| Dernier calage | 2026-12-14 |
 
 Les données proviennent de trois sources : un tableur « Référence rapide des gemmes (version finale) » préparé par un ami, les résultats décompilés d'un outil de consultation communautaire, et le dépaquetage du jeu lui-même (textes de localisation et ressources). Les tailles de facettes et les améliorations de l'établi de facettage ont été lues directement dans les ressources du jeu.
 
@@ -18,6 +18,13 @@ Le site n'enregistre que les prix en difficulté **Standard**. Le jeu propose tr
 ## Effet des mises à jour du jeu sur les données
 
 Seules les mises à jour qui changent des chiffres ou renversent des conclusions sont notées. Les événements et annonces seuls ne le sont pas.
+
+### 1.0.6
+
+- La localisation et les données de la table de facettage ont été mises à jour pour la 1.0.6 (textes, cinq minerais renommés, tailles et améliorations).
+- La table de facettage ajoute une ligne d'amélioration « Taille concave » en trois niveaux : 4 tailles par niveau, 12 au total ; le tableau passe de 42 à 54 tailles.
+- Cinq minerais ont reçu de nouveaux noms chinois.
+- Les autres changements de valeurs et nouveaux objets (effet et valeur de certains minerais, cotisations plus élevées, coûts des outils de corruption, meule concave, serti, nouveaux plans, etc.) seront ajoutés après vérification.
 
 ### 1.0.5
 

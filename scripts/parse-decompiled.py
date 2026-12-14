@@ -8,6 +8,7 @@ from pathlib import Path
 SRC = Path(r"F:\wiki\.tools\decompiled\Lapidary")
 OUT = Path(r"F:\wiki\src\data")
 OUT.mkdir(parents=True, exist_ok=True)
+RENAMES = json.loads(Path(__file__).with_name("mineral-renames.json").read_text(encoding="utf-8"))
 
 report = []
 
@@ -148,7 +149,7 @@ for m in re.finditer(
 ):
     qp = re.findall(r"null|(\d+)", m.group(7))
     hunter_minerals.append({
-        "name": m.group(1),
+        "name": RENAMES.get(m.group(1), m.group(1)),
         "en": m.group(2),
         "cat": m.group(3),
         "lv": m.group(4),

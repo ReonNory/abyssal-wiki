@@ -222,7 +222,7 @@
     "fr": "Rhodolite",
     "ja": "ロードライトガーネット",
     "ko": "로돌라이트",
-    "ru": "Альмандин"
+    "ru": "Родолит"
    }
   },
   {
@@ -511,13 +511,13 @@
    }
   },
   {
-   "zh": "硅硼镁铝矿",
+   "zh": "硅硼镁铝石",
    "en": "Grandidierite",
    "langs": {
     "en": "Grandidierite",
-    "zh-Hant": "矽硼鎂鋁礦",
+    "zh-Hant": "矽硼鎂鋁石",
     "pt-BR": "Grandidierita",
-    "es": "Kornerupina",
+    "es": "Grandidierita",
     "de": "Grandidierit",
     "fr": "Grandidiérite",
     "ja": "グランディディエライト",
@@ -526,17 +526,17 @@
    }
   },
   {
-   "zh": "铍镁晶石",
+   "zh": "铍铝镁锌石",
    "en": "Musgravite",
    "langs": {
     "en": "Musgravite",
-    "zh-Hant": "鈹鎂晶石",
+    "zh-Hant": "鈹鋁鎂鋅石",
     "pt-BR": "Musgravita",
     "es": "Musgravita",
     "de": "Musgravit",
     "fr": "Musgravite",
     "ja": "マスグラバイト",
-    "ko": "베릴로나이트",
+    "ko": "머스그레이바이트",
     "ru": "Мусгравит"
    }
   },
@@ -556,18 +556,18 @@
    }
   },
   {
-   "zh": "水硅钾锂石",
+   "zh": "硅硼钾钠石",
    "en": "Poudretteite",
    "langs": {
     "en": "Poudretteite",
-    "zh-Hant": "水矽鉀鋰石",
+    "zh-Hant": "矽硼鉀鈉石",
     "pt-BR": "Poudretteíta",
     "es": "Poudretteíta",
     "de": "Poudretteit",
     "fr": "Poudrettéite",
     "ja": "プードレッタイト",
     "ko": "푸드레타이트",
-    "ru": "Сугилит"
+    "ru": "Пудреттит"
    }
   },
   {
@@ -601,11 +601,11 @@
    }
   },
   {
-   "zh": "硼铝钙锆石",
+   "zh": "铝硼锆钙石",
    "en": "Painite",
    "langs": {
     "en": "Painite",
-    "zh-Hant": "硼鋁鈣鋯石",
+    "zh-Hant": "鋁硼鋯鈣石",
     "pt-BR": "Painita",
     "es": "Painita",
     "de": "Painit",
@@ -616,17 +616,17 @@
    }
   },
   {
-   "zh": "蓝硼铝镁钙石",
+   "zh": "蓝硅硼钙石",
    "en": "Serendibite",
    "langs": {
     "en": "Serendibite",
-    "zh-Hant": "藍硼鋁鎂鈣石",
+    "zh-Hant": "藍矽硼鈣石",
     "pt-BR": "Serendibita",
     "es": "Serendibita",
     "de": "Serendibit",
     "fr": "Sérendibite",
     "ja": "セレンディバイト",
-    "ko": "블루 그란디디어라이트",
+    "ko": "세렌디바이트",
     "ru": "Серендибит"
    }
   },
@@ -1482,7 +1482,7 @@
     "fr": "Copal",
     "ja": "コーパル樹脂",
     "ko": "코팔",
-    "ru": "Кобский жир"
+    "ru": "Копал"
    }
   },
   {

@@ -127,6 +127,7 @@ for c in fac["cuts"]:
         "cuts": cut_rows,
         "quality": old_fac.get("quality", {}),
         "shapes": old_fac.get("shapes", {}),
+        "terms": old_fac.get("terms", {}),
     }, ensure_ascii=False, indent=1), encoding="utf-8")
 report.append(f"刻面: 切法命中 {sum(1 for c in cut_rows if c['names'])}/{len(cut_rows)}")
 

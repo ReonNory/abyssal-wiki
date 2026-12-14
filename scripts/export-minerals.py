@@ -19,6 +19,13 @@ SRC = r"C:\Users\NN\Desktop\新建文件夹\正式版宝石速查1.0.2.xlsx"
 OUT = Path(r"F:\wiki\src\data\minerals.json")
 SUMMARY = Path(r"F:\wiki\_export_summary.txt")
 
+# 游戏更新后官方改名的矿物（Excel 里还是旧名）：旧名 → 新名
+RENAMES = json.loads(Path(__file__).with_name("mineral-renames.json").read_text(encoding="utf-8"))
+
+
+def canonical_mineral(name):
+    return RENAMES.get(name, name)
+
 LICENSE_COLS = ["铜执照", "银执照", "金执照", "水晶执照", "祖母绿执照",
                 "蓝宝石执照", "红宝石执照", "钻石执照", "大师执照"]
 
@@ -93,7 +100,7 @@ for ws in wb.worksheets:
         records.append({
             "sheet": ws.title,
             "category": current_category,
-            "name": name,
+            "name": canonical_mineral(name),
             "nameEn": "",
             "grade": norm_grade(cell(row, 2)),
             "hardness": cell(row, 3),
@@ -111,7 +118,7 @@ for ws in wb.worksheets:
 name_map_path = Path(r"C:\Users\NN\Desktop\新建文件夹\催化预测\催化预测\name_map.json")
 if name_map_path.exists():
     name_map = json.loads(name_map_path.read_text(encoding="utf-8"))
-    zh_to_en = {v: k for k, v in name_map.items()}
+    zh_to_en = {canonical_mineral(v): k for k, v in name_map.items()}
     for r in records:
         r["nameEn"] = zh_to_en.get(r["name"], "")
 

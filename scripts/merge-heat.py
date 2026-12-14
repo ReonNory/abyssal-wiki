@@ -8,6 +8,7 @@ from pathlib import Path
 DEC = Path(r"F:\wiki\.tools\decompiled\Lapidary\Data.cs")
 D = Path(r"F:\wiki\src\data")
 REPORT = Path(r"F:\wiki\_heat_merge.txt")
+RENAMES = json.loads(Path(__file__).with_name("mineral-renames.json").read_text(encoding="utf-8"))
 
 data_cs = DEC.read_text(encoding="utf-8", errors="replace")
 
@@ -46,7 +47,7 @@ for key, stages in heat.items():
     if not cn:
         unmapped.append(key)
         continue
-    by_cn[cn] = to_lines(stages)
+    by_cn[RENAMES.get(cn, cn)] = to_lines(stages)
 
 updated = 0
 added = 0

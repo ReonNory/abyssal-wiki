@@ -7,9 +7,9 @@ description: La versión del juego a la que corresponden los datos, cómo afecta
 
 | Elemento | Valor |
 | --- | --- |
-| Versión del juego | 1.0.5 |
-| Steam buildid | 27309189 |
-| Última calibración | 2026-12-13 |
+| Versión del juego | 1.0.6 |
+| Steam buildid | 27371074 |
+| Última calibración | 2026-12-14 |
 
 Los datos vienen de tres fuentes: una hoja «Referencia rápida de gemas (versión final)» preparada por un amigo, los resultados descompilados de una herramienta de consulta de la comunidad, y el desempaquetado del propio juego (textos de localización y recursos). Las tallas de facetas y las mejoras del banco de facetado se leyeron directamente de los recursos del juego.
 
@@ -18,6 +18,13 @@ El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres 
 ## Cómo afectan las actualizaciones del juego a los datos
 
 Solo se registran las actualizaciones que cambian cifras o invalidan conclusiones previas. Los eventos y anuncios por sí solos no se incluyen.
+
+### 1.0.6
+
+- La localización y los datos de la mesa de facetado se actualizaron para la 1.0.6 (textos, cinco minerales renombrados, tallas y mejoras).
+- La mesa de facetado añade una línea de mejora « Talla cóncava » de tres niveles: 4 tallas por nivel, 12 en total; la tabla pasa de 42 a 54 tallas.
+- Cinco minerales recibieron nuevos nombres en chino.
+- Otros cambios de valores y objetos nuevos (efecto y valor de algunos minerales, cuotas de licencia más altas, costes de herramientas de corrupción, muela cóncava, engastes, nuevos planos, etc.) se añadirán tras comprobarlos.
 
 ### 1.0.5
 

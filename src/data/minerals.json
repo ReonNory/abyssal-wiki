@@ -1058,7 +1058,7 @@
  {
   "sheet": "贵晶",
   "category": "贵晶",
-  "name": "硅硼镁铝矿",
+  "name": "硅硼镁铝石",
   "nameEn": "Grandidierite",
   "grade": "7 级",
   "hardness": "7",
@@ -1088,7 +1088,7 @@
  {
   "sheet": "贵晶",
   "category": "贵晶",
-  "name": "铍镁晶石",
+  "name": "铍铝镁锌石",
   "nameEn": "Musgravite",
   "grade": "7 级",
   "hardness": "7",
@@ -1165,7 +1165,7 @@
  {
   "sheet": "贵晶",
   "category": "贵晶",
-  "name": "水硅钾锂石",
+  "name": "硅硼钾钠石",
   "nameEn": "Poudretteite",
   "grade": "8 级",
   "hardness": "5",
@@ -1255,7 +1255,7 @@
  {
   "sheet": "贵晶",
   "category": "贵晶",
-  "name": "硼铝钙锆石",
+  "name": "铝硼锆钙石",
   "nameEn": "Painite",
   "grade": "10 级",
   "hardness": "8",
@@ -1286,7 +1286,7 @@
  {
   "sheet": "贵晶",
   "category": "贵晶",
-  "name": "蓝硼铝镁钙石",
+  "name": "蓝硅硼钙石",
   "nameEn": "Serendibite",
   "grade": "10 级",
   "hardness": "7",

@@ -7,9 +7,9 @@ description: Die Spielversion, zu der die Daten passen, wie Spiel-Updates die Da
 
 | Punkt | Wert |
 | --- | --- |
-| Spielversion | 1.0.5 |
-| Steam buildid | 27309189 |
-| Zuletzt abgeglichen | 2026-12-13 |
+| Spielversion | 1.0.6 |
+| Steam buildid | 27371074 |
+| Zuletzt abgeglichen | 2026-12-14 |
 
 Die Daten stammen aus drei Quellen: einer von einem Freund zusammengestellten Tabelle »Edelstein-Kurzreferenz (Release)«, den dekompilierten Ergebnissen eines Community-Nachschlagewerkzeugs und dem Auspacken des Spiels selbst (Lokalisierungstexte und Assets). Facettenschliffe und Upgrades des Facettiertisches wurden direkt aus den Spiel-Assets ausgelesen.
 
@@ -18,6 +18,13 @@ Die Seite erfasst Preise nur auf Schwierigkeit **Standard**. Das Spiel kennt dre
 ## Wie Spiel-Updates die Daten beeinflussen
 
 Erfasst werden nur Updates, die Zahlen ändern oder bestehende Schlüsse umwerfen. Reine Events und Ankündigungen bleiben außen vor.
+
+### 1.0.6
+
+- Lokalisierung und Daten des Facettiertisches wurden auf 1.0.6 aktualisiert (Texte, fünf umbenannte Minerale, Schnitte und Verbesserungen).
+- Der Facettiertisch erhält eine dreistufige Verbesserungslinie „Konkavschliff": 4 Schnitte pro Stufe, insgesamt 12; die Schnitttabelle wächst von 42 auf 54.
+- Fünf Minerale erhielten neue chinesische Namen.
+- Weitere Zahlenänderungen und neue Gegenstände (Wirkung und Wert einiger Minerale, höhere Lizenzgebühren, Kosten korruptionsbezogener Werkzeuge, Konkav-Schleifscheibe, Fassungen, neue Baupläne usw.) werden nach Prüfung ergänzt.
 
 ### 1.0.5
 

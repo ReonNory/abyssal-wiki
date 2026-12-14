@@ -7,6 +7,7 @@ from pathlib import Path
 DEC = Path(r"F:\wiki\.tools\decompiled\Lapidary\Data.cs")
 D = Path(r"F:\wiki\src\data")
 REPORT = Path(r"F:\wiki\_gems_report.txt")
+RENAMES = json.loads(Path(__file__).with_name("mineral-renames.json").read_text(encoding="utf-8"))
 
 text = DEC.read_text(encoding="utf-8", errors="replace")
 gem_block = text[text.find("Gems = new Gem[161]"):]
@@ -35,7 +36,7 @@ implemented = [g for g in gems if "未实现" not in g["en"] and "未实装" not
 unimpl = [g for g in gems if g not in implemented]
 
 mins = json.loads((D / "minerals.json").read_text(encoding="utf-8"))
-by_cn = {g["name"]: g for g in implemented}
+by_cn = {RENAMES.get(g["name"], g["name"]): g for g in implemented}
 
 filled_en = 0
 conflicts = []

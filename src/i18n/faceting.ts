@@ -44,6 +44,8 @@ export interface FacetingUI {
 		memory: { title: string; desc: string };
 		cuts: { title: string; desc: string };
 		recovery: { title: string; desc: string };
+		/** 1.0.6 新增：三级凹面切割升级线 */
+		concave: { title: string; desc: string };
 		memoryEffects: string[];
 		recoveryRates: string[];
 		/** 批次 1（开局自带）的「执照」栏写法，缺省用中文 */
@@ -129,6 +131,10 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 				title: '余料回收率',
 				desc: '提升切割时削下的余料回收为材料的数量。',
 			},
+			concave: {
+				title: '凹面切割',
+				desc: '用窄磨轮在宝石边缘开槽。磨完外形后，按住切割键进刀，在指针到达完美区时松开。',
+			},
 			memoryEffects: ['沿用最佳成绩时扣 10 分', '扣分降为 5 分', '不再扣分'],
 			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],
 			cols: {
@@ -210,6 +216,10 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			recovery: {
 				title: 'Fragment Recovery Rate',
 				desc: 'Raises how much of the material shaved off during cutting is recovered.',
+			},
+			concave: {
+				title: 'Concave Cutting',
+				desc: "Use a narrow grinding wheel to cut grooves along the edge of the gem. Once you've shaped the gem, hold the cut button to advance the wheel. Release it when the pointer reaches the perfect zone.",
 			},
 			memoryEffects: ['−10 points when reusing a best result', 'Penalty reduced to 5 points', 'No penalty'],
 			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],
@@ -293,6 +303,10 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 				title: '餘料回收率',
 				desc: '提升切割時削下的餘料回收為材料的數量。',
 			},
+			concave: {
+				title: '凹面切割',
+				desc: '用窄磨輪在寶石邊緣開槽。磨好外形後，按住切割鍵進刀，在指針到達完美區時放開。',
+			},
 			memoryEffects: ['沿用最佳成績時扣 10 分', '扣分降為 5 分', '不再扣分'],
 			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],
 			cols: {
@@ -374,6 +388,10 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			recovery: {
 				title: '端材回収率',
 				desc: 'カット時に削り出される端材が材料として戻る量を増やします。',
+			},
+			concave: {
+				title: 'コンケーブカット',
+				desc: '幅の狭い砥石で宝石の縁に溝を切る。外形を整えたら、カットボタンを長押しして削り進め、針がパーフェクトの範囲に入ったら離す。',
 			},
 			memoryEffects: ['最高記録の利用時に −10 点', '控除が 5 点に減少', '控除なし'],
 			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],

@@ -113,7 +113,11 @@ SHAPES = {
     },
 }
 
-out = {"langs": LANGS, "cuts": cuts, "quality": quality, "shapes": SHAPES}
+# ── 界面词（1.0.6 新增的「凹面切割」）──
+TERMS = ["凹面切割"]
+terms = {t: (lookup(t) or {}) for t in TERMS}
+
+out = {"langs": LANGS, "cuts": cuts, "quality": quality, "shapes": SHAPES, "terms": terms}
 (D / "faceting-i18n.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 lines = [

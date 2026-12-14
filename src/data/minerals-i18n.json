@@ -245,15 +245,15 @@
    "pt-BR": "Dinheiro por Concluir Encomendas"
   },
   "宝石切割出界或失误时的分数": {
-   "en": "Faceting Score for Misses or Out-of-Window Cuts",
-   "zh-Hant": "寶石切割出界或失誤時的分數",
-   "ja": "カット判定が範囲外、またはミスのときのスコア",
-   "ko": "보석 패싯 가공 범위 이탈 또는 실수 시 점수",
-   "de": "Punkte bei einem Fehlschnitt oder einem Schnitt außerhalb der Kontur",
-   "fr": "Score en cas de taille hors limites ou manquée",
-   "es": "Puntuación por una pasada de faceta fallida o fuera del límite",
-   "ru": "Очки при выходе за границу или ошибке огранки",
-   "pt-BR": "Pontuação por corte fora dos limites ou incorreto"
+   "en": "",
+   "zh-Hant": "",
+   "ja": "",
+   "ko": "",
+   "de": "",
+   "fr": "",
+   "es": "",
+   "ru": "",
+   "pt-BR": ""
   },
   "工具类购买价格": {
    "en": "Tool Purchase Price",
@@ -705,7 +705,7 @@
     "de": "Rhodolith",
     "fr": "Rhodolite",
     "es": "Granate rodolita",
-    "ru": "Альмандин",
+    "ru": "Родолит",
     "pt-BR": "Rodolita"
    }
   },
@@ -976,26 +976,26 @@
    }
   },
   {
-   "zh": "硅硼镁铝矿",
+   "zh": "硅硼镁铝石",
    "names": {
     "en": "Grandidierite",
-    "zh-Hant": "矽硼鎂鋁礦",
+    "zh-Hant": "矽硼鎂鋁石",
     "ja": "グランディディエライト",
     "ko": "그란디디어라이트",
     "de": "Grandidierit",
     "fr": "Grandidiérite",
-    "es": "Kornerupina",
+    "es": "Grandidierita",
     "ru": "Грандидьерит",
     "pt-BR": "Grandidierita"
    }
   },
   {
-   "zh": "铍镁晶石",
+   "zh": "铍铝镁锌石",
    "names": {
     "en": "Musgravite",
-    "zh-Hant": "鈹鎂晶石",
+    "zh-Hant": "鈹鋁鎂鋅石",
     "ja": "マスグラバイト",
-    "ko": "베릴로나이트",
+    "ko": "머스그레이바이트",
     "de": "Musgravit",
     "fr": "Musgravite",
     "es": "Musgravita",
@@ -1018,16 +1018,16 @@
    }
   },
   {
-   "zh": "水硅钾锂石",
+   "zh": "硅硼钾钠石",
    "names": {
     "en": "Poudretteite",
-    "zh-Hant": "水矽鉀鋰石",
+    "zh-Hant": "矽硼鉀鈉石",
     "ja": "プードレッタイト",
     "ko": "푸드레타이트",
     "de": "Poudretteit",
     "fr": "Poudrettéite",
     "es": "Poudretteíta",
-    "ru": "Сугилит",
+    "ru": "Пудреттит",
     "pt-BR": "Poudretteíta"
    }
   },
@@ -1060,10 +1060,10 @@
    }
   },
   {
-   "zh": "硼铝钙锆石",
+   "zh": "铝硼锆钙石",
    "names": {
     "en": "Painite",
-    "zh-Hant": "硼鋁鈣鋯石",
+    "zh-Hant": "鋁硼鋯鈣石",
     "ja": "ペイナイト",
     "ko": "페이나이트",
     "de": "Painit",
@@ -1074,12 +1074,12 @@
    }
   },
   {
-   "zh": "蓝硼铝镁钙石",
+   "zh": "蓝硅硼钙石",
    "names": {
     "en": "Serendibite",
-    "zh-Hant": "藍硼鋁鎂鈣石",
+    "zh-Hant": "藍矽硼鈣石",
     "ja": "セレンディバイト",
-    "ko": "블루 그란디디어라이트",
+    "ko": "세렌디바이트",
     "de": "Serendibit",
     "fr": "Sérendibite",
     "es": "Serendibita",
@@ -1881,7 +1881,7 @@
     "de": "Kopal",
     "fr": "Copal",
     "es": "Copal",
-    "ru": "Кобский жир",
+    "ru": "Копал",
     "pt-BR": "Copal"
    }
   },

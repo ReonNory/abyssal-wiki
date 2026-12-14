@@ -507,5 +507,18 @@
    "ru": "Двухконусная колонна (одновершинная)",
    "pt-BR": "Coluna de duplo cone (ponta única)"
   }
+ },
+ "terms": {
+  "凹面切割": {
+   "en": "Concave Cutting",
+   "zh-Hant": "凹面切割",
+   "ja": "コンケーブカット",
+   "ko": "오목 커팅",
+   "de": "Konkavschliff",
+   "fr": "Taille concave",
+   "es": "Talla cóncava",
+   "ru": "Вогнутая огранка",
+   "pt-BR": "Corte Côncavo"
+  }
  }
 }

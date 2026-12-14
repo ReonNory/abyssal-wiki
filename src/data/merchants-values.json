@@ -809,17 +809,6 @@
   "ru": "С кварцевой лицензией вы можете покупать у археолога руду с мелкими кристаллами. Если попадётся руда со старого горного отвода, её тоже стоит осмотреть.",
   "zh-Hant": "有了水晶執照，就能向考古學者購買小粒原石了。要是碰上從舊礦權範圍裡挖出來的礦料，也值得看一看。"
  },
- "水硅钾锂石": {
-  "de": "Poudretteit",
-  "en": "Poudretteite",
-  "es": "Poudretteíta",
-  "fr": "Poudrettéite",
-  "ja": "プードレッタイト",
-  "ko": "푸드레타이트",
-  "pt-BR": "Poudretteíta",
-  "ru": "Сугилит",
-  "zh-Hant": "水矽鉀鋰石"
- },
  "法顿霍姆上城区的有钱人，出于个人兴趣收藏各种矿石。\n\n他的资产中，最昂贵的是矿石收藏，第二昂贵的则是存放那些矿石的仓库。": {
   "de": "Ein reicher Mann aus der Oberstadt von Fathomholm, der aus Liebhaberei allerlei Erze sammelt.\nSein wertvollster Besitz ist die Erzsammlung. Gleich danach kommt das Lagerhaus, in dem er sie aufbewahrt.",
   "en": "A wealthy person from the Upper District of Fathomholm, who collects various ores as a personal hobby.\nAmong his assets, the most expensive is his ore collection, and the second most expensive is the warehouse that stores those ores.",
@@ -1184,16 +1173,27 @@
   "ru": "Песчаник",
   "zh-Hant": "砂岩"
  },
- "硅硼镁铝矿": {
+ "硅硼钾钠石": {
+  "de": "Poudretteit",
+  "en": "Poudretteite",
+  "es": "Poudretteíta",
+  "fr": "Poudrettéite",
+  "ja": "プードレッタイト",
+  "ko": "푸드레타이트",
+  "pt-BR": "Poudretteíta",
+  "ru": "Пудреттит",
+  "zh-Hant": "矽硼鉀鈉石"
+ },
+ "硅硼镁铝石": {
   "de": "Grandidierit",
   "en": "Grandidierite",
-  "es": "Kornerupina",
+  "es": "Grandidierita",
   "fr": "Grandidiérite",
   "ja": "グランディディエライト",
   "ko": "그란디디어라이트",
   "pt-BR": "Grandidierita",
   "ru": "Грандидьерит",
-  "zh-Hant": "矽硼鎂鋁礦"
+  "zh-Hant": "矽硼鎂鋁石"
  },
  "硅铍石": {
   "de": "Phenakit",
@@ -1216,17 +1216,6 @@
   "pt-BR": "Jeremejevita",
   "ru": "Еремеевит",
   "zh-Hant": "硼鋁石"
- },
- "硼铝钙锆石": {
-  "de": "Painit",
-  "en": "Painite",
-  "es": "Painita",
-  "fr": "Painite",
-  "ja": "ペイナイト",
-  "ko": "페이나이트",
-  "pt-BR": "Painita",
-  "ru": "Пейнит",
-  "zh-Hant": "硼鋁鈣鋯石"
  },
  "磁铁矿": {
   "de": "Magnetit",
@@ -1314,7 +1303,7 @@
   "ja": "コーパル樹脂",
   "ko": "코팔",
   "pt-BR": "Copal",
-  "ru": "Кобский жир",
+  "ru": "Копал",
   "zh-Hant": "柯巴脂"
  },
  "第三城合金": {
@@ -1380,7 +1369,7 @@
   "ja": "ロードライトガーネット",
   "ko": "로돌라이트",
   "pt-BR": "Rodolita",
-  "ru": "Альмандин",
+  "ru": "Родолит",
   "zh-Hant": "紫牙烏"
  },
  "紫玻璃块": {
@@ -1753,16 +1742,16 @@
   "ru": "Голубой коралл",
   "zh-Hant": "藍珊瑚"
  },
- "蓝硼铝镁钙石": {
+ "蓝硅硼钙石": {
   "de": "Serendibit",
   "en": "Serendibite",
   "es": "Serendibita",
   "fr": "Sérendibite",
   "ja": "セレンディバイト",
-  "ko": "블루 그란디디어라이트",
+  "ko": "세렌디바이트",
   "pt-BR": "Serendibita",
   "ru": "Серендибит",
-  "zh-Hant": "藍硼鋁鎂鈣石"
+  "zh-Hant": "藍矽硼鈣石"
  },
  "蓝钻石": {
   "de": "Blauer Diamant",
@@ -1996,16 +1985,16 @@
   "ru": "Слеза Свинцового короля",
   "zh-Hant": "鉛王淚"
  },
- "铍镁晶石": {
+ "铍铝镁锌石": {
   "de": "Musgravit",
   "en": "Musgravite",
   "es": "Musgravita",
   "fr": "Musgravite",
   "ja": "マスグラバイト",
-  "ko": "베릴로나이트",
+  "ko": "머스그레이바이트",
   "pt-BR": "Musgravita",
   "ru": "Мусгравит",
-  "zh-Hant": "鈹鎂晶石"
+  "zh-Hant": "鈹鋁鎂鋅石"
  },
  "铜执照": {
   "de": "Kupferlizenz",
@@ -2017,6 +2006,17 @@
   "pt-BR": "Licença de Cobre",
   "ru": "Медная лицензия",
   "zh-Hant": "銅執照"
+ },
+ "铝硼锆钙石": {
+  "de": "Painit",
+  "en": "Painite",
+  "es": "Painita",
+  "fr": "Painite",
+  "ja": "ペイナイト",
+  "ko": "페이나이트",
+  "pt-BR": "Painita",
+  "ru": "Пейнит",
+  "zh-Hant": "鋁硼鋯鈣石"
  },
  "铬透辉石": {
   "de": "Chromdiopsid",

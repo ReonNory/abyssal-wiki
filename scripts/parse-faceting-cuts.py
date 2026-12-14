@@ -48,6 +48,34 @@ BATCH_GUIDS = [
     'ABE373331C8544BB93CA0598E638FF61',
 ]
 
+# 1.0.6 新增：三级「凹面切割」升级，每级解锁 4 种切法（资产里 16 个配置块最后 3 个）
+CONCAVE_TITLE_GUID = 'B66851B2598E0618A279C1762AFBC487'          # 凹面切割
+CONCAVE_GUIDS = [
+    'F229DC766058A27C816AADEF77989974',   # 安装凹面磨轮，学会心形、燕尾、银杏、弦月切割法。
+    '6D0D983FC4BE65FF7BA84FD55DDF4774',   # 学会箭镞、蝶翼、王冠、沙漏切割法。
+    'ACE895D48CE59E149E5365ACB5060C22',   # 学会五星、雪晶、四叶草、八芒星切割法。
+]
+
+
+def cut_names_in_text(zh):
+    """从升级说明文本里取出切法名。
+
+    凹面切割的文本用「学会心形、燕尾、银杏、弦月切割法。」这种省略共同后缀的写法，
+    最后一项带「切割法」时，前面的短名补上同一个后缀。
+    """
+    zh = (zh or '').strip()
+    m = re.search(r'学会(.+?)。?\s*$', zh)
+    if m:
+        body = m.group(1)
+    else:
+        body = re.sub(r'^(已掌握|拓展切法)[：:]?', '', zh).rstrip('。')
+    parts = [n.strip() for n in body.split('、') if n.strip()]
+    if parts and parts[-1].endswith('切割法') and not any(
+        n.endswith('切割法') or n.endswith('切法') for n in parts[:-1]
+    ):
+        parts = [n + '切割法' for n in parts[:-1]] + [parts[-1]]
+    return parts
+
 # 执照要求：资产里读不出（软引用），这 6 条由用户对照游戏内界面确认（2026-12-13）
 LICENCES = {
     2: '金执照',
@@ -153,10 +181,15 @@ def main():
     for bi, guid in enumerate(BATCH_GUIDS, start=1):
         zh = (LOC.get('/' + guid, {}).get('zh') or '').strip()
         batch_text[bi] = zh
-        body = re.sub(r'^(已掌握|拓展切法)：', '', zh).rstrip('。')
-        for n in body.split('、'):
-            if n.strip():
-                batch_of[n.strip()] = bi
+        for n in cut_names_in_text(zh):
+            batch_of[n] = bi
+
+    concave_of, concave_text = {}, {}
+    for level, guid in enumerate(CONCAVE_GUIDS, start=1):
+        zh = (LOC.get('/' + guid, {}).get('zh') or '').strip()
+        concave_text[level] = zh
+        for n in cut_names_in_text(zh):
+            concave_of[n] = level
 
     cuts = []
     for f in sorted(BASE.glob('FacetMethod_*.uasset')):
@@ -174,18 +207,29 @@ def main():
             'faceNum': int(prop(data, 'FaceNum') or 0),
             'gain': float(gain_raw) if gain_raw else 0.0,
             'batch': batch_of.get((entry.get('zh') or '').strip()),
+            'concave': concave_of.get((entry.get('zh') or '').strip()),
         })
-    cuts.sort(key=lambda c: (c['batch'] or 99, c['faceNum'], c['short']))
+
+    def cut_sort_key(c):
+        if c['batch']:
+            return (0, c['batch'], c['faceNum'], c['short'])
+        if c['concave']:
+            return (1, c['concave'], c['faceNum'], c['short'])
+        return (2, 0, c['faceNum'], c['short'])
+
+    cuts.sort(key=cut_sort_key)
 
     # ── 刻面台升级配置 ──
     raw = UPGRADE.read_bytes()
     blocks = scan_upgrade_blocks(raw)
-    if len(blocks) != 13:
-        raise SystemExit(f'升级配置块数量异常：扫到 {len(blocks)} 个，预期 13 个。'
+    if len(blocks) != 16:
+        raise SystemExit(f'升级配置块数量异常：扫到 {len(blocks)} 个，预期 16 个。'
                          '游戏可能更新了资产布局，需要重新核对偏移。')
 
-    # 资产里的顺序就是「记忆能力 3 → 拓展切法 6 → 余料回收率 4」
-    memory, cut_blocks, recovery = blocks[0:3], blocks[3:9], blocks[9:13]
+    # 资产里的顺序就是「记忆能力 3 → 拓展切法 6 → 余料回收率 4 → 凹面切割 3」
+    memory, cut_blocks, recovery, concave_blocks = (
+        blocks[0:3], blocks[3:9], blocks[9:13], blocks[13:16]
+    )
 
     # 用截图核对切法那 6 块
     for bi, blk in zip(range(2, 8), cut_blocks):
@@ -229,10 +273,23 @@ def main():
         }
         for i, b in enumerate(recovery)
     ]
+    # 凹面切割：2026-12-14 的 1.0.6 新增，3 级 / 每级 4 种切法。
+    # 材料种类读不出（软引用），只给克数；执照要求资产里也没有，暂不提供。
+    concave_info = [
+        {
+            'level': i + 1,
+            'millenniumCoin': b['millenniumCoin'],
+            'duration': fmt_duration(b['minutes']),
+            'materials': [{'grams': g, 'amount': fmt_grams(g)} for g in b['materials']],
+            'text': concave_text[i + 1],
+        }
+        for i, b in enumerate(concave_blocks)
+    ]
 
     payload = {
         'source': '游戏资产 ItemSystem/Items/Misc/FacetMethod/*.uasset + HouseUpgradeUnit_宝石刻面台.uasset',
-        'note': '批次 = 第几批拓展切法解锁（批次 1 是开局自带的三种）。'
+        'note': '批次 = 第几批拓展切法解锁（批次 1 是开局自带的三种）；'
+                '凹面切割是 1.0.6 新增的独立三级升级线，每级解锁 4 种切法。'
                 '升级消耗的是千年币 + 刻面余料材料；材料只解出克数，种类除切法批次外未确认。',
         'upgradeUnit': {
             'locName': '/F0BE57014D9EEAC688EEAD9FBDAC3D9A',
@@ -241,6 +298,10 @@ def main():
                 'cuts': {'label': '拓展切法', 'entries': list(batch_info.values())},
                 'memory': {'label': '记忆能力', 'entries': memory_info},
                 'recovery': {'label': '余料回收率', 'entries': recovery_info},
+                'concave': {
+                    'label': (LOC.get('/' + CONCAVE_TITLE_GUID, {}).get('zh') or '凹面切割').strip(),
+                    'entries': concave_info,
+                },
             },
         },
         'shapes': {'方': 'Square', '圆': 'Round', '异': 'Other'},
@@ -263,6 +324,11 @@ def main():
     for m in recovery_info:
         print(f'    第{m["level"]}级  {m["millenniumCoin"]:5d} 千年币  {m["duration"]:10s} '
               + ' + '.join(x['amount'] for x in m['materials']))
+    print('  凹面切割：')
+    for m in concave_info:
+        opens = '、'.join(c['names']['zh'] for c in cuts if c['concave'] == m['level'])
+        print(f'    第{m["level"]}级  {m["millenniumCoin"]:5d} 千年币  {m["duration"]:10s} '
+              + ' + '.join(x['amount'] for x in m['materials']) + f'  解锁 {opens}')
 
     # 和站内旧数据交叉校验
     old = json.load(io.open(ROOT / 'src/data/faceting-deep.json', encoding='utf-8'))
@@ -272,8 +338,8 @@ def main():
         o = old_map.get(c['names']['zh'])
         if not o:
             continue
-        if o.get('gain') != c['gain'] or o.get('cls') != OLD_SHAPE_CN.get(c['shape']) or o.get('stage') != (c['batch'] - 1):
-            bad.append((c['names']['zh'], (o.get('gain'), o.get('cls'), o.get('stage')), (c['gain'], c['shapeCn'], c['batch'] - 1)))
+        if o.get('gain') != c['gain'] or o.get('cls') != OLD_SHAPE_CN.get(c['shape']) or o.get('stage') != ((c['batch'] or 0) - 1):
+            bad.append((c['names']['zh'], (o.get('gain'), o.get('cls'), o.get('stage')), (c['gain'], c['shapeCn'], (c['batch'] or 0) - 1)))
     print()
     print(f'与旧数据交叉校验：{len(old_map)} 种匹配, 不一致 {len(bad)} 条')
     for b in bad:

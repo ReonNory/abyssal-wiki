@@ -7,9 +7,9 @@ description: A versão do jogo a que os dados correspondem, como as atualizaçõ
 
 | Item | Valor |
 | --- | --- |
-| Versão do jogo | 1.0.5 |
-| Steam buildid | 27309189 |
-| Última calibração | 2026-12-13 |
+| Versão do jogo | 1.0.6 |
+| Steam buildid | 27371074 |
+| Última calibração | 2026-12-14 |
 
 Os dados vêm de três fontes: uma planilha «Referência rápida de gemas (versão final)» preparada por um amigo, os resultados descompilados de uma ferramenta de consulta da comunidade, e a desempacotamento do próprio jogo (textos de localização e recursos). Os cortes de facetas e as melhorias da bancada de facetamento foram lidos diretamente dos recursos do jogo.
 
@@ -18,6 +18,13 @@ O site registra preços apenas na dificuldade **Padrão**. O jogo tem três difi
 ## Como as atualizações do jogo afetam os dados
 
 Só são registradas atualizações que mudam números ou derrubam conclusões anteriores. Eventos e anúncios isolados não entram.
+
+### 1.0.6
+
+- A localização e os dados da mesa de facetamento foram atualizados para a 1.0.6 (textos, cinco minerais renomeados, cortes e melhorias).
+- A mesa de facetamento ganhou uma linha de melhoria "Corte Côncavo" em três níveis: 4 cortes por nível, 12 no total; a tabela de cortes passa de 42 para 54.
+- Cinco minerais receberam novos nomes em chinês.
+- Outras mudanças de valores e novos itens (efeito e valor de alguns minerais, anuidades mais altas, custos de ferramentas de corrupção, rebolo côncavo, engastes, novos projetos etc.) serão adicionados após verificação.
 
 ### 1.0.5
 

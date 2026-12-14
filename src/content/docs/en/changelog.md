@@ -7,9 +7,9 @@ description: The game version the data matches, how game updates affect the data
 
 | Item | Value |
 | --- | --- |
-| Game version | 1.0.5 |
-| Steam buildid | 27309189 |
-| Last calibrated | 2026-12-13 |
+| Game version | 1.0.6 |
+| Steam buildid | 27371074 |
+| Last calibrated | 2026-12-14 |
 
 The data comes from three sources: a friend's *Release Gem Quick Reference* spreadsheet, decompiled results from a community lookup tool, and unpacking the game itself (localization text and assets). Faceting cuts and faceting-table upgrades were parsed directly from game assets.
 
@@ -18,6 +18,13 @@ The site only records prices at **Standard** difficulty. The game has three diff
 ## How game updates affect the data
 
 Only updates that change numbers or overturn existing conclusions are listed. Events and announcements alone are not.
+
+### 1.0.6
+
+- Localization and faceting-table data were updated for 1.0.6 (text, five mineral renames, cuts and upgrades).
+- The faceting table adds a three-level "Concave Cutting" upgrade line: each level unlocks 4 cuts, 12 in total; the cut table grows from 42 to 54.
+- The Chinese names of five minerals were revised.
+- Other number changes and new items (Hauyne's effect, some mineral values, higher licence fees, corruption-tool costs; the concave wheel, settings, new blueprints and so on) await checking before being added.
 
 ### 1.0.5
 

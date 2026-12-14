@@ -73,6 +73,11 @@ const tracks = (fc as any).upgradeUnit.tracks;
 const cutsInBatch = (n: number) => [
 	...new Set(allCuts.filter((c) => c.batch === n).map((c) => pickName(c.names))),
 ];
+// 1.0.6：三级凹面切割升级线，每级 4 种切法。官方译名走 faceting-i18n.json 的 terms。
+const concaveTerm = (fi18n as any).terms?.['凹面切割']?.[locale] ?? '凹面切割';
+const cutsInConcave = (n: number) => [
+	...new Set(allCuts.filter((c) => c.concave === n).map((c) => pickName(c.names))),
+];
 const batchRows = [
 	{
 		batch: 1,
@@ -311,6 +316,35 @@ const TIER_COL: Record<string, string> = {
 					))}
 				</tbody>
 			</table>
+
+			{tracks.concave && (
+			<>
+			<h3>{forge.concave.title}</h3>
+			<p class="dim small">{forge.concave.desc}</p>
+			<table class="forge-table">
+				<thead>
+					<tr>
+						<th class="center">{forge.cols.level}</th>
+						<th>{forge.cols.unlocks}</th>
+						<th class="num">{forge.cols.coin}</th>
+						<th>{forge.cols.time}</th>
+						<th>{forge.cols.materials}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{(tracks.concave.entries as any[]).map((e: any) => (
+						<tr>
+							<td class="center">{e.level}</td>
+							<td>{cutsInConcave(e.level).join('、')}</td>
+							<td class="num">{e.millenniumCoin.toLocaleString('en-US')}</td>
+							<td>{durationLabel(e.duration)}</td>
+							<td class="mat-cell">{e.materials.map((m: any) => m.amount).join(' + ')}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+			</>
+			)}
 		</section>
 	)}
 
@@ -332,7 +366,7 @@ const TIER_COL: Record<string, string> = {
 					<td class="center">{ui.shapeNames?.[c.shapeCn] ?? c.shapeCn}</td>
 					<td class="num">{c.faceNum}</td>
 					<td class="num gain">+{Math.round(c.gain * 100)}%</td>
-					<td class="center">{c.batch}</td>
+					<td class="center">{c.batch ?? (c.concave ? `${concaveTerm} ${c.concave}` : '—')}</td>
 				</tr>
 			))}
 		</tbody>

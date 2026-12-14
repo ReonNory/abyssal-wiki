@@ -1,6 +1,6 @@
 {
  "source": "游戏资产 ItemSystem/Items/Misc/FacetMethod/*.uasset + HouseUpgradeUnit_宝石刻面台.uasset",
- "note": "批次 = 第几批拓展切法解锁（批次 1 是开局自带的三种）。升级消耗的是千年币 + 刻面余料材料；材料只解出克数，种类除切法批次外未确认。",
+ "note": "批次 = 第几批拓展切法解锁（批次 1 是开局自带的三种）；凹面切割是 1.0.6 新增的独立三级升级线，每级解锁 4 种切法。升级消耗的是千年币 + 刻面余料材料；材料只解出克数，种类除切法批次外未确认。",
  "upgradeUnit": {
   "locName": "/F0BE57014D9EEAC688EEAD9FBDAC3D9A",
   "names": {
@@ -221,6 +221,59 @@
       ]
      }
     ]
+   },
+   "concave": {
+    "label": "凹面切割",
+    "entries": [
+     {
+      "level": 1,
+      "millenniumCoin": 500,
+      "duration": "1小时",
+      "materials": [
+       {
+        "grams": 2000,
+        "amount": "2.0 kg"
+       },
+       {
+        "grams": 200,
+        "amount": "200 g"
+       }
+      ],
+      "text": "安装凹面磨轮，学会心形、燕尾、银杏、弦月切割法。"
+     },
+     {
+      "level": 2,
+      "millenniumCoin": 1900,
+      "duration": "1小时30分钟",
+      "materials": [
+       {
+        "grams": 800,
+        "amount": "800 g"
+       },
+       {
+        "grams": 100,
+        "amount": "100 g"
+       }
+      ],
+      "text": "学会箭镞、蝶翼、王冠、沙漏切割法。"
+     },
+     {
+      "level": 3,
+      "millenniumCoin": 4300,
+      "duration": "3小时",
+      "materials": [
+       {
+        "grams": 400,
+        "amount": "400 g"
+       },
+       {
+        "grams": 120,
+        "amount": "120 g"
+       }
+      ],
+      "text": "学会五星、雪晶、四叶草、八芒星切割法。"
+     }
+    ]
    }
   }
  },
@@ -249,7 +302,8 @@
    "shapeCn": "方形类",
    "faceNum": 8,
    "gain": 0.0,
-   "batch": 1
+   "batch": 1,
+   "concave": null
   },
   {
    "short": "TableCut",
@@ -270,7 +324,8 @@
    "shapeCn": "方形类",
    "faceNum": 10,
    "gain": 0.3,
-   "batch": 1
+   "batch": 1,
+   "concave": null
   },
   {
    "short": "OldSingleCut",
@@ -291,7 +346,8 @@
    "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
-   "batch": 1
+   "batch": 1,
+   "concave": null
   },
   {
    "short": "DoubleCrown_TableCut",
@@ -312,7 +368,8 @@
    "shapeCn": "方形类",
    "faceNum": 10,
    "gain": 0.3,
-   "batch": 2
+   "batch": 2,
+   "concave": null
   },
   {
    "short": "Kite",
@@ -333,7 +390,8 @@
    "shapeCn": "异形",
    "faceNum": 10,
    "gain": 0.3,
-   "batch": 2
+   "batch": 2,
+   "concave": null
   },
   {
    "short": "KiteDouble",
@@ -354,7 +412,8 @@
    "shapeCn": "异形",
    "faceNum": 10,
    "gain": 0.3,
-   "batch": 2
+   "batch": 2,
+   "concave": null
   },
   {
    "short": "Lozenge",
@@ -375,7 +434,8 @@
    "shapeCn": "异形",
    "faceNum": 10,
    "gain": 0.3,
-   "batch": 2
+   "batch": 2,
+   "concave": null
   },
   {
    "short": "LozengeDouble",
@@ -396,7 +456,8 @@
    "shapeCn": "异形",
    "faceNum": 10,
    "gain": 0.3,
-   "batch": 2
+   "batch": 2,
+   "concave": null
   },
   {
    "short": "French",
@@ -417,7 +478,8 @@
    "shapeCn": "方形类",
    "faceNum": 14,
    "gain": 0.5,
-   "batch": 2
+   "batch": 2,
+   "concave": null
   },
   {
    "short": "Baguette_Shallow",
@@ -438,7 +500,8 @@
    "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
-   "batch": 3
+   "batch": 3,
+   "concave": null
   },
   {
    "short": "DoubleCrown_OldSingleCut",
@@ -459,7 +522,8 @@
    "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
-   "batch": 3
+   "batch": 3,
+   "concave": null
   },
   {
    "short": "EmeraldSimple",
@@ -480,7 +544,8 @@
    "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
-   "batch": 3
+   "batch": 3,
+   "concave": null
   },
   {
    "short": "FrenchDouble",
@@ -501,7 +566,8 @@
    "shapeCn": "方形类",
    "faceNum": 18,
    "gain": 0.5,
-   "batch": 3
+   "batch": 3,
+   "concave": null
   },
   {
    "short": "TaperedBaguette_Shallow",
@@ -522,7 +588,8 @@
    "shapeCn": "异形",
    "faceNum": 18,
    "gain": 0.5,
-   "batch": 3
+   "batch": 3,
+   "concave": null
   },
   {
    "short": "Rose_Oval_Pavilion",
@@ -543,7 +610,8 @@
    "shapeCn": "圆形",
    "faceNum": 48,
    "gain": 1.0,
-   "batch": 3
+   "batch": 3,
+   "concave": null
   },
   {
    "short": "Rose_Round_Pavilion",
@@ -564,7 +632,8 @@
    "shapeCn": "圆形",
    "faceNum": 48,
    "gain": 1.0,
-   "batch": 3
+   "batch": 3,
+   "concave": null
   },
   {
    "short": "Hexagon_Step_Shallow",
@@ -585,7 +654,8 @@
    "shapeCn": "异形",
    "faceNum": 26,
    "gain": 1.0,
-   "batch": 4
+   "batch": 4,
+   "concave": null
   },
   {
    "short": "EmeraldMedium",
@@ -606,7 +676,8 @@
    "shapeCn": "方形类",
    "faceNum": 34,
    "gain": 1.0,
-   "batch": 4
+   "batch": 4,
+   "concave": null
   },
   {
    "short": "Mazarin",
@@ -627,7 +698,8 @@
    "shapeCn": "方形类",
    "faceNum": 38,
    "gain": 1.0,
-   "batch": 4
+   "batch": 4,
+   "concave": null
   },
   {
    "short": "Trillion",
@@ -648,7 +720,8 @@
    "shapeCn": "异形",
    "faceNum": 54,
    "gain": 1.0,
-   "batch": 4
+   "batch": 4,
+   "concave": null
   },
   {
    "short": "OldEuropeanCut",
@@ -669,7 +742,8 @@
    "shapeCn": "圆形",
    "faceNum": 55,
    "gain": 1.0,
-   "batch": 4
+   "batch": 4,
+   "concave": null
   },
   {
    "short": "Mosaic",
@@ -690,7 +764,8 @@
    "shapeCn": "方形类",
    "faceNum": 49,
    "gain": 1.2,
-   "batch": 5
+   "batch": 5,
+   "concave": null
   },
   {
    "short": "Emerald",
@@ -711,7 +786,8 @@
    "shapeCn": "方形类",
    "faceNum": 50,
    "gain": 1.2,
-   "batch": 5
+   "batch": 5,
+   "concave": null
   },
   {
    "short": "Peruzzi",
@@ -732,7 +808,8 @@
    "shapeCn": "方形类",
    "faceNum": 53,
    "gain": 1.2,
-   "batch": 5
+   "batch": 5,
+   "concave": null
   },
   {
    "short": "Asscher",
@@ -753,7 +830,8 @@
    "shapeCn": "方形类",
    "faceNum": 57,
    "gain": 1.2,
-   "batch": 5
+   "batch": 5,
+   "concave": null
   },
   {
    "short": "Radiant",
@@ -774,7 +852,8 @@
    "shapeCn": "方形类",
    "faceNum": 59,
    "gain": 1.2,
-   "batch": 5
+   "batch": 5,
+   "concave": null
   },
   {
    "short": "DoubleCrown_Trillion",
@@ -795,7 +874,8 @@
    "shapeCn": "异形",
    "faceNum": 60,
    "gain": 1.2,
-   "batch": 5
+   "batch": 5,
+   "concave": null
   },
   {
    "short": "Princess",
@@ -816,7 +896,8 @@
    "shapeCn": "方形类",
    "faceNum": 61,
    "gain": 1.2,
-   "batch": 5
+   "batch": 5,
+   "concave": null
   },
   {
    "short": "DoubleRoseOval",
@@ -837,7 +918,8 @@
    "shapeCn": "圆形",
    "faceNum": 64,
    "gain": 1.2,
-   "batch": 6
+   "batch": 6,
+   "concave": null
   },
   {
    "short": "DoubleRoseRound",
@@ -858,7 +940,8 @@
    "shapeCn": "圆形",
    "faceNum": 64,
    "gain": 1.2,
-   "batch": 6
+   "batch": 6,
+   "concave": null
   },
   {
    "short": "Pear",
@@ -879,7 +962,8 @@
    "shapeCn": "异形",
    "faceNum": 71,
    "gain": 1.2,
-   "batch": 6
+   "batch": 6,
+   "concave": null
   },
   {
    "short": "CushionBrilliant",
@@ -900,7 +984,8 @@
    "shapeCn": "方形类",
    "faceNum": 73,
    "gain": 1.2,
-   "batch": 6
+   "batch": 6,
+   "concave": null
   },
   {
    "short": "Oval",
@@ -921,7 +1006,8 @@
    "shapeCn": "圆形",
    "faceNum": 73,
    "gain": 1.2,
-   "batch": 6
+   "batch": 6,
+   "concave": null
   },
   {
    "short": "RoundBrilliant",
@@ -942,7 +1028,8 @@
    "shapeCn": "圆形",
    "faceNum": 74,
    "gain": 1.2,
-   "batch": 6
+   "batch": 6,
+   "concave": null
   },
   {
    "short": "RoundBrilliant_Girdle",
@@ -963,7 +1050,8 @@
    "shapeCn": "圆形",
    "faceNum": 74,
    "gain": 1.2,
-   "batch": 6
+   "batch": 6,
+   "concave": null
   },
   {
    "short": "DoubleCrown_Pear",
@@ -984,7 +1072,8 @@
    "shapeCn": "异形",
    "faceNum": 77,
    "gain": 1.2,
-   "batch": 7
+   "batch": 7,
+   "concave": null
   },
   {
    "short": "DoubleCrown_Oval",
@@ -1005,7 +1094,8 @@
    "shapeCn": "圆形",
    "faceNum": 82,
    "gain": 1.2,
-   "batch": 7
+   "batch": 7,
+   "concave": null
   },
   {
    "short": "DoubleCrown_RoundBrilliant",
@@ -1026,7 +1116,8 @@
    "shapeCn": "圆形",
    "faceNum": 82,
    "gain": 1.2,
-   "batch": 7
+   "batch": 7,
+   "concave": null
   },
   {
    "short": "Marquise",
@@ -1047,7 +1138,8 @@
    "shapeCn": "异形",
    "faceNum": 86,
    "gain": 1.2,
-   "batch": 7
+   "batch": 7,
+   "concave": null
   },
   {
    "short": "DoubleCrown_Marquise",
@@ -1068,7 +1160,8 @@
    "shapeCn": "异形",
    "faceNum": 104,
    "gain": 1.2,
-   "batch": 7
+   "batch": 7,
+   "concave": null
   },
   {
    "short": "Briolette_Drop",
@@ -1089,7 +1182,8 @@
    "shapeCn": "异形",
    "faceNum": 144,
    "gain": 1.2,
-   "batch": 7
+   "batch": 7,
+   "concave": null
   },
   {
    "short": "Portuguese2Bands",
@@ -1110,7 +1204,272 @@
    "shapeCn": "圆形",
    "faceNum": 169,
    "gain": 1.2,
-   "batch": 7
+   "batch": 7,
+   "concave": null
+  },
+  {
+   "short": "Ginkgo",
+   "locName": "/97D280DC43DAF71007B284A2A21BD747",
+   "names": {
+    "zh": "银杏切割法",
+    "en": "Ginkgo Leaf Cut",
+    "zh-Hant": "銀杏切割法",
+    "ja": "イチョウカット",
+    "ko": "은행잎 컷",
+    "de": "Schliff „Ginkgoblatt“",
+    "fr": "Taille feuille de ginkgo",
+    "es": "Talla de hoja de ginkgo",
+    "ru": "Огранка «Лист гинкго»",
+    "pt-BR": "Corte Folha de Ginkgo"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 50,
+   "gain": 1.3,
+   "batch": null,
+   "concave": 1
+  },
+  {
+   "short": "Crescent",
+   "locName": "/E9F93D7841D5DE03507F38BF3DF9A8FF",
+   "names": {
+    "zh": "弦月切割法",
+    "en": "Crescent Cut",
+    "zh-Hant": "弦月切割法",
+    "ja": "三日月カット",
+    "ko": "초승달 컷",
+    "de": "Schliff „Mondsichel“",
+    "fr": "Taille croissant de lune",
+    "es": "Talla de luna creciente",
+    "ru": "Огранка «Полумесяц»",
+    "pt-BR": "Corte Lua Crescente"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 54,
+   "gain": 1.35,
+   "batch": null,
+   "concave": 1
+  },
+  {
+   "short": "Swallowtail",
+   "locName": "/DD749499475C44206DD5F0945B50F860",
+   "names": {
+    "zh": "燕尾切割法",
+    "en": "Swallowtail Cut",
+    "zh-Hant": "燕尾切割法",
+    "ja": "ツバメの尾カット",
+    "ko": "제비꼬리 컷",
+    "de": "Schliff „Schwalbenschwanz“",
+    "fr": "Taille queue d’hirondelle",
+    "es": "Talla de cola de golondrina",
+    "ru": "Огранка «Ласточкин хвост»",
+    "pt-BR": "Corte Cauda de Andorinha"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 54,
+   "gain": 1.25,
+   "batch": null,
+   "concave": 1
+  },
+  {
+   "short": "Heart",
+   "locName": "/D21808144ED4E51002B604A3644334E2",
+   "names": {
+    "zh": "心形切割法",
+    "en": "Heart Cut",
+    "zh-Hant": "心形切割法",
+    "ja": "ハートカット",
+    "ko": "하트 컷",
+    "de": "Schliff „Herz“",
+    "fr": "Taille cœur",
+    "es": "Talla de corazón",
+    "ru": "Огранка «Сердце»",
+    "pt-BR": "Corte Coração"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 61,
+   "gain": 1.35,
+   "batch": null,
+   "concave": 1
+  },
+  {
+   "short": "Hourglass",
+   "locName": "/FF12C2D94CA626C3262A71AF032B23F5",
+   "names": {
+    "zh": "沙漏切割法",
+    "en": "Hourglass Cut",
+    "zh-Hant": "沙漏切割法",
+    "ja": "砂時計カット",
+    "ko": "모래시계 컷",
+    "de": "Schliff „Sanduhr“",
+    "fr": "Taille sablier",
+    "es": "Talla de reloj de arena",
+    "ru": "Огранка «Песочные часы»",
+    "pt-BR": "Corte Ampulheta"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 27,
+   "gain": 1.5,
+   "batch": null,
+   "concave": 2
+  },
+  {
+   "short": "Coronet",
+   "locName": "/90A69ABF4E1BA440380B398EB23F049C",
+   "names": {
+    "zh": "王冠切割法",
+    "en": "Crown Cut",
+    "zh-Hant": "王冠切割法",
+    "ja": "王冠カット",
+    "ko": "왕관 컷",
+    "de": "Schliff „Krone“",
+    "fr": "Taille couronne",
+    "es": "Talla de corona",
+    "ru": "Огранка «Корона»",
+    "pt-BR": "Corte Coroa"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 37,
+   "gain": 1.55,
+   "batch": null,
+   "concave": 2
+  },
+  {
+   "short": "Butterfly",
+   "locName": "/DD945ECA4BC06AEEFBD416BE3759D1EB",
+   "names": {
+    "zh": "蝶翼切割法",
+    "en": "Butterfly Wing Cut",
+    "zh-Hant": "蝶翼切割法",
+    "ja": "蝶の羽カット",
+    "ko": "나비 날개 컷",
+    "de": "Schliff „Schmetterlingsflügel“",
+    "fr": "Taille ailes de papillon",
+    "es": "Talla de alas de mariposa",
+    "ru": "Огранка «Крылья бабочки»",
+    "pt-BR": "Corte Asas de Borboleta"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 39,
+   "gain": 1.55,
+   "batch": null,
+   "concave": 2
+  },
+  {
+   "short": "Arrowhead",
+   "locName": "/9EEC72BA4658916B422F4882887A5C4A",
+   "names": {
+    "zh": "箭镞切割法",
+    "en": "Arrowhead Cut",
+    "zh-Hant": "箭鏃切割法",
+    "ja": "矢じりカット",
+    "ko": "화살촉 컷",
+    "de": "Schliff „Pfeilspitze“",
+    "fr": "Taille pointe de flèche",
+    "es": "Talla de punta de flecha",
+    "ru": "Огранка «Наконечник стрелы»",
+    "pt-BR": "Corte Ponta de Flecha"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 56,
+   "gain": 1.5,
+   "batch": null,
+   "concave": 2
+  },
+  {
+   "short": "SnowCrystal",
+   "locName": "/62C42E904385E8956603B2BAAAB9AE28",
+   "names": {
+    "zh": "雪晶切割法",
+    "en": "Snowflake Cut",
+    "zh-Hant": "雪晶切割法",
+    "ja": "雪の結晶カット",
+    "ko": "눈 결정 컷",
+    "de": "Schliff „Schneekristall“",
+    "fr": "Taille flocon de neige",
+    "es": "Talla de copo de nieve",
+    "ru": "Огранка «Снежинка»",
+    "pt-BR": "Corte Floco de Neve"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 43,
+   "gain": 1.85,
+   "batch": null,
+   "concave": 3
+  },
+  {
+   "short": "Sunburst",
+   "locName": "/189E3C3141D7645C6BD1718866EFE204",
+   "names": {
+    "zh": "八芒星切割法",
+    "en": "Eight-Pointed Star Cut",
+    "zh-Hant": "八芒星切割法",
+    "ja": "八芒星カット",
+    "ko": "팔각별 컷",
+    "de": "Schliff „Achtzackiger Stern“",
+    "fr": "Taille étoile à huit branches",
+    "es": "Talla de estrella de ocho puntas",
+    "ru": "Огранка «Восьмиконечная звезда»",
+    "pt-BR": "Corte Estrela de Oito Pontas"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 57,
+   "gain": 1.95,
+   "batch": null,
+   "concave": 3
+  },
+  {
+   "short": "FivePointStar",
+   "locName": "/C6E53FCF41AD370611735E90EFA20E7E",
+   "names": {
+    "zh": "五星切割法",
+    "en": "Five-Pointed Star Cut",
+    "zh-Hant": "五星切割法",
+    "ja": "五芒星カット",
+    "ko": "오각별 컷",
+    "de": "Schliff „Fünfzackiger Stern“",
+    "fr": "Taille étoile à cinq branches",
+    "es": "Talla de estrella de cinco puntas",
+    "ru": "Огранка «Пятиконечная звезда»",
+    "pt-BR": "Corte Estrela de Cinco Pontas"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 61,
+   "gain": 1.8,
+   "batch": null,
+   "concave": 3
+  },
+  {
+   "short": "Clover",
+   "locName": "/268DCDA04766F9C5EE3ED6AAD7EAB561",
+   "names": {
+    "zh": "四叶草切割法",
+    "en": "Four-Leaf Clover Cut",
+    "zh-Hant": "四葉草切割法",
+    "ja": "四つ葉のクローバーカット",
+    "ko": "네잎클로버 컷",
+    "de": "Schliff „Vierblättriges Kleeblatt“",
+    "fr": "Taille trèfle à quatre feuilles",
+    "es": "Talla de trébol de cuatro hojas",
+    "ru": "Огранка «Четырёхлистный клевер»",
+    "pt-BR": "Corte Trevo de Quatro Folhas"
+   },
+   "shape": "Other",
+   "shapeCn": "异形",
+   "faceNum": 73,
+   "gain": 1.75,
+   "batch": null,
+   "concave": 3
   }
  ]
 }

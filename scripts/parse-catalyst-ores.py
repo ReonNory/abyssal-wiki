@@ -18,6 +18,7 @@ LANGS = ["en", "zh-Hant", "ja", "ko", "de", "fr", "es", "ru", "pt-BR"]
 
 loc = json.load(io.open(os.path.join(root, "src", "data", "localization.json"), encoding="utf-8"))
 mi = json.load(io.open(os.path.join(root, "src", "data", "minerals-i18n.json"), encoding="utf-8"))
+RENAMES = json.load(io.open(os.path.join(root, "scripts", "mineral-renames.json"), encoding="utf-8"))
 
 # 中文名 -> locres 行
 zh_index = {}
@@ -40,7 +41,7 @@ for line in raw:
         continue
     idx = int(parts[0])
     # 中文名可能含空格？看格式：序号 中文名 英文名 估值 档位差 倍数
-    zh = parts[1]
+    zh = RENAMES.get(parts[1], parts[1])
     en = parts[2]
     try:
         est = float(parts[3])

@@ -698,7 +698,7 @@
    "de": "Rhodolith",
    "fr": "Rhodolite",
    "es": "Granate rodolita",
-   "ru": "Альмандин",
+   "ru": "Родолит",
    "pt-BR": "Rodolita"
   }
  },
@@ -1274,16 +1274,16 @@
  },
  {
   "order": 68,
-  "zh": "铍镁晶石",
+  "zh": "铍铝镁锌石",
   "nameEn": "Musgravite",
   "est": 12679.31,
   "tierDiff": 2173.6,
   "ratio": 1.207,
   "names": {
    "en": "Musgravite",
-   "zh-Hant": "鈹鎂晶石",
+   "zh-Hant": "鈹鋁鎂鋅石",
    "ja": "マスグラバイト",
-   "ko": "베릴로나이트",
+   "ko": "머스그레이바이트",
    "de": "Musgravit",
    "fr": "Musgravite",
    "es": "Musgravita",
@@ -1312,19 +1312,19 @@
  },
  {
   "order": 70,
-  "zh": "硅硼镁铝矿",
+  "zh": "硅硼镁铝石",
   "nameEn": "Grandidierite",
   "est": 14490.65,
   "tierDiff": 1449.06,
   "ratio": 1.111,
   "names": {
    "en": "Grandidierite",
-   "zh-Hant": "矽硼鎂鋁礦",
+   "zh-Hant": "矽硼鎂鋁石",
    "ja": "グランディディエライト",
    "ko": "그란디디어라이트",
    "de": "Grandidierit",
    "fr": "Grandidiérite",
-   "es": "Kornerupina",
+   "es": "Grandidierita",
    "ru": "Грандидьерит",
    "pt-BR": "Grandidierita"
   }
@@ -1540,20 +1540,20 @@
  },
  {
   "order": 82,
-  "zh": "水硅钾锂石",
+  "zh": "硅硼钾钠石",
   "nameEn": "Poudretteite",
   "est": 30430.36,
   "tierDiff": 724.53,
   "ratio": 1.024,
   "names": {
    "en": "Poudretteite",
-   "zh-Hant": "水矽鉀鋰石",
+   "zh-Hant": "矽硼鉀鈉石",
    "ja": "プードレッタイト",
    "ko": "푸드레타이트",
    "de": "Poudretteit",
    "fr": "Poudrettéite",
    "es": "Poudretteíta",
-   "ru": "Сугилит",
+   "ru": "Пудреттит",
    "pt-BR": "Poudretteíta"
   }
  },
@@ -1635,14 +1635,14 @@
  },
  {
   "order": 87,
-  "zh": "硼铝钙锆石",
+  "zh": "铝硼锆钙石",
   "nameEn": "Painite",
   "est": 35502.08,
   "tierDiff": 362.27,
   "ratio": 1.01,
   "names": {
    "en": "Painite",
-   "zh-Hant": "硼鋁鈣鋯石",
+   "zh-Hant": "鋁硼鋯鈣石",
    "ja": "ペイナイト",
    "ko": "페이나이트",
    "de": "Painit",
@@ -1654,16 +1654,16 @@
  },
  {
   "order": 88,
-  "zh": "蓝硼铝镁钙石",
+  "zh": "蓝硅硼钙石",
   "nameEn": "Serendibite",
   "est": 38762.48,
   "tierDiff": 3260.4,
   "ratio": 1.092,
   "names": {
    "en": "Serendibite",
-   "zh-Hant": "藍硼鋁鎂鈣石",
+   "zh-Hant": "藍矽硼鈣石",
    "ja": "セレンディバイト",
-   "ko": "블루 그란디디어라이트",
+   "ko": "세렌디바이트",
    "de": "Serendibit",
    "fr": "Sérendibite",
    "es": "Serendibita",
