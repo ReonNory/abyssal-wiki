@@ -3,6 +3,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import data from '../data/merchants.json';
 import merchantOres from '../data/merchant-ores.json';
 import merchantPages from '../data/merchant-pages.json';
+import merchantPortraits from '../data/merchant-portraits.json';
 import hantMap from '../data/merchants-values.json';
 
 interface Props { locale: string }
@@ -163,6 +164,17 @@ function desc(it: any) {
 							]}
 							id={it.anchor}
 						>
+							{(merchantPortraits as any)[it.zh] ? (
+								<img
+									class="portrait"
+									src={`${BASE}/${(merchantPortraits as any)[it.zh]}`}
+									alt=""
+									loading="lazy"
+									decoding="async"
+									width="800"
+									height="333"
+								/>
+							) : null}
 							<div class="merchant-head">
 								<h3>{nm(it)}</h3>
 								{it.oreCount ? <span class="stat">{ui.ores(it.oreCount)}</span> : null}
@@ -246,6 +258,17 @@ function desc(it: any) {
 		position: absolute;
 		inset: 0;
 		border-radius: 0.5rem;
+	}
+	/* NPC 卡片图（用户截图的游戏柜台画面）：顶部出血，12:5 裁切 */
+	.portrait {
+		display: block;
+		width: calc(100% + 1.8rem);
+		height: auto;
+		aspect-ratio: 12 / 5;
+		object-fit: cover;
+		margin: -0.7rem -0.9rem 0.6rem;
+		border-radius: 0.45rem 0.45rem 0 0;
+		background: var(--sl-color-gray-6);
 	}
 	.merchant-head {
 		display: flex;
