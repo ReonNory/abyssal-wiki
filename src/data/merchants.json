@@ -60,9 +60,20 @@
    "anchor": "矿工代表",
    "oreCount": 40,
    "licCount": 8,
-   "descZh": "",
-   "descs": {},
-   "locName": "/D03A57974672EC2E21DC7D95FF62D044"
+   "descZh": "下城区的居民普遍贫困，而矿工则是其中最为困苦的一类。正因如此，那些稍具行动力的人往往会设法绕过层层中间商，寻求直接交易。",
+   "descs": {
+    "en": "Residents of the Lower District are generally impoverished, and miners are among the most destitute. As a result, those with a bit of initiative often try to bypass layers of middlemen and seek direct trade.",
+    "zh-Hant": "下城區的居民普遍貧困，而礦工則是其中最為困苦的一類。正因如此，那些稍具行動力的人往往會設法繞過層層中間商，尋求直接交易。",
+    "ja": "下層街には貧しい住民が多い。その中でも、鉱夫の暮らしはとりわけ厳しい。少しでも行動力のある者は、何人もの仲買人を通さずに済むよう、直接の取引相手を探す。",
+    "ko": "하성구 주민은 대체로 가난하고, 그중에서도 광부들은 형편이 가장 어렵습니다. 그래서 조금이라도 나서 보는 사람들은 여러 중간 상인을 거치지 않고 직접 거래할 방법을 찾습니다.",
+    "de": "Die Bewohner der Unterstadt sind meist arm, die Bergleute am ärmsten. Darum versuchen die Tatkräftigeren unter ihnen oft, die vielen Zwischenhändler zu umgehen und direkt zu verkaufen.",
+    "fr": "Les habitants du quartier bas sont généralement pauvres, et les mineurs sont les plus misérables d'entre eux. C'est pourquoi ceux qui ont un peu d'initiative essaient souvent de contourner les intermédiaires pour négocier directement.",
+    "es": "Los residentes del distrito bajo son generalmente pobres, y los mineros son los más desfavorecidos. Por eso, aquellos con un poco de iniciativa a menudo intentan evitar a los intermediarios y buscar transacciones directas.",
+    "ru": "Жители Нижнего города в основном бедны, а шахтёры — самые обездоленные из них. Поэтому те, у кого есть хоть какая-то инициатива, часто пытаются обойти многочисленных посредников и договориться о прямой продаже.",
+    "pt-BR": "Os moradores do Distrito Inferior costumam ser pobres, e os mineiros estão entre os que mais sofrem. Por isso, os que têm alguma iniciativa tentam contornar os muitos intermediários para negociar diretamente."
+   },
+   "locName": "/D03A57974672EC2E21DC7D95FF62D044",
+   "locDesc": "/CDD6352C4012A23E22B37B8D7C9F08E5"
   },
   {
    "group": "原矿商人",
