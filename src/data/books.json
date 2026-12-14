@@ -46,7 +46,10 @@
   "bodyKeys": [
    "/A81F999C48EF0AA3FBB4AD8CA9A56F3E",
    "/0D932FD2429538E87058719C23709D41"
-  ]
+  ],
+  "price": 140,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "Document_书本_归乡",
@@ -80,7 +83,10 @@
    "/52B033D8477539D87D49179FEB2740DA",
    "/16468F644D1240FEBF5BB7998CA03D78",
    "/1CEA62B04E88394401A044B965281731"
-  ]
+  ],
+  "price": 90,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "Document_书本_我们并不孤单II",
@@ -143,7 +149,10 @@
    "/03167EF348BD83304A38DDBF9A92958C",
    "/B874A3604DA4CD649DF3FEBB586E1414",
    "/24CE63CD4493363EB46D86B2712A9A49"
-  ]
+  ],
+  "price": 140,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "Document_书本_最后的跛行者II",
@@ -198,7 +207,10 @@
    "/8333FBF64E7A2896EBE7868B7BACDDDE",
    "/4CB70FDC4DDA806BC7AE4A83D233F826",
    "/EC42FD4B4FECFB004BD5E99D0BA0FE1A"
-  ]
+  ],
+  "price": 110,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "Document_书本_童谣集",
@@ -242,7 +254,10 @@
    "/06F2FB0C4D19E5DFD53F628DACB2DA44",
    "/335ACEBC4349335867A436AC5A46C8AF",
    "/A73FAB0746074929AE76B59936A2A5B3"
-  ]
+  ],
+  "price": 110,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "Document_书本_通气管计划纪实",
