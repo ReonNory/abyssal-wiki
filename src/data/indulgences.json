@@ -97,7 +97,9 @@
   ],
   "special": "",
   "locName": "/1342D33946E9645398F9D2A4ACEE5115",
-  "locDesc": "/3A1893E94620C578C3A67AB3402966AC"
+  "locDesc": "/3A1893E94620C578C3A67AB3402966AC",
+  "count": 2,
+  "license": "金执照"
  },
  {
   "id": "NightmareTincture",
@@ -113,7 +115,9 @@
   ],
   "special": "",
   "locName": "/3746F54C4E1BFC1D272D539AA16B8A4F",
-  "locDesc": "/FA14D1D94EA6B8E4DE436CA31C5C5F39"
+  "locDesc": "/FA14D1D94EA6B8E4DE436CA31C5C5F39",
+  "count": 2,
+  "license": "金执照"
  },
  {
   "id": "SaltTonic",
