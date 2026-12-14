@@ -15,13 +15,6 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <StarlightPage frontmatter={{ title, description: desc }}>
-	{/* 背景魔法阵：固定在视口右侧、竖向撑满，不旋转，纯白 50% 透明度，压在内容之下。
-	    用 fixed 而不用 absolute，页面再长它也不跟着滚（用户 2026-12-14 要求「永远占在右侧」） */}
-	<div
-		class="rune-bg"
-		style={`--rune:url('${BASE}/icons/steles/rune-circle.png')`}
-		aria-hidden="true"></div>
-
 	<div class="stele-page">
 		{/* 类名刻意用 cat-header / cat-title：custom.css 有一条
 		    body:has(.cat-header) .sl-container > h1:not(.cat-title) 会把 Starlight 自动生成的 h1 藏掉 */}
@@ -38,37 +31,6 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 </StarlightPage>
 
 <style>
-	/* 背景魔法阵：只露出左半个圆（圆心正好压在视口右边缘上），竖向撑满，
-	   纯白、很淡（0.22）、静止不旋转，压在内容下面 */
-	.rune-bg {
-		position: fixed;
-		top: 50%;
-		/* 右边缘超出视口半个直径 → 圆心落在右边界上，只剩左半圆 */
-		right: calc(min(100vh, 64vw) / -2);
-		width: min(100vh, 64vw);
-		height: min(100vh, 64vw);
-		transform: translateY(-50%);
-		background-color: var(--sl-color-white);
-		opacity: 0.22;
-		-webkit-mask: var(--rune) center / contain no-repeat;
-		mask: var(--rune) center / contain no-repeat;
-		pointer-events: none;
-		z-index: 0;
-	}
-	/* 内容抬到魔法阵上面 */
-	.stele-page {
-		position: relative;
-		z-index: 1;
-	}
-	@media (max-width: 50rem) {
-		.rune-bg {
-			right: calc(min(80vh, 110vw) / -2);
-			width: min(80vh, 110vw);
-			height: min(80vh, 110vw);
-			opacity: 0.14;
-		}
-	}
-
 	.cat-header {
 		display: flex;
 		flex-wrap: wrap;

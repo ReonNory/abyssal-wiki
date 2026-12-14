@@ -204,3 +204,32 @@ starlight-lang-select .label-icon::after {
 #starlight__search .pagefind-ui__result-nested .pagefind-ui__result-excerpt {
 	margin-top: 0.35rem;
 }
+
+/* 全站背景魔法阵（除首页）：从石碑界面提取的 T_Rune_01。
+   只露左半圆——圆心压在视口右边缘上，竖向撑满，很淡（0.22），静止不旋转。
+   放在 body::before 的 z-index:-1 上，位于 body 背景之上、内容之下。
+   首页有自己的墙纸，用 :not(:has(.shelf-home)) 排除。
+   图片路径由 astro.config.mjs 注入的 --bg-rune 提供（CSS 里的 url 不会自动带 base 前缀）。 */
+body:not(:has(.shelf-home))::before {
+	content: '';
+	position: fixed;
+	top: 50%;
+	right: calc(min(100vh, 64vw) / -2);
+	width: min(100vh, 64vw);
+	height: min(100vh, 64vw);
+	transform: translateY(-50%);
+	background-color: var(--sl-color-white);
+	opacity: 0.22;
+	-webkit-mask: var(--bg-rune) center / contain no-repeat;
+	mask: var(--bg-rune) center / contain no-repeat;
+	pointer-events: none;
+	z-index: -1;
+}
+@media (max-width: 50rem) {
+	body:not(:has(.shelf-home))::before {
+		right: calc(min(80vh, 110vw) / -2);
+		width: min(80vh, 110vw);
+		height: min(80vh, 110vw);
+		opacity: 0.14;
+	}
+}
