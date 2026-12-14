@@ -139,6 +139,21 @@ HAND_DESC = {
         "ru": "Торговец неизвестного происхождения.",
         "pt-BR": "Um mercador de origem desconhecida.",
     },
+    # 缎白夫人：locres 里的人物介绍（/085F0B0B…、/188B7BC5…，两条中文相同九语言齐全）。
+    # 曾经被 find_desc() 抓成「代一位不愿留名的上城区客人订制的饰品…」委托文本，
+    # 列表页一直显示的是委托内容（2026-12-14 用户截图核对后修正）。
+    "缎白夫人": {
+        "zh-CN": "缎白夫人是上城区某些贵族沙龙的礼仪顾问，她带来的委托往往来自那些不愿在朱红馆留下姓名、却仍需要珠宝维持体面、或完成某场社交交易的人。",
+        "en": "Satin-White Lady is an etiquette consultant for noble salons in the Upper District. She often brings commissions from people who would rather keep their names out of Vermilion House’s records but need jewellery to keep up appearances or seal a social bargain.",
+        "zh-Hant": "緞白夫人是上城區某些貴族沙龍的禮儀顧問，她帶來的委託往往來自那些不願在朱紅館留下姓名、卻仍需要珠寶維持體面、或完成某場社交交易的人。",
+        "ja": "緞白夫人は、上層区のいくつかの貴族サロンで礼儀作法の顧問を務める。体面を保つため、あるいは社交の場で取引をまとめるために宝飾品は要る。だが、朱紅館に名を残したくはない。夫人が持ち込む依頼は、そうした客からのものが多い。",
+        "ko": "단백 부인은 상성구 일부 귀족 살롱의 예법 고문입니다. 부인이 가져오는 의뢰는 대개 주홍관에 이름을 남기기는 꺼리지만, 체면을 지키거나 사교계의 거래를 성사시키는 데 보석이 필요한 사람들에게서 옵니다.",
+        "de": "Madame Seidenweiß ist Etiketteberaterin in einigen adligen Salons der Oberstadt. Ihre Aufträge stammen oft von Menschen, die im Purpurgemach keinen Namen hinterlassen wollen, aber dennoch Schmuck brauchen, um ihr Ansehen zu wahren oder ein gesellschaftliches Geschäft abzuschließen.",
+        "fr": "Madame Satin Blanc est conseillère en étiquette auprès de certains salons aristocratiques du quartier supérieur. Elle apporte souvent les commandes de personnes qui souhaitent garder l’anonymat à la Maison Écarlate, mais ont tout de même besoin de bijoux pour tenir leur rang ou conclure un arrangement mondain.",
+        "es": "La señora Satén Blanco es asesora de etiqueta en algunos salones aristocráticos del Distrito Alto. Los encargos que trae suelen proceder de quienes no quieren dejar su nombre en la Mansión Escarlata, pero aun así necesitan joyas para guardar las apariencias o cerrar algún trato social.",
+        "ru": "Госпожа Атласная Белизна — консультант по этикету в некоторых аристократических салонах Верхнего города. Поручения, которые она приносит, часто исходят от тех, кто не желает оставлять своё имя в Алом павильоне, но всё же нуждается в драгоценностях для поддержания репутации или завершения светской сделки.",
+        "pt-BR": "A Dama Branca de Cetim é consultora de etiqueta de certos salões aristocráticos do Distrito Superior. Suas encomendas costumam vir de pessoas que não querem deixar o nome na Casa Vermelha, mas ainda precisam de joias para manter as aparências ou concluir algum acordo social.",
+    },
     # locres 里的人物介绍（/0BC9C44C…）写的是「开尔文父子石化的摄影师」，
     # 但用户给出游戏内台词「我是开尔文父子公司的雇佣摄影师」——本地化里这家公司
     # 有 Petrochemical / 无 Petrochemical 两种写法，按用户指认取后者。

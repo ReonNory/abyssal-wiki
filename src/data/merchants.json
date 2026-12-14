@@ -473,17 +473,17 @@
    "anchor": "缎白夫人",
    "oreCount": null,
    "licCount": null,
-   "descZh": "缎白夫人代一位不愿留名的上城区客人订制的饰品。须以铁为主体金属，主石选用普通及以上品质的静默石，饰品种类与切法不限。",
+   "descZh": "缎白夫人是上城区某些贵族沙龙的礼仪顾问，她带来的委托往往来自那些不愿在朱红馆留下姓名、却仍需要珠宝维持体面、或完成某场社交交易的人。",
    "descs": {
-    "en": "A piece commissioned by the Satin-White Lady for an anonymous client in the Upper District. Use iron as the main metal and Hushstone of Ordinary quality or better as the main stone. Any jewellery type or cut is acceptable.",
-    "zh-Hant": "緞白夫人代一位不願留名的上城區客人訂製的飾品。須以鐵為主體金屬，主石選用品質普通以上的靜默石，飾品種類與切法不限。",
-    "ja": "緞白夫人が、名を伏せたい上層区の客に代わって注文した宝飾品。主な金属は鉄、メインストーンは品質が普通以上のサイレンスストーンを使う。宝飾品の種類とカットは自由。",
-    "ko": "단백 부인이 이름을 밝히고 싶지 않은 상성구 손님 대신 주문한 장신구. 주 금속은 철로 하고, 메인 보석은 보통 품질 이상의 침묵석을 사용한다. 장신구 종류와 커팅 방식은 자유다.",
-    "de": "Madame Seidenweiß bestellt dieses Schmuckstück für einen Kunden aus der Oberstadt, der ungenannt bleiben möchte. Das Hauptmetall muss Eisen sein, der Hauptstein ein Stiller Stein von mindestens gewöhnlicher Qualität. Schmuckart und Schliff sind frei wählbar.",
-    "fr": "Madame Satin Blanc commande ce bijou pour un client du quartier supérieur qui souhaite rester anonyme. Le métal principal doit être le fer et la pierre principale, une pierre du silence de qualité ordinaire ou supérieure. Le type de bijou et la taille sont libres.",
-    "es": "La Señora Satén Blanco encarga esta joya para un cliente del distrito alto que desea permanecer en el anonimato. El metal principal debe ser hierro y la gema principal, una piedra del silencio de calidad común o superior. Tanto el tipo de joya como la talla son de libre elección.",
-    "ru": "Госпожа Атласная Белизна заказала украшение для клиента из Верхнего города, который не желает называть своё имя. Основной металл — железо, главный камень — камень безмолвия обычного качества или выше. Вид украшения и огранку можно выбрать свободно.",
-    "pt-BR": "A Dama Branca de Cetim encomendou uma joia para um cliente do Distrito Superior que prefere manter o anonimato. O metal principal deve ser ferro, e a pedra principal, uma Pedra do Silêncio de qualidade comum ou superior. O tipo de joia e a lapidação ficam a seu critério."
+    "zh-Hant": "緞白夫人是上城區某些貴族沙龍的禮儀顧問，她帶來的委託往往來自那些不願在朱紅館留下姓名、卻仍需要珠寶維持體面、或完成某場社交交易的人。",
+    "en": "Satin-White Lady is an etiquette consultant for noble salons in the Upper District. She often brings commissions from people who would rather keep their names out of Vermilion House’s records but need jewellery to keep up appearances or seal a social bargain.",
+    "ja": "緞白夫人は、上層区のいくつかの貴族サロンで礼儀作法の顧問を務める。体面を保つため、あるいは社交の場で取引をまとめるために宝飾品は要る。だが、朱紅館に名を残したくはない。夫人が持ち込む依頼は、そうした客からのものが多い。",
+    "ko": "단백 부인은 상성구 일부 귀족 살롱의 예법 고문입니다. 부인이 가져오는 의뢰는 대개 주홍관에 이름을 남기기는 꺼리지만, 체면을 지키거나 사교계의 거래를 성사시키는 데 보석이 필요한 사람들에게서 옵니다.",
+    "de": "Madame Seidenweiß ist Etiketteberaterin in einigen adligen Salons der Oberstadt. Ihre Aufträge stammen oft von Menschen, die im Purpurgemach keinen Namen hinterlassen wollen, aber dennoch Schmuck brauchen, um ihr Ansehen zu wahren oder ein gesellschaftliches Geschäft abzuschließen.",
+    "fr": "Madame Satin Blanc est conseillère en étiquette auprès de certains salons aristocratiques du quartier supérieur. Elle apporte souvent les commandes de personnes qui souhaitent garder l’anonymat à la Maison Écarlate, mais ont tout de même besoin de bijoux pour tenir leur rang ou conclure un arrangement mondain.",
+    "es": "La señora Satén Blanco es asesora de etiqueta en algunos salones aristocráticos del Distrito Alto. Los encargos que trae suelen proceder de quienes no quieren dejar su nombre en la Mansión Escarlata, pero aun así necesitan joyas para guardar las apariencias o cerrar algún trato social.",
+    "ru": "Госпожа Атласная Белизна — консультант по этикету в некоторых аристократических салонах Верхнего города. Поручения, которые она приносит, часто исходят от тех, кто не желает оставлять своё имя в Алом павильоне, но всё же нуждается в драгоценностях для поддержания репутации или завершения светской сделки.",
+    "pt-BR": "A Dama Branca de Cetim é consultora de etiqueta de certos salões aristocráticos do Distrito Superior. Suas encomendas costumam vir de pessoas que não querem deixar o nome na Casa Vermelha, mas ainda precisam de joias para manter as aparências ou concluir algum acordo social."
    },
    "locName": "/E8AA7ED8402DFF933E52CEA6F23A44E7",
    "locDesc": "/9AB7DB054B5B899CF3C8C791D8DC6517"
