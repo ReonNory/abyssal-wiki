@@ -52,19 +52,19 @@
   "ru": "Посетитель, скупающий руду с высокой степенью порчи.",
   "zh-Hant": "專門收購高度腐化礦石的客人。"
  },
- "你好，我是梅森五金的繼承人，往後店裡的事就由我接手了。": {
-  "zh-Hant": "你好，我是梅森五金的繼承人，往後店裡的事就由我接手了。"
+ "住在两个社区旁的工具商": {
+  "de": "Ein Werkzeughändler, der neben den beiden Vierteln wohnt",
+  "en": "A tool merchant who lives near the two neighbourhoods",
+  "es": "Un comerciante de herramientas que vive cerca de las dos comunidades",
+  "fr": "Un marchand d’outils qui habite près des deux quartiers",
+  "ja": "二つの区画のそばに住む道具商",
+  "ko": "두 동네 근처에 사는 도구 상인",
+  "pt-BR": "Um comerciante de ferramentas que mora perto dos dois bairros",
+  "ru": "Торговец инструментами, живущий рядом с двумя общинами",
+  "zh-Hant": "住在兩個社區旁的工具商"
  },
- "你好，我是梅森五金的继承人，往后店里的事就由我接手了。": {
-  "de": "Hallo, ich bin der Erbe von Masons Eisenwaren. Ich übernehme ab jetzt den Laden.",
-  "en": "Hello. I'm the heir to Mason's Ironmongery. I'll be taking over the shop from now on.",
-  "es": "Hola, soy el heredero de la ferretería Mason. A partir de ahora me haré cargo de la tienda.",
-  "fr": "Bonjour, je suis l'héritier de la quincaillerie Mason. Je reprends la boutique à partir de maintenant.",
-  "ja": "こんにちは。メイソン金物店の跡取りです。これから店のことは私が引き継ぎます。",
-  "ko": "안녕하세요. 메이슨 철물점의 후계자입니다. 앞으로 가게 일은 제가 맡게 됐습니다.",
-  "pt-BR": "Olá. Sou o herdeiro das Ferragens Mason. De agora em diante, vou assumir os negócios.",
-  "ru": "Здравствуйте. Я наследник скобяной лавки Мейсона. Отныне делами лавки буду заниматься я.",
-  "zh-Hant": "你好，我是梅森五金的繼承人，往後店裡的事就由我接手了。"
+ "住在兩個社區旁的工具商": {
+  "zh-Hant": "住在兩個社區旁的工具商"
  },
  "你已經把寰椎交給奧利弗，由大圖書館研究，現在只需要等待結論。": {
   "zh-Hant": "你已經把寰椎交給奧利弗，由大圖書館研究，現在只需要等待結論。"

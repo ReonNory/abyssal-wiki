@@ -25,6 +25,18 @@ WRAPPERS = '\u201c\u201d"\u300c\u300d\u300e\u300f\u2018\u2019\''
 
 # 这 4 条游戏里没有，手写 9 种
 MANUAL = {
+    # 梅森的新简介（2026-12-15 用户根据游戏内台词改；来源文本 /76BA1C96… 的官方九语言口径，缩成名词短语）
+    '住在两个社区旁的工具商': {
+        'en': 'A tool merchant who lives near the two neighbourhoods',
+        'zh-Hant': '住在兩個社區旁的工具商',
+        'ja': '二つの区画のそばに住む道具商',
+        'ko': '두 동네 근처에 사는 도구 상인',
+        'de': 'Ein Werkzeughändler, der neben den beiden Vierteln wohnt',
+        'fr': 'Un marchand d’outils qui habite près des deux quartiers',
+        'es': 'Un comerciante de herramientas que vive cerca de las dos comunidades',
+        'ru': 'Торговец инструментами, живущий рядом с двумя общинами',
+        'pt-BR': 'Um comerciante de ferramentas que mora perto dos dois bairros'},
+
     # 用户指认用「开尔文父子公司」（台词口径），不是 locres 人物介绍里的「开尔文父子石化」
     '开尔文父子公司的雇佣摄影师，对矿石中出现的异象很感兴趣。': {
         'en': 'A hired photographer for Kelvin & Son, very interested in anomalies appearing in ore.',

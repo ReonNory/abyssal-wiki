@@ -89,6 +89,19 @@ def find_desc(name):
 # 手工写的描述（游戏本地化里没有现成的介绍句）。首次生成时用；之后以 merchants.json 里的值为准。
 # 神秘商人在游戏里不说话、只会「……」，来源页只写一句来历。
 HAND_DESC = {
+    # 梅森（2026-12-15 用户根据游戏内台词改的简介，来源：剧情与文本「梅森的工具商」对话）
+    "梅森，工具商": {
+        "zh-CN": "住在两个社区旁的工具商",
+        "en": "A tool merchant who lives near the two neighbourhoods",
+        "zh-Hant": "住在兩個社區旁的工具商",
+        "ja": "二つの区画のそばに住む道具商",
+        "ko": "두 동네 근처에 사는 도구 상인",
+        "de": "Ein Werkzeughändler, der neben den beiden Vierteln wohnt",
+        "fr": "Un marchand d’outils qui habite près des deux quartiers",
+        "es": "Un comerciante de herramientas que vive cerca de las dos comunidades",
+        "ru": "Торговец инструментами, живущий рядом с двумя общинами",
+        "pt-BR": "Um comerciante de ferramentas que mora perto dos dois bairros",
+    },
     # 水晶商人的介绍在 locres 里有官方九语言（key /233995724EBACA89EC9EB98021488B04），
     # 但那句里只有「水晶」没有「水晶商人」，find_desc() 匹配不到，所以写在这里
     "水晶商人": {
