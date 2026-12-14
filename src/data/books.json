@@ -33,7 +33,9 @@
    "/D220FEFC4B422199B4B083849077621A",
    "/F51B07774A77281E988572AF6262B8A0"
   ],
-  "price": 200
+  "price": 200,
+  "count": 1,
+  "license": "金执照"
  },
  {
   "id": "Document_书本_引擎闪电观测",
@@ -69,7 +71,9 @@
    "/26DE05CF4EE916B7EB5949A0183EC066",
    "/E1B9C6384523ACBAFABEF690F2FEFA30"
   ],
-  "price": 200
+  "price": 200,
+  "count": 1,
+  "license": "金执照"
  },
  {
   "id": "Document_书本_我们并不孤单I",
@@ -243,7 +247,9 @@
    "/C3ABD0C94EC618C8FBE4E1AB3996E1B5",
    "/112314E743BE5AF7AA246D8CED4DB744"
   ],
-  "price": 200
+  "price": 200,
+  "count": 1,
+  "license": "金执照"
  },
  {
   "id": "Document_书本_红血之兽",
@@ -283,7 +289,9 @@
    "/E02260D24806ABD9B934DABA2D431D6E",
    "/AE4B43354E643A25F479DB8E8E6DC795"
   ],
-  "price": 250
+  "price": 250,
+  "count": 1,
+  "license": "金执照"
  },
  {
   "id": "Document_书本_黑金战争",
