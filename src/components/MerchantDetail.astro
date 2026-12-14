@@ -583,9 +583,10 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 </StarlightPage>
 
 <style is:global>
-	/* 原矿商人页的执照表：矿物名很长，默认 45rem 内容宽会让两侧大片留白 */
+	/* 原矿商人页的执照表：矿物名很长，默认 45rem 内容宽会让两侧大片留白。
+	   118rem 是矿物 / 石碑 / 刻面页的同档宽度（2026-12-14 统一） */
 	body:has(.tier-table) {
-		--sl-content-width: 104rem;
+		--sl-content-width: 118rem;
 	}
 </style>
 
@@ -725,7 +726,12 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 	.eff-val { color: var(--sl-color-accent-high); font-variant-numeric: tabular-nums; }
 	.na { color: var(--sl-color-gray-4); }
 
+	/* 表格规格与石碑页 / 刻面页统一（2026-12-14）：
+	   display:table 是因为 Starlight 给内容里的 table 设了 display:block，
+	   表格元素宽 100% 但内部按内容排，右侧会空一块（记忆坑 #13） */
 	.tier-table {
+		display: table;
+		table-layout: fixed;
 		width: 100%;
 		border-collapse: collapse;
 		font-size: var(--sl-text-sm);
@@ -734,21 +740,23 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 	.tier-table td {
 		text-align: left;
 		vertical-align: top;
-		padding: 0.55rem 0.7rem;
-		border-top: 1px solid var(--sl-color-gray-6);
+		padding: 0.45rem 1rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
 	}
 	.tier-table thead th {
+		border-bottom-color: var(--sl-color-gray-5);
+		background: var(--sl-color-bg-nav);
 		font-size: var(--sl-text-xs);
-		font-weight: 400;
-		color: var(--sl-color-gray-3);
-		border-bottom: 1px solid var(--sl-color-gray-6);
+		font-weight: 600;
+		white-space: nowrap;
 	}
 	.tier-table tbody th {
 		width: 7.5rem;
 		font-weight: 700;
 		white-space: nowrap;
 		color: var(--sl-color-white);
-	}	.tier-table tbody tr:hover { background: var(--sl-color-bg-nav); }
+	}
+	.tier-table tbody tr:hover { background: var(--sl-color-gray-6); }
 	/* 执照：按执照上色，图标跟在名字后面（白色剪影 + mask 上色） */
 	.lic {
 		display: inline-flex;
