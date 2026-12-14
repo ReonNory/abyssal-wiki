@@ -160,7 +160,10 @@ function desc(it: any) {
 						<article
 							class:list={[
 								'merchant-card',
-								{ 'is-link': !!(merchantPages as any)[it.zh] },
+								{
+									'is-link': !!(merchantPages as any)[it.zh],
+									'has-portrait': !!(merchantPortraits as any)[it.zh],
+								},
 							]}
 							id={it.anchor}
 						>
@@ -183,7 +186,7 @@ function desc(it: any) {
 							{desc(it) && <p class="desc">{desc(it)}</p>}
 							{(merchantPages as any)[it.zh] && ui.detail ? (
 								<a class="detail" href={`${BASE}${LP}/merchants/${(merchantPages as any)[it.zh].slug}`}>
-									{(merchantOres as any)[it.zh] ? ui.detail : ui.detailOther} →
+									<span class="detail-text">{(merchantOres as any)[it.zh] ? ui.detail : ui.detailOther} →</span>
 								</a>
 							) : null}
 						</article>
@@ -243,7 +246,12 @@ function desc(it: any) {
 	}
 	.merchant-card.is-link:hover {
 		border-color: var(--sl-color-gray-4);
+	}
+	.merchant-card.is-link:not(.has-portrait):hover {
 		background: var(--sl-color-gray-6);
+	}
+	.merchant-card.is-link.has-portrait:hover {
+		border-color: rgba(255, 235, 210, 0.45);
 	}
 	.merchant-card.is-link:hover .detail {
 		text-decoration: underline;
@@ -259,17 +267,60 @@ function desc(it: any) {
 		inset: 0;
 		border-radius: 0.5rem;
 	}
-	/* NPC 卡片图（用户截图的游戏柜台画面）：顶部出血，12:5 裁切 */
-	.portrait {
+	/* 有肖像的卡片（用户截图的游戏柜台画面）：图铺满整张卡片做底图，文字压在图上。
+	   img 仍保留 lazy 加载；卡片的 ::before 撑出与旧版顶部图相同的高度（12:5），
+	   ::after 是压暗渐变（底部最深，保证文字可读）。 */
+	.merchant-card.has-portrait {
+		overflow: hidden;
+		background: #120c09;
+		isolation: isolate;
+	}
+	.merchant-card.has-portrait::before {
+		content: '';
 		display: block;
+		flex: none;
 		width: calc(100% + 1.8rem);
-		height: auto;
 		aspect-ratio: 12 / 5;
-		object-fit: cover;
 		margin: -0.7rem -0.9rem 0.6rem;
-		border-radius: 0.45rem 0.45rem 0 0;
+	}
+	.merchant-card.has-portrait .portrait {
+		position: absolute;
+		inset: 0;
+		z-index: 0;
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: center;
+		margin: 0;
+		border-radius: 0;
 		background: var(--sl-color-gray-6);
 	}
+	.merchant-card.has-portrait::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		z-index: 1;
+		pointer-events: none;
+		background: linear-gradient(
+			180deg,
+			rgba(12, 7, 4, 0.05) 0%,
+			rgba(12, 7, 4, 0.12) 40%,
+			rgba(12, 7, 4, 0.5) 55%,
+			rgba(12, 7, 4, 0.85) 68%,
+			rgba(12, 7, 4, 0.94) 100%
+		);
+	}
+	.merchant-card.has-portrait .merchant-head,
+	.merchant-card.has-portrait .desc,
+	.merchant-card.has-portrait .detail-text {
+		position: relative;
+		z-index: 2;
+	}
+	.merchant-card.has-portrait .merchant-head h3 { color: #fff8f0; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+	.merchant-card.has-portrait .desc { color: rgba(255, 243, 230, 0.86); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55); }
+	.merchant-card.has-portrait .stat { color: #f3dfb8; background: rgba(20, 12, 8, 0.55); }
+	.merchant-card.has-portrait .detail { color: #f3dfb8; }
 	.merchant-head {
 		display: flex;
 		flex-wrap: wrap;
