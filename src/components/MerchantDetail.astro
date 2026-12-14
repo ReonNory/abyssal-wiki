@@ -17,16 +17,46 @@ import associationFees from '../data/association-fees.json';
 
 // 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）
 const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; reqTitle: string; repCol: string }> = {
-	'zh-CN': { title: '执照手续费', licCol: '执照', feeCol: '手续费', reqTitle: '执照申请条件', repCol: '声誉' },
-	en: { title: 'Licence fees', licCol: 'Licence', feeCol: 'Fee', reqTitle: 'Licence requirements', repCol: 'Reputation' },
-	'zh-Hant': { title: '執照手續費', licCol: '執照', feeCol: '手續費', reqTitle: '執照申請條件', repCol: '聲譽' },
-	ja: { title: 'ライセンス手数料', licCol: 'ライセンス', feeCol: '手数料', reqTitle: 'ライセンス申請条件', repCol: '名声' },
-	ko: { title: '면허 수수료', licCol: '면허', feeCol: '수수료', reqTitle: '면허 신청 조건', repCol: '평판' },
-	de: { title: 'Lizenzgebühren', licCol: 'Lizenz', feeCol: 'Gebühr', reqTitle: 'Lizenzvoraussetzungen', repCol: 'Ruf' },
-	fr: { title: 'Frais de licence', licCol: 'Licence', feeCol: 'Frais', reqTitle: 'Conditions de licence', repCol: 'Réputation' },
-	es: { title: 'Tasas de licencia', licCol: 'Licencia', feeCol: 'Tasa', reqTitle: 'Requisitos de licencia', repCol: 'Reputación' },
-	ru: { title: 'Лицензионные сборы', licCol: 'Лицензия', feeCol: 'Сбор', reqTitle: 'Условия получения лицензии', repCol: 'Репутация' },
-	'pt-BR': { title: 'Taxas de licença', licCol: 'Licença', feeCol: 'Taxa', reqTitle: 'Requisitos de licença', repCol: 'Reputação' },
+	'zh-CN': { title: '执照会费', licCol: '执照', feeCol: '每期会费', reqTitle: '执照申请条件', repCol: '声誉' },
+	en: { title: 'Licence dues', licCol: 'Licence', feeCol: 'Dues per term', reqTitle: 'Licence requirements', repCol: 'Reputation' },
+	'zh-Hant': { title: '執照會費', licCol: '執照', feeCol: '每期會費', reqTitle: '執照申請條件', repCol: '聲譽' },
+	ja: { title: 'ライセンス会費', licCol: 'ライセンス', feeCol: '毎期の会費', reqTitle: 'ライセンス申請条件', repCol: '名声' },
+	ko: { title: '면허 회비', licCol: '면허', feeCol: '매기 회비', reqTitle: '면허 신청 조건', repCol: '평판' },
+	de: {
+		title: 'Lizenzbeiträge',
+		licCol: 'Lizenz',
+		feeCol: 'Beitrag pro Periode',
+		reqTitle: 'Lizenzvoraussetzungen',
+		repCol: 'Ruf',
+	},
+	fr: {
+		title: 'Cotisations de licence',
+		licCol: 'Licence',
+		feeCol: 'Cotisation par période',
+		reqTitle: 'Conditions de licence',
+		repCol: 'Réputation',
+	},
+	es: {
+		title: 'Cuotas de licencia',
+		licCol: 'Licencia',
+		feeCol: 'Cuota por periodo',
+		reqTitle: 'Requisitos de licencia',
+		repCol: 'Reputación',
+	},
+	ru: {
+		title: 'Лицензионные взносы',
+		licCol: 'Лицензия',
+		feeCol: 'Взнос за период',
+		reqTitle: 'Условия получения лицензии',
+		repCol: 'Репутация',
+	},
+	'pt-BR': {
+		title: 'Contribuições de licença',
+		licCol: 'Licença',
+		feeCol: 'Contribuição por período',
+		reqTitle: 'Requisitos de licença',
+		repCol: 'Reputação',
+	},
 };
 // 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）；取值用 FEE_UI[locale]，见下方 feeUi
 
