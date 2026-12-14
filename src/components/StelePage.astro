@@ -76,6 +76,14 @@ function materialsText(grams: number[]): string {
 	</div>
 </StarlightPage>
 
+<style is:global>
+	/* 石碑页放宽内容区，和矿物页同档（118rem）。
+	   默认 45rem 会让表格两侧留出大片空白（用户 2026-12-14 指出） */
+	body:has(.stele-page) {
+		--sl-content-width: 118rem;
+	}
+</style>
+
 <style>
 	.cat-header {
 		display: flex;
