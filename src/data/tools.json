@@ -25,14 +25,20 @@
   "zh": "锤子",
   "descZh": "用于大范围破坏硬度高，韧度低的矿物。",
   "locName": "/2C9B1EC94EE20E158D14D5AB6A4A04BD",
-  "locDesc": "/A9B0C4984F42D63A00D1FF951FAF506F"
+  "locDesc": "/A9B0C4984F42D63A00D1FF951FAF506F",
+  "price": 100,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "Chisel_HandDrill",
   "zh": "手钻",
   "descZh": "用于精确快速破坏矿石结构的工具，可随时切换硬度、韧度处理模式。",
   "locName": "/EF654A3344F91820DD88FB93E97F7536",
-  "locDesc": "/1A10B0E741F3250BADB2FA8E08A6CC48"
+  "locDesc": "/1A10B0E741F3250BADB2FA8E08A6CC48",
+  "price": 400,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "DebrisRecycler",
@@ -81,7 +87,10 @@
   "zh": "结节检测锤",
   "descZh": "轻敲矿石，通过手感探知矿石内部可能存在的应力结节。",
   "locName": "/2EC54071482596CD492B7A874757ACC4",
-  "locDesc": "/392BD934425255B71DA7A4B34AD26FBD"
+  "locDesc": "/392BD934425255B71DA7A4B34AD26FBD",
+  "price": 400,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "Dynamite_Blue",
@@ -109,7 +118,10 @@
   "zh": "线锯",
   "descZh": "用于矿石中切出整齐平面的工具，需要安装锯条使用。",
   "locName": "/14A2EBCB4AD3351FAD7FFB8099F92877",
-  "locDesc": "/3943345DB84F42B8B041C83735684515"
+  "locDesc": "/3943345DB84F42B8B041C83735684515",
+  "price": 200,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "Whetstone",
@@ -144,6 +156,9 @@
   "zh": "铲子",
   "descZh": "用于大范围铲除韧度高、硬度低的矿物。",
   "locName": "/998D57F5397B4AB292FFA5DACF8E5CDD",
-  "locDesc": "/433CEB2B0F7D43229264DD8DEB9C1A38"
+  "locDesc": "/433CEB2B0F7D43229264DD8DEB9C1A38",
+  "price": 100,
+  "count": 1,
+  "license": "铜执照"
  }
 ]

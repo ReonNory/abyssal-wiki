@@ -431,11 +431,21 @@ function licLabel(cn?: string | null): string {
 const mapTool = (t: any) => ({
 	zh: t.zh,
 	descZh: t.descZh,
-	price: null,
+	price: t.price ?? null,
+	count: t.count ?? null,
+	license: t.license ?? null,
 	effects: t.attrs ? t.attrs.map((a: any) => ({ attr: a.k, value: a.v })) : null,
 	special: '',
 });
-const mapItem = (t: any) => ({ zh: t.zh, descZh: t.descZh, price: null, effects: null, special: '' });
+const mapItem = (t: any) => ({
+	zh: t.zh,
+	descZh: t.descZh,
+	price: t.price ?? null,
+	count: t.count ?? null,
+	license: t.license ?? null,
+	effects: null,
+	special: '',
+});
 
 let supplyTitle = ui.supplies;
 let supplyGroups: { title: string; note: string; items: any[] }[] = [];
@@ -508,9 +518,9 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 									>
 										<div class="ind-head">
 											<h3>{it.body !== undefined ? `《${itemName(it.zh)}》` : itemName(it.zh)}</h3>
-											{it.price ? <span class="ind-price"><span class="coin-chip"><i class="coin" style={`--coin:url('${COIN}')`}></i></span>{it.price.toLocaleString('zh-CN')}</span> : <span class="ind-price na">{ui.na}</span>}
+											{it.price ? <span class="ind-price"><span class="coin-chip"><i class="coin" style={`--coin:url('${COIN}')`}></i></span>{it.price.toLocaleString('zh-CN')}{it.count && it.count > 1 ? <b class="qty">×{it.count}</b> : null}</span> : <span class="ind-price na">{ui.na}</span>}
 										</div>
-										{it.special ? <div class="tag">{indulgenceText(it.special)}</div> : null}
+										{it.special ? <div class="tag">{indulgenceText(it.special)}</div> : it.license ? <div class="tag">{licLabel(it.license)}</div> : null}
 										{it.descZh ? <p class="ind-desc">{itemDesc(it.zh, it.descZh)}</p> : <p class="ind-desc na">{ui.na}</p>}
 										<div class="ind-eff">
 											{it.effects === null ? null : it.effects.length ? (
@@ -738,6 +748,13 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		font-size: var(--sl-text-sm);
 		color: var(--sl-color-accent-high);
 		font-variant-numeric: tabular-nums;
+	}
+	/* 价格后面的「×5」这种数量 */
+	.qty {
+		margin-inline-start: 0.3em;
+		font-size: 0.75em;
+		font-weight: 600;
+		color: var(--sl-color-gray-2);
 	}
 	.coin-chip {
 		display: inline-flex;

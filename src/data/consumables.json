@@ -9,7 +9,10 @@
   "id": "SawBlade",
   "zh": "铁锯条",
   "descZh": "耐用的普通锯条，适合加工低硬度岩石。",
-  "group": "锯条"
+  "group": "锯条",
+  "price": 40,
+  "count": 5,
+  "license": "铜执照"
  },
  {
   "id": "SawBlade_Mk4",

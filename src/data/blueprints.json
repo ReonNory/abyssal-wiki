@@ -9,7 +9,10 @@
   "id": "SawBlade",
   "zh": "制作图纸：铁锯条",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
-  "group": "锯条"
+  "group": "锯条",
+  "price": 1000,
+  "count": 1,
+  "license": "铜执照"
  },
  {
   "id": "SawBlade_Mk4",
