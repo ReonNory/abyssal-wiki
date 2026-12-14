@@ -1,6 +1,6 @@
 # 游戏 Wiki
 
-基于 [Astro](https://astro.build) + [Starlight](https://starlight.astro.build) 的静态文档站，中英双语，部署到 GitHub Pages。
+基于 [Astro](https://astro.build) + [Starlight](https://starlight.astro.build) 的静态文档站，支持 10 种语言（简体中文为默认根语言，另有繁體中文、English、日本語、한국어、Deutsch、Français、Español、Русский、Português (BR)），部署到 GitHub Pages。
 
 ## 常用命令
 
@@ -23,12 +23,20 @@ npx astro dev stop           # 停止
 
 | 语言 | 目录 | 访问地址 |
 | --- | --- | --- |
-| 中文（默认，根语言） | `src/content/docs/` | `/`、`/mechanisms` |
-| 英文 | `src/content/docs/en/` | `/en/`、`/en/mechanisms` |
+| 简体中文（默认，根语言） | `src/content/docs/` | `/`、`/minerals` |
+| English | `src/content/docs/en/` | `/en/`、`/en/minerals` |
+| 繁體中文 | `src/content/docs/zh-Hant/` | `/zh-Hant/`、`/zh-Hant/minerals` |
+| 日本語 | `src/content/docs/ja/` | `/ja/`、`/ja/minerals` |
+| 한국어 | `src/content/docs/ko/` | `/ko/`、`/ko/minerals` |
+| Deutsch | `src/content/docs/de/` | `/de/`、`/de/minerals` |
+| Français | `src/content/docs/fr/` | `/fr/`、`/fr/minerals` |
+| Español | `src/content/docs/es/` | `/es/`、`/es/minerals` |
+| Русский | `src/content/docs/ru/` | `/ru/`、`/ru/minerals` |
+| Português (BR) | `src/content/docs/pt-BR/` | `/pt-BR/`、`/pt-BR/minerals` |
 
-中文是根语言，所以中文页面的 URL 不带语言前缀。中英文用**相同的文件名**互为翻译：`mechanics.md` 和 `en/mechanics.md` 是同一页的两种语言。
+简体中文是根语言，所以中文页面的 URL 不带语言前缀，其他语言带各自前缀。各语言用**相同的文件名**互为翻译：`achievements.md` 和 `en/achievements.md` 是同一页的两种语言（其他语言同理）。
 
-没翻译的页面不用急着建——英文侧访问不存在的页时，Starlight 会显示中文原文并提示「此页尚未翻译」。
+没翻译的页面不用急着建——某语言访问不存在的页时，Starlight 会回退显示中文原文并提示「此页尚未翻译」。
 
 ### 新增一个页面
 
