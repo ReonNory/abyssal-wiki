@@ -459,7 +459,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		description: info ? (oreInfo ? ui.summary(totalOres, tiers.length) : merchantDesc(info.descZh || '')) : '',
 	}}
 >
-	<a class="back" href="/merchants">{ui.back}</a>
+	<a class="back" href={`${BASE}/merchants`}>{ui.back}</a>
 
 	{info ? (
 		<>

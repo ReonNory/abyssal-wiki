@@ -47,9 +47,11 @@ GROUPS = [
         "特许供货代表", "侵入体清除工头", "俱乐部供货人",
     ]),
     ("杂货商", ["梅森，工具商", "“茶商”卡玛拉·萨赫尼", "卖书的放贷人"]),
-    ("委托人", ["收藏家", "缎白夫人", "大图书馆颜料师", "矿物猎人", "莱茵霍尔德，前跛行者", "香水大师"]),
+    ("委托人", ["收藏家", "缎白夫人", "大图书馆颜料师", "矿物猎人", "莱因霍尔德，前跛行者", "香水大师"]),
     ("收购商", ["矿石收购商", "奥利弗，遗物收购人", "抱匣人", "威廉明娜，寰茵目录长", "灰衣来客"]),
-    ("其他客人", ["异象研究者"]),
+    # 神秘商人不在 14 位原矿商人的固定名单里，但有 7 档执照的供货记录（57 种矿物），
+    # 按用户 2026-12-14 要求归到「其他客人」组。它没有矿石表之外的介绍文本。
+    ("其他客人", ["异象研究者", "神秘商人"]),
 ]
 
 # 找描述的搜索词（全名可能在长句里只出现一部分）
@@ -59,7 +61,7 @@ ANCHOR = {
     "梅森，工具商": "梅森",
     "“茶商”卡玛拉·萨赫尼": "卡玛拉",
     "卖书的放贷人": "放贷人",
-    "莱茵霍尔德，前跛行者": "莱茵霍尔德",
+    "莱因霍尔德，前跛行者": "莱因霍尔德",
     "奥利弗，遗物收购人": "奥利弗",
     "威廉明娜，寰茵目录长": "威廉明娜",
 }
@@ -68,7 +70,7 @@ SEARCH = {
     "梅森，工具商": "梅森",
     "“茶商”卡玛拉·萨赫尼": "卡玛拉",
     "卖书的放贷人": "放贷人",
-    "莱茵霍尔德，前跛行者": "莱茵霍尔德",
+    "莱因霍尔德，前跛行者": "莱因霍尔德",
     "奥利弗，遗物收购人": "奥利弗",
     "威廉明娜，寰茵目录长": "威廉明娜",
 }
@@ -81,6 +83,35 @@ def find_desc(name):
         if len(z) > 12 and key in z:
             return v
     return None
+
+
+# 手工写的描述（游戏本地化里没有现成的介绍句）。首次生成时用；之后以 merchants.json 里的值为准。
+# 神秘商人在游戏里不说话、只会「……」，来源页只写一句来历。
+HAND_DESC = {
+    "神秘商人": {
+        "zh-CN": "来历不明的商人。",
+        "en": "A merchant of unknown origin.",
+        "zh-Hant": "來歷不明的商人。",
+        "ja": "素性の知れない商人。",
+        "ko": "정체를 알 수 없는 상인.",
+        "de": "Ein Händler unbekannter Herkunft.",
+        "fr": "Un marchand d’origine inconnue.",
+        "es": "Un mercader de origen desconocido.",
+        "ru": "Торговец неизвестного происхождения.",
+        "pt-BR": "Um mercador de origem desconhecida.",
+    },
+}
+
+# 已有数据里的人工描述要保住：重跑只更新名单与统计，不覆盖descZh / descs / locName / names。
+# （2026-12-14 踩过：直线重跑会把 11 条人物介绍冲成台词或空，见项目记忆。）
+prev = {}
+p_prev = D / "merchants.json"
+if p_prev.exists():
+    try:
+        for it in json.loads(p_prev.read_text(encoding="utf-8")).get("items", []):
+            prev[it["zh"]] = it
+    except Exception:
+        prev = {}
 
 
 rows = []
@@ -97,16 +128,27 @@ for group, names in GROUPS:
         if entry:
             for l in LANGS:
                 names_i18n[l] = clean(entry.get(l))
-        # 描述
-        d = find_desc(n)
-        desc_i18n = {}
-        desc_zh = ""
-        if d:
-            desc_zh = zh(d)
-            for l in LANGS:
-                desc_i18n[l] = clean(d.get(l))
+        # 名字：无 locres 命中时沿用旧值（带标点的长名靠 patch-merchant-names 补过）
+        old = prev.get(n) or {}
+        if not names_i18n.get("en") and old.get("names"):
+            names_i18n = dict(old["names"])
+        # 描述：优先沿用旧值，其次手工表，最后才去 locres 搜
+        if old.get("descZh"):
+            desc_zh = old["descZh"]
+            desc_i18n = dict(old.get("descs") or {})
+        elif n in HAND_DESC:
+            desc_zh = HAND_DESC[n]["zh-CN"]
+            desc_i18n = {L: HAND_DESC[n][L] for L in LANGS}
+        else:
+            d = find_desc(n)
+            desc_i18n = {}
+            desc_zh = ""
+            if d:
+                desc_zh = zh(d)
+                for l in LANGS:
+                    desc_i18n[l] = clean(d.get(l))
 
-        rows.append({
+        row = {
             "group": group,
             "zh": n,
             "names": names_i18n,
@@ -115,7 +157,12 @@ for group, names in GROUPS:
             "licCount": len(stat["lics"]) if stat else None,
             "descZh": desc_zh,
             "descs": desc_i18n,
-        })
+        }
+        if old.get("locName"):
+            row["locName"] = old["locName"]
+        if old.get("locDesc"):
+            row["locDesc"] = old["locDesc"]
+        rows.append(row)
 
 (D / "merchants.json").write_text(json.dumps({"langs": LANGS, "items": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
 

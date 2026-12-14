@@ -55,6 +55,9 @@
  "你已經把寰椎交給奧利弗，由大圖書館研究，現在只需要等待結論。": {
   "zh-Hant": "你已經把寰椎交給奧利弗，由大圖書館研究，現在只需要等待結論。"
  },
+ "來歷不明的商人。": {
+  "zh-Hant": "來歷不明的商人。"
+ },
  "侵入体清除工头": {
   "de": "Vorarbeiter der Intrusionsräumung",
   "en": "Intrusion Removal Foreman",
@@ -588,6 +591,17 @@
  "放贷人": {
   "zh-Hant": "放貸人"
  },
+ "斋戒石": {
+  "de": "Fastenstein",
+  "en": "Lenten Stone",
+  "es": "Piedra del ayuno",
+  "fr": "Pierre de jeûne",
+  "ja": "斎戒の石",
+  "ko": "금식석",
+  "pt-BR": "Pedra do Jejum",
+  "ru": "Постный камень",
+  "zh-Hant": "齋戒石"
+ },
  "断代刚玉": {
   "de": "Epochenkorund",
   "en": "Pre-Epoch Corundum",
@@ -667,6 +681,17 @@
   "pt-BR": "Vendedor de Artigos Diversos",
   "ru": "Торговец разными товарами",
   "zh-Hant": "雜貨商"
+ },
+ "来历不明的商人。": {
+  "de": "Ein Händler unbekannter Herkunft.",
+  "en": "A merchant of unknown origin.",
+  "es": "Un mercader de origen desconocido.",
+  "fr": "Un marchand d’origine inconnue.",
+  "ja": "素性の知れない商人。",
+  "ko": "정체를 알 수 없는 상인.",
+  "pt-BR": "Um mercador de origem desconhecida.",
+  "ru": "Торговец неизвестного происхождения.",
+  "zh-Hant": "來歷不明的商人。"
  },
  "梅森": {
   "zh-Hant": "梅森"
@@ -1242,6 +1267,17 @@
   "ru": "Изумрудная лицензия",
   "zh-Hant": "祖母綠執照"
  },
+ "神秘商人": {
+  "de": "Mystischer Händler",
+  "en": "Mystery Merchant",
+  "es": "Comerciante misterioso",
+  "fr": "Marchand mystérieux",
+  "ja": "謎の商人",
+  "ko": "신비한 상인",
+  "pt-BR": "Comerciante Misterioso",
+  "ru": "Таинственный торговец",
+  "zh-Hant": "神秘商人"
+ },
  "科巴脂": {
   "de": "Kopal",
   "en": "Copal",
@@ -1401,6 +1437,17 @@
   "pt-BR": "Diamante Vermelho",
   "ru": "Красный алмаз",
   "zh-Hant": "紅鑽石"
+ },
+ "红食色者": {
+  "de": "Roter Farbenfresser",
+  "en": "Red Chromophage",
+  "es": "Cromófago rojo",
+  "fr": "Dévoreur de rouge",
+  "ja": "赤の色喰い",
+  "ko": "붉은 식색자",
+  "pt-BR": "Cromófago Vermelho",
+  "ru": "Красный цветоед",
+  "zh-Hant": "紅食色者"
  },
  "绿松石": {
   "de": "Türkis",
@@ -1939,6 +1986,17 @@
   "pt-BR": "Licença de Prata",
   "ru": "Серебряная лицензия",
   "zh-Hant": "銀執照"
+ },
+ "错时岩": {
+  "de": "Zeitversatzgestein",
+  "en": "Anachronite",
+  "es": "Roca anacrónica",
+  "fr": "Roche anachronique",
+  "ja": "時ずれ岩",
+  "ko": "시간이 어긋난 암석",
+  "pt-BR": "Anacronita",
+  "ru": "Камень несовпадения времён",
+  "zh-Hant": "錯時岩"
  },
  "锰铝榴石": {
   "de": "Spessartin",

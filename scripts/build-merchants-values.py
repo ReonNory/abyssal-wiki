@@ -55,6 +55,17 @@ MANUAL = {
         'es': 'El aprendiz del antiguo Cojo.',
         'ru': 'Ученик бывшего хромоногого.',
         'pt-BR': 'O aprendiz do Ex-Manco.'},
+    # 神秘商人在游戏里不说话、只会「……」，来源页只写一句来历
+    '来历不明的商人。': {
+        'en': 'A merchant of unknown origin.',
+        'zh-Hant': '來歷不明的商人。',
+        'ja': '素性の知れない商人。',
+        'ko': '정체를 알 수 없는 상인.',
+        'de': 'Ein Händler unbekannter Herkunft.',
+        'fr': 'Un marchand d’origine inconnue.',
+        'es': 'Un mercader de origen desconocido.',
+        'ru': 'Торговец неизвестного происхождения.',
+        'pt-BR': 'Um mercador de origem desconhecida.'},
 }
 
 

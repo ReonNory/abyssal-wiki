@@ -4608,5 +4608,494 @@
     ]
    }
   ]
+ },
+ "神秘商人": {
+  "slug": "mystery-merchant",
+  "en": "Mystery Merchant",
+  "tiers": [
+   {
+    "tier": "金执照",
+    "minerals": [
+     {
+      "zh": "金红石",
+      "en": "Rutile"
+     },
+     {
+      "zh": "橄榄石",
+      "en": "Olivine"
+     },
+     {
+      "zh": "黄玉",
+      "en": "Topaz"
+     },
+     {
+      "zh": "石榴石",
+      "en": "RedGarnet"
+     },
+     {
+      "zh": "暮蓝石",
+      "en": "Tanzanite"
+     },
+     {
+      "zh": "海蓝宝石",
+      "en": "Aquamarine"
+     },
+     {
+      "zh": "摩根石",
+      "en": "Morganite"
+     },
+     {
+      "zh": "玫红碧玺",
+      "en": "PinkTourmaline"
+     },
+     {
+      "zh": "祖母绿",
+      "en": "Emerald"
+     },
+     {
+      "zh": "金绿宝石",
+      "en": "Chrysoberyl"
+     },
+     {
+      "zh": "磷叶石",
+      "en": "Phosphophyllite"
+     },
+     {
+      "zh": "蓝锥石",
+      "en": "BlueBenitoite"
+     },
+     {
+      "zh": "红色绿柱石",
+      "en": "RedBeryl"
+     },
+     {
+      "zh": "磷灰石",
+      "en": "Apatite"
+     },
+     {
+      "zh": "硅铍石",
+      "en": "Phenakite"
+     },
+     {
+      "zh": "钻石",
+      "en": "Diamond"
+     },
+     {
+      "zh": "红宝石",
+      "en": "Ruby"
+     },
+     {
+      "zh": "蓝宝石",
+      "en": "Sapphire"
+     },
+     {
+      "zh": "砂岩",
+      "en": "SandStone"
+     },
+     {
+      "zh": "页岩",
+      "en": "Shale"
+     },
+     {
+      "zh": "大理石",
+      "en": "Marble"
+     },
+     {
+      "zh": "玄武岩",
+      "en": "Basalt"
+     },
+     {
+      "zh": "浪花石",
+      "en": "Seastone"
+     },
+     {
+      "zh": "黑曜石",
+      "en": "Obsidian"
+     },
+     {
+      "zh": "石灰岩",
+      "en": "Limestone"
+     },
+     {
+      "zh": "石英岩",
+      "en": "Quartzite"
+     },
+     {
+      "zh": "蛇纹岩",
+      "en": "Serpentinite"
+     }
+    ]
+   },
+   {
+    "tier": "水晶执照",
+    "minerals": [
+     {
+      "zh": "祖母绿",
+      "en": "Emerald"
+     },
+     {
+      "zh": "金绿宝石",
+      "en": "Chrysoberyl"
+     },
+     {
+      "zh": "磷叶石",
+      "en": "Phosphophyllite"
+     },
+     {
+      "zh": "蓝锥石",
+      "en": "BlueBenitoite"
+     },
+     {
+      "zh": "红色绿柱石",
+      "en": "RedBeryl"
+     },
+     {
+      "zh": "钴尖晶石",
+      "en": "CobaltSpinel"
+     },
+     {
+      "zh": "硅铍石",
+      "en": "Phenakite"
+     },
+     {
+      "zh": "钻石",
+      "en": "Diamond"
+     },
+     {
+      "zh": "蓝钻石",
+      "en": "BlueDiamond"
+     },
+     {
+      "zh": "粉色钻石",
+      "en": "PinkDiamond"
+     },
+     {
+      "zh": "红宝石",
+      "en": "Ruby"
+     },
+     {
+      "zh": "蓝宝石",
+      "en": "Sapphire"
+     },
+     {
+      "zh": "花岗岩",
+      "en": "Granite"
+     },
+     {
+      "zh": "冻土",
+      "en": "FrostRock"
+     },
+     {
+      "zh": "石英岩",
+      "en": "Quartzite"
+     },
+     {
+      "zh": "片麻岩",
+      "en": "Gneiss"
+     },
+     {
+      "zh": "蛇纹岩",
+      "en": "Serpentinite"
+     },
+     {
+      "zh": "奇怪的肉",
+      "en": "FleshRock"
+     }
+    ]
+   },
+   {
+    "tier": "祖母绿执照",
+    "minerals": [
+     {
+      "zh": "暮蓝石",
+      "en": "Tanzanite"
+     },
+     {
+      "zh": "摩根石",
+      "en": "Morganite"
+     },
+     {
+      "zh": "磷叶石",
+      "en": "Phosphophyllite"
+     },
+     {
+      "zh": "蓝锥石",
+      "en": "BlueBenitoite"
+     },
+     {
+      "zh": "红色绿柱石",
+      "en": "RedBeryl"
+     },
+     {
+      "zh": "钴尖晶石",
+      "en": "CobaltSpinel"
+     },
+     {
+      "zh": "蓝方石",
+      "en": "Hauyne"
+     },
+     {
+      "zh": "蓝食色者",
+      "en": "BlueChromavore"
+     },
+     {
+      "zh": "错时岩",
+      "en": "HourBane"
+     },
+     {
+      "zh": "片麻岩",
+      "en": "Gneiss"
+     },
+     {
+      "zh": "橄榄岩",
+      "en": "Peridotite"
+     },
+     {
+      "zh": "蛇纹岩",
+      "en": "Serpentinite"
+     },
+     {
+      "zh": "奇怪的肉",
+      "en": "FleshRock"
+     },
+     {
+      "zh": "流形残余",
+      "en": "ManifoldResidue"
+     }
+    ]
+   },
+   {
+    "tier": "蓝宝石执照",
+    "minerals": [
+     {
+      "zh": "蓝锥石",
+      "en": "BlueBenitoite"
+     },
+     {
+      "zh": "红色绿柱石",
+      "en": "RedBeryl"
+     },
+     {
+      "zh": "翠榴石",
+      "en": "Demantoid"
+     },
+     {
+      "zh": "钴尖晶石",
+      "en": "CobaltSpinel"
+     },
+     {
+      "zh": "蓝方石",
+      "en": "Hauyne"
+     },
+     {
+      "zh": "塔菲石",
+      "en": "Taaffeite"
+     },
+     {
+      "zh": "硅硼镁铝矿",
+      "en": "Grandidierite"
+     },
+     {
+      "zh": "橙钻石",
+      "en": "OrangeDiamond"
+     },
+     {
+      "zh": "红食色者",
+      "en": "RedChromavore"
+     },
+     {
+      "zh": "壑岩",
+      "en": "Ripplite"
+     },
+     {
+      "zh": "动石",
+      "en": "Quickstone"
+     },
+     {
+      "zh": "片麻岩",
+      "en": "Gneiss"
+     },
+     {
+      "zh": "橄榄岩",
+      "en": "Peridotite"
+     },
+     {
+      "zh": "流形残余",
+      "en": "ManifoldResidue"
+     }
+    ]
+   },
+   {
+    "tier": "红宝石执照",
+    "minerals": [
+     {
+      "zh": "钴尖晶石",
+      "en": "CobaltSpinel"
+     },
+     {
+      "zh": "蓝方石",
+      "en": "Hauyne"
+     },
+     {
+      "zh": "斋戒石",
+      "en": "Savorbane"
+     },
+     {
+      "zh": "塔菲石",
+      "en": "Taaffeite"
+     },
+     {
+      "zh": "硅硼镁铝矿",
+      "en": "Grandidierite"
+     },
+     {
+      "zh": "硼铝石",
+      "en": "Jeremejevite"
+     },
+     {
+      "zh": "水硅钾锂石",
+      "en": "Poudretteite"
+     },
+     {
+      "zh": "红食色者",
+      "en": "RedChromavore"
+     },
+     {
+      "zh": "壑岩",
+      "en": "Ripplite"
+     },
+     {
+      "zh": "片麻岩",
+      "en": "Gneiss"
+     },
+     {
+      "zh": "蜕壳岩",
+      "en": "Moltstone"
+     },
+     {
+      "zh": "黑石",
+      "en": "Blackstone"
+     }
+    ]
+   },
+   {
+    "tier": "钻石执照",
+    "minerals": [
+     {
+      "zh": "斋戒石",
+      "en": "Savorbane"
+     },
+     {
+      "zh": "塔菲石",
+      "en": "Taaffeite"
+     },
+     {
+      "zh": "硼铝石",
+      "en": "Jeremejevite"
+     },
+     {
+      "zh": "水硅钾锂石",
+      "en": "Poudretteite"
+     },
+     {
+      "zh": "蓝硼铝镁钙石",
+      "en": "Serendibite"
+     },
+     {
+      "zh": "橙钻石",
+      "en": "OrangeDiamond"
+     },
+     {
+      "zh": "矢车菊蓝宝石",
+      "en": "CornflowerSapphire"
+     },
+     {
+      "zh": "壑岩",
+      "en": "Ripplite"
+     },
+     {
+      "zh": "片麻岩",
+      "en": "Gneiss"
+     },
+     {
+      "zh": "星之垢",
+      "en": "StarDross"
+     },
+     {
+      "zh": "蜕壳岩",
+      "en": "Moltstone"
+     },
+     {
+      "zh": "黑石",
+      "en": "Blackstone"
+     }
+    ]
+   },
+   {
+    "tier": "大师执照",
+    "minerals": [
+     {
+      "zh": "蓝方石",
+      "en": "Hauyne"
+     },
+     {
+      "zh": "斋戒石",
+      "en": "Savorbane"
+     },
+     {
+      "zh": "塔菲石",
+      "en": "Taaffeite"
+     },
+     {
+      "zh": "硼铝石",
+      "en": "Jeremejevite"
+     },
+     {
+      "zh": "水硅钾锂石",
+      "en": "Poudretteite"
+     },
+     {
+      "zh": "橙钻石",
+      "en": "OrangeDiamond"
+     },
+     {
+      "zh": "蓝食色者",
+      "en": "BlueChromavore"
+     },
+     {
+      "zh": "鸽血红宝石",
+      "en": "PigeonBloodRuby"
+     },
+     {
+      "zh": "壑岩",
+      "en": "Ripplite"
+     },
+     {
+      "zh": "片麻岩",
+      "en": "Gneiss"
+     },
+     {
+      "zh": "刚玉岩",
+      "en": "Corundumite"
+     },
+     {
+      "zh": "星之垢",
+      "en": "StarDross"
+     },
+     {
+      "zh": "蜕壳岩",
+      "en": "Moltstone"
+     },
+     {
+      "zh": "黑石",
+      "en": "Blackstone"
+     },
+     {
+      "zh": "寰茵之皮",
+      "en": "VasternityHide"
+     }
+    ]
+   }
+  ]
  }
 }

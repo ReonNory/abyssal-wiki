@@ -265,6 +265,7 @@ export default defineConfig({
 							collapsed: true,
 							items: [
 								{ label: '异象研究者', link: '/merchants/anomaly-researcher' },
+								{ label: '神秘商人', link: '/merchants/mystery-merchant' },
 							],
 						},
 					],
