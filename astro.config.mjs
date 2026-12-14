@@ -49,6 +49,10 @@ const SIDEBAR_ICONS = [
 	{ href: '/lapidary/other', icon: '/icons/microscope.png' },
 	{ href: '/anomalies', icon: '/icons/oddities.png' },
 	{ href: '/relics', icon: '/icons/relic.png' },
+	// 石碑三座：图标是从各自「白线透明」纹理里提的中央图案（见 scripts/extract-stele-icons.py）
+	{ href: '/stele/unity', icon: '/icons/steles/unity.png' },
+	{ href: '/stele/catalyst', icon: '/icons/steles/catalyst.png' },
+	{ href: '/stele/radiant', icon: '/icons/steles/radiant.png' },
 ];
 
 const SIDEBAR_ICON_CSS = SIDEBAR_ICONS.map(({ href, icon }) => {
