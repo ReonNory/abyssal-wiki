@@ -243,7 +243,7 @@
   "id": "BlueArcSoda",
   "zh": "蓝弧汽水",
   "en": "Blue Arc Fizz",
-  "price": null,
+  "price": 70,
   "descZh": "与闪电同色的蓝色饮料，饮用以庆贺闪电节，对大多数人来说都太甜了。",
   "effects": [
    {
@@ -263,7 +263,7 @@
   "id": "EquatorialTableColdWine",
   "zh": "赤道席冷酒",
   "en": "Equatorial Iced Wine",
-  "price": null,
+  "price": 1900,
   "descZh": "千年俱乐部在某些活动中供应的酒水。酒色金黄，杯中漂着一片仿制的柑橘皮，象征据说存在于地表宜居带的阳光与果园。",
   "effects": [
    {
@@ -279,7 +279,7 @@
   "id": "NinetyTwoDayTea",
   "zh": "九十二日茶",
   "en": "Ninety-Two-Day Tea",
-  "price": null,
+  "price": 110,
   "descZh": "以糖、烈酒和菌饼调制的浓茶，是法顿霍姆家庭在年末常喝的传统饮品。通常一次煮上一大壶，装进保温壶里慢慢饮用。",
   "effects": [
    {
