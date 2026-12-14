@@ -73,18 +73,18 @@ const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; re
 };
 // 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）；取值用 FEE_UI[locale]，见下方 feeUi
 
-// 放贷人页面的贷款表文案（2026-12-15 新增：用户提供金执照借款档位截图）
+// 放贷人页面的贷款表文案（2026-12-15 新增：用户提供铜 / 银 / 金执照借款档位截图）
 const LOAN_UI: Record<string, { title: string; licCol: string; amountCol: string; rateCol: string; termCol: string; days: (n: number) => string; note: string }> = {
-	'zh-CN': { title: '贷款', licCol: '执照', amountCol: '可借金额', rateCol: '利率', termCol: '结清期限', days: (n) => `${n} 天`, note: '目前只记录了金执照档位；其余执照待补。' },
-	en: { title: 'Loans', licCol: 'Licence', amountCol: 'Loan amounts', rateCol: 'Interest', termCol: 'Repayment term', days: (n) => `${n} days`, note: 'Only the Gold tier is recorded so far.' },
-	'zh-Hant': { title: '貸款', licCol: '執照', amountCol: '可借金額', rateCol: '利率', termCol: '結清期限', days: (n) => `${n} 天`, note: '目前只記錄了金執照檔位；其餘執照待補。' },
-	ja: { title: '貸付', licCol: 'ライセンス', amountCol: '借入可能額', rateCol: '利率', termCol: '返済期限', days: (n) => `${n} 日`, note: '現在は金ライセンスの段階のみ記録しています。' },
-	ko: { title: '대출', licCol: '면허', amountCol: '대출 가능 금액', rateCol: '이자율', termCol: '상환 기한', days: (n) => `${n}일`, note: '현재는 금 면허 등급만 기록되어 있습니다.' },
-	de: { title: 'Kredite', licCol: 'Lizenz', amountCol: 'Kreditbeträge', rateCol: 'Zinssatz', termCol: 'Laufzeit', days: (n) => `${n} Tage`, note: 'Bisher ist nur die Goldlizenz erfasst.' },
-	fr: { title: 'Prêts', licCol: 'Licence', amountCol: 'Montants du prêt', rateCol: 'Taux d’intérêt', termCol: 'Durée du remboursement', days: (n) => `${n} jours`, note: 'Seul le palier Licence d’or est enregistré pour l’instant.' },
-	es: { title: 'Préstamos', licCol: 'Licencia', amountCol: 'Montos del préstamo', rateCol: 'Interés', termCol: 'Plazo de pago', days: (n) => `${n} días`, note: 'Por ahora solo está registrado el nivel de Licencia Oro.' },
-	ru: { title: 'Займы', licCol: 'Лицензия', amountCol: 'Сумма займа', rateCol: 'Процент', termCol: 'Срок погашения', days: (n) => `${n} дн.`, note: 'Пока записан только уровень «Золотая лицензия».' },
-	'pt-BR': { title: 'Empréstimos', licCol: 'Licença', amountCol: 'Valores do empréstimo', rateCol: 'Juros', termCol: 'Prazo de pagamento', days: (n) => `${n} dias`, note: 'Por enquanto, apenas o nível Licença de Ouro está registrado.' },
+	'zh-CN': { title: '贷款', licCol: '执照', amountCol: '可借金额', rateCol: '利率', termCol: '结清期限', days: (n) => `${n} 天`, note: '目前记录了铜、银、金执照档位；其余待补。' },
+	en: { title: 'Loans', licCol: 'Licence', amountCol: 'Loan amounts', rateCol: 'Interest', termCol: 'Repayment term', days: (n) => `${n} days`, note: 'Copper, Silver, and Gold tiers are recorded so far; the others are pending.' },
+	'zh-Hant': { title: '貸款', licCol: '執照', amountCol: '可借金額', rateCol: '利率', termCol: '結清期限', days: (n) => `${n} 天`, note: '目前記錄了銅、銀、金執照檔位；其餘待補。' },
+	ja: { title: '貸付', licCol: 'ライセンス', amountCol: '借入可能額', rateCol: '利率', termCol: '返済期限', days: (n) => `${n} 日`, note: '現在は銅・銀・金ライセンスの段階を記録しています。その他は未収録です。' },
+	ko: { title: '대출', licCol: '면허', amountCol: '대출 가능 금액', rateCol: '이자율', termCol: '상환 기한', days: (n) => `${n}일`, note: '현재 동·은·금 면허 등급이 기록되어 있으며, 나머지는 미수록입니다.' },
+	de: { title: 'Kredite', licCol: 'Lizenz', amountCol: 'Kreditbeträge', rateCol: 'Zinssatz', termCol: 'Laufzeit', days: (n) => `${n} Tage`, note: 'Kupfer-, Silber- und Goldlizenz sind bisher erfasst; der Rest fehlt noch.' },
+	fr: { title: 'Prêts', licCol: 'Licence', amountCol: 'Montants du prêt', rateCol: 'Taux d’intérêt', termCol: 'Durée du remboursement', days: (n) => `${n} jours`, note: 'Les paliers cuivre, argent et or sont enregistrés ; les autres restent à compléter.' },
+	es: { title: 'Préstamos', licCol: 'Licencia', amountCol: 'Montos del préstamo', rateCol: 'Interés', termCol: 'Plazo de pago', days: (n) => `${n} días`, note: 'Por ahora están registrados los niveles Cobre, Plata y Oro; los demás están pendientes.' },
+	ru: { title: 'Займы', licCol: 'Лицензия', amountCol: 'Сумма займа', rateCol: 'Процент', termCol: 'Срок погашения', days: (n) => `${n} дн.`, note: 'Пока записаны уровни «Медь», «Серебро» и «Золото»; остальные ещё предстоит добавить.' },
+	'pt-BR': { title: 'Empréstimos', licCol: 'Licença', amountCol: 'Valores do empréstimo', rateCol: 'Juros', termCol: 'Prazo de pagamento', days: (n) => `${n} dias`, note: 'Por enquanto, os níveis Cobre, Prata e Ouro estão registrados; os demais estão pendentes.' },
 };
 
 // 商人描述等散装文本的多语言（scripts/build-merchants-values.py 生成：
