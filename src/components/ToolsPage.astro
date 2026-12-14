@@ -1,0 +1,89 @@
+---
+// 「工具」页（2026-12-15 新增）：目前只有「可升级工具」一组图标清单（18 件，顺序按用户截图），
+// 说明 / 数值先不写。图标从游戏工具物品资产引用的纹理提取，见 scripts/extract-tool-icons.py。
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import tools from '../data/tools-upgradeable.json';
+
+interface Props {
+	locale: string;
+}
+const { locale } = Astro.props;
+
+const UI: Record<string, { title: string; upgradable: string }> = {
+	'zh-CN': { title: '工具', upgradable: '可升级工具' },
+	en: { title: 'Tools', upgradable: 'Upgradable Tools' },
+	'zh-Hant': { title: '工具', upgradable: '可升級工具' },
+	ja: { title: '道具', upgradable: '強化可能な道具' },
+	ko: { title: '도구', upgradable: '업그레이드 가능한 도구' },
+	de: { title: 'Werkzeuge', upgradable: 'Aufwertbare Werkzeuge' },
+	fr: { title: 'Outils', upgradable: 'Outils améliorables' },
+	es: { title: 'Herramientas', upgradable: 'Herramientas mejorables' },
+	ru: { title: 'Инструменты', upgradable: 'Улучшаемые инструменты' },
+	'pt-BR': { title: 'Ferramentas', upgradable: 'Ferramentas aprimoráveis' },
+};
+const ui = UI[locale] ?? UI['zh-CN'];
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const items = tools as any[];
+
+function toolName(it: any) {
+	return locale === 'zh-CN' ? it.zh : (it.names?.[locale] || it.zh);
+}
+---
+
+<StarlightPage frontmatter={{ title: ui.title }}>
+	<div class="tools-page">
+		<h2>{ui.upgradable}</h2>
+		<div class="tool-grid">
+			{items.map((it) => (
+				<div class="tool">
+					<span
+						class="tool-icon"
+						style={`--icon:url('${BASE}/${it.icon}')`}
+						aria-hidden="true"></span>
+					<span class="tool-name">{toolName(it)}</span>
+				</div>
+			))}
+		</div>
+	</div>
+</StarlightPage>
+
+<style>
+	.tools-page h2 {
+		font-size: 1.25rem;
+		margin-block: 0.5rem 1rem;
+	}
+	.tool-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+		gap: 0.75rem;
+	}
+	/* 清掉 Starlight 给「非第一个块」的 margin-top */
+	.tool-grid > * {
+		margin-block: 0;
+	}
+	.tool {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.6rem;
+		padding: 1rem 0.6rem 0.8rem;
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.tool-icon {
+		display: block;
+		width: 3.6rem;
+		height: 3.6rem;
+		background-color: var(--sl-color-accent-high);
+		-webkit-mask: var(--icon) center / contain no-repeat;
+		mask: var(--icon) center / contain no-repeat;
+	}
+	.tool-name {
+		font-size: var(--sl-text-sm);
+		font-weight: 600;
+		color: var(--sl-color-white);
+		text-align: center;
+		line-height: 1.4;
+	}
+</style>

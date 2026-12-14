@@ -1,0 +1,308 @@
+[
+ {
+  "id": "Plier",
+  "zh": "长鼻钳",
+  "locName": "/29518D964D036AEB8DA4B5A762B84076",
+  "icon": "tools/icon-plier.png",
+  "names": {
+   "en": "Long-Nose Pliers",
+   "zh-Hant": "長鼻鉗",
+   "ja": "ラジオペンチ",
+   "ko": "롱노즈 플라이어",
+   "de": "Spitzzange",
+   "fr": "Pince à bec long",
+   "es": "Pinzas de pico largo",
+   "ru": "Длинногубцы",
+   "pt-BR": "Alicate de Bico Longo"
+  }
+ },
+ {
+  "id": "MiniTorch",
+  "zh": "探测手电",
+  "locName": "/631B53BD45D77B345B5B86A5CF30AD1E",
+  "icon": "tools/icon-flashlight.png",
+  "names": {
+   "en": "Survey Torch",
+   "zh-Hant": "探測手電",
+   "ja": "探査用懐中電灯",
+   "ko": "탐사 손전등",
+   "de": "Detektions-Taschenlampe",
+   "fr": "Lampe torche de détection",
+   "es": "Linterna de detección",
+   "ru": "Поисковый фонарик",
+   "pt-BR": "Lanterna de Prospecção"
+  }
+ },
+ {
+  "id": "ProbeInspector",
+  "zh": "透照仪",
+  "locName": "/11B1E4FC4F0A5CF82B043DA0EE211C8D",
+  "icon": "tools/icon-probeinspector_v2.png",
+  "names": {
+   "en": "Transilluminator",
+   "zh-Hant": "透照儀",
+   "ja": "透視器",
+   "ko": "투과 관측기",
+   "de": "Durchleuchter",
+   "fr": "Transilluminateur",
+   "es": "Transiluminador",
+   "ru": "Просвечиватель",
+   "pt-BR": "Transiluminador"
+  }
+ },
+ {
+  "id": "CorruptionDetector",
+  "zh": "腐化检测仪",
+  "locName": "/A7C38E0A4B846660E38144928F9C5E90",
+  "icon": "tools/icon-radarsweep.png",
+  "names": {
+   "en": "Corruption Gauge",
+   "zh-Hant": "腐化檢測儀",
+   "ja": "腐化測定器",
+   "ko": "부패 감지기",
+   "de": "Verderbnisdetektor",
+   "fr": "Détecteur de corruption",
+   "es": "Detector de Corrupción",
+   "ru": "Детектор Порчи",
+   "pt-BR": "Medidor de Corrupção"
+  }
+ },
+ {
+  "id": "DebrisRecycler",
+  "zh": "碎块回收器",
+  "locName": "/E6AE43614F82B318936B988456FFEB9E",
+  "icon": "tools/icon-debrisrecycler_nozzle_20260920.png",
+  "names": {
+   "en": "Fragment Recycler",
+   "zh-Hant": "碎塊回收器",
+   "ja": "破片回収機",
+   "ko": "파편 회수기",
+   "de": "Bruchstückverwerter",
+   "fr": "Recycleur de fragments",
+   "es": "Recuperador de fragmentos",
+   "ru": "Переработчик обломков",
+   "pt-BR": "Reciclador de Fragmentos"
+  }
+ },
+ {
+  "id": "Chisel_PointedChisel",
+  "zh": "尖凿",
+  "locName": "/138A6CC24A29A778CBEA25B2FEE7517C",
+  "icon": "tools/icon-chisel.png",
+  "names": {
+   "en": "Point Chisel",
+   "zh-Hant": "尖鑿",
+   "ja": "先の尖ったタガネ",
+   "ko": "뾰족끌",
+   "de": "Spitzmeißel",
+   "fr": "Ciseau pointu",
+   "es": "Cincel puntiagudo",
+   "ru": "Остроконечное зубило",
+   "pt-BR": "Ponteiro"
+  }
+ },
+ {
+  "id": "Chisel_CurvedChisel",
+  "zh": "弯凿",
+  "locName": "/41AB347544EB9A1AA49F38A9DC4093FF",
+  "icon": "tools/icon-chisel.png",
+  "names": {
+   "en": "Gouge",
+   "zh-Hant": "彎鑿",
+   "ja": "曲がりタガネ",
+   "ko": "굽은 끌",
+   "de": "Rundmeißel",
+   "fr": "Burin courbe",
+   "es": "Cincel curvo",
+   "ru": "Изогнутое зубило",
+   "pt-BR": "Goiva"
+  }
+ },
+ {
+  "id": "Chisel_Shovel",
+  "zh": "铲子",
+  "locName": "/998D57F5397B4AB292FFA5DACF8E5CDD",
+  "icon": "tools/icon-spade.png",
+  "names": {
+   "en": "Shovel",
+   "zh-Hant": "鏟子",
+   "ja": "シャベル",
+   "ko": "삽",
+   "de": "Schaufel",
+   "fr": "Pelle",
+   "es": "Pala",
+   "ru": "Лопата",
+   "pt-BR": "Pá"
+  }
+ },
+ {
+  "id": "Chisel_NoduleDetectHammer",
+  "zh": "结节检测锤",
+  "locName": "/2EC54071482596CD492B7A874757ACC4",
+  "icon": "tools/icon-hammer.png",
+  "names": {
+   "en": "Nodule Sounding Hammer",
+   "zh-Hant": "結節檢測錘",
+   "ja": "結節探知ハンマー",
+   "ko": "결절 탐지 망치",
+   "de": "Knotenprüfhammer",
+   "fr": "Marteau détecteur de nodules",
+   "es": "Martillo detector de nódulos",
+   "ru": "Молоток для поиска конкреций",
+   "pt-BR": "Martelo Detector de Nódulos"
+  }
+ },
+ {
+  "id": "Chisel_Hammer",
+  "zh": "锤子",
+  "locName": "/2C9B1EC94EE20E158D14D5AB6A4A04BD",
+  "icon": "tools/icon-hammer.png",
+  "names": {
+   "en": "Hammer",
+   "zh-Hant": "錘子",
+   "ja": "ハンマー",
+   "ko": "망치",
+   "de": "Hammer",
+   "fr": "Marteau",
+   "es": "Martillo",
+   "ru": "Молоток",
+   "pt-BR": "Martelo"
+  }
+ },
+ {
+  "id": "Sprayer_Rebuilt",
+  "zh": "喷液装置",
+  "locName": "/E6E5F0394143A8D99DD972B6120DF3A5",
+  "icon": "tools/icon-spray.png",
+  "names": {
+   "en": "Atomiser",
+   "zh-Hant": "噴液裝置",
+   "ja": "スプレーデバイス",
+   "ko": "용액 분사 장치",
+   "de": "Sprühvorrichtung",
+   "fr": "Pulvérisateur",
+   "es": "Dispositivo de pulverización",
+   "ru": "Распылитель",
+   "pt-BR": "Atomizador"
+  }
+ },
+ {
+  "id": "Blowtorch",
+  "zh": "燃料喷枪",
+  "locName": "D2BF4DAE2EA58C9A24072B4BC51E9CD3/FA871CCE426D34A2E72E889D0015A6A3",
+  "icon": "tools/icon-blowtorch.png",
+  "names": {
+   "en": "Fuel Blowtorch",
+   "zh-Hant": "燃料噴槍",
+   "ja": "燃料トーチ",
+   "ko": "연료 토치",
+   "de": "Brennstoffbrenner",
+   "fr": "Chalumeau à combustible",
+   "es": "Soplete",
+   "ru": "Топливная горелка",
+   "pt-BR": "Maçarico a Combustível"
+  }
+ },
+ {
+  "id": "Chisel_HandDrill",
+  "zh": "手钻",
+  "locName": "/EF654A3344F91820DD88FB93E97F7536",
+  "icon": "tools/icon-drill.png",
+  "names": {
+   "en": "Hand Drill",
+   "zh-Hant": "手鑽",
+   "ja": "ハンドドリル",
+   "ko": "핸드 드릴",
+   "de": "Handbohrer",
+   "fr": "Perceuse à main",
+   "es": "Taladro de mano",
+   "ru": "Ручная дрель",
+   "pt-BR": "Furadeira Manual"
+  }
+ },
+ {
+  "id": "CorruptionInjector",
+  "zh": "黄铜穿刺器",
+  "locName": "/EB5D0A73489705BA026AAD8ACF8B6908",
+  "icon": "tools/icon-syringe.png",
+  "names": {
+   "en": "Brass Piercer",
+   "zh-Hant": "黃銅穿刺器",
+   "ja": "真鍮の穿刺器",
+   "ko": "황동 천공기",
+   "de": "Messingstecher",
+   "fr": "Perforateur en laiton",
+   "es": "Perforador de latón",
+   "ru": "Латунный прокалыватель",
+   "pt-BR": "Perfurador de Latão"
+  }
+ },
+ {
+  "id": "DebrisCleaner_Brush",
+  "zh": "刷子",
+  "locName": "/9BA0651B44F3FA45F647BBB6D19505FF",
+  "icon": "tools/icon-brush.png",
+  "names": {
+   "en": "Brush",
+   "zh-Hant": "刷子",
+   "ja": "ブラシ",
+   "ko": "솔",
+   "de": "Bürste",
+   "fr": "Brosse",
+   "es": "Cepillo",
+   "ru": "Щётка",
+   "pt-BR": "Escova"
+  }
+ },
+ {
+  "id": "RepairGreaseInjector",
+  "zh": "注射器",
+  "locName": "/071A6498FD9B9020A4BD9666FAD5EF14",
+  "icon": "tools/icon-syringe.png",
+  "names": {
+   "en": "Syringe",
+   "zh-Hant": "注射器",
+   "ja": "注射器",
+   "ko": "주사기",
+   "de": "Spritze",
+   "fr": "Seringue",
+   "es": "Jeringa",
+   "ru": "Шприц",
+   "pt-BR": "Seringa"
+  }
+ },
+ {
+  "id": "Whetstone",
+  "zh": "抛光石",
+  "locName": "/78EDB86738CB66A1A4BD9666FAD5EF14",
+  "icon": "tools/icon-whetstone.png",
+  "names": {
+   "en": "Polishing Stone",
+   "zh-Hant": "拋光石",
+   "ja": "研磨石",
+   "ko": "연마석",
+   "de": "Polierstein",
+   "fr": "Pierre à polir",
+   "es": "Piedra de pulir",
+   "ru": "Полировальный камень",
+   "pt-BR": "Pedra de Polimento"
+  }
+ },
+ {
+  "id": "Chisel_Precision",
+  "zh": "精密小凿",
+  "locName": "/B6F0BDF642454BE1B3728F928B1CACFE",
+  "icon": "tools/icon-chisel.png",
+  "names": {
+   "en": "Precision Chisel",
+   "zh-Hant": "精密小鑿",
+   "ja": "精密小型タガネ",
+   "ko": "정밀 소형 끌",
+   "de": "Präzisionsmeißel",
+   "fr": "Petit ciseau de précision",
+   "es": "Cincel pequeño de precisión",
+   "ru": "Малое точное зубило",
+   "pt-BR": "Cinzel de Precisão"
+  }
+ }
+]
