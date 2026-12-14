@@ -17,12 +17,13 @@ import associationFees from '../data/association-fees.json';
 
 // 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）
 // allureCol = 店铺吸引力，官方译名取自 locres（ShopAttraction 相关条目）
-const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; reqTitle: string; repCol: string; allureCol: string }> = {
-	'zh-CN': { title: '执照会费', licCol: '执照', feeCol: '每期会费', reqTitle: '执照申请条件', repCol: '声誉', allureCol: '店铺吸引力' },
-	en: { title: 'Licence dues', licCol: 'Licence', feeCol: 'Dues per term', reqTitle: 'Licence requirements', repCol: 'Reputation', allureCol: 'Shop Allure' },
-	'zh-Hant': { title: '執照會費', licCol: '執照', feeCol: '每期會費', reqTitle: '執照申請條件', repCol: '聲譽', allureCol: '店鋪吸引力' },
-	ja: { title: 'ライセンス会費', licCol: 'ライセンス', feeCol: '毎期の会費', reqTitle: 'ライセンス申請条件', repCol: '名声', allureCol: '店の魅力' },
-	ko: { title: '면허 회비', licCol: '면허', feeCol: '매기 회비', reqTitle: '면허 신청 조건', repCol: '평판', allureCol: '가게 매력도' },
+// noneLabel = 「这一档确认不需要该条件」（数据里存 0），跟「未知」（null → —）区分开
+const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; reqTitle: string; repCol: string; allureCol: string; noneLabel: string }> = {
+	'zh-CN': { title: '执照会费', licCol: '执照', feeCol: '每期会费', reqTitle: '执照申请条件', repCol: '声誉', allureCol: '店铺吸引力', noneLabel: '无' },
+	en: { title: 'Licence dues', licCol: 'Licence', feeCol: 'Dues per term', reqTitle: 'Licence requirements', repCol: 'Reputation', allureCol: 'Shop Allure', noneLabel: 'None' },
+	'zh-Hant': { title: '執照會費', licCol: '執照', feeCol: '每期會費', reqTitle: '執照申請條件', repCol: '聲譽', allureCol: '店鋪吸引力', noneLabel: '無' },
+	ja: { title: 'ライセンス会費', licCol: 'ライセンス', feeCol: '毎期の会費', reqTitle: 'ライセンス申請条件', repCol: '名声', allureCol: '店の魅力', noneLabel: 'なし' },
+	ko: { title: '면허 회비', licCol: '면허', feeCol: '매기 회비', reqTitle: '면허 신청 조건', repCol: '평판', allureCol: '가게 매력도', noneLabel: '없음' },
 	de: {
 		title: 'Lizenzbeiträge',
 		licCol: 'Lizenz',
@@ -30,6 +31,7 @@ const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; re
 		reqTitle: 'Lizenzvoraussetzungen',
 		repCol: 'Ruf',
 		allureCol: 'Ladenattraktivität',
+		noneLabel: 'Keine',
 	},
 	fr: {
 		title: 'Cotisations de licence',
@@ -38,6 +40,7 @@ const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; re
 		reqTitle: 'Conditions de licence',
 		repCol: 'Réputation',
 		allureCol: 'Attrait de la boutique',
+		noneLabel: 'Aucun',
 	},
 	es: {
 		title: 'Cuotas de licencia',
@@ -46,6 +49,7 @@ const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; re
 		reqTitle: 'Requisitos de licencia',
 		repCol: 'Reputación',
 		allureCol: 'Atractivo de la tienda',
+		noneLabel: 'Ninguno',
 	},
 	ru: {
 		title: 'Лицензионные взносы',
@@ -54,6 +58,7 @@ const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; re
 		reqTitle: 'Условия получения лицензии',
 		repCol: 'Репутация',
 		allureCol: 'Привлекательность магазина',
+		noneLabel: 'Нет',
 	},
 	'pt-BR': {
 		title: 'Contribuições de licença',
@@ -62,6 +67,7 @@ const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; re
 		reqTitle: 'Requisitos de licença',
 		repCol: 'Reputação',
 		allureCol: 'Encanto da Loja',
+		noneLabel: 'Nenhum',
 	},
 };
 // 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）；取值用 FEE_UI[locale]，见下方 feeUi
@@ -679,7 +685,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 										)}
 									</th>
 									<td>{f.rep == null ? '—' : f.rep}</td>
-									<td>{f.allure == null ? '—' : f.allure}</td>
+									<td>{f.allure == null ? '—' : f.allure === 0 ? feeUi.noneLabel : f.allure}</td>
 								</tr>
 							))}
 						</tbody>
