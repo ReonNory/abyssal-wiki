@@ -151,6 +151,15 @@ const TIER_COL: Record<string, string> = {
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
 <div class="faceting-page">
+	{/* 类名刻意用 cat-header / cat-title：custom.css 有一条
+	    body:has(.cat-header) .sl-container > h1:not(.cat-title) 会把 Starlight 自动生成的 h1 藏掉 */}
+	<header class="cat-header">
+		<h1 class="cat-title">{ui.title}</h1>
+		<span
+			class="page-icon"
+			style={`--icon:url('${BASE}/icons/facet-table.png')`}
+			aria-hidden="true"></span>
+	</header>
 	<p class="lede">{ui.lede}</p>
 
 	<h2>{ui.limitsTitle}</h2>
@@ -523,6 +532,36 @@ const TIER_COL: Record<string, string> = {
 	.forge h2 { margin-block: 0 0.35rem; }
 	/* 刻面台标题后面挂游戏里的设备线稿（T_HouseUpgrade_刻面机_白线透明），
 	   白色线条做 mask、用 currentColor 上色，跟着主题走 */
+	/* 页面标题头：大字标题 + 宝石刻面台的设备线稿（和「宝石刻面台」那一节同一个图标）。
+	   用 cat-header / cat-title 这两个类名是为了让 custom.css 把 Starlight 自动生成的 h1 藏掉 */
+	.cat-header {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.9rem;
+		margin-block: 0 1.25rem;
+		padding-bottom: 0.7rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+	}
+	.cat-header > * {
+		margin-block: 0;
+	}
+	.cat-title {
+		margin: 0;
+		font-size: 2.6rem;
+		font-weight: 700;
+		line-height: 1.15;
+		color: var(--sl-color-white);
+	}
+	.page-icon {
+		width: 58px;
+		height: 58px;
+		flex: none;
+		background-color: var(--sl-color-text-accent);
+		-webkit-mask: var(--icon) center / contain no-repeat;
+		mask: var(--icon) center / contain no-repeat;
+		opacity: 0.9;
+	}
 	.forge-title {
 		display: flex;
 		align-items: center;
