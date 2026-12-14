@@ -35,6 +35,41 @@ function withHant(items) {
 const SITE_URL = process.env.SITE_URL;
 const SITE_BASE = process.env.SITE_BASE;
 
+// ─────────────────────────────────────────────────────────────
+// 字体分片（2026-12-14）：不再给所有语言共用一份简体中文字体。
+// 文件由 scripts/build-fonts.ps1 生成，字符集由 scripts/gen-font-shards.py 从 dist 收集。
+// unicode-range 让浏览器只下载页面真正用到的分片：
+//   - Nav（11 个汉字 / 3 个谚文）：语言选择器 + 页脚署名，每页都要（几 KB）
+//   - Han：中文 / 繁体 / 日文页面用到的汉字 + 假名（大）
+//   - Hangul：韩文页面的谚文（中）
+//   - Latin：ASCII / 拉丁扩展 / 西里尔 / 标点符号，每页都要（小）
+// 声明顺序 = 匹配优先级：Nav 分片必须排在 Han / Hangul 之前，
+// 它的码位落在后两者范围里（后两者的子集已把这些字排除）。
+// 韩文分片用独立家族名：不同家族按字体栈顺序回退，比同家族里叠多个 unicode-range 更可靠。
+// 实测 Chrome 同家族时会把「한국어」拉去下载 102 KB 的谚文大分片，换成独立家族后就只下 1.8 KB 的 Nav 分片。
+const FONT_SHARDS = [
+	{ family: 'Source Han Serif CN', name: 'SourceHanSerifCN-Nav', range: 'U+58EC,U+591C,U+4E2D,U+4F53,U+6587,U+7B80,U+7E41,U+8A9E,U+9AD4,U+65E5,U+672C' },
+	{ family: 'Source Han Serif KR Nav', name: 'SourceHanSerifKR-Nav', range: 'U+D55C,U+AD6D,U+C5B4' },
+	{
+		family: 'Source Han Serif CN',
+		name: 'SourceHanSerifCN-Han',
+		range: 'U+3040-30FF,U+31F0-31FF,U+3400-4DBF,U+4E00-4E2C,U+4E2E-4F52,U+4F54-58EB,U+58ED-591B,U+591D-6586,U+6588-65E4,U+65E6-672B,U+672D-7B7F,U+7B81-7E40,U+7E42-8A9D,U+8A9F-9AD3,U+9AD5-9FFF,U+F900-FAFF',
+	},
+	// 排除「한」(D55C)、「어」(C5B4)、「국」(AD6D)：这三个由 KR-Nav 分片负责
+	{ family: 'Source Han Serif KR', name: 'SourceHanSerifKR-Hangul', range: 'U+AC00-C5B3,U+C5B5-AD6C,U+AD6E-D55B,U+D55D-D7A3' },
+	{
+		family: 'Source Han Serif CN',
+		name: 'SourceHanSerifCN-Latin',
+		range: 'U+0020-007E,U+00A0-024F,U+0300-036F,U+0400-04FF,U+2000-206F,U+2070-209F,U+20A0-20CF,U+2100-214F,U+2190-21FF,U+2200-22FF,U+25A0-25FF,U+3000-303F,U+FF00-FFEF',
+	},
+];
+const FONT_CSS = FONT_SHARDS.flatMap((s) =>
+	[400, 700].map((w) => {
+		const file = `${s.name}-${w === 400 ? 'Regular' : 'Bold'}.woff2`;
+		return `@font-face{font-family:'${s.family}';src:url('${SITE_BASE || ''}/fonts/${file}') format('woff2');font-weight:${w};font-style:normal;font-display:swap;unicode-range:${s.range}}`;
+	})
+).join('\n');
+
 // 侧边栏的图标：Starlight 的侧边栏项不支持插图，只能按 href 后缀匹配加 ::after。
 // URL 必须带上 base 前缀，所以在这里拼 CSS。
 // 矿物 11 个大类来自 MINERAL_CATEGORIES；矿石异象和遗物是两个单独条目，
@@ -141,10 +176,21 @@ export default defineConfig({
 					content: `try{localStorage.setItem('starlight-theme','dark')}catch(e){}document.documentElement.dataset.theme='dark';`,
 				},
 				{
+					// 每页都用到的两个小分片才预加载；大分片交给 unicode-range 按需加载
 					tag: 'link',
 					attrs: {
 						rel: 'preload',
-						href: `${SITE_BASE || ''}/fonts/SourceHanSerifCN-Regular.woff2`,
+						href: `${SITE_BASE || ''}/fonts/SourceHanSerifCN-Latin-Regular.woff2`,
+						as: 'font',
+						type: 'font/woff2',
+						crossorigin: 'anonymous',
+					},
+				},
+				{
+					tag: 'link',
+					attrs: {
+						rel: 'preload',
+						href: `${SITE_BASE || ''}/fonts/SourceHanSerifCN-Nav-Regular.woff2`,
 						as: 'font',
 						type: 'font/woff2',
 						crossorigin: 'anonymous',
@@ -152,10 +198,7 @@ export default defineConfig({
 				},
 				{
 					tag: 'style',
-					content: [
-						`@font-face{font-family:'Source Han Serif CN';src:url('${SITE_BASE || ''}/fonts/SourceHanSerifCN-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}`,
-						`@font-face{font-family:'Source Han Serif CN';src:url('${SITE_BASE || ''}/fonts/SourceHanSerifCN-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}`,
-					].join('\n'),
+					content: FONT_CSS,
 				},
 				{
 					// 侧边栏矿物分类图标（见文件顶部 SIDEBAR_ICON_CSS）

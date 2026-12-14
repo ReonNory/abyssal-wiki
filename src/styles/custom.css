@@ -4,8 +4,10 @@
 
 :root {
 	/* 正文与标题统一用宋体，回退链覆盖 macOS / Windows / 移动端 */
-	--sl-font: 'Source Han Serif CN', 'Source Han Serif SC', 'Noto Serif SC', 'Songti SC',
-		'STSong', 'SimSun', serif;
+	/* Source Han Serif KR Nav 只有「한국어」3 个字，KR 是韩文页面的谚文字体；
+	   它们排在 CN 之后，只在页面出现谚文时才下载（见 astro.config.mjs 的 FONT_SHARDS） */
+	--sl-font: 'Source Han Serif CN', 'Source Han Serif KR Nav', 'Source Han Serif KR',
+		'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
 
 	/* ── 主题色改成游戏内的米黄 RGB(249, 227, 206) = #F9E3CE ──
 	   Starlight 默认是蓝色的四件套（accent / accent-low / accent-high / text-accent），

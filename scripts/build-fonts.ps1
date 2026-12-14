@@ -1,56 +1,61 @@
-# 重新生成字体子集
+﻿# 重新生成字体分片（2026-12-14 改成分片方案）
 #
 # 什么时候要跑：
-#   新增页面 / 数据里出现了之前没用过的汉字时，那些字会掉回系统宋体（可能显示不一致）。
-#   跑一次这个脚本就能把它们补进 woff2。
+#   新增页面 / 数据里出现之前没用过的字（中文、日文、韩文都算）时，缺的字会掉回系统字体。
+#
+# 流程（字符集从 dist 的真实页面文字收集）：
+#   1. 先构建一次（dist 是字符来源）
+#   2. 跑本脚本：python scripts/gen-font-shards.py 生成 5 份字符集 → fontTools 子集化
+#   3. 再构建一次使新字体生效
 #
 # 用法：
 #   pwsh -File scripts/build-fonts.ps1
 #
-# 前置：需要 Python 3 + fonttools + brotli
+# 前置：Python 3 + fonttools + brotli
 #   python -m pip install fonttools brotli
+# 韩文字体源（Noto Serif KR，OFL 协议）在 .tools/fonts/NotoSerifKR-Korean-*.woff2，
+# 第一次用需要重新下载（见 scripts/gen-font-shards.py 顶部注释 / 数据源索引）。
 
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $fontDir = Join-Path $root '.tools\fonts'
 $outDir = Join-Path $root 'public\fonts'
-$charsFile = Join-Path $fontDir 'chars.txt'
+$py = 'C:\Users\NN\miniconda3\python.exe'
 
-# 找一个可用的 python
-$py = $null
-foreach ($cand in @(
-	(Get-Command python -ErrorAction SilentlyContinue | Select-Object -First 1).Source,
-	(Get-Command py -ErrorAction SilentlyContinue | Select-Object -First 1).Source,
-	'C:\Users\NN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe'
-)) {
-	if ($cand -and (Test-Path $cand)) { $py = $cand; break }
-}
-if (-not $py) { throw '找不到 Python，请先安装 Python 3' }
-Write-Host "使用 Python: $py"
-
-# 检查 fonttools
+if (-not (Test-Path $py)) { throw "找不到 miniconda python：$py" }
 & $py -c "import fontTools, brotli" 2>$null
-if ($LASTEXITCODE -ne 0) {
-	throw '缺少依赖，请先执行: python -m pip install fonttools brotli'
-}
+if ($LASTEXITCODE -ne 0) { throw '缺少依赖，请先执行: python -m pip install fonttools brotli' }
 
-if (-not (Test-Path $charsFile)) {
-	throw "找不到字符集文件 $charsFile —— 请先确认 .tools/fonts/SourceHanSerifCN-*.otf 存在，并运行 scripts/collect-chars.py"
-}
+# 1) 从 dist 生成分片字符集
+& $py (Join-Path $root 'scripts\gen-font-shards.py')
+if ($LASTEXITCODE -ne 0) { throw '生成分片字符集失败（dist 是否存在？）' }
 
 New-Item -ItemType Directory -Path $outDir -Force | Out-Null
 
-# 1) 重新收集字符
-& $py (Join-Path $root 'scripts\collect-chars.py')
+# 2) 子集化：源可以是 .otf 或 .woff2
+$jobs = @(
+	@{ src = 'SourceHanSerifCN-Regular.otf'; text = 'chars-han.txt';         out = 'SourceHanSerifCN-Han-Regular.woff2' },
+	@{ src = 'SourceHanSerifCN-Bold.otf';    text = 'chars-han.txt';         out = 'SourceHanSerifCN-Han-Bold.woff2' },
+	@{ src = 'SourceHanSerifCN-Regular.otf'; text = 'chars-nav.txt';         out = 'SourceHanSerifCN-Nav-Regular.woff2' },
+	@{ src = 'SourceHanSerifCN-Bold.otf';    text = 'chars-nav.txt';         out = 'SourceHanSerifCN-Nav-Bold.woff2' },
+	@{ src = 'SourceHanSerifCN-Regular.otf'; text = 'chars-latin.txt';       out = 'SourceHanSerifCN-Latin-Regular.woff2' },
+	@{ src = 'SourceHanSerifCN-Bold.otf';    text = 'chars-latin.txt';       out = 'SourceHanSerifCN-Latin-Bold.woff2' },
+	@{ src = 'NotoSerifKR-Korean-400.woff2'; text = 'chars-hangul.txt';      out = 'SourceHanSerifKR-Hangul-Regular.woff2' },
+	@{ src = 'NotoSerifKR-Korean-700.woff2'; text = 'chars-hangul.txt';      out = 'SourceHanSerifKR-Hangul-Bold.woff2' },
+	@{ src = 'NotoSerifKR-Korean-400.woff2'; text = 'chars-hangul-nav.txt';  out = 'SourceHanSerifKR-Nav-Regular.woff2' },
+	@{ src = 'NotoSerifKR-Korean-700.woff2'; text = 'chars-hangul-nav.txt';  out = 'SourceHanSerifKR-Nav-Bold.woff2' }
+)
 
-# 2) 子集化
-foreach ($w in @('Regular', 'Bold')) {
-	$src = Join-Path $fontDir "SourceHanSerifCN-$w.otf"
-	$dst = Join-Path $outDir "SourceHanSerifCN-$w.woff2"
+foreach ($j in $jobs) {
+	$src = Join-Path $fontDir $j.src
+	$txt = Join-Path $fontDir $j.text
+	$dst = Join-Path $outDir $j.out
 	if (-not (Test-Path $src)) { throw "缺少源字体 $src" }
-	& $py -m fontTools.subset $src --text-file="$charsFile" --flavor=woff2 --output-file=$dst --layout-features='*' --name-IDs='*' --no-hinting
+	if (-not (Test-Path $txt)) { throw "缺少字符集 $txt" }
+	& $py -m fontTools.subset $src --text-file="$txt" --flavor=woff2 --output-file="$dst" --layout-features='*' --name-IDs='*' --no-hinting
+	if ($LASTEXITCODE -ne 0) { throw "子集化失败：$($j.out)" }
 	$kb = [math]::Round((Get-Item $dst).Length / 1KB, 1)
-	Write-Host "  $w.woff2  $kb KB"
+	Write-Host ("  {0,-36} {1,8} KB" -f $j.out, $kb)
 }
 
 Write-Host ''
