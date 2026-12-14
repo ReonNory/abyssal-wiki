@@ -1,0 +1,29 @@
+[
+ {
+  "key": "aurum",
+  "code": "AURUM",
+  "image": "aurum",
+  "funds": 500,
+  "oreCost": 80,
+  "itemCost": 80,
+  "dues": 50
+ },
+ {
+  "key": "argentum",
+  "code": "ARGENTU",
+  "image": "argentum",
+  "funds": 250,
+  "oreCost": 100,
+  "itemCost": 100,
+  "dues": 100
+ },
+ {
+  "key": "plumbum",
+  "code": "PLUMBUM",
+  "image": "plumbum",
+  "funds": 200,
+  "oreCost": 110,
+  "itemCost": 110,
+  "dues": 150
+ }
+]

@@ -1,24 +1,160 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { LORE_TITLES, LORE_PENDING, type LocaleKey } from '../i18n/lore';
+import {
+	LORE_TITLES,
+	DIFFICULTY_INTRO,
+	DIFFICULTY_NAMES,
+	DIFFICULTY_LABELS,
+	DIFFICULTY_FOOTNOTE,
+	type LocaleKey,
+} from '../i18n/lore';
+import difficulties from '../data/difficulties.json';
 
 interface Props {
 	locale: LocaleKey;
 }
 const { locale } = Astro.props;
 const title = LORE_TITLES[locale];
-const pending = LORE_PENDING[locale];
+const intro = DIFFICULTY_INTRO[locale];
+const names = DIFFICULTY_NAMES[locale];
+const labels = DIFFICULTY_LABELS[locale];
+const footnote = DIFFICULTY_FOOTNOTE[locale];
+
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <StarlightPage frontmatter={{ title }}>
 	<div class="lore-page">
-		<p class="pending">{pending}</p>
+		<p class="lede">{intro}</p>
+
+		<div class="diff-grid">
+			{difficulties.map((d: any) => (
+				<figure class="diff-card">
+					<img src={`${BASE}/tarots/${d.image}.jpg`} alt="" width="220" height="440" loading="lazy" />
+					<figcaption>
+						<h3>
+							{names?.[d.key] ?? d.key}
+							<span class="code">{d.code}</span>
+						</h3>
+						<dl class="stats">
+							<div>
+								<dt>{labels.funds}</dt>
+								<dd>{d.funds}</dd>
+							</div>
+							<div>
+								<dt>{labels.oreCost}</dt>
+								<dd>{d.oreCost}%</dd>
+							</div>
+							<div>
+								<dt>{labels.itemCost}</dt>
+								<dd>{d.itemCost}%</dd>
+							</div>
+							<div>
+								<dt>{labels.dues}</dt>
+								<dd>{d.dues}%</dd>
+							</div>
+						</dl>
+					</figcaption>
+				</figure>
+			))}
+		</div>
+
+		<p class="footnote">{footnote}</p>
 	</div>
 </StarlightPage>
 
+<style is:global>
+	/* 三张竖长的塔罗牌并排，45rem 放不下 */
+	body:has(.lore-page) {
+		--sl-content-width: 118rem;
+	}
+</style>
+
 <style>
-	.pending {
-		color: var(--sl-color-gray-3);
+	.lede {
+		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-sm);
+		margin-block: 0 1.4rem;
+		max-width: 60rem;
+	}
+
+	.diff-grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1.2rem;
+		align-items: start;
+	}
+	@media (max-width: 60rem) {
+		.diff-grid { grid-template-columns: minmax(0, 1fr); }
+	}
+
+	.diff-card {
+		margin: 0;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 0.8rem;
+		padding: 0.9rem;
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		background: var(--sl-color-bg-nav);
+	}
+	.diff-card img {
+		width: 100%;
+		max-width: 220px;
+		height: auto;
+		border-radius: 0.3rem;
+		display: block;
+		/* Starlight 会给内容里的非首个 img 加 margin-top */
+		margin: 0;
+	}
+	/* 清掉 Starlight 给「非第一个块」加的 margin-top: 16px（否则第二、三张卡会下移） */
+	.diff-grid > * {
+		margin-block: 0;
+	}
+	.diff-card figcaption {
+		width: 100%;
+	}
+	.diff-card h3 {
+		margin: 0 0 0.6rem;
+		font-size: var(--sl-text-base);
+		font-weight: 700;
+		text-align: center;
+	}
+	.code {
+		display: block;
+		margin-top: 0.15rem;
+		font-size: var(--sl-text-xs);
+		font-weight: 400;
+		letter-spacing: 0.08em;
+		color: var(--sl-color-gray-3);
+	}
+	.stats {
+		margin: 0;
+		display: grid;
+		gap: 0.3rem;
+	}
+	.stats div {
+		display: flex;
+		justify-content: space-between;
+		gap: 0.6rem;
+		font-size: var(--sl-text-sm);
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		padding-bottom: 0.25rem;
+	}
+	.stats dt {
+		color: var(--sl-color-gray-2);
+	}
+	.stats dd {
+		margin: 0;
+		font-weight: 600;
+		font-variant-numeric: tabular-nums;
+		white-space: nowrap;
+	}
+
+	.footnote {
+		margin-top: 1.4rem;
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
 	}
 </style>
