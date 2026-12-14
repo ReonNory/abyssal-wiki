@@ -443,7 +443,10 @@ const ui = UI[locale] ?? UI['zh-CN'];
 const feeUi = FEE_UI[locale] ?? FEE_UI['zh-CN'];
 
 // 千年币图标（从游戏纹理 T_Icon_Coin1 提取）
-const COIN = `${import.meta.env.BASE_URL}currency/millennial-note.png`;
+// ⚠️ BASE_URL 线上是 '/abyssal-wiki'（结尾没有斜杠），直接后面接 'currency/...' 会拼成
+// '/abyssal-wikicurrency/...' 全 404 → mask 变空，图标不显示（2026-12-15 用户发现）
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const COIN = `${BASE}/currency/millennial-note.png`;
 
 const entry = Object.entries(pages as any).find(([, v]: any) => v.slug === slug);
 const zhName = entry?.[0];
@@ -453,7 +456,6 @@ const tiers = oreInfo?.tiers ?? [];
 const totalOres = new Set(tiers.flatMap((t: any) => t.minerals.map((m: any) => m.zh))).size;
 
 // 执照中文名 -> 颜色：给「执照」列上色 + 配图标，和刻面台表格一套
-const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 const LIC_BY_CN: Record<string, { hex: string }> = {};
 for (const v of Object.values(licColors as any)) {
