@@ -582,8 +582,11 @@ const TIER_COL: Record<string, string> = {
 		font-size: 1.05rem;
 		color: var(--sl-color-white);
 	}
-	/* 表格样式对齐石碑页（生长规模那几张表）：给表头加底色、单元格左右留白统一 1rem */
+	/* 表格样式对齐石碑页（生长规模那几张表）：给表头加底色、单元格左右留白统一 1rem。
+	   display:table 是必须的——Starlight 给内容里的 table 设了 display:block + overflow-x:auto，
+	   那样表格元素本身宽 100%、内部列却按内容宽度排，右侧空出一大截（记忆坑 #13） */
 	.forge-table {
+		display: table;
 		width: 100%;
 		border-collapse: collapse;
 		margin-block: 0.7rem 0;
@@ -699,7 +702,7 @@ const TIER_COL: Record<string, string> = {
 		color: var(--sl-color-gray-2);
 	}
 
-	.cut-table { width: 100%; border-collapse: collapse; font-size: var(--sl-text-sm); margin-block: 0.5rem 1.5rem; }
+	.cut-table { display: table; width: 100%; border-collapse: collapse; font-size: var(--sl-text-sm); margin-block: 0.5rem 1.5rem; }
 	.cut-table th {
 		text-align: left;
 		padding: 0.45rem 1rem;
