@@ -51,12 +51,12 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		line-height: 1.15;
 		color: var(--sl-color-white);
 	}
-	/* 游戏里图标是金色线稿，这里用 mask 上色，跟全站图标一个做法 */
+	/* 图标跟标题同色（白色）：用户 2026-12-14 明确要求，别用游戏里的金色 */
 	.stele-icon {
 		width: 58px;
 		height: 58px;
 		flex: none;
-		background-color: #c9a25e;
+		background-color: var(--sl-color-white);
 		-webkit-mask: var(--icon) center / contain no-repeat;
 		mask: var(--icon) center / contain no-repeat;
 	}
