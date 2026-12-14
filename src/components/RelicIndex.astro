@@ -62,20 +62,28 @@ function effectText(e: string) {
 	return e;
 }
 
-// 分组
-const groups = new Map<string, any[]>();
-for (const r of relics as any[]) {
-	const key = r.effectAttr || '__none__';
-	if (!groups.has(key)) groups.set(key, []);
-	groups.get(key)!.push(r);
+// 游戏内图鉴顺序：DT_CodexItems 名表里 Anomaly_Relic_* 行的出现顺序
+// （2026-12-14 从游戏包解出，见项目记忆「遗物图鉴顺序」）。
+// 名表里还有一个 Anomaly_Relic_眼，但对应资产是 OB_Relic_眼（OB_ 前缀不进图鉴），
+// 用户确认「解包的不是全都实装了」，所以不收录——页面只排实装的 23 件。
+const CODEX_ORDER = [
+	'ArrowHead', 'ClayFigure', 'UniversalJoint', '信鼠脚环', '图腾恸哭', '图腾纯洁',
+	'嬗变核心', '寰椎', '引擎部件', '心脏', '标识物1', '标识物2', '标识物3',
+	'猫的头骨', '老旧的戒环', '蛹室', '角质护符_仁慈', '角质护符_消融', '角质护符_黑潭',
+	'钟', '锈蚀的钥匙', '陶片', '齿轮',
+];
+const orderIndex = new Map(CODEX_ORDER.map((k, i) => [k, i]));
+const rows = [...(relics as any[])].sort((a, b) => {
+	const ka = String(a.en || '').replace('Relic_', '');
+	const kb = String(b.en || '').replace('Relic_', '');
+	return (orderIndex.get(ka) ?? 999) - (orderIndex.get(kb) ?? 999);
+});
+
+/** 「作用」列：属性名 + 数值；没有属性字段的（巨大的寰椎）显示「无属性」 */
+function effectLabel(r: any): string {
+	if (!r.effectAttr) return ui.noAttr;
+	return `${attrLabel(r.effectAttr)} ${effectText(r.effect)}`;
 }
-const sortedGroups = [...groups.entries()]
-	.map(([attr, list]) => ({
-		attr,
-		label: attr === '__none__' ? ui.noAttr : attrLabel(attr),
-		list: [...list].sort((a, b) => (b.effectValue ?? 0) - (a.effectValue ?? 0)),
-	}))
-	.sort((a, b) => b.list.length - a.list.length);
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede(relics.length) }}>
@@ -83,33 +91,30 @@ const sortedGroups = [...groups.entries()]
 		<CategoryHeader title={ui.title} icon="relic" />
 		<p class="lede">{ui.lede(relics.length)}</p>
 
-		<h2>{ui.sectionTitle}</h2>
-
-		{sortedGroups.map((g) => (
-			<section class="attr-section">
-				<h3>{g.label}</h3>
-				<table class="relic-table">
-					<thead>
+		<section class="relic-section">
+			<table class="relic-table">
+				<thead>
+					<tr>
+						<th>{ui.cols.name}</th>
+						<th>{ui.cols.effect}</th>
+						<th>{ui.cols.desc}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{rows.map((r) => (
 						<tr>
-							<th>{ui.cols.bonus}</th>
-							<th>{ui.cols.name}</th>
-							<th>{ui.cols.desc}</th>
+							<td class="name-cell">{relicName(r.name)}</td>
+							<td class={`effect-cell ${r.effectAttr && (r.effectValue ?? 1) < 1 ? 'neg' : ''}`}>
+								{effectLabel(r)}
+							</td>
+							<td class="desc-cell">
+								{descLines(relicDesc(r.name, r.desc)).map((line) => <div>{line}</div>)}
+							</td>
 						</tr>
-					</thead>
-					<tbody>
-						{g.list.map((r) => (
-							<tr>
-								<td class={`bonus-cell ${(r.effectValue ?? 1) < 1 ? 'neg' : ''}`}>{effectText(r.effect)}</td>
-								<td class="name-cell">{relicName(r.name)}</td>
-								<td class="desc-cell">
-									{descLines(relicDesc(r.name, r.desc)).map((line) => <div>{line}</div>)}
-								</td>
-							</tr>
-						))}
-					</tbody>
-				</table>
-			</section>
-		))}
+					))}
+				</tbody>
+			</table>
+		</section>
 
 		<h2>{ui.ruleTitle}</h2>
 		<div class="rule-grid">
@@ -150,13 +155,9 @@ const sortedGroups = [...groups.entries()]
 	}
 	.dim { color: var(--sl-color-gray-3); }
 	/* 横向滚动的兜底挪到外层，窄屏时仍可滚动 */
-	.attr-section {
+	.relic-section {
 		margin-block: 0 1.5rem;
 		overflow-x: auto;
-	}
-	.attr-section h3 {
-		font-size: 1rem;
-		margin-block: 1.25rem 0.4rem;
 	}
 	.relic-table {
 		width: 100%;
@@ -167,9 +168,9 @@ const sortedGroups = [...groups.entries()]
 		display: table;
 	}
 	/* 窄屏给表格保底宽度：否则描述列会被挤成一字一行。
-	   宽度不足时由 .attr-section 横向滚动 */
+	   宽度不足时由 .relic-section 横向滚动 */
 	@media (max-width: 48rem) {
-		.relic-table { min-width: 34rem; }
+		.relic-table { min-width: 36rem; }
 	}
 	.relic-table th {
 		text-align: left;
@@ -179,24 +180,23 @@ const sortedGroups = [...groups.entries()]
 		white-space: nowrap;
 		font-size: var(--sl-text-xs);
 	}
-	/* 列宽：加成固定、名称自适应、描述吃掉剩下的空间 */
+	/* 列宽：名称固定、作用固定、描述吃掉剩下的空间 */
 	.relic-table th:nth-child(1),
-	.relic-table td:nth-child(1) { width: 6.5rem; }
+	.relic-table td:nth-child(1) { width: 13rem; }
 	.relic-table th:nth-child(2),
-	.relic-table td:nth-child(2) { width: 13rem; }
+	.relic-table td:nth-child(2) { width: 17rem; }
 	.relic-table td {
 		padding: 0.4rem 0.55rem;
 		border-bottom: 1px solid var(--sl-color-gray-6);
 		vertical-align: top;
 	}
 	.relic-table tbody tr:hover { background: var(--sl-color-gray-6); }
-	.bonus-cell {
-		font-weight: 700;
-		color: #5fd39a;
+	.effect-cell {
+		font-weight: 600;
 		white-space: nowrap;
 		font-variant-numeric: tabular-nums;
 	}
-	.bonus-cell.neg { color: #f0808c; }
+	.effect-cell.neg { color: #f0808c; }
 	.name-cell { font-weight: 600; white-space: nowrap; }
 	.desc-cell {
 		color: var(--sl-color-gray-2);

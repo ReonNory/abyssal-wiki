@@ -21,7 +21,7 @@ export interface RelicsUI {
 	noAttr: string;
 	/** 数据里 effect 字段为「特殊/无属性」时的显示写法（可选，缺省用中文原样） */
 	specialNoAttr?: string;
-	cols: { bonus: string; name: string; en: string; desc: string };
+	cols: { effect: string; name: string; en: string; desc: string };
 	sectionTitle: string;
 	ruleTitle: string;
 	rule1: { t: string; b: string; note: string };
@@ -34,9 +34,9 @@ export interface RelicsUI {
 export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	'zh-CN': {
 		title: '遗物',
-		lede: (n) => `遗物是常驻加成，一次获取长期生效。${n} 件已收录，按作用属性分组——同一个属性可能叠好几件。`,
+		lede: (n) => `${n} 件已收录，按游戏内图鉴顺序排列。`,
 		noAttr: '无属性',
-		cols: { bonus: '加成', name: '遗物', en: '英文名', desc: '描述' },
+		cols: { effect: '作用', name: '遗物', en: '英文名', desc: '描述' },
 		sectionTitle: '按作用属性',
 		ruleTitle: '说明',
 		rule1: {
@@ -58,10 +58,10 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	},
 	en: {
 		title: 'Relics',
-		lede: (n) => `Relics give permanent bonuses once acquired. ${n} entries, grouped by the attribute they affect — several relics can stack on the same attribute.`,
+		lede: (n) => `${n} entries, in the same order as the in-game codex.`,
 		noAttr: 'No attribute',
 		specialNoAttr: 'Special / no attribute',
-		cols: { bonus: 'Bonus', name: 'Relic', en: 'English', desc: 'Description' },
+		cols: { effect: 'Effect', name: 'Relic', en: 'English', desc: 'Description' },
 		sectionTitle: 'By affected attribute',
 		ruleTitle: 'Notes',
 		rule1: {
@@ -83,10 +83,10 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	},
 	'zh-Hant': {
 		title: '遺物',
-		lede: (n) => `遺物是常駐加成，取得後長期生效。已收錄 ${n} 件，依作用屬性分組——同一屬性可能疊加數件。`,
+		lede: (n) => `已收錄 ${n} 件，依遊戲內圖鑑順序排列。`,
 		noAttr: '無屬性',
 		specialNoAttr: '特殊／無屬性',
-		cols: { bonus: '加成', name: '遺物', en: '英文名', desc: '描述' },
+		cols: { effect: '作用', name: '遺物', en: '英文名', desc: '描述' },
 		sectionTitle: '依作用屬性',
 		ruleTitle: '說明',
 		rule1: {
@@ -108,10 +108,10 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	},
 	ja: {
 		title: '遺物',
-		lede: (n) => `遺物は常時発動のボーナスで、一度入手すれば継続します。${n} 件を収録し、効果のある属性ごとに分類しています。同じ属性に複数重なることもあります。`,
+		lede: (n) => `${n} 件を収録、ゲーム内図鑑と同じ順序で並べています。`,
 		noAttr: '属性なし',
 		specialNoAttr: '特殊／属性なし',
-		cols: { bonus: 'ボーナス', name: '遺物', en: '英語名', desc: '説明' },
+		cols: { effect: '効果', name: '遺物', en: '英語名', desc: '説明' },
 		sectionTitle: '属性別',
 		ruleTitle: '補足',
 		rule1: {
@@ -133,10 +133,10 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	},
 	ko: {
 		title: '유물',
-		lede: (n) => `유물은 상시 적용되는 보너스로, 한 번 얻으면 계속 유지됩니다. ${n}개를 수록했으며 적용 능력치별로 묶었습니다. 같은 능력치에 여러 개가 겹칠 수 있습니다.`,
+		lede: (n) => `${n}개를 수록했으며 게임 내 도감과 같은 순서로 배열했습니다.`,
 		noAttr: '능력치 없음',
 		specialNoAttr: '특수／속성 없음',
-		cols: { bonus: '보너스', name: '유물', en: '영문명', desc: '설명' },
+		cols: { effect: '효과', name: '유물', en: '영문명', desc: '설명' },
 		sectionTitle: '능력치별',
 		ruleTitle: '참고',
 		rule1: {
@@ -158,10 +158,10 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	},
 	de: {
 		title: 'Relikte',
-		lede: (n) => `Relikte geben dauerhafte Boni, sobald sie einmal erworben sind. ${n} Einträge, gruppiert nach dem betroffenen Attribut — mehrere Relikte können sich auf demselben Attribut stapeln.`,
+		lede: (n) => `${n} Einträge, in der Reihenfolge des Spiel-Dex.`,
 		noAttr: 'Kein Attribut',
 		specialNoAttr: 'Besonders / kein Attribut',
-		cols: { bonus: 'Bonus', name: 'Relikt', en: 'Englisch', desc: 'Beschreibung' },
+		cols: { effect: 'Wirkung', name: 'Relikt', en: 'Englisch', desc: 'Beschreibung' },
 		sectionTitle: 'Nach Attribut',
 		ruleTitle: 'Hinweise',
 		rule1: {
@@ -183,10 +183,10 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	},
 	fr: {
 		title: 'Reliques',
-		lede: (n) => `Les reliques offrent des bonus permanents une fois obtenues. ${n} entrées, regroupées par attribut affecté — plusieurs reliques peuvent se cumuler sur le même attribut.`,
+		lede: (n) => `${n} entrées, dans l’ordre du codex du jeu.`,
 		noAttr: 'Sans attribut',
 		specialNoAttr: 'Spécial / sans attribut',
-		cols: { bonus: 'Bonus', name: 'Relique', en: 'Anglais', desc: 'Description' },
+		cols: { effect: 'Effet', name: 'Relique', en: 'Anglais', desc: 'Description' },
 		sectionTitle: 'Par attribut',
 		ruleTitle: 'Remarques',
 		rule1: {
@@ -208,10 +208,10 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	},
 	es: {
 		title: 'Reliquias',
-		lede: (n) => `Las reliquias dan bonificaciones permanentes una vez obtenidas. ${n} entradas, agrupadas por el atributo que afectan; varias reliquias pueden acumularse en el mismo atributo.`,
+		lede: (n) => `${n} entradas, en el mismo orden que el códice del juego.`,
 		noAttr: 'Sin atributo',
 		specialNoAttr: 'Especial / sin atributo',
-		cols: { bonus: 'Bonificación', name: 'Reliquia', en: 'Inglés', desc: 'Descripción' },
+		cols: { effect: 'Efecto', name: 'Reliquia', en: 'Inglés', desc: 'Descripción' },
 		sectionTitle: 'Por atributo',
 		ruleTitle: 'Notas',
 		rule1: {
@@ -233,10 +233,10 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	},
 	ru: {
 		title: 'Реликвии',
-		lede: (n) => `Реликвии дают постоянные бонусы после получения. Записей: ${n}, сгруппированы по затрагиваемому параметру — несколько реликвий могут складываться на одном параметре.`,
+		lede: (n) => `Записей: ${n}, в порядке игрового кодекса.`,
 		noAttr: 'Без параметра',
 		specialNoAttr: 'Особое / без параметра',
-		cols: { bonus: 'Бонус', name: 'Реликвия', en: 'Англ.', desc: 'Описание' },
+		cols: { effect: 'Эффект', name: 'Реликвия', en: 'Англ.', desc: 'Описание' },
 		sectionTitle: 'По параметру',
 		ruleTitle: 'Примечания',
 		rule1: {
@@ -258,10 +258,10 @@ export const relicsUI: Record<LocaleKey, RelicsUI> = {
 	},
 	'pt-BR': {
 		title: 'Relíquias',
-		lede: (n) => `Relíquias dão bônus permanentes após obtidas. ${n} entradas, agrupadas pelo atributo afetado — várias relíquias podem se acumular no mesmo atributo.`,
+		lede: (n) => `${n} entradas, na mesma ordem do códice do jogo.`,
 		noAttr: 'Sem atributo',
 		specialNoAttr: 'Especial / sem atributo',
-		cols: { bonus: 'Bônus', name: 'Relíquia', en: 'Inglês', desc: 'Descrição' },
+		cols: { effect: 'Efeito', name: 'Relíquia', en: 'Inglês', desc: 'Descrição' },
 		sectionTitle: 'Por atributo',
 		ruleTitle: 'Observações',
 		rule1: {
