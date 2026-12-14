@@ -230,7 +230,7 @@ const TIER_COL: Record<string, string> = {
 
 			<h3>{forge.cuts.title}</h3>
 			<p class="dim small">{forge.cuts.desc}</p>
-			<table class="forge-table">
+			<div class="table-scroll"><table class="forge-table">
 				<thead>
 					<tr>
 						<th class="center">{forge.cols.level}</th>
@@ -265,11 +265,11 @@ const TIER_COL: Record<string, string> = {
 						</tr>
 					))}
 				</tbody>
-			</table>
+			</table></div>
 
 			<h3>{forge.memory.title}</h3>
 			<p class="dim small">{forge.memory.desc}</p>
-			<table class="forge-table">
+			<div class="table-scroll"><table class="forge-table">
 				<thead>
 					<tr>
 						<th class="center">{forge.cols.level}</th>
@@ -290,11 +290,11 @@ const TIER_COL: Record<string, string> = {
 						</tr>
 					))}
 				</tbody>
-			</table>
+			</table></div>
 
 			<h3>{forge.recovery.title}</h3>
 			<p class="dim small">{forge.recovery.desc}</p>
-			<table class="forge-table">
+			<div class="table-scroll"><table class="forge-table">
 				<thead>
 					<tr>
 						<th class="center">{forge.cols.level}</th>
@@ -315,13 +315,13 @@ const TIER_COL: Record<string, string> = {
 						</tr>
 					))}
 				</tbody>
-			</table>
+			</table></div>
 
 			{tracks.concave && (
 			<>
 			<h3>{forge.concave.title}</h3>
 			<p class="dim small">{forge.concave.desc}</p>
-			<table class="forge-table concave-table">
+			<div class="table-scroll"><table class="forge-table concave-table">
 				<thead>
 					<tr>
 						<th class="center">{forge.cols.level}</th>
@@ -360,7 +360,7 @@ const TIER_COL: Record<string, string> = {
 						</tr>
 					))}
 				</tbody>
-			</table>
+			</table></div>
 			<p class="dim small">{forge.concave.note}</p>
 			</>
 			)}
@@ -642,6 +642,11 @@ const TIER_COL: Record<string, string> = {
 		margin-block: 1.8rem 0.3rem;
 		font-size: 1.05rem;
 		color: var(--sl-color-white);
+	}
+	/* 窄屏横向滚动兜底放外层（同 StelePage 的 .table-wrap）：375px 下固定列宽会撑出视口 */
+	.table-scroll { overflow-x: auto; }
+	@media (max-width: 48rem) {
+		.table-scroll .forge-table { min-width: 40rem; }
 	}
 	/* 表格样式对齐石碑页（生长规模那几张表）：给表头加底色、单元格左右留白统一 1rem。
 	   display:table 是必须的——Starlight 给内容里的 table 设了 display:block + overflow-x:auto，

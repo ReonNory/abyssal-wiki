@@ -5,6 +5,7 @@ import i18n from '../data/minerals-i18n.json';
 import valueMap from '../data/minerals-values.json';
 import { mineralsUI, type LocaleKey } from '../i18n/minerals';
 import { MINERAL_CATEGORIES } from '../data/mineral-categories.js';
+import { spritePos } from '../utils/sprite.js';
 
 interface Props {
 	locale: LocaleKey;
@@ -23,10 +24,11 @@ function hv(s: string): string {
 	return (valueMap as Record<string, Record<string, string>>)[s]?.[locale] ?? s;
 }
 
-// 分类图标：从游戏纹理里提取的白色剪影，见 scripts/extract-mineral-icons.py
-const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+// 分类图标：从游戏纹理里提取的白色剪影，见 scripts/extract-mineral-icons.py。
+// 2026-12-15：这些图标已并入 ui-sprite.png（所有页共用一张），这里只返回图标名，
+// 模板里用 mask + spritePos() 定位（11 个分类图标不再各自发一个 img 请求）。
 const slugByZh = new Map<string, string>(MINERAL_CATEGORIES.map((c) => [c.zh, c.slug]));
-const iconOf = (zh: string) => (slugByZh.has(zh) ? `${BASE}/icons/minerals/${slugByZh.get(zh)}.png` : null);
+const iconOf = (zh: string) => (slugByZh.has(zh) ? `minerals/${slugByZh.get(zh)}` : null);
 
 // 「无法打磨」有两条独立原因，页脚说明里都要讲到：
 //   1) 类玉宝石本身不可打磨（矿物属性）
@@ -128,7 +130,13 @@ const gradeValues = [
 	{category ? (
 		<header class="cat-header">
 			<h1 class="cat-title">{localCategory(category)}</h1>
-			{iconOf(category) && <img class="cat-icon" src={iconOf(category)!} alt="" width="52" height="52" />}
+			{iconOf(category) && (
+				<span
+					class="cat-icon"
+					style={`--icon-pos:${spritePos(iconOf(category)!)}`}
+					aria-hidden="true"
+				></span>
+			)}
 			<div class="cat-meta">
 				<span class="cat-count">{grouped.get(category)!.length} {ui.count}</span>
 				{ui.catNote[category] && <span class="cat-note">{ui.catNote[category]}</span>}
@@ -183,7 +191,13 @@ const gradeValues = [
 					{!category && (
 						<tr class="group-row">
 							<th colspan="10">
-								{iconOf(cat) && <img class="group-icon" src={iconOf(cat)!} alt="" width="22" height="22" />}
+								{iconOf(cat) && (
+									<span
+										class="group-icon"
+										style={`--icon-pos:${spritePos(iconOf(cat)!)}`}
+										aria-hidden="true"
+									></span>
+								)}
 								<span class="group-name">{localCategory(cat)}</span>
 								<span class="group-count">{grouped.get(cat)!.length} {ui.count}</span>
 								{ui.catNote[cat] && <span class="group-note">{ui.catNote[cat]}</span>}
@@ -268,9 +282,19 @@ const gradeValues = [
 		color: var(--sl-color-white);
 	}
 	.cat-icon {
+		display: inline-block;
+		flex: none;
 		width: 52px;
 		height: 52px;
-		object-fit: contain;
+		background-color: var(--sl-color-white);
+		-webkit-mask-image: var(--mask-sprite);
+		-webkit-mask-size: var(--sprite-size);
+		-webkit-mask-position: var(--icon-pos);
+		-webkit-mask-repeat: no-repeat;
+		mask-image: var(--mask-sprite);
+		mask-size: var(--sprite-size);
+		mask-position: var(--icon-pos);
+		mask-repeat: no-repeat;
 		opacity: 0.92;
 	}
 	.cat-meta { display: flex; flex-direction: column; gap: 0.15rem; }
@@ -284,11 +308,20 @@ const gradeValues = [
 		font-size: var(--sl-text-sm);
 	}
 	.group-icon {
+		display: inline-block;
 		width: 22px;
 		height: 22px;
-		object-fit: contain;
 		vertical-align: -5px;
 		margin-inline-end: 0.45rem;
+		background-color: var(--sl-color-white);
+		-webkit-mask-image: var(--mask-sprite);
+		-webkit-mask-size: var(--sprite-size);
+		-webkit-mask-position: var(--icon-pos);
+		-webkit-mask-repeat: no-repeat;
+		mask-image: var(--mask-sprite);
+		mask-size: var(--sprite-size);
+		mask-position: var(--icon-pos);
+		mask-repeat: no-repeat;
 		opacity: 0.9;
 	}
 	.mineral-toolbar {

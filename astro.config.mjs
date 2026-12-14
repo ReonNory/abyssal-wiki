@@ -4,6 +4,7 @@ import mdx from '@astrojs/mdx';
 import starlight from '@astrojs/starlight';
 import { MINERAL_CATEGORIES } from './src/data/mineral-categories.js';
 import sidebarHant from './src/data/sidebar-labels.json';
+import { SPRITE_SIZE, spritePos } from './src/utils/sprite.js';
 
 // 侧边栏的中文 label -> 各语言（scripts/build-sidebar-labels.py 生成，优先取游戏官方译名）。
 // Starlight 的 sidebar 只支持逐条写 translations，这里在定义完数组后统一套一层。
@@ -49,27 +50,27 @@ const SITE_JSONLD = JSON.stringify({
 });
 
 // ─────────────────────────────────────────────────────────────
-// 字体分片（2026-12-14）：不再给所有语言共用一份简体中文字体。
+// 字体分片（2026-12-15：中文/繁体/日文页改为按页分片）
 // 文件由 scripts/build-fonts.ps1 生成，字符集由 scripts/gen-font-shards.py 从 dist 收集。
-// unicode-range 让浏览器只下载页面真正用到的分片：
+// 固定分片（每页共用，这里全局声明）：
 //   - Nav（11 个汉字 / 3 个谚文）：语言选择器 + 页脚署名，每页都要（几 KB）
-//   - Han：中文 / 繁体 / 日文页面用到的汉字 + 假名（大）
 //   - Hangul：韩文页面的谚文（中）
 //   - Latin：ASCII / 拉丁扩展 / 西里尔 / 标点符号，每页都要（小）
-// 声明顺序 = 匹配优先级：Nav 分片必须排在 Han / Hangul 之前，
-// 它的码位落在后两者范围里（后两者的子集已把这些字排除）。
+// 按页分片（zh-CN / zh-Hant / ja / 404 每页一个 Regular + Bold）：
+//   不再全局声明 Han 大分片（原先中文页每页要下 565 KB Regular + 582 KB Bold），
+//   改由 src/components/Head.astro 按当前路由从 src/data/page-fonts.json 取该页的
+//   unicode-range 注入 @font-face（字符集 = 该页文字 + JS 动态 CJK 字符）。
+// 声明顺序 = 匹配优先级：Nav 分片排在 Latin 之前，它的码位落在后者范围里
+// （后者的子集已把这些字排除）。
 // 韩文分片用独立家族名：不同家族按字体栈顺序回退，比同家族里叠多个 unicode-range 更可靠。
 // 实测 Chrome 同家族时会把「한국어」拉去下载 102 KB 的谚文大分片，换成独立家族后就只下 1.8 KB 的 Nav 分片。
 const FONT_SHARDS = [
 	{ family: 'Source Han Serif CN', name: 'SourceHanSerifCN-Nav', range: 'U+58EC,U+591C,U+4E2D,U+4F53,U+6587,U+7B80,U+7E41,U+8A9E,U+9AD4,U+65E5,U+672C' },
 	{ family: 'Source Han Serif KR Nav', name: 'SourceHanSerifKR-Nav', range: 'U+D55C,U+AD6D,U+C5B4' },
-	{
-		family: 'Source Han Serif CN',
-		name: 'SourceHanSerifCN-Han',
-		range: 'U+3040-30FF,U+31F0-31FF,U+3400-4DBF,U+4E00-4E2C,U+4E2E-4F52,U+4F54-58EB,U+58ED-591B,U+591D-6586,U+6588-65E4,U+65E6-672B,U+672D-7B7F,U+7B81-7E40,U+7E42-8A9D,U+8A9F-9AD3,U+9AD5-9FFF,U+F900-FAFF',
-	},
 	// 排除「한」(D55C)、「어」(C5B4)、「국」(AD6D)：这三个由 KR-Nav 分片负责
-	{ family: 'Source Han Serif KR', name: 'SourceHanSerifKR-Hangul', range: 'U+AC00-C5B3,U+C5B5-AD6C,U+AD6E-D55B,U+D55D-D7A3' },
+	// （2026-12-15 修正：原区间写倒了——U+C5B5-AD6C 是倒序无效区间，
+	//  U+AC00-C5B3 反而把 국/어 包了进去。现在按码位升序严格挖掉这三个字）
+	{ family: 'Source Han Serif KR', name: 'SourceHanSerifKR-Hangul', range: 'U+AC00-AD6C,U+AD6E-C5B3,U+C5B5-D55B,U+D55D-D7A3' },
 	{
 		family: 'Source Han Serif CN',
 		name: 'SourceHanSerifCN-Latin',
@@ -84,25 +85,29 @@ const FONT_CSS = FONT_SHARDS.flatMap((s) =>
 ).join('\n');
 
 // 侧边栏的图标：Starlight 的侧边栏项不支持插图，只能按 href 后缀匹配加 ::after。
-// URL 必须带上 base 前缀，所以在这里拼 CSS。
-// 矿物 11 个大类来自 MINERAL_CATEGORIES；矿石异象和遗物是两个单独条目，
-// 图标素材同样是游戏 UIMisc/Texture 里解的（见 scripts/extract-ui-icon.py）。
+// 2026-12-15：这些单色剪影图标（11 个矿物分类 + microscope/oddities/relic/document/world/awareness）
+// 合成一张雪碧图 public/icons/ui-sprite.png（scripts/build-icon-sprite.py 生成），
+// 用百分比定位（mask-size = 列数×100% 行数×100%，mask-position = 列/(列数-1)、行/(行数-1)），
+// 每页从 16~17 个图标请求变成 1 个。位置数据在 src/data/ui-sprite.json。
+const SPRITE_URL = `${SITE_BASE || ''}/icons/ui-sprite.png`;
+const spriteMask = (name) => `url("${SPRITE_URL}") ${spritePos(name)} / ${SPRITE_SIZE} no-repeat`;
+
 const SIDEBAR_ICONS = [
 	...MINERAL_CATEGORIES.map((c) => ({
 		href: `/minerals/${c.slug}`,
-		icon: `/icons/minerals/${c.slug}.png`,
+		icon: `minerals/${c.slug}`,
 	})),
 	// 珠宝匠常识下面两节用同一个显微镜图标（游戏图鉴里这本书就是这么标的）
-	{ href: '/lapidary/mineral', icon: '/icons/microscope.png' },
-	{ href: '/lapidary/other', icon: '/icons/microscope.png' },
-	{ href: '/anomalies', icon: '/icons/oddities.png' },
-	{ href: '/relics', icon: '/icons/relic.png' },
+	{ href: '/lapidary/mineral', icon: 'microscope' },
+	{ href: '/lapidary/other', icon: 'microscope' },
+	{ href: '/anomalies', icon: 'oddities' },
+	{ href: '/relics', icon: 'relic' },
 	// 石碑三座与「刻面加工」的图标不放侧边栏了（2026-12-14 用户反馈）：
 	// 那几张是细线稿，缩到 13px 后糊成一片，看不清。页面标题上那枚大的保留。
 ];
 
 const SIDEBAR_ICON_CSS = SIDEBAR_ICONS.map(({ href, icon }) => {
-	const url = `${SITE_BASE || ''}${icon}`;
+	const mask = spriteMask(icon);
 	// 用 mask + currentColor 而不是直接把 PNG 当背景：
 	// 侧边栏选中项背景会变成米黄、文字转深色，白色图会看不见（用户 2026-12-14 指出）。
 	// 这样做图标颜色始终跟文字一致，选中/悬停都自动跟着变。
@@ -111,26 +116,28 @@ const SIDEBAR_ICON_CSS = SIDEBAR_ICONS.map(({ href, icon }) => {
 		`content:"";display:inline-block;width:13px;height:13px;` +
 		`margin-inline-start:.45em;vertical-align:-2px;opacity:.8;` +
 		`background-color:currentColor;` +
-		`-webkit-mask:url("${url}") center / contain no-repeat;` +
-		`mask:url("${url}") center / contain no-repeat}`
+		`-webkit-mask:${mask};mask:${mask}}`
 	);
 }).join('\n') +
 	// 选中项（当前页）背景是米黄、文字是 --sl-color-text-invert，
 	// 光靠 currentColor 在这条链接上不稳定（图标会和背景糊在一起），这里显式钉死。
 	'\nnav a[aria-current="page"]::after{background-color:var(--sl-color-text-invert);opacity:1}';
 
-// 站点标题与首页大标题旁的图标（同样需要 base 前缀，用 CSS 变量传给 custom.css）
-const ICON_VARS_CSS = `:root{--icon-document:url("${SITE_BASE || ''}/icons/document.png");` +
-	`--icon-codex:url("${SITE_BASE || ''}/icons/codex.png");` +
-	`--icon-world:url("${SITE_BASE || ''}/icons/world.png");}`;
+// 站点标题 / 语言选择器 / 首页觉知按钮的图标（雪碧图位置变量，传给 custom.css 和 ShelfHome）
+const ICON_VARS_CSS = `:root{--mask-sprite:url("${SPRITE_URL}");` +
+	`--sprite-size:${SPRITE_SIZE};` +
+	`--sprite-pos-document:${spritePos('document')};` +
+	`--sprite-pos-world:${spritePos('world')};` +
+	`--sprite-pos-awareness:${spritePos('awareness')};` +
+	`--icon-codex:url("${SITE_BASE || ''}/icons/codex.png");}`;
 
 // 首页书架的背景图。CSS 里手写 url('/xxx') 不会自动带 base 前缀（线上会 404），
 // 所以在这里统一拼好，组件通过 var(--bg-*) 引用。
 const BG_VARS_CSS =
 	`:root{--bg-wallpaper:url("${SITE_BASE || ''}/bg/wallpaper.webp");` +
 	`--bg-shelfwood:url("${SITE_BASE || ''}/books/shelf-wood.jpg");` +
-	// 全站背景魔法阵（除首页）：从石碑界面提取的 T_Rune_01
-	`--bg-rune:url("${SITE_BASE || ''}/icons/steles/rune-circle.png");}`;
+	// 全站背景魔法阵（除首页）：从石碑界面提取的 T_Rune_01（12-15 转 webp 384，158→57 KB）
+	`--bg-rune:url("${SITE_BASE || ''}/icons/steles/rune-circle.webp");}`;
 
 export default defineConfig({
 	...(SITE_URL ? { site: SITE_URL } : {}),
@@ -169,6 +176,8 @@ export default defineConfig({
 			// Starlight 的 social 配置只认内置图标名、没有 steam，所以那套配置不用了。
 			// 覆盖页脚：加一行「数据对应游戏版本」标注（见 src/components/Footer.astro）
 			components: {
+				// 覆盖 Head：按当前路由注入「按页字体分片」的 @font-face（2026-12-15）
+				Head: './src/components/Head.astro',
 				Footer: './src/components/Footer.astro',
 				SocialIcons: './src/components/SocialIcons.astro',
 				// 站点固定深色主题，主题切换器没有意义，覆盖成空组件（见该文件注释）

@@ -94,19 +94,24 @@ git push -u origin main
 
 ## 字体
 
-站点用**思源宋体（Source Han Serif）**，和游戏内一致。字体已经子集化并自托管在 `public/fonts/`，两个字重共约 500 KB（源文件约 22 MB）。
+站点用**思源宋体（Source Han Serif）**，和游戏内一致。字体已经子集化并自托管在 `public/fonts/`（源文件约 22 MB）。
 
+- 固定分片 `SourceHanSerifCN-Nav/Latin`、`SourceHanSerifKR-Hangul/Nav` 在所有页面的 `head` 里全局声明（`astro.config.mjs` 的 `FONT_SHARDS`）
+- 中文 / 繁体 / 日文页面按页分片：每页一份 `public/fonts/pages/<id>-Regular.woff2` + `-Bold.woff2`（185 页 + 404，共 370 个文件、约 44 MB）。页面只下载自己那两份，`src/components/Head.astro` 按路由从 `src/data/page-fonts.json` 注入 `@font-face` 与 `unicode-range`。全站 Han 大分片（`SourceHanSerifCN-Han-*.woff2`）只作兜底/dev 用
 - 字体授权：SIL Open Font License 1.1，可自由使用与再分发
 - 等宽场景（代码块）不走宋体，另配了 fallback 链
-- `@font-face` 在 `astro.config.mjs` 的 `head` 里注入，这样字体 URL 能带上 GitHub Pages 的 `base` 前缀
 
-**要注意的一点**：子集只包含当前页面和数据里出现过的字符（约 940 个汉字）。以后新增内容如果出现没收录的汉字，那些字会回退到系统宋体，和正文不一致。补的方法是重跑一次：
+**要注意的一点**：每页的字符集只包含构建时该页出现的汉字（含属性文字、内联脚本）和 `dist` 下 JS 里的 CJK 字符（搜索弹窗等）。以后新增页面或内容出现没收录的汉字 / 新页面还没生成字体分片时，会回退到系统宋体或全站 Han 兜底分片。补的方法是先构建、再重跑一次字体流程、再构建：
 
 ```bash
-pwsh -File scripts/build-fonts.ps1
+npx astro build
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-fonts.ps1
+npx astro build
 ```
 
-需要 Python 3 + `fonttools` + `brotli`（`python -m pip install fonttools brotli`）。源字体 `.otf` 放在 `.tools/fonts/`（不进仓库），丢了重新从 [source-han-serif](https://github.com/adobe-fonts/source-han-serif) 下载 `SubsetOTF/CN/` 下的 Regular 和 Bold 即可。
+`build-fonts.ps1` 会调用 `gen-font-shards.py`（生成每页字符集与 `src/data/page-fonts.json`）和 `build-font-pages.py`（子集化，带缓存，只重做字符集变了的页）。检查用 `python scripts/check-font-coverage.py`（缺字必须为 0）。
+
+需要 Python 3 + `fonttools` + `brotli`（`python -m pip install fonttools brotli`）。源字体 `.otf` 放在 `.tools/fonts/`（不进仓库），丢了重新从 [source-han-serif](https://github.com/adobe-fonts/source-han-serif) 下载 `SubsetOTF/CN/` 下的 Regular 和 Bold 即可。脚本 `build-fonts.ps1` 必须保留 **UTF-8 BOM**（Windows PowerShell 5.1 读无 BOM 的 UTF-8 中文注释会解析失败）。
 
 ## 两个容易踩的地方
 

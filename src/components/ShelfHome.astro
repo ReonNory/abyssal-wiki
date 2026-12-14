@@ -304,9 +304,8 @@ const PAINTINGS = [
 						decoding="async" />
 					<img
 						class="painting painting-twisted"
-						src={`${BASE}/paintings/${p.slug}-twisted.webp`}
+						data-src={`${BASE}/paintings/${p.slug}-twisted.webp`}
 						alt=""
-						loading="lazy"
 						decoding="async" />
 				</figure>
 			))}
@@ -326,10 +325,7 @@ const PAINTINGS = [
 		aria-label={awarenessLabel}
 		title={awarenessLabel}
 	>
-		<span
-			class="awareness-eye"
-			aria-hidden="true"
-			style={`--eye:url('${BASE}/icons/awareness.png')`}></span>
+		<span class="awareness-eye" aria-hidden="true"></span>
 		<span class="awareness-track" aria-hidden="true">
 			<span class="awareness-fill"></span>
 		</span>
@@ -547,8 +543,14 @@ const PAINTINGS = [
 		flex: none;
 		color: #e6d5bc;
 		background-color: currentColor;
-		-webkit-mask: var(--eye) center / contain no-repeat;
-		mask: var(--eye) center / contain no-repeat;
+		-webkit-mask-image: var(--mask-sprite);
+		-webkit-mask-size: var(--sprite-size);
+		-webkit-mask-position: var(--sprite-pos-awareness);
+		-webkit-mask-repeat: no-repeat;
+		mask-image: var(--mask-sprite);
+		mask-size: var(--sprite-size);
+		mask-position: var(--sprite-pos-awareness);
+		mask-repeat: no-repeat;
 		transition: color 0.3s ease;
 	}
 	.awareness-track {
@@ -808,6 +810,15 @@ const PAINTINGS = [
 		awarenessBtn.addEventListener('click', () => {
 			const on = shelfRoot.classList.toggle('is-polluted');
 			awarenessBtn.setAttribute('aria-pressed', String(on));
+			// 扭曲版画作默认全透明、不在首屏加载（4 张约 640 KB）；第一次切到高觉知时才加载
+			if (on) {
+				shelfRoot
+					.querySelectorAll<HTMLImageElement>('img.painting-twisted[data-src]')
+					.forEach((img) => {
+						img.src = img.dataset.src ?? '';
+						img.removeAttribute('data-src');
+					});
+			}
 		});
 	}
 </script>

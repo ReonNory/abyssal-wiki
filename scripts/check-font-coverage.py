@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""检查构建产物里的可见字符是否被字体分片覆盖（2026-12-14 改成分片方案）。
+"""检查构建产物里的文字是否被字体分片覆盖，并估算每页会加载的字体大小。
 
-字体分片由 scripts/build-fonts.ps1 生成，方案与 unicode-range 见 astro.config.mjs 的 FONT_SHARDS。
-本脚本做两件事：
-  1. 把所有 woff2 的 cmap 并起来，对照 dist 里每种语言页面的真实可见文字，报告缺字；
-  2. 按页面语言估算会加载哪些字体分片、合计多少 KB（unused 分片不该出现）。
+2026-12-15 改为按页分片方案：每个中文/繁体/日文页面在 HTML 的 head 里内联自己的
+@font-face（src/data/page-fonts.json -> public/fonts/pages/<id>-*.woff2），固定分片
+（Nav / Latin / Hangul）在 astro.config.mjs 里全局声明。这里按页面 HTML 里实际出现的
+@font-face 来算：页面可见字符 + JS 里的 CJK 字符（搜索弹窗等）会命中哪些分片、合计多少 KB。
 
 用法：python scripts/check-font-coverage.py        # 构建后跑
 """
@@ -17,14 +17,15 @@ from fontTools.ttLib import TTFont
 sys.stdout.reconfigure(encoding="utf-8")
 
 DIST = pathlib.Path(r"F:\wiki\dist")
-FONTS = pathlib.Path(r"F:\wiki\public\fonts")
 LANG_DIRS = ["en", "zh-Hant", "ja", "ko", "de", "fr", "es", "ru", "pt-BR"]
+HAN_LANGS = {"zh-CN", "zh-Hant", "ja"}
 
 TAG = re.compile(r"<[^>]+>")
 DROP = re.compile(r"<(script|style)\b.*?</\1>", re.S | re.I)
 COMMENT = re.compile(r"<!--.*?-->", re.S)
+HAN_CHAR = re.compile(r"[\u3040-\u30ff\u31f0-\u31ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 FACE = re.compile(
-    r"@font-face\{font-family:'([^']+)';src:url\('([^']+)'\).*?unicode-range:([^}]+)\}"
+    r"@font-face\{font-family:'([^']+)';src:url\('([^']+)'\)[^}]*?font-weight:(\d+)[^}]*?unicode-range:([^}]+)\}"
 )
 
 
@@ -50,64 +51,99 @@ def parse_ranges(spec):
 
 
 def main():
-    # 1) 所有分片的 cmap 并集
-    cmap = set()
-    files = sorted(FONTS.glob("*.woff2"))
-    for p in files:
-        cmap |= set(TTFont(p).getBestCmap().keys())
+    # JS 动态生成的 CJK 字符（ui-core.js 的搜索弹窗等）
+    js_han = set()
+    for p in DIST.rglob("*.js"):
+        js_han |= set(HAN_CHAR.findall(p.read_text(encoding="utf-8", errors="ignore")))
 
-    chars_by_lang = collections.defaultdict(collections.Counter)
+    cmap_cache = {}
+    def cmap_of(path):
+        if path not in cmap_cache:
+            cmap_cache[path] = set(TTFont(path).getBestCmap().keys())
+        return cmap_cache[path]
+
+    sizes = {p.relative_to(DIST / "fonts").as_posix(): p.stat().st_size
+             for p in (DIST / "fonts").rglob("*.woff2")}
+
+    def font_rel(url):
+        """@font-face 的 URL -> dist/fonts 下的相对路径。"""
+        if "/fonts/" in url:
+            return url.split("/fonts/", 1)[1]
+        return url.rsplit("/", 1)[-1]
+
+    missing = collections.Counter()
+    missing_pages = collections.Counter()
+    stats = collections.defaultdict(list)
+
     pages = 0
     for p in DIST.rglob("*.html"):
         rel = p.relative_to(DIST)
         lang = rel.parts[0] if rel.parts and rel.parts[0] in LANG_DIRS else "zh-CN"
-        chars_by_lang[lang].update(visible_text(p.read_text(encoding="utf-8", errors="ignore")))
+        if rel.name == "google7f57e4d52e141ce2.html":
+            continue
+        html = p.read_text(encoding="utf-8", errors="ignore")
+        text = visible_text(html)
+        chars = {c for c in text if c.isprintable()}
+        if lang in HAN_LANGS:
+            chars |= js_han
+        faces = []
+        families = []
+        for m in FACE.finditer(html):
+            _fam, url, weight, ranges = m.groups()
+            family = _fam
+            name = font_rel(url)
+            faces.append((family, name, int(weight), parse_ranges(ranges)))
+            if family not in families:
+                families.append(family)
+        if not faces:
+            print(f"警告：{rel} 没有 @font-face")
+            continue
+
+        # 按字体栈顺序模拟（--sl-font: CN -> KR Nav -> KR），
+        # 每个字符在每个字重下由第一个覆盖它的 family 提供（不继续 fallback 下载后面的分片）。
+        hit = set()
+        for ch in chars:
+            o = ord(ch)
+            for weight in (400, 700):
+                for family in families:
+                    name = next(
+                        (n for f, n, w, ranges in faces
+                         if f == family and w == weight and any(a <= o <= b for a, b in ranges)),
+                        None,
+                    )
+                    if name:
+                        hit.add(name)
+                        break
+        kb = sum(sizes.get(n, 0) for n in hit) / 1024
+        stats[lang].append((kb, str(rel), sorted(hit)))
         pages += 1
 
-    all_chars = collections.Counter()
-    for c in chars_by_lang.values():
-        all_chars.update(c)
+        covered = set()
+        for _f, name, _w, _ranges in faces:
+            fp = DIST / "fonts" / name
+            if fp.exists():
+                covered |= cmap_of(fp)
+        for ch in chars:
+            if ord(ch) not in covered and ch not in "　\u3000\u200b\ufeff" and not ch.isspace():
+                missing[ch] += 1
+                missing_pages[str(rel)] += 1
 
-    ignore = set("　\u3000\u200b\ufeff")
-    missing = {c: n for c, n in all_chars.items()
-               if ord(c) not in cmap and c not in ignore and not c.isspace()}
-
-    print(f"扫描 {pages} 个 HTML，可见字符 {len(all_chars)}（去重）")
-    print(f"字体分片 {len(files)} 个，cmap 并集 {len(cmap)} 字")
+    print(f"扫描 {pages} 个 HTML，{len(sizes)} 个 woff2 分片")
     print(f"缺字 {len(missing)} 个")
-    for c, n in sorted(missing.items(), key=lambda x: -x[1])[:120]:
+    for c, n in sorted(missing.items(), key=lambda x: -x[1])[:80]:
         print(f"  {c}  U+{ord(c):04X}  出现 {n} 次")
 
-    # 2) 每页会请求哪些分片（从生成的 HTML 里解析 @font-face，Regular 算一遍即可；
-    #    Bold 的规律相同，实际还会多下几个对应 Bold 分片）
-    sample = next(DIST.rglob("index.html"))
-    html = sample.read_text(encoding="utf-8", errors="ignore")
-    faces = []
-    for m in FACE.finditer(html):
-        _family, url, ranges = m.group(1), m.group(2), m.group(3)
-        name = url.rsplit("/", 1)[-1]
-        if "Regular" not in name:
-            continue
-        faces.append((name, parse_ranges(ranges)))
-    if not faces:
-        print("\n没能从 HTML 里解析到 @font-face（构建里没有 FONT_CSS？）")
-        return 1
-
-    sizes = {p.name: p.stat().st_size for p in files}
-    print("\n=== 每种语言页面的小分片（Regular）预期请求 ===")
+    print("\n=== 每页字体下载估算（Regular + Bold + 固定分片，按页面实际 @font-face 命中）===")
     for lang in ["zh-CN"] + LANG_DIRS:
-        used = []
-        seen = set()
-        for ch in chars_by_lang.get(lang, {}):
-            o = ord(ch)
-            for name, ranges in faces:
-                if any(a <= o <= b for a, b in ranges):
-                    if name not in seen:
-                        seen.add(name)
-                        used.append(name)
-                    break
-        kb = sum(sizes.get(n, 0) for n in used) / 1024
-        print(f"{lang:8s} {kb:7.1f} KB  " + " + ".join(used))
+        rows = stats.get(lang)
+        if not rows:
+            continue
+        vals = sorted(r[0] for r in rows)
+        med = vals[len(vals) // 2]
+        print(f"{lang:8s} 页面 {len(rows):3d}  中位 {med:6.1f} KB  最大 {vals[-1]:6.1f} KB  最小 {vals[0]:6.1f} KB")
+        if lang in ("zh-CN", "zh-Hant", "ja"):
+            for kb, rel, hit in sorted(rows)[:2]:
+                print(f"    {kb:6.1f} KB {rel}  <- {' + '.join(hit)}")
     return 1 if missing else 0
 
 

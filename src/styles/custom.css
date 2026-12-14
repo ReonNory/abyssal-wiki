@@ -153,8 +153,15 @@ button[data-open-modal] > kbd {
 	content: '';
 	display: inline-block;
 	background-color: currentColor;
-	-webkit-mask: var(--icon-document) center / contain no-repeat;
-	mask: var(--icon-document) center / contain no-repeat;
+	/* 图标在雪碧图里（astro.config.mjs 的 --sprite-pos-*，百分比定位） */
+	-webkit-mask-image: var(--mask-sprite);
+	-webkit-mask-size: var(--sprite-size);
+	-webkit-mask-position: var(--sprite-pos-document);
+	-webkit-mask-repeat: no-repeat;
+	mask-image: var(--mask-sprite);
+	mask-size: var(--sprite-size);
+	mask-position: var(--sprite-pos-document);
+	mask-repeat: no-repeat;
 }
 
 .site-title span::after {
@@ -192,8 +199,14 @@ starlight-lang-select .label-icon::after {
 	width: 1em;
 	height: 1em;
 	background-color: currentColor;
-	-webkit-mask: var(--icon-world) center / contain no-repeat;
-	mask: var(--icon-world) center / contain no-repeat;
+	-webkit-mask-image: var(--mask-sprite);
+	-webkit-mask-size: var(--sprite-size);
+	-webkit-mask-position: var(--sprite-pos-world);
+	-webkit-mask-repeat: no-repeat;
+	mask-image: var(--mask-sprite);
+	mask-size: var(--sprite-size);
+	mask-position: var(--sprite-pos-world);
+	mask-repeat: no-repeat;
 }
 
 /* 搜索结果的子结果标题默认和页面标题重复（「矿物 / 矿物 / 摘要」），

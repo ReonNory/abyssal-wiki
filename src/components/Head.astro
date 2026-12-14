@@ -1,0 +1,70 @@
+---
+// 覆盖 Starlight 的 Head：原样渲染 starlightRoute.head，再按当前页面路由注入
+// 「按页字体分片」的 @font-face（2026-12-15）。
+//
+// 背景：原先所有中文/繁体/日文页面共用 SourceHanSerifCN-Han-Regular/Bold 两个大分片
+// （565 KB + 582 KB），所有汉字都在同一个 unicode-range 里，浏览器每页都要下载两整份。
+// 现在 gen-font-shards.py 给每页生成自己的字符集（该页文字 + JS 动态 CJK 字），
+// 写进 src/data/page-fonts.json；这里按路由取出 <id> 和 unicode-range 注入，
+// 页面就只下载自己那两份（约 1/5 大小）。固定分片（Nav / Latin / Hangul）仍在
+// astro.config.mjs 里全局声明。
+import pageFonts from '../data/page-fonts.json';
+
+const { head } = Astro.locals.starlightRoute;
+
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const pathname = Astro.url.pathname;
+const noBase = BASE && pathname.startsWith(BASE) ? pathname.slice(BASE.length) : pathname;
+let route = noBase || '/';
+if (!route.startsWith('/')) route = '/' + route;
+if (!route.endsWith('/') && !route.endsWith('.html')) route += '/';
+
+const entry = (pageFonts as Record<string, { id: string; range: string }>)[route];
+
+function face(file: string, weight: number, range: string) {
+	return (
+		`@font-face{font-family:'Source Han Serif CN';` +
+		`src:url('${BASE}/fonts/${file}') format('woff2');` +
+		`font-weight:${weight};font-style:normal;font-display:swap;` +
+		`unicode-range:${range}}`
+	);
+}
+
+// 全站 Han 大分片（兜底）：新页面还没跑字体脚本、或 404 等没命中映射的页面用。
+// 字符集与 astro.config.mjs 旧版 FONT_SHARDS 的 Han 分片一致（排除 Nav 的 11 个字）。
+const FULL_HAN_RANGE =
+	'U+3040-30FF,U+31F0-31FF,U+3400-4DBF,U+4E00-4E2C,U+4E2E-4F52,U+4F54-58EB,U+58ED-591B,U+591D-6586,U+6588-65E4,U+65E6-672B,U+672D-7B7F,U+7B81-7E40,U+7E42-8A9D,U+8A9F-9AD3,U+9AD5-9FFF,U+F900-FAFF';
+
+const HAN_LOCALES = new Set(['zh-CN', 'zh-Hant', 'zh-TW', 'ja']);
+const locale: string = Astro.locals.starlightRoute?.locale ?? 'zh-CN';
+
+let fontCss = '';
+let fontPreload = '';
+if (entry) {
+	fontCss = [
+		face(`pages/${entry.id}-Regular.woff2`, 400, entry.range),
+		face(`pages/${entry.id}-Bold.woff2`, 700, entry.range),
+	].join('\n');
+	fontPreload = `${BASE}/fonts/pages/${entry.id}-Regular.woff2`;
+} else if (HAN_LOCALES.has(locale)) {
+	fontCss = [
+		face('SourceHanSerifCN-Han-Regular.woff2', 400, FULL_HAN_RANGE),
+		face('SourceHanSerifCN-Han-Bold.woff2', 700, FULL_HAN_RANGE),
+	].join('\n');
+}
+---
+
+{head.map(({ tag: Tag, attrs, content }) => (
+	<Tag {...attrs} set:html={content} />
+))}
+
+{fontPreload && (
+	<link
+		rel="preload"
+		href={fontPreload}
+		as="font"
+		type="font/woff2"
+		crossorigin="anonymous"
+	/>
+)}
+{fontCss && <style is:inline set:html={fontCss} />}

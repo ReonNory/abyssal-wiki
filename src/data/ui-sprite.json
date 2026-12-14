@@ -1,0 +1,75 @@
+{
+ "cols": 6,
+ "rows": 3,
+ "cell": 96,
+ "icons": {
+  "minerals/anomalous": {
+   "col": 0,
+   "row": 0
+  },
+  "minerals/base-metal": {
+   "col": 1,
+   "row": 0
+  },
+  "minerals/corundum": {
+   "col": 2,
+   "row": 0
+  },
+  "minerals/diamond": {
+   "col": 3,
+   "row": 0
+  },
+  "minerals/jade-like": {
+   "col": 4,
+   "row": 0
+  },
+  "minerals/noble-metal": {
+   "col": 5,
+   "row": 0
+  },
+  "minerals/organic": {
+   "col": 0,
+   "row": 1
+  },
+  "minerals/precious-gems": {
+   "col": 1,
+   "row": 1
+  },
+  "minerals/quartz": {
+   "col": 2,
+   "row": 1
+  },
+  "minerals/rock": {
+   "col": 3,
+   "row": 1
+  },
+  "minerals/waste": {
+   "col": 4,
+   "row": 1
+  },
+  "microscope": {
+   "col": 5,
+   "row": 1
+  },
+  "oddities": {
+   "col": 0,
+   "row": 2
+  },
+  "relic": {
+   "col": 1,
+   "row": 2
+  },
+  "document": {
+   "col": 2,
+   "row": 2
+  },
+  "world": {
+   "col": 3,
+   "row": 2
+  },
+  "awareness": {
+   "col": 4,
+   "row": 2
+  }
+ }
+}

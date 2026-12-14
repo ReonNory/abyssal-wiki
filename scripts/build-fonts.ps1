@@ -58,5 +58,9 @@ foreach ($j in $jobs) {
 	Write-Host ("  {0,-36} {1,8} KB" -f $j.out, $kb)
 }
 
+# 3) 按页分片（zh-CN / zh-Hant / ja 每页一个 Regular + Bold；2026-12-15 加）
+& $py (Join-Path $root 'scripts\build-font-pages.py')
+if ($LASTEXITCODE -ne 0) { throw '按页分片子集化失败' }
+
 Write-Host ''
 Write-Host '完成。重新构建后生效。'
