@@ -298,6 +298,11 @@ const gradeValues = [
 		align-items: center;
 		margin-block: 1rem;
 	}
+	/* Starlight 会给「非第一个块」加 margin-top: 16px，第二个筛选框会被顶下去（记忆坑 #9）。
+	   toolbar 里的间距由 gap 统一管，子元素一律清掉外边距 */
+	.mineral-toolbar > * {
+		margin-block: 0;
+	}
 	.mineral-toolbar select {
 		padding: 0.45rem 0.7rem;
 		border: 1px solid var(--sl-color-gray-5);
