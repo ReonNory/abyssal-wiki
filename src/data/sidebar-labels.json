@@ -61,6 +61,17 @@
   "ru": "Поставщик клуба",
   "zh-Hant": "俱樂部供貨人"
  },
+ "催化石碑": {
+  "de": "Katalysestele",
+  "en": "Catalyst Stele",
+  "es": "Monolito catalizador",
+  "fr": "Stèle de catalyse",
+  "ja": "触媒の石碑",
+  "ko": "촉매 비석",
+  "pt-BR": "Estela Catalisadora",
+  "ru": "Каталитическая стела",
+  "zh-Hant": "催化石碑"
+ },
  "其他客人": {
   "de": "Weitere Gäste",
   "en": "Other guests",
@@ -137,6 +148,17 @@
   "pt-BR": "Comerciante de Minério Bruto",
   "ru": "Торговец рудой",
   "zh-Hant": "原礦商人"
+ },
+ "合一石碑": {
+  "de": "Einheitsstele",
+  "en": "Unity Stele",
+  "es": "Monolito de la Unidad",
+  "fr": "Stèle d’unité",
+  "ja": "合一の石碑",
+  "ko": "합일 비석",
+  "pt-BR": "Estela da União",
+  "ru": "Стела единения",
+  "zh-Hant": "合一石碑"
  },
  "大图书馆颜料师": {
   "de": "Pigmentmacher der Großen Bibliothek",
@@ -405,6 +427,17 @@
   "ru": "Биологическая ткань",
   "zh-Hant": "生體組織"
  },
+ "石碑": {
+  "de": "Stele",
+  "en": "Stele",
+  "es": "Monolito",
+  "fr": "Stèle",
+  "ja": "石碑",
+  "ko": "비석",
+  "pt-BR": "Estela",
+  "ru": "Стела",
+  "zh-Hant": "石碑"
+ },
  "矿工代表": {
   "de": "Bergmannsvertreter",
   "en": "Miners' Delegate",
@@ -586,6 +619,17 @@
   "pt-BR": "Metais Preciosos",
   "ru": "Благородные металлы",
   "zh-Hant": "貴金屬"
+ },
+ "辐光石碑": {
+  "de": "Strahlenstele",
+  "en": "Radiant Stele",
+  "es": "Monolito de radiancia",
+  "fr": "Stèle de Radiance",
+  "ja": "輻光の石碑",
+  "ko": "광휘 비석",
+  "pt-BR": "Estela Radiante",
+  "ru": "Стела сияния",
+  "zh-Hant": "輻光石碑"
  },
  "通气管样本中间人": {
   "de": "Probenhändler des Schnorchelprojekts",

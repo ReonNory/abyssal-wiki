@@ -1,0 +1,28 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { STELE_TITLES, STELE_PENDING, type LocaleKey } from '../i18n/stele';
+
+interface Props {
+	locale: LocaleKey;
+	slug: string;
+}
+const { locale, slug } = Astro.props;
+const title = STELE_TITLES[locale]?.[slug];
+if (!title) throw new Error(`Unknown stele page: ${slug}`);
+
+// 内容还没整理，先只渲染标题和一句占位
+const pending = STELE_PENDING[locale];
+---
+
+<StarlightPage frontmatter={{ title }}>
+	<div class="stele-page">
+		<p class="pending">{pending}</p>
+	</div>
+</StarlightPage>
+
+<style>
+	.pending {
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+	}
+</style>

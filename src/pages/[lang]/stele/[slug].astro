@@ -1,0 +1,16 @@
+---
+import StelePage from '../../../components/StelePage.astro';
+import type { LocaleKey } from '../../../i18n/stele';
+
+export function getStaticPaths() {
+	// 语言数组与 slug 都写在函数内：Astro 不允许 getStaticPaths 引用 frontmatter 顶层的常量
+	const langs = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+	const slugs = ['unity', 'catalyst', 'radiant'];
+	return langs.flatMap((lang) => slugs.map((slug) => ({ params: { lang, slug } })));
+}
+
+const lang = Astro.params.lang as LocaleKey;
+const slug = Astro.params.slug as string;
+---
+
+<StelePage locale={lang} slug={slug} />

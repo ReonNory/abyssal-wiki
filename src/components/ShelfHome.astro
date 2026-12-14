@@ -20,12 +20,14 @@ interface Shape {
 }
 
 // 书的高度/厚度与语言无关，顺序和名字都跟侧边栏的顶层分类对齐。
-// 侧边栏顶层是：珠宝匠常识 / 矿物 / 异物 / 货源 / 刻面加工 / 成就 / 更新日志
-// （其中前四个是折叠组，书脊点过去落在组里的第一个页面）
+// 侧边栏顶层是：珠宝匠常识 / 矿物 / 异物 / 石碑 / 货源 / 刻面加工 / 成就 / 更新日志
+// （其中前五个是折叠组，书脊点过去落在组里的第一个页面）
 const SHAPES: Shape[] = [
 	{ key: 'lore', href: '/lapidary/mineral', h: 246, w: 58, spine: 'spine-c', dark: 0.3 },
 	{ key: 'minerals', href: '/minerals', h: 228, w: 52, spine: 'spine-d', dark: 0.3 },
 	{ key: 'oddities', href: '/anomalies', h: 208, w: 46, spine: 'spine-b', dark: 0.3 },
+	// 石碑：书脊用 spine-a（蓝色布面、无字），跟异物的 spine-b、货源的 spine-e 都不撞
+	{ key: 'stele', href: '/stele/unity', h: 214, w: 44, spine: 'spine-a', dark: 0.34 },
 	{ key: 'sources', href: '/merchants', h: 196, w: 54, spine: 'spine-e', dark: 0.3 },
 	{ key: 'faceting', href: '/faceting', h: 220, w: 48, spine: 'spine-f', dark: 0.26 },
 	{ key: 'achievements', href: '/achievements', h: 216, w: 42, spine: 'spine-c', dark: 0.23 },
@@ -42,6 +44,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: '珠宝匠常识',
 		minerals: '矿物',
 		oddities: '异物',
+		stele: '石碑',
 		sources: '货源',
 		faceting: '刻面加工',
 		achievements: '成就',
@@ -51,6 +54,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: "Lapidary's Lore",
 		minerals: 'Minerals',
 		oddities: 'Oddities',
+		stele: 'Stele',
 		sources: 'Sources',
 		faceting: 'Faceting',
 		achievements: 'Achievements',
@@ -60,6 +64,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: '珠寶匠常識',
 		minerals: '礦物',
 		oddities: '異物',
+		stele: '石碑',
 		sources: '貨源',
 		faceting: '刻面加工',
 		achievements: '成就',
@@ -69,6 +74,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: '宝石職人の基礎知識',
 		minerals: '鉱物',
 		oddities: '異物',
+		stele: '石碑',
 		sources: '仕入れ先',
 		faceting: '宝石カット',
 		achievements: '実績',
@@ -78,6 +84,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: '보석 세공사의 상식',
 		minerals: '광물',
 		oddities: '이물질',
+		stele: '비석',
 		sources: '공급처',
 		faceting: '패싯 가공',
 		achievements: '도전 과제',
@@ -87,6 +94,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: 'Grundwissen für Juweliere',
 		minerals: 'Mineralien',
 		oddities: 'Fremdkörper',
+		stele: 'Stele',
 		sources: 'Bezugsquellen',
 		faceting: 'Facettenschliff',
 		achievements: 'Erfolge',
@@ -96,6 +104,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: 'Savoirs du lapidaire',
 		minerals: 'Minéraux',
 		oddities: 'Corps étranger',
+		stele: 'Stèle',
 		sources: 'Approvisionnement',
 		faceting: 'Taille',
 		achievements: 'Succès',
@@ -105,6 +114,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: 'Nociones de lapidaria',
 		minerals: 'Minerales',
 		oddities: 'Objetos extraños',
+		stele: 'Monolito',
 		sources: 'Suministro',
 		faceting: 'Facetado',
 		achievements: 'Logros',
@@ -114,6 +124,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: 'Основы ремесла огранщика',
 		minerals: 'Минералы',
 		oddities: 'Инородный предмет',
+		stele: 'Стела',
 		sources: 'Поставка',
 		faceting: 'Огранка',
 		achievements: 'Достижения',
@@ -123,6 +134,7 @@ const LABELS: Record<string, Record<string, string>> = {
 		lore: 'Conhecimentos do Lapidário',
 		minerals: 'Minerais',
 		oddities: 'Estranhezas',
+		stele: 'Estela',
 		sources: 'Fornecimento',
 		faceting: 'Lapidação',
 		achievements: 'Conquistas',

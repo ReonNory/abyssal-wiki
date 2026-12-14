@@ -205,6 +205,15 @@ export default defineConfig({
 					],
 				},
 				{
+					label: '石碑',
+					collapsed: true,
+					items: [
+						{ label: '合一石碑', link: '/stele/unity' },
+						{ label: '催化石碑', link: '/stele/catalyst' },
+						{ label: '辐光石碑', link: '/stele/radiant' },
+					],
+				},
+				{
 					label: '货源',
 					translations: { en: 'Sources' },
 					items: [
