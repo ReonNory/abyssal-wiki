@@ -55,7 +55,9 @@
   "descZh": "这个仪器能检测矿石腐化的活性与腐化程度。",
   "locName": "/A7C38E0A4B846660E38144928F9C5E90",
   "locDesc": "/0CD634A94F65C1537337FFBEED7C9F55",
-  "price": 1000
+  "price": 1000,
+  "count": 1,
+  "license": "金执照"
  },
  {
   "id": "ProbeInspector",
@@ -156,7 +158,9 @@
   "descZh": "用于大范围破坏矿石的一次性工具，通常会将岩石连同宝石一起炸烂。",
   "locName": "/7BEBE6D345076B8840BEB0A13C5891FD",
   "locDesc": "/EF1357D84705E64816592A93890EB44E",
-  "price": 40
+  "price": 40,
+  "count": 3,
+  "license": "金执照"
  },
  {
   "id": "Compass",

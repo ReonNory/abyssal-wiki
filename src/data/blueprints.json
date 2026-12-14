@@ -4,7 +4,9 @@
   "zh": "制作图纸：刚玉锯条",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "锯条",
-  "price": 2200
+  "price": 2200,
+  "count": 1,
+  "license": "金执照"
  },
  {
   "id": "SawBlade",
@@ -154,7 +156,9 @@
   "zh": "制作图纸：炸药",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "炸药",
-  "price": 1000
+  "price": 1000,
+  "count": 1,
+  "license": "金执照"
  },
  {
   "id": "CorruptionBindingCore",
