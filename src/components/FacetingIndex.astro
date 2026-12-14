@@ -321,29 +321,47 @@ const TIER_COL: Record<string, string> = {
 			<>
 			<h3>{forge.concave.title}</h3>
 			<p class="dim small">{forge.concave.desc}</p>
-			<table class="forge-table">
+			<table class="forge-table concave-table">
 				<thead>
 					<tr>
 						<th class="center">{forge.cols.level}</th>
-						<th>{forge.cols.unlocks}</th>
+						<th>{forge.cols.licence}</th>
 						<th class="num">{forge.cols.coin}</th>
 						<th>{forge.cols.time}</th>
 						<th>{forge.cols.materials}</th>
+						<th>{forge.cols.unlocks}</th>
 					</tr>
 				</thead>
 				<tbody>
 					{(tracks.concave.entries as any[]).map((e: any) => (
 						<tr>
 							<td class="center">{e.level}</td>
-							<td>{cutsInConcave(e.level).join('、')}</td>
+							<td class="lic-cell">
+								{licOf(e.licence) ? (
+									<span
+										class="lic"
+										style={`--lic:${licOf(e.licence)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+									>
+										{licLabel(e.licence)}
+										<i class="lic-icon" aria-hidden="true" />
+									</span>
+								) : (
+									licLabel(e.licence) || forge.cols.none
+								)}
+								{e.inferred ? <span class="inferred">{forge.concave.inferred}</span> : null}
+							</td>
 							<td class="num">{e.millenniumCoin.toLocaleString('en-US')}</td>
 							<td>{durationLabel(e.duration)}</td>
-							<td class="mat-cell">{e.materials.map((m: any) => m.amount).join(' + ')}</td>
+							<td class="mat-cell">
+								{materialsText(e.materials)}
+								{e.inferred ? <span class="inferred">{forge.concave.inferred}</span> : null}
+							</td>
+							<td class="unlock-cell">{cutsInConcave(e.level).join('、')}</td>
 						</tr>
 					))}
 				</tbody>
 			</table>
-			<p class="dim small">{forge.concave.wheel}</p>
+			<p class="dim small">{forge.concave.note}</p>
 			</>
 			)}
 		</section>
@@ -664,6 +682,14 @@ const TIER_COL: Record<string, string> = {
 	.forge-table td:nth-child(5) { width: 15%; }
 	.forge-table th:nth-child(6),
 	.forge-table td:nth-child(6) { width: 30%; }
+	/* 凹面切割表：6 列且「材料」「解锁切法」都长，单独分列宽，材料允许折行 */
+	.concave-table th:nth-child(1), .concave-table td:nth-child(1) { width: 6%; }
+	.concave-table th:nth-child(2), .concave-table td:nth-child(2) { width: 17%; }
+	.concave-table th:nth-child(3), .concave-table td:nth-child(3) { width: 9%; }
+	.concave-table th:nth-child(4), .concave-table td:nth-child(4) { width: 11%; }
+	.concave-table th:nth-child(5), .concave-table td:nth-child(5) { width: 28%; }
+	.concave-table th:nth-child(6), .concave-table td:nth-child(6) { width: 29%; }
+	.concave-table .mat-cell { white-space: normal; }
 	.forge-table tbody tr:hover { background: var(--sl-color-gray-6); }
 	.forge-table .center, .forge-table th.center { text-align: center; }
 	.forge-table .num, .forge-table th.num { text-align: right; }
@@ -671,6 +697,7 @@ const TIER_COL: Record<string, string> = {
 	.unlock-cell { line-height: 1.7; color: var(--sl-color-gray-2); }
 	/* 执照列：文字不折行，按执照上色，图标跟在文字后面（剪影 + 同一颜色上色） */
 	.lic-cell { white-space: nowrap; }
+	.inferred { margin-inline-start: 0.3em; color: var(--sl-color-gray-3); font-size: 0.85em; }
 	.time-cell { white-space: nowrap; }
 	.lic {
 		display: inline-flex;

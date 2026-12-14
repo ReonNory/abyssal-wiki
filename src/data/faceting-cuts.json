@@ -1,6 +1,6 @@
 {
  "source": "游戏资产 ItemSystem/Items/Misc/FacetMethod/*.uasset + HouseUpgradeUnit_宝石刻面台.uasset",
- "note": "批次 = 第几批拓展切法解锁（批次 1 是开局自带的三种）；凹面切割是 1.0.6 新增的独立三级升级线，每级解锁 4 种切法。升级消耗的是千年币 + 刻面余料材料；材料只解出克数，种类除切法批次外未确认。",
+ "note": "批次 = 第几批拓展切法解锁（批次 1 是开局自带的三种）；凹面切割是 1.0.6 新增的独立三级升级线，每级解锁 4 种切法。升级消耗的是千年币 + 刻面余料材料；材料克数全部读自资产。凹面第 1 级执照/材料名来自 2026-12-15 用户截图，第 2、3 级（inferred）按同数值配置块与拓展切法批次 5、7 推断。",
  "upgradeUnit": {
   "locName": "/F0BE57014D9EEAC688EEAD9FBDAC3D9A",
   "names": {
@@ -227,14 +227,18 @@
     "entries": [
      {
       "level": 1,
+      "licence": "水晶执照",
+      "inferred": false,
       "millenniumCoin": 500,
       "duration": "1小时",
       "materials": [
        {
+        "item": "岩石",
         "grams": 2000,
         "amount": "2.0 kg"
        },
        {
+        "item": "贱金属",
         "grams": 200,
         "amount": "200 g"
        }
@@ -243,14 +247,18 @@
      },
      {
       "level": 2,
+      "licence": "蓝宝石执照",
+      "inferred": true,
       "millenniumCoin": 1900,
       "duration": "1小时30分钟",
       "materials": [
        {
+        "item": "贱金属",
         "grams": 800,
         "amount": "800 g"
        },
        {
+        "item": "贵金属",
         "grams": 100,
         "amount": "100 g"
        }
@@ -259,14 +267,18 @@
      },
      {
       "level": 3,
+      "licence": "钻石执照",
+      "inferred": true,
       "millenniumCoin": 4300,
       "duration": "3小时",
       "materials": [
        {
+        "item": "贵金属",
         "grams": 400,
         "amount": "400 g"
        },
        {
+        "item": "贵晶余料",
         "grams": 120,
         "amount": "120 g"
        }
