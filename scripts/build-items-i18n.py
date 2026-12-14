@@ -283,6 +283,9 @@ for fname in ('tools.json', 'indulgences.json', 'books.json', 'consumables.json'
             row['descs'] = ds
         elif it.get('descZh'):
             manual = desc_all(it['descZh'])
+            if not manual:
+                # 1.0.6：新消耗品的描述再试一次用中文原文反查 locres（官方九语言）
+                manual = from_zh(it['descZh'])
             row['descs'] = manual if manual else {L: (to_hant(it['descZh']) if L == 'zh-Hant' else it['descZh']) for L in LANGS}
         result[zh] = row
 

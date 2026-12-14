@@ -1,4 +1,52 @@
 {
+ "“灰水蛭”置换针": {
+  "descs": {
+   "de": "Entzieht nur Mineralien außerhalb der Diamant- und Korundgruppe Verderbnis. Zur Verwendung in den Messingstecher einsetzen.",
+   "en": "Extracts corruption only from minerals other than diamond and corundum. Load it into the Brass Piercer to use it.",
+   "es": "Solo extrae corrupción de minerales que no sean diamantes ni corindones. Cárgala en el perforador de latón para usarla.",
+   "fr": "Extrait la corruption des minéraux autres que le diamant et les corindons. À monter sur le perforateur en laiton.",
+   "ja": "ダイヤモンドと剛玉系以外の鉱物からのみ腐化を吸い出せる。真鍮の穿刺器に装着して使う。",
+   "ko": "다이아몬드 및 강옥 계열을 제외한 광물에서만 부패를 추출할 수 있습니다. 황동 천공기에 장착해 사용합니다.",
+   "pt-BR": "Só extrai corrupção de minerais que não sejam diamantes nem coríndons. Instale a agulha no Perfurador de Latão para usá-la.",
+   "ru": "Извлекает порчу только из минералов, не относящихся к алмазам или корундам. Для работы установите иглу в латунный прокалыватель.",
+   "zh-Hant": "只能抽取鑽石與剛玉類以外礦物的腐化。裝入黃銅穿刺器後即可使用。"
+  },
+  "names": {
+   "de": "„Grauer Egel“-Extraktionsnadel",
+   "en": "“Grey Leech” Extraction Needle",
+   "es": "Aguja extractora «Sanguijuela gris»",
+   "fr": "Aiguille d’extraction « Sangsue grise »",
+   "ja": "「灰ヒル」置換針",
+   "ko": "‘회색 거머리’ 치환침",
+   "pt-BR": "Agulha Extratora \"Sanguessuga Cinzenta\"",
+   "ru": "Вытяжная игла «Серая пиявка»",
+   "zh-Hant": "「灰水蛭」置換針"
+  }
+ },
+ "“白水蛭”置换针": {
+  "descs": {
+   "de": "Entzieht nur Mineralien der Diamant- und Korundgruppe Verderbnis. Zur Verwendung in den Messingstecher einsetzen.",
+   "en": "Extracts corruption only from diamond and corundum minerals. Load it into the Brass Piercer to use it.",
+   "es": "Solo extrae corrupción de diamantes y corindones. Cárgala en el perforador de latón para usarla.",
+   "fr": "Extrait la corruption uniquement du diamant et des corindons. À monter sur le perforateur en laiton.",
+   "ja": "ダイヤモンドと剛玉系の鉱物からのみ腐化を吸い出せる。真鍮の穿刺器に装着して使う。",
+   "ko": "다이아몬드와 강옥 계열 광물에서만 부패를 추출할 수 있습니다. 황동 천공기에 장착해 사용합니다.",
+   "pt-BR": "Só extrai corrupção de diamantes e coríndons. Instale a agulha no Perfurador de Latão para usá-la.",
+   "ru": "Извлекает порчу только из алмазов и минералов группы корунда. Для работы установите иглу в латунный прокалыватель.",
+   "zh-Hant": "只能抽取鑽石與剛玉類礦物的腐化。裝入黃銅穿刺器後即可使用。"
+  },
+  "names": {
+   "de": "„Weißer Egel“-Extraktionsnadel",
+   "en": "“White Leech” Extraction Needle",
+   "es": "Aguja extractora «Sanguijuela blanca»",
+   "fr": "Aiguille d’extraction « Sangsue blanche »",
+   "ja": "「白ヒル」置換針",
+   "ko": "‘흰 거머리’ 치환침",
+   "pt-BR": "Agulha Extratora \"Sanguessuga Branca\"",
+   "ru": "Вытяжная игла «Белая пиявка»",
+   "zh-Hant": "「白水蛭」置換針"
+  }
+ },
  "三步成王": {
   "descs": {
    "de": "Ein Manuskript des Irren Blake, der behauptet, der Mensch könne in nur drei Schritten ewig werden.",
@@ -143,6 +191,54 @@
    "zh-Hant": "剛玉鋸條"
   }
  },
+ "制作图纸：“灰水蛭”置换针": {
+  "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "de": "Bauplan: „Grauer Egel“-Extraktionsnadel",
+   "en": "Crafting Blueprint: “Grey Leech” Extraction Needle",
+   "es": "Plano de fabricación: aguja extractora «Sanguijuela gris»",
+   "fr": "Plan de fabrication : aiguille d’extraction « Sangsue grise »",
+   "ja": "設計図：「灰ヒル」置換針",
+   "ko": "제작 도면: ‘회색 거머리’ 치환침",
+   "pt-BR": "Projeto de fabricação: Agulha Extratora \"Sanguessuga Cinzenta\"",
+   "ru": "Чертёж: Вытяжная игла «Серая пиявка»",
+   "zh-Hant": "製作圖紙：「灰水蛭」置換針"
+  }
+ },
+ "制作图纸：“白水蛭”置换针": {
+  "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "de": "Bauplan: „Weißer Egel“-Extraktionsnadel",
+   "en": "Crafting Blueprint: “White Leech” Extraction Needle",
+   "es": "Plano de fabricación: aguja extractora «Sanguijuela blanca»",
+   "fr": "Plan de fabrication : aiguille d’extraction « Sangsue blanche »",
+   "ja": "設計図：「白ヒル」置換針",
+   "ko": "제작 도면: ‘흰 거머리’ 치환침",
+   "pt-BR": "Projeto de fabricação: Agulha Extratora \"Sanguessuga Branca\"",
+   "ru": "Чертёж: Вытяжная игла «Белая пиявка»",
+   "zh-Hant": "製作圖紙：「白水蛭」置換針"
+  }
+ },
  "制作图纸：修补脂罐": {
   "descs": {
    "de": "Mit dem Bauplan lassen sich an der Werkbank Reparaturfettkanister passender Qualität aus überwiegend lebendem Gewebe herstellen.",
@@ -165,6 +261,30 @@
    "pt-BR": "Projeto de reservatório de graxa reparadora",
    "ru": "Чертёж баллона с ремонтной смазкой",
    "zh-Hant": "製作圖紙：修補脂罐"
+  }
+ },
+ "制作图纸：净化桩": {
+  "descs": {
+   "de": "Mit dem Bauplan lässt sich der Gegenstand an der Werkbank unter Materialeinsatz herstellen.",
+   "en": "Holding the blueprint lets you craft the item at the tool station by spending materials.",
+   "es": "Con el plano se fabrica el objeto en el banco de herramientas consumiendo materiales.",
+   "fr": "Avec le plan, on fabrique l’objet à l’établi en consommant des matériaux.",
+   "ja": "設計図があれば、工具台で材料を消費して道具を作れる。",
+   "ko": "도면이 있으면 공구대에서 재료를 소비해 도구를 제작할 수 있다.",
+   "pt-BR": "Com o projeto, o item é fabricado na bancada consumindo materiais.",
+   "ru": "С чертежом предмет изготавливается на верстаке за материалы.",
+   "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
+  },
+  "names": {
+   "de": "Bauplan: Reinigungspfahl",
+   "en": "Crafting Blueprint: Purification Spike",
+   "es": "Plano de fabricación: estaca de purificación",
+   "fr": "Plan de fabrication : pieu de purification",
+   "ja": "設計図：浄化杭",
+   "ko": "제작 도면: 정화 말뚝",
+   "pt-BR": "Projeto de fabricação: Estaca de Purificação",
+   "ru": "Чертёж: Очищающий кол",
+   "zh-Hant": "製作圖紙：淨化樁"
   }
  },
  "制作图纸：刚玉锯条": {

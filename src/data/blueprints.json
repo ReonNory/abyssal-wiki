@@ -155,5 +155,26 @@
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "炸药",
   "price": 1000
+ },
+ {
+  "id": "CorruptionBindingCore",
+  "zh": "制作图纸：“灰水蛭”置换针",
+  "descZh": "持有图纸即可在工具站消耗材料制作道具。",
+  "group": "腐化穿刺",
+  "price": 30000
+ },
+ {
+  "id": "CorruptionBindingCore_HardCrystal",
+  "zh": "制作图纸：“白水蛭”置换针",
+  "descZh": "持有图纸即可在工具站消耗材料制作道具。",
+  "group": "腐化穿刺",
+  "price": 40000
+ },
+ {
+  "id": "PurificationStake",
+  "zh": "制作图纸：净化桩",
+  "descZh": "持有图纸即可在工具站消耗材料制作道具。",
+  "group": "净化",
+  "price": 20000
  }
 ]

@@ -141,5 +141,19 @@
   "descZh": "用于黄铜穿刺器。\n将种子注入矿石，留下可以继续扩散的腐化。",
   "group": "腐化穿刺",
   "price": 1900
+ },
+ {
+  "id": "CorruptionBindingCore",
+  "zh": "“灰水蛭”置换针",
+  "descZh": "仅能抽取钻石与刚玉类以外矿物的腐化。装入黄铜穿刺器后使用。",
+  "group": "腐化穿刺",
+  "price": 1700
+ },
+ {
+  "id": "CorruptionBindingCore_HardCrystal",
+  "zh": "“白水蛭”置换针",
+  "descZh": "仅能抽取钻石与刚玉类矿物的腐化。装入黄铜穿刺器后使用。",
+  "group": "腐化穿刺",
+  "price": 2550
  }
 ]
