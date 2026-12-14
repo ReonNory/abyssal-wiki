@@ -20,16 +20,20 @@ interface Shape {
 }
 
 // 书的高度/厚度与语言无关，顺序和名字都跟侧边栏的顶层分类对齐。
-// 侧边栏顶层是：珠宝匠常识 / 矿物 / 异物 / 石碑 / 货源 / 刻面加工 / 成就 / 更新日志
-// （其中前五个是折叠组，书脊点过去落在组里的第一个页面）
+// 侧边栏顶层是：珠宝匠常识 / 工具 / 矿物 / 异物 / 石碑 / 货源 / 刻面加工 / 剧情与文本 / 成就 / 更新日志
+// （其中折叠组的书脊点过去落在组里的第一个页面）
 const SHAPES: Shape[] = [
 	{ key: 'lore', href: '/lapidary/mineral', h: 246, w: 58, spine: 'spine-c', dark: 0.3 },
+	// 工具（2026-12-15 用户要求）：夹在珠宝匠常识与矿物之间，书脊用 spine-b（棕色皮面）
+	{ key: 'tools', href: '/tools', h: 222, w: 46, spine: 'spine-b', dark: 0.3 },
 	{ key: 'minerals', href: '/minerals', h: 228, w: 52, spine: 'spine-d', dark: 0.3 },
 	{ key: 'oddities', href: '/anomalies', h: 208, w: 46, spine: 'spine-b', dark: 0.3 },
 	// 石碑：书脊用 spine-a（蓝色布面、无字），跟异物的 spine-b、货源的 spine-e 都不撞
 	{ key: 'stele', href: '/stele/unity', h: 214, w: 44, spine: 'spine-a', dark: 0.34 },
 	{ key: 'sources', href: '/merchants', h: 196, w: 54, spine: 'spine-e', dark: 0.3 },
 	{ key: 'faceting', href: '/faceting', h: 220, w: 48, spine: 'spine-f', dark: 0.26 },
+	// 剧情与文本（2026-12-15 用户要求）：夹在刻面加工与成就之间，书脊用 spine-e（米色框纹）
+	{ key: 'story', href: '/story', h: 210, w: 50, spine: 'spine-e', dark: 0.28 },
 	{ key: 'achievements', href: '/achievements', h: 216, w: 42, spine: 'spine-c', dark: 0.23 },
 	{ key: 'changelog', href: '/changelog', h: 200, w: 50, spine: 'spine-a', dark: 0.38 },
 ];
@@ -42,101 +46,121 @@ const SHAPES: Shape[] = [
 const LABELS: Record<string, Record<string, string>> = {
 	'zh-CN': {
 		lore: '珠宝匠常识',
+		tools: '工具',
 		minerals: '矿物',
 		oddities: '异物',
 		stele: '石碑',
 		sources: '货源',
 		faceting: '刻面加工',
+		story: '剧情与文本',
 		achievements: '成就',
 		changelog: '更新日志',
 	},
 	en: {
 		lore: "Lapidary's Lore",
+		tools: 'Tools',
 		minerals: 'Minerals',
 		oddities: 'Oddities',
 		stele: 'Stele',
 		sources: 'Sources',
 		faceting: 'Faceting',
+		story: 'Story & Texts',
 		achievements: 'Achievements',
 		changelog: 'Patch Notes',
 	},
 	'zh-Hant': {
 		lore: '珠寶匠常識',
+		tools: '工具',
 		minerals: '礦物',
 		oddities: '異物',
 		stele: '石碑',
 		sources: '貨源',
 		faceting: '刻面加工',
+		story: '劇情與文本',
 		achievements: '成就',
 		changelog: '更新說明',
 	},
 	ja: {
 		lore: '宝石職人の基礎知識',
+		tools: '道具',
 		minerals: '鉱物',
 		oddities: '異物',
 		stele: '石碑',
 		sources: '仕入れ先',
 		faceting: '宝石カット',
+		story: 'ストーリーとテキスト',
 		achievements: '実績',
 		changelog: '更新のお知らせ',
 	},
 	ko: {
 		lore: '보석 세공사의 상식',
+		tools: '도구',
 		minerals: '광물',
 		oddities: '이물질',
 		stele: '비석',
 		sources: '공급처',
 		faceting: '패싯 가공',
+		story: '스토리와 텍스트',
 		achievements: '도전 과제',
 		changelog: '업데이트 안내',
 	},
 	de: {
 		lore: 'Grundwissen für Juweliere',
+		tools: 'Werkzeuge',
 		minerals: 'Mineralien',
 		oddities: 'Fremdkörper',
 		stele: 'Stele',
 		sources: 'Bezugsquellen',
 		faceting: 'Facettenschliff',
+		story: 'Geschichte & Texte',
 		achievements: 'Erfolge',
 		changelog: 'Versionshinweise',
 	},
 	fr: {
 		lore: 'Savoirs du lapidaire',
+		tools: 'Outils',
 		minerals: 'Minéraux',
 		oddities: 'Corps étranger',
 		stele: 'Stèle',
 		sources: 'Approvisionnement',
 		faceting: 'Taille',
+		story: 'Histoire et textes',
 		achievements: 'Succès',
 		changelog: 'Notes de version',
 	},
 	es: {
 		lore: 'Nociones de lapidaria',
+		tools: 'Herramientas',
 		minerals: 'Minerales',
 		oddities: 'Objetos extraños',
 		stele: 'Monolito',
 		sources: 'Suministro',
 		faceting: 'Facetado',
+		story: 'Historia y textos',
 		achievements: 'Logros',
 		changelog: 'Notas de versión',
 	},
 	ru: {
 		lore: 'Основы ремесла огранщика',
+		tools: 'Инструменты',
 		minerals: 'Минералы',
 		oddities: 'Инородный предмет',
 		stele: 'Стела',
 		sources: 'Поставка',
 		faceting: 'Огранка',
+		story: 'Сюжет и тексты',
 		achievements: 'Достижения',
 		changelog: 'Список изменений',
 	},
 	'pt-BR': {
 		lore: 'Conhecimentos do Lapidário',
+		tools: 'Ferramentas',
 		minerals: 'Minerais',
 		oddities: 'Estranhezas',
 		stele: 'Estela',
 		sources: 'Fornecimento',
 		faceting: 'Lapidação',
+		story: 'História e Textos',
 		achievements: 'Conquistas',
 		changelog: 'Notas de Atualização',
 	},
@@ -730,12 +754,18 @@ const PAINTINGS = [
 	@media (max-width: 720px) {
 		.books {
 			gap: 4px;
+			/* 缩窄两侧内边距，给 10 本书多留一点宽度 */
+			padding-inline: 0.5rem;
 		}
 		/* 窄屏把整排书等比缩小（各本的高矮差保留），
-		   字号也跟着缩同样的比例，否则长书名会顶出书脊 */
+		   字号也跟着缩同样的比例，否则长书名会顶出书脊。
+		   书宽用 flex 均分 + max-width 封顶：10 本在 375px 屏上也放得下（原来固定 38px 会溢出、两侧被裁掉） */
 		.book {
 			height: calc(var(--h) * 0.78);
-			width: 38px;
+			flex: 1 1 0;
+			width: auto;
+			min-width: 0;
+			max-width: 38px;
 		}
 		.book-title {
 			font-size: calc(var(--fs, 19px) * 0.78);

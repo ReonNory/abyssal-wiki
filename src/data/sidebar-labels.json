@@ -127,6 +127,17 @@
   "ru": "Огранка",
   "zh-Hant": "刻面加工"
  },
+ "剧情与文本": {
+  "de": "Geschichte & Texte",
+  "en": "Story & Texts",
+  "es": "Historia y textos",
+  "fr": "Histoire et textes",
+  "ja": "ストーリーとテキスト",
+  "ko": "스토리와 텍스트",
+  "pt-BR": "História e Textos",
+  "ru": "Сюжет и тексты",
+  "zh-Hant": "劇情與文本"
+ },
  "卖书的放贷人": {
   "de": "Geldverleiher und Buchhändler",
   "en": "Book-selling Moneylender",
@@ -236,6 +247,17 @@
   "pt-BR": "Rocha",
   "ru": "Порода",
   "zh-Hant": "岩石"
+ },
+ "工具": {
+  "de": "Werkzeuge",
+  "en": "Tools",
+  "es": "Herramientas",
+  "fr": "Outils",
+  "ja": "道具",
+  "ko": "도구",
+  "pt-BR": "Ferramentas",
+  "ru": "Инструменты",
+  "zh-Hant": "工具"
  },
  "废料": {
   "de": "Altmaterial",

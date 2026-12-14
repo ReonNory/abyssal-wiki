@@ -1,0 +1,66 @@
+---
+// 「待整理」占位页：工具 / 剧情与文本两本新书先挂在侧栏和首页书架上，
+// 正文还没写，先显示一句占位文字（2026-12-15 用户要求）。
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+
+interface Props {
+	locale: string;
+	kind: 'tools' | 'story';
+}
+const { locale, kind } = Astro.props;
+
+const TITLES: Record<string, Record<string, string>> = {
+	tools: {
+		'zh-CN': '工具',
+		en: 'Tools',
+		'zh-Hant': '工具',
+		ja: '道具',
+		ko: '도구',
+		de: 'Werkzeuge',
+		fr: 'Outils',
+		es: 'Herramientas',
+		ru: 'Инструменты',
+		'pt-BR': 'Ferramentas',
+	},
+	story: {
+		'zh-CN': '剧情与文本',
+		en: 'Story & Texts',
+		'zh-Hant': '劇情與文本',
+		ja: 'ストーリーとテキスト',
+		ko: '스토리와 텍스트',
+		de: 'Geschichte & Texte',
+		fr: 'Histoire et textes',
+		es: 'Historia y textos',
+		ru: 'Сюжет и тексты',
+		'pt-BR': 'História e Textos',
+	},
+};
+
+const BODY: Record<string, string> = {
+	'zh-CN': '本页内容待整理。',
+	en: 'The content of this page is to be organized.',
+	'zh-Hant': '本頁內容待整理。',
+	ja: 'このページの内容は整理中です。',
+	ko: '이 페이지의 내용은 정리 중입니다.',
+	de: 'Der Inhalt dieser Seite wird noch sortiert.',
+	fr: 'Le contenu de cette page est à organiser.',
+	es: 'El contenido de esta página está por organizar.',
+	ru: 'Содержание этой страницы ещё предстоит подготовить.',
+	'pt-BR': 'O conteúdo desta página está por organizar.',
+};
+
+const title = TITLES[kind]?.[locale] ?? TITLES[kind]?.['zh-CN'] ?? '';
+const body = BODY[locale] ?? BODY['zh-CN'];
+---
+
+<StarlightPage frontmatter={{ title, description: body }}>
+	<p class="stub-page">{body}</p>
+</StarlightPage>
+
+<style>
+	.stub-page {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		margin-block: 1rem 0;
+	}
+</style>

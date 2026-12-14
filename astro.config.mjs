@@ -285,6 +285,7 @@ export default defineConfig({
 						},
 					],
 				},
+				{ label: '工具', link: '/tools' },
 				{
 					label: '矿物',
 					translations: { en: 'Minerals' },
@@ -395,6 +396,7 @@ export default defineConfig({
 						{ label: '饰品制作台', link: '/faceting/jewelry' },
 					],
 				},
+				{ label: '剧情与文本', link: '/story' },
 				{ label: '成就', translations: { en: 'Achievements' }, link: '/achievements' },
 				{ slug: 'changelog' },
 			]),

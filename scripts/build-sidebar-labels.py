@@ -67,6 +67,11 @@ UI_LABELS = {
              'fr': 'Sources', 'es': 'Fuentes', 'ru': 'Источники', 'pt-BR': 'Fontes'},
     '其他客人': {'en': 'Other guests', 'ja': 'その他の客', 'ko': '기타 손님', 'de': 'Weitere Gäste',
                  'fr': 'Autres visiteurs', 'es': 'Otros visitantes', 'ru': 'Прочие гости', 'pt-BR': 'Outros visitantes'},
+    # 2026-12-15 新增两本书/两个顶层条目（「工具」的 ja 用游戏官方「道具」）
+    '工具': {'en': 'Tools', 'ja': '道具', 'ko': '도구', 'de': 'Werkzeuge',
+             'fr': 'Outils', 'es': 'Herramientas', 'ru': 'Инструменты', 'pt-BR': 'Ferramentas'},
+    '剧情与文本': {'en': 'Story & Texts', 'ja': 'ストーリーとテキスト', 'ko': '스토리와 텍스트', 'de': 'Geschichte & Texte',
+                   'fr': 'Histoire et textes', 'es': 'Historia y textos', 'ru': 'Сюжет и тексты', 'pt-BR': 'História e Textos'},
 }
 
 # 从 astro.config.mjs 里抓所有字面量 label
