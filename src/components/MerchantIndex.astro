@@ -137,8 +137,9 @@ function nm(it: any) {
 }
 function desc(it: any) {
 	if (locale === 'zh-CN') return it.descZh;
-	// descs 目前是空的（这些说明是我们自己录的，游戏本地化里没有），繁体查值映射表
-	return it.descs?.[locale] || (hantMap as Record<string, Record<string, string>>)[it.descZh]?.[locale] || it.descZh;
+	// 优先用 descZh 的值映射（和详情页同一套，译文就是这句中文的官方译名）。
+	// 不能用 it.descs 打头：那是旧版描述（陶质偶像 / 委托文本）的残留译文，会和中文页说的不是一回事。
+	return (hantMap as Record<string, Record<string, string>>)[it.descZh]?.[locale] || it.descs?.[locale] || it.descZh;
 }
 ---
 

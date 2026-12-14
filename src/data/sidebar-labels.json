@@ -62,6 +62,14 @@
   "zh-Hant": "俱樂部供貨人"
  },
  "其他客人": {
+  "de": "Weitere Gäste",
+  "en": "Other guests",
+  "es": "Otros visitantes",
+  "fr": "Autres visiteurs",
+  "ja": "その他の客",
+  "ko": "기타 손님",
+  "pt-BR": "Outros visitantes",
+  "ru": "Прочие гости",
   "zh-Hant": "其他客人"
  },
  "其他知识": {
@@ -536,6 +544,14 @@
   "zh-Hant": "萊因霍爾德，前跛行者"
  },
  "货源": {
+  "de": "Bezugsquellen",
+  "en": "Sources",
+  "es": "Fuentes",
+  "fr": "Sources",
+  "ja": "入手先",
+  "ko": "입수처",
+  "pt-BR": "Fontes",
+  "ru": "Источники",
   "zh-Hant": "貨源"
  },
  "贱金属": {

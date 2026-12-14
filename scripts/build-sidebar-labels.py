@@ -59,6 +59,11 @@ UI_LABELS = {
              'fr': 'Succès', 'es': 'Logros', 'ru': 'Достижения', 'pt-BR': 'Conquistas'},
     '更新日志': {'en': 'Changelog', 'ja': '更新履歴', 'ko': '업데이트 내역', 'de': 'Änderungsprotokoll',
                  'fr': 'Journal des modifications', 'es': 'Registro de cambios', 'ru': 'Список изменений', 'pt-BR': 'Registro de alterações'},
+    # 货源组的顶层名与「其他客人」子组：locres 里没有对应词条，之前只有繁中，外文页一直显示中文
+    '货源': {'en': 'Sources', 'ja': '入手先', 'ko': '입수처', 'de': 'Bezugsquellen',
+             'fr': 'Sources', 'es': 'Fuentes', 'ru': 'Источники', 'pt-BR': 'Fontes'},
+    '其他客人': {'en': 'Other guests', 'ja': 'その他の客', 'ko': '기타 손님', 'de': 'Weitere Gäste',
+                 'fr': 'Autres visiteurs', 'es': 'Otros visitantes', 'ru': 'Прочие гости', 'pt-BR': 'Outros visitantes'},
 }
 
 # 从 astro.config.mjs 里抓所有字面量 label
