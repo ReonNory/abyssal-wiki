@@ -104,7 +104,7 @@ function effectLabel(r: any): string {
 					{rows.map((r) => (
 						<tr>
 							<td class="name-cell">{relicName(r.name)}</td>
-							<td class={`effect-cell ${r.effectAttr && (r.effectValue ?? 1) < 1 ? 'neg' : ''}`}>
+							<td class="effect-cell">
 								{effectLabel(r)}
 							</td>
 							<td class="desc-cell">
@@ -191,12 +191,13 @@ function effectLabel(r: any): string {
 		vertical-align: top;
 	}
 	.relic-table tbody tr:hover { background: var(--sl-color-gray-6); }
+	/* 作用列统一用正文色：不能拿数值方向判断是不是减益
+	   （「加工耗时 -25%」这类减少本身就是增益，用户 2026-12-14 明确要求别标色） */
 	.effect-cell {
 		font-weight: 600;
 		white-space: nowrap;
 		font-variant-numeric: tabular-nums;
 	}
-	.effect-cell.neg { color: #f0808c; }
 	.name-cell { font-weight: 600; white-space: nowrap; }
 	.desc-cell {
 		color: var(--sl-color-gray-2);
