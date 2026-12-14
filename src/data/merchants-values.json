@@ -233,6 +233,17 @@
   "ru": "Камень исповеди",
   "zh-Hant": "告解石"
  },
+ "在众多宝石级矿物中，水晶的价格相对亲民，不过珍稀的巨型晶洞依然能够售出不菲的价格。": {
+  "de": "Unter den Edelsteinmineralien ist Quarz recht erschwinglich. Seltene Riesengeoden können trotzdem stattliche Preise erzielen.",
+  "en": "Among the many gem-grade minerals, crystal is relatively affordable, but rare giant geodes can still fetch a high price.",
+  "es": "Entre los minerales con calidad de gema, el cuarzo suele ser asequible. Aun así, las raras geodas gigantes pueden alcanzar precios elevados.",
+  "fr": "Parmi les nombreux minéraux de qualité gemme, le cristal est relativement abordable, mais les géodes géantes rares peuvent encore se vendre à un prix élevé.",
+  "ja": "数ある宝石級の鉱物の中で、水晶は比較的手頃だ。ただし、希少な巨大晶洞にはかなりの高値がつく。",
+  "ko": "보석급 광물 중 수정은 비교적 저렴한 편이지만, 희귀한 거대 정동은 여전히 높은 값에 팔린다.",
+  "pt-BR": "Entre os minerais de qualidade gemológica, os cristais são relativamente acessíveis. Ainda assim, geodos gigantes e raros podem valer muito.",
+  "ru": "Среди множества драгоценных минералов кристаллы относительно доступны по цене, но редкие гигантские жеоды всё ещё могут принести немалую сумму.",
+  "zh-Hant": "在眾多寶石級礦物中，水晶的價格相對親民，不過珍稀的巨型晶洞依然能夠售出不菲的價格。"
+ },
  "在失忆热疫情期间愈发活跃的放贷人，平日多以一名书商的身份出现。": {
   "de": "Ein Geldverleiher, der während der Amnesiefieber-Epidemie immer aktiver wurde. Meist tritt er als Buchhändler auf.",
   "en": "A moneylender whose business has flourished during the Lethe Fever epidemic. Most days, he goes about as a bookseller.",
@@ -246,6 +257,9 @@
  },
  "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。": {
   "zh-Hant": "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。"
+ },
+ "在眾多寶石級礦物中，水晶的價格相對親民，不過珍稀的巨型晶洞依然能夠售出不菲的價格。": {
+  "zh-Hant": "在眾多寶石級礦物中，水晶的價格相對親民，不過珍稀的巨型晶洞依然能夠售出不菲的價格。"
  },
  "地蜡": {
   "de": "Ozokerit",
@@ -1009,6 +1023,20 @@
   "pt-BR": "Rocha de Coral",
   "ru": "Коралловая порода",
   "zh-Hant": "珊瑚岩"
+ },
+ "珠宝协会外勤员": {
+  "de": "Außendienstmitarbeiter des Juwelierverbands",
+  "en": "Guild Assessor",
+  "es": "Agente de la Asociación de Joyería",
+  "fr": "Agent de terrain de l’Association des Joailliers",
+  "ja": "宝石協会の担当者",
+  "ko": "보석 협회 외근원",
+  "pt-BR": "Agente da Associação",
+  "ru": "Выездной сотрудник Ассоциации ювелиров",
+  "zh-Hant": "珠寶協會外勤員"
+ },
+ "珠寶協會外勤員": {
+  "zh-Hant": "珠寶協會外勤員"
  },
  "異象研究者": {
   "zh-Hant": "異象研究者"

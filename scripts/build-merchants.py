@@ -89,6 +89,20 @@ def find_desc(name):
 # 手工写的描述（游戏本地化里没有现成的介绍句）。首次生成时用；之后以 merchants.json 里的值为准。
 # 神秘商人在游戏里不说话、只会「……」，来源页只写一句来历。
 HAND_DESC = {
+    # 水晶商人的介绍在 locres 里有官方九语言（key /233995724EBACA89EC9EB98021488B04），
+    # 但那句里只有「水晶」没有「水晶商人」，find_desc() 匹配不到，所以写在这里
+    "水晶商人": {
+        "zh-CN": "在众多宝石级矿物中，水晶的价格相对亲民，不过珍稀的巨型晶洞依然能够售出不菲的价格。",
+        "en": "Among the many gem-grade minerals, crystal is relatively affordable, but rare giant geodes can still fetch a high price.",
+        "zh-Hant": "在眾多寶石級礦物中，水晶的價格相對親民，不過珍稀的巨型晶洞依然能夠售出不菲的價格。",
+        "ja": "数ある宝石級の鉱物の中で、水晶は比較的手頃だ。ただし、希少な巨大晶洞にはかなりの高値がつく。",
+        "ko": "보석급 광물 중 수정은 비교적 저렴한 편이지만, 희귀한 거대 정동은 여전히 높은 값에 팔린다.",
+        "de": "Unter den Edelsteinmineralien ist Quarz recht erschwinglich. Seltene Riesengeoden können trotzdem stattliche Preise erzielen.",
+        "fr": "Parmi les nombreux minéraux de qualité gemme, le cristal est relativement abordable, mais les géodes géantes rares peuvent encore se vendre à un prix élevé.",
+        "es": "Entre los minerales con calidad de gema, el cuarzo suele ser asequible. Aun así, las raras geodas gigantes pueden alcanzar precios elevados.",
+        "ru": "Среди множества драгоценных минералов кристаллы относительно доступны по цене, но редкие гигантские жеоды всё ещё могут принести немалую сумму.",
+        "pt-BR": "Entre os minerais de qualidade gemológica, os cristais são relativamente acessíveis. Ainda assim, geodos gigantes e raros podem valer muito.",
+    },
     "神秘商人": {
         "zh-CN": "来历不明的商人。",
         "en": "A merchant of unknown origin.",
