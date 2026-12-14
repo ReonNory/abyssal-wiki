@@ -559,6 +559,17 @@
   "ru": "Скупщик руды",
   "zh-Hant": "礦石收購商"
  },
+ "破碎机": {
+  "de": "Brecher",
+  "en": "Crusher",
+  "es": "Trituradora",
+  "fr": "Concasseur",
+  "ja": "破砕機",
+  "ko": "파쇄기",
+  "pt-BR": "Triturador",
+  "ru": "Дробилка",
+  "zh-Hant": "破碎機"
+ },
  "神秘商人": {
   "de": "Mystischer Händler",
   "en": "Mystery Merchant",

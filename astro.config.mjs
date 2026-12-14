@@ -255,8 +255,9 @@ export default defineConfig({
 							translations: { en: c.en },
 							link: `/minerals/${c.slug}`,
 						})),
-						// 矿石仓储不是矿物类别，是店铺设施；按用户 2026-12-14 要求放在矿物组最后一项，不带图标
+						// 矿石仓储、破碎机不是矿物类别，是店铺设施；按用户 2026-12-14 要求放在矿物组末尾，不带图标
 						{ label: '矿石仓储', link: '/minerals/storage' },
+						{ label: '破碎机', link: '/minerals/crusher' },
 					],
 				},
 				{

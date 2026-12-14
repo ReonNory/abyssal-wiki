@@ -62,6 +62,8 @@ STEPS = [
          [".tools/jewelry/HouseUpgradeUnit_饰品制作台.uasset"]),
     step("parse-jewelry-settings", "镶座组件资产（1.0.6）→ jewelry-settings.json",
          [".tools/settings106"]),
+    step("parse-crusher-upgrades", "破碎机升级资产 → crusher-upgrades.json",
+         [".tools/crusher/HouseUpgradeUnit_粉碎机.uasset"]),
     step("parse-item-prices", "物品资产 → 回写 tools/consumables/blueprints/indulgences/books 的 price",
          [".tools/itemsall"]),
     step("parse-catalyst-ores", "用户「输出矿种价值表.txt」→ catalyst-ores.json",

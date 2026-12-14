@@ -1,0 +1,254 @@
+{
+ "texts": {
+  "title": {
+   "zh": "破碎机",
+   "en": "Crusher",
+   "zh-Hant": "破碎機",
+   "ja": "破砕機",
+   "ko": "파쇄기",
+   "de": "Brecher",
+   "fr": "Concasseur",
+   "es": "Trituradora",
+   "ru": "Дробилка",
+   "pt-BR": "Triturador"
+  },
+  "desc": {
+   "zh": "将原矿的岩石破碎，留下宝石的自动机器。",
+   "en": "A machine that automatically crushes the rock in raw ore, leaving the gems behind.",
+   "zh-Hant": "將原礦的岩石破碎、留下寶石的自動機器。",
+   "ja": "原石の岩の部分を砕き、宝石を残す自動装置。",
+   "ko": "원광의 암석을 부수어 보석만 남기는 자동 기계.",
+   "de": "Eine automatische Maschine, die das Gestein von Roherz zerkleinert und die Edelsteine zurücklässt.",
+   "fr": "Une machine automatique qui concasse la roche du minerai brut pour ne laisser que les gemmes.",
+   "es": "Máquina automática que tritura la roca de la mena y deja intactas las gemas que consigue conservar.",
+   "ru": "Автоматическая машина, которая дробит породу в необработанной руде, сохраняя самоцветы.",
+   "pt-BR": "Uma máquina automática que tritura a rocha do minério bruto, deixando as gemas."
+  },
+  "groups": {
+   "capacity": {
+    "title": {
+     "zh": "最大容量",
+     "en": "Max Capacity",
+     "zh-Hant": "最大容量",
+     "ja": "最大容量",
+     "ko": "최대 용량",
+     "de": "Maximale Kapazität",
+     "fr": "Capacité maximale",
+     "es": "Capacidad máxima",
+     "ru": "Максимальная вместимость",
+     "pt-BR": "Capacidade Máxima"
+    },
+    "desc": {
+     "zh": "提升一次能够装入的矿石总重量。",
+     "en": "Increases the total weight of ore that can be loaded at once.",
+     "zh-Hant": "提升一次能夠裝入的礦石總重量。",
+     "ja": "一度に投入できる鉱石の総重量を増やす。",
+     "ko": "한 번에 넣을 수 있는 광석의 총무게를 늘립니다.",
+     "de": "Erhöht das Gesamtgewicht an Erz, das auf einmal eingefüllt werden kann.",
+     "fr": "Augmente le poids total de minerai pouvant être chargé en une fois.",
+     "es": "Aumenta el peso total de mena que se puede introducir de una vez.",
+     "ru": "Увеличивает общий вес руды, которую можно загрузить за раз.",
+     "pt-BR": "Aumenta o peso total de minério que pode ser carregado de uma vez."
+    }
+   },
+   "yield": {
+    "title": {
+     "zh": "材料获取量",
+     "en": "Materials Gained",
+     "zh-Hant": "材料獲取量",
+     "ja": "素材回収率",
+     "ko": "재료 획득량",
+     "de": "Materialausbeute",
+     "fr": "Quantité de matériaux obtenus",
+     "es": "Rendimiento de materiales",
+     "ru": "Выход материалов",
+     "pt-BR": "Material Obtido"
+    },
+    "desc": {
+     "zh": "提升破碎矿石转化为余料的比例。",
+     "en": "Increases the proportion of crushed ore converted into Fragments.",
+     "zh-Hant": "提升破碎礦石轉化為餘料的比例。",
+     "ja": "砕いた鉱石から端材を回収できる割合を上げる。",
+     "ko": "파쇄한 광석이 파편으로 전환되는 비율을 높입니다.",
+     "de": "Erhöht den Anteil an Bruchstücken, der beim Zerkleinern von Erzen entsteht.",
+     "fr": "Augmente la proportion de minerai brisé convertie en fragments.",
+     "es": "Aumenta la proporción de mena triturada que se convierte en material recuperable.",
+     "ru": "Увеличивает долю раздробленной руды, превращаемой в осколки.",
+     "pt-BR": "Aumenta a proporção de minério triturado que é convertida em fragmentos."
+    }
+   },
+   "strength": {
+    "title": {
+     "zh": "粉碎强度",
+     "en": "Pulverising Strength",
+     "zh-Hant": "粉碎強度",
+     "ja": "粉砕強度",
+     "ko": "분쇄 강도",
+     "de": "Mahlstärke",
+     "fr": "Puissance de pulvérisation",
+     "es": "Potencia de pulverización",
+     "ru": "Мощность измельчения",
+     "pt-BR": "Potência de pulverização"
+    },
+    "desc": {
+     "zh": "开启后，硬度不超过当前强度上限的矿物会变为余料。\n普通破碎会保留宝石碎矿。",
+     "en": "When enabled, minerals at or below the current hardness limit are ground into fragments.\nNormal crushing keeps chunks of gem-bearing ore intact.",
+     "zh-Hant": "開啟後，硬度不超過目前強度上限的礦物會被磨成餘料。\n一般破碎會保留寶石碎礦。",
+     "ja": "有効にすると、硬度が現在の粉砕強度の上限以下の鉱物が破片になります。\n通常の破砕では宝石の鉱片が残ります。",
+     "ko": "켜면 경도가 현재 분쇄 강도의 상한 이하인 광물은 파편으로 바뀝니다.\n일반 파쇄 시 보석 광석 조각이 보존됩니다.",
+     "de": "Bei aktivierter Funktion werden Mineralien bis einschließlich der aktuellen Härtegrenze zu Bruchstücken zermahlen.\nBeim normalen Brechen bleiben Edelsteinstücke im Erz erhalten.",
+     "fr": "Si l’option est activée, les minéraux dont la dureté ne dépasse pas la limite actuelle sont réduits en fragments.\nLe concassage normal préserve les morceaux de minerai gemmifère.",
+     "es": "Al activarlo, los minerales cuya dureza no supere el límite actual se reducen a fragmentos.\nLa trituración normal conserva los trozos de mineral con gemas.",
+     "ru": "Если включено, минералы с твёрдостью не выше текущего предела перемалываются в осколки.\nПри обычном дроблении сохраняются куски руды с самоцветами.",
+     "pt-BR": "Quando ativado, minerais cuja dureza não ultrapasse o limite atual são moídos até virarem fragmentos.\nA trituração normal preserva os pedaços de minério com gemas."
+    }
+   }
+  }
+ },
+ "groups": [
+  {
+   "key": "capacity",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 450,
+     "minutes": 60,
+     "materials": [
+      3000
+     ],
+     "effect": {
+      "zh": "将能容纳的矿石总重量从20.0 kg提升到30.0 kg。",
+      "en": "Increases total ore weight capacity from 20.0 kg to 30.0 kg.",
+      "zh-Hant": "將可容納的礦石總重量從20.0 kg提升至30.0 kg。",
+      "ja": "投入できる鉱石の総重量を20.0 kgから30.0 kgに増やす。",
+      "ko": "수용 가능한 광석의 총무게가 20.0 kg에서 30.0 kg으로 늘어납니다.",
+      "de": "Erhöht das Fassungsvermögen für Erz von 20,0 kg auf 30,0 kg.",
+      "fr": "Fait passer le poids total de minerai pouvant être chargé de 20,0 kg à 30,0 kg.",
+      "es": "Aumenta el peso total admisible de minerales de 20,0 kg a 30,0 kg.",
+      "ru": "Увеличивает общий допустимый вес руды с 20,0 кг до 30,0 кг.",
+      "pt-BR": "Aumenta a capacidade total de minério de 20,0 kg para 30,0 kg."
+     }
+    },
+    {
+     "level": 2,
+     "coin": 1800,
+     "minutes": 90,
+     "materials": [
+      5000,
+      500
+     ],
+     "effect": {
+      "zh": "将能容纳的矿石总重量从30.0 kg提升到45.0 kg。",
+      "en": "Increases total ore capacity from 30.0 kg to 45.0 kg.",
+      "zh-Hant": "將能容納的礦石總重量從30.0 kg提升到45.0 kg。",
+      "ja": "投入できる鉱石の総重量を30.0 kgから45.0 kgに増やす。",
+      "ko": "보관 가능한 광석의 총무게가 30.0 kg에서 45.0 kg으로 증가합니다.",
+      "de": "Erhöht das Fassungsvermögen für Erz von 30,0 kg auf 45,0 kg.",
+      "fr": "Fait passer le poids total de minerai pouvant être chargé de 30,0 kg à 45,0 kg.",
+      "es": "Aumenta el peso total admisible de minerales de 30,0 kg a 45,0 kg.",
+      "ru": "Увеличивает общий допустимый вес руды с 30,0 кг до 45,0 кг.",
+      "pt-BR": "Aumenta a capacidade total de minério de 30,0 kg para 45,0 kg."
+     }
+    },
+    {
+     "level": 3,
+     "coin": 3600,
+     "minutes": 120,
+     "materials": [
+      7000,
+      1000
+     ],
+     "effect": {
+      "zh": "将能容纳的矿石总重量从45.0 kg提升到60.0 kg。",
+      "en": "Increases total ore capacity from 45.0 kg to 60.0 kg.",
+      "zh-Hant": "將能容納的礦石總重量從45.0 kg提升到60.0 kg。",
+      "ja": "投入できる鉱石の総重量を45.0 kgから60.0 kgに増やす。",
+      "ko": "보관 가능한 광석의 총무게가 45.0 kg에서 60.0 kg으로 증가합니다.",
+      "de": "Erhöht das Fassungsvermögen für Erz von 45,0 kg auf 60,0 kg.",
+      "fr": "Fait passer le poids total de minerai pouvant être chargé de 45,0 kg à 60,0 kg.",
+      "es": "Aumenta el peso total admisible de minerales de 45,0 kg a 60,0 kg.",
+      "ru": "Увеличивает общий допустимый вес руды с 45,0 кг до 60,0 кг.",
+      "pt-BR": "Aumenta a capacidade total de minério de 45,0 kg para 60,0 kg."
+     }
+    }
+   ]
+  },
+  {
+   "key": "yield",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 1100,
+     "minutes": 60,
+     "materials": [
+      400
+     ],
+     "effect": {
+      "zh": "破碎矿石获得的材料从60%提升到75%。",
+      "en": "The amount of material recovered from crushing ore increases from 60% to 75%.",
+      "zh-Hant": "破碎礦石獲得的材料從60%提升至75%。",
+      "ja": "鉱石を砕いて得られる素材の回収率を60%から75%に上げる。",
+      "ko": "광석 파쇄 시 얻는 재료가 60%에서 75%로 증가합니다.",
+      "de": "Erhöht die Materialausbeute beim Zerkleinern von Erz von 60 % auf 75 %.",
+      "fr": "Fait passer le taux de récupération des matériaux par concassage de 60 % à 75 %.",
+      "es": "Aumenta del 60% al 75% los materiales obtenidos al triturar minerales.",
+      "ru": "Выход материалов при дроблении руды увеличивается с 60% до 75%.",
+      "pt-BR": "Aumenta a quantidade de material obtido ao triturar minério de 60% para 75%."
+     }
+    },
+    {
+     "level": 2,
+     "coin": 3600,
+     "minutes": 120,
+     "materials": [
+      900,
+      100
+     ],
+     "effect": {
+      "zh": "破碎矿石获得的材料从75%提升到90%。",
+      "en": "The amount of material recovered from crushing ore increases from 75% to 90%.",
+      "zh-Hant": "破碎礦石獲得的材料從75%提升至90%。",
+      "ja": "鉱石を砕いて得られる素材の回収率を75%から90%に上げる。",
+      "ko": "광석 파쇄 시 얻는 재료가 75%에서 90%로 증가합니다.",
+      "de": "Erhöht die Materialausbeute beim Zerkleinern von Erz von 75 % auf 90 %.",
+      "fr": "Fait passer le taux de récupération des matériaux par concassage de 75 % à 90 %.",
+      "es": "Aumenta los materiales obtenidos al triturar minerales del 75% al 90%.",
+      "ru": "Увеличивает выход материалов при дроблении руды с 75% до 90%.",
+      "pt-BR": "Aumenta a quantidade de material obtido ao triturar minério de 75% para 90%."
+     }
+    }
+   ]
+  },
+  {
+   "key": "strength",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 600,
+     "minutes": 60,
+     "materials": [
+      200
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 1600,
+     "minutes": 90,
+     "materials": [
+      400,
+      50
+     ]
+    },
+    {
+     "level": 3,
+     "coin": 3600,
+     "minutes": 120,
+     "materials": [
+      100,
+      30
+     ]
+    }
+   ]
+  }
+ ]
+}

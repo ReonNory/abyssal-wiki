@@ -1,0 +1,187 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import type { LocaleKey } from '../i18n/storage';
+import { STELE_TABLE } from '../i18n/stele';
+import crusherData from '../data/crusher-upgrades.json';
+
+interface Props {
+	locale: LocaleKey;
+}
+const { locale } = Astro.props;
+const data = crusherData as any;
+const ui = STELE_TABLE[locale];
+const L = locale === 'zh-CN' ? 'zh' : locale;
+const pick = (obj: any) => obj?.[L] ?? obj?.zh ?? '';
+const title = pick(data.texts.title);
+const desc = pick(data.texts.desc);
+
+const EFFECT: Record<string, string> = {
+	'zh-CN': '效果',
+	en: 'Effect',
+	'zh-Hant': '效果',
+	ja: '効果',
+	ko: '효과',
+	de: 'Effekt',
+	fr: 'Effet',
+	es: 'Efecto',
+	ru: 'Эффект',
+	'pt-BR': 'Efeito',
+};
+
+const TIME_UNITS: Record<string, { h: string; m: string }> = {
+	'zh-CN': { h: '小时', m: '分钟' },
+	en: { h: 'h', m: 'min' },
+	'zh-Hant': { h: '小時', m: '分鐘' },
+	ja: { h: '時間', m: '分' },
+	ko: { h: '시간', m: '분' },
+	de: { h: 'Std.', m: 'Min.' },
+	fr: { h: 'h', m: 'min' },
+	es: { h: 'h', m: 'min' },
+	ru: { h: 'ч', m: 'мин' },
+	'pt-BR': { h: 'h', m: 'min' },
+};
+function timeText(minutes: number): string {
+	const u = TIME_UNITS[locale] ?? TIME_UNITS['zh-CN'];
+	const hh = Math.floor(minutes / 60);
+	const mm = minutes % 60;
+	if (hh === 0) return `${mm} ${u.m}`;
+	if (mm === 0) return `${hh} ${u.h}`;
+	return `${hh} ${u.h} ${mm} ${u.m}`;
+}
+function gramsText(g: number): string {
+	return g >= 1000 ? `${(g / 1000).toFixed(1)} kg` : `${g} g`;
+}
+
+const viewGroups = (data.groups as any[]).map((g: any) => {
+	const t = data.texts.groups[g.key];
+	return { key: g.key, title: pick(t.title), desc: pick(t.desc), levels: g.levels };
+});
+---
+
+<StarlightPage frontmatter={{ title, description: desc }}>
+	<div class="crusher-page">
+		{/* 用 cat-header / cat-title 让 custom.css 藏掉自动生成的 h1 */}
+		<header class="cat-header">
+			<h1 class="cat-title">{title}</h1>
+		</header>
+		<p class="lede">{desc}</p>
+
+		{viewGroups.map((g: any) => (
+			<section class="upgrade">
+				<h2>{g.title}</h2>
+				<p class="unlock-note">{g.desc.split('\n').map((s: string, i: number) => (<>{i > 0 && <br />}{s}</>))}</p>
+				<div class="table-wrap">
+					<table class="upg-table">
+						<thead>
+							<tr>
+								<th>{ui.level}</th>
+								<th>{EFFECT[locale] ?? EFFECT['zh-CN']}</th>
+								<th class="num">{ui.coin}</th>
+								<th>{ui.time}</th>
+								<th>{ui.materials}</th>
+							</tr>
+						</thead>
+						<tbody>
+							{g.levels.map((lv: any) => (
+								<tr>
+									<td>{lv.level}</td>
+									<td>{lv.effect ? pick(lv.effect) : '—'}</td>
+									<td class="num">{lv.coin}</td>
+									<td>{timeText(lv.minutes)}</td>
+									<td>{lv.materials.map(gramsText).join(' + ')}</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+				</div>
+			</section>
+		))}
+	</div>
+</StarlightPage>
+
+<style is:global>
+	body:has(.crusher-page) {
+		--sl-content-width: 100rem;
+	}
+</style>
+
+<style>
+	.cat-header {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.9rem;
+		margin-block: 0 1.4rem;
+		padding-bottom: 0.7rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+	}
+	.cat-header > * {
+		margin-block: 0;
+	}
+	.cat-title {
+		margin: 0;
+		font-size: 2.6rem;
+		font-weight: 700;
+		line-height: 1.15;
+		color: var(--sl-color-white);
+	}
+	.lede {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		margin-block: 0 1.2rem;
+		max-width: 60rem;
+	}
+	.upgrade {
+		margin-block: 1.6rem 0;
+	}
+	.upgrade h2 {
+		font-size: 1.05rem;
+		margin-block: 0 0.35rem;
+	}
+	.unlock-note {
+		margin-block: 0 0.6rem;
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+	}
+	.table-wrap {
+		overflow-x: auto;
+	}
+	.upg-table {
+		display: table;
+		table-layout: fixed;
+		width: 100%;
+		border-collapse: collapse;
+		font-size: var(--sl-text-sm);
+	}
+	.upg-table th {
+		text-align: left;
+		padding: 0.45rem 1rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		background: var(--sl-color-bg-nav);
+		white-space: nowrap;
+		font-size: var(--sl-text-xs);
+	}
+	.upg-table td {
+		padding: 0.45rem 1rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		text-align: left;
+		vertical-align: top;
+	}
+	.upg-table tbody tr:hover {
+		background: var(--sl-color-gray-6);
+	}
+	.upg-table th:nth-child(1),
+	.upg-table td:nth-child(1) { width: 8%; }
+	.upg-table th:nth-child(2),
+	.upg-table td:nth-child(2) { width: 40%; }
+	.upg-table th:nth-child(3),
+	.upg-table td:nth-child(3) { width: 14%; }
+	.upg-table th:nth-child(4),
+	.upg-table td:nth-child(4) { width: 14%; }
+	.upg-table th:nth-child(5),
+	.upg-table td:nth-child(5) { width: 24%; }
+	.num {
+		font-variant-numeric: tabular-nums;
+		text-align: right;
+	}
+</style>
