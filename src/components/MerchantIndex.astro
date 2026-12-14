@@ -132,6 +132,7 @@ const items = data.items as any[];
 // 卡片里的详情链接必须拼 base：模板里的 href 模板字符串不会被 Astro 自动加前缀，
 // 写死 /merchants/xxx 在 dev 正常、线上全 404（2026-12-14 实测，原本 29 个卡片链接全缺前缀）
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 function nm(it: any) {
 	return locale === 'zh-CN' ? it.zh : (it.names?.[locale] || it.zh);
 }
@@ -163,7 +164,7 @@ function desc(it: any) {
 							</div>
 							{desc(it) && <p class="desc">{desc(it)}</p>}
 							{(merchantPages as any)[it.zh] && ui.detail ? (
-								<a class="detail" href={`${BASE}/merchants/${(merchantPages as any)[it.zh].slug}`}>
+								<a class="detail" href={`${BASE}${LP}/merchants/${(merchantPages as any)[it.zh].slug}`}>
 									{(merchantOres as any)[it.zh] ? ui.detail : ui.detailOther} →
 								</a>
 							) : null}

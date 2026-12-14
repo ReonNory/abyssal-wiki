@@ -453,6 +453,7 @@ const totalOres = new Set(tiers.flatMap((t: any) => t.minerals.map((m: any) => m
 
 // 执照中文名 -> 颜色：给「执照」列上色 + 配图标，和刻面台表格一套
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 const LIC_BY_CN: Record<string, { hex: string }> = {};
 for (const v of Object.values(licColors as any)) {
 	LIC_BY_CN[(v as any).cn] = { hex: (v as any).hex };
@@ -528,7 +529,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		description: info ? (oreInfo ? ui.summary(totalOres, tiers.length) : merchantDesc(info.descZh || '')) : '',
 	}}
 >
-	<a class="back" href={`${BASE}/merchants`}>{ui.back}</a>
+	<a class="back" href={`${BASE}${LP}/merchants`}>{ui.back}</a>
 
 	{info ? (
 		<>
