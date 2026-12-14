@@ -1,0 +1,14 @@
+---
+import JewelryPage from '../../../components/JewelryPage.astro';
+import type { LocaleKey } from '../../../i18n/jewelry';
+
+export function getStaticPaths() {
+	// 语言数组写在函数内（Astro 不允许 getStaticPaths 引用 frontmatter 顶层的常量）
+	const langs = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+	return langs.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as LocaleKey;
+---
+
+<JewelryPage locale={lang} />

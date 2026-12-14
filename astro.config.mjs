@@ -301,7 +301,16 @@ export default defineConfig({
 						},
 					],
 				},
-				{ label: '刻面加工', translations: { en: 'Faceting' }, link: '/faceting' },
+				{
+					label: '刻面加工',
+					translations: { en: 'Faceting' },
+					collapsed: true,
+					// 2026-12-14：分成两个工位页，原来的 /faceting 就是宝石刻面台
+					items: [
+						{ label: '宝石刻面台', link: '/faceting' },
+						{ label: '饰品制作台', link: '/faceting/jewelry' },
+					],
+				},
 				{ label: '成就', translations: { en: 'Achievements' }, link: '/achievements' },
 				{ slug: 'changelog' },
 			]),

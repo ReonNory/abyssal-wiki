@@ -67,7 +67,7 @@ export interface FacetingUI {
 
 export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	'zh-CN': {
-		title: '刻面加工',
+		title: '宝石刻面台',
 		lede: '决定收益的不是「切不切」，是切得好不好。刻法增益和矿石利用率共同决定切后价，评分再乘一个 0.1 ~ 2.0 的系数。70 分是基准。',
 		stageNames: ['初始', '拓展Ⅰ', '拓展Ⅱ'],
 		limitsTitle: '不可切割的条件',
@@ -142,7 +142,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		},
 	},
 	en: {
-		title: 'Faceting',
+		title: 'Gem Faceting Table',
 		lede: 'What decides profit is not whether to cut, but how well. Cut gain and ore utilization set the cut value, and the score then multiplies it by 0.1–2.0. 70 is the baseline.',
 		stageNames: ['Initial', 'Expansion I', 'Expansion II'],
 		limitsTitle: 'Conditions that block cutting',
@@ -223,7 +223,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		},
 	},
 	'zh-Hant': {
-		title: '刻面加工',
+		title: '寶石刻面台',
 		lede: '決定收益的不是「切不切」，而是切得好不好。刻法增益與礦石利用率共同決定切後價，評分再乘一個 0.1 ~ 2.0 的係數。70 分是基準。',
 		stageNames: ['初始', '拓展Ⅰ', '拓展Ⅱ'],
 		limitsTitle: '不可切割的條件',
@@ -304,7 +304,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		},
 	},
 	ja: {
-		title: 'ファセット加工',
+		title: '宝石ファセット加工台',
 		lede: '収益を決めるのは「切るかどうか」ではなく「どれだけ上手く切るか」です。カットのゲインと鉱石の利用率が切った後の価格を決め、評価が 0.1〜2.0 の係数を掛けます。70 が基準です。',
 		stageNames: ['初期', '拡張Ⅰ', '拡張Ⅱ'],
 		limitsTitle: 'カットできない条件',
@@ -385,7 +385,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		},
 	},
 	ko: {
-		title: '면 가공',
+		title: '보석 커팅 작업대',
 		lede: '수익을 좌우하는 것은 자를지 여부가 아니라 얼마나 잘 자르는가입니다. 컷 이득과 광석 활용률이 가공품 가격을 정하고, 점수가 0.1~2.0의 계수를 곱합니다. 70이 기준입니다.',
 		stageNames: ['초기', '확장Ⅰ', '확장Ⅱ'],
 		limitsTitle: '가공할 수 없는 조건',
@@ -433,7 +433,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: '데이터는 커뮤니티 조회 도구를 디컴파일한 내장 표를 따릅니다. 해당 도구의 수록 범위이며 게임 내에는 더 많은 컷이 있을 수 있습니다.',
 	},
 	de: {
-		title: 'Facettenschliff',
+		title: 'Edelstein-Facettentisch',
 		lede: 'Entscheidend ist nicht, ob geschliffen wird, sondern wie gut. Schliffgewinn und Erzausbeute bestimmen den Wert nach dem Schliff, danach multipliziert die Bewertung mit 0,1–2,0. 70 ist die Basis.',
 		stageNames: ['Anfang', 'Erweiterung I', 'Erweiterung II'],
 		limitsTitle: 'Bedingungen, die Schleifen verhindern',
@@ -481,7 +481,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: 'Daten aus den dekompilierten Tabellen des Community-Tools. Das ist dessen Abdeckung; im Spiel kann es weitere Schliffe geben.',
 	},
 	fr: {
-		title: 'Taille',
+		title: 'Table de facettage',
 		lede: 'Ce qui décide du profit n’est pas de tailler ou non, mais de bien tailler. Le gain de taille et le rendement du minerai déterminent la valeur taillée, puis le score multiplie par 0,1 à 2,0. 70 est la base.',
 		stageNames: ['Initial', 'Extension I', 'Extension II'],
 		limitsTitle: 'Conditions bloquant la taille',
@@ -529,7 +529,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: 'Données issues des tables décompilées de l’outil communautaire. C’est sa couverture ; le jeu peut contenir d’autres tailles.',
 	},
 	es: {
-		title: 'Facetado',
+		title: 'Mesa de facetado de gemas',
 		lede: 'Lo que decide el beneficio no es si cortar, sino qué tan bien. La ganancia del corte y el rendimiento del mineral fijan el valor tallado, y luego la puntuación multiplica por 0,1–2,0. 70 es la base.',
 		stageNames: ['Inicial', 'Expansión I', 'Expansión II'],
 		limitsTitle: 'Condiciones que impiden tallar',
@@ -577,7 +577,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: 'Datos de las tablas descompiladas de la herramienta comunitaria. Ese es su alcance; el juego puede tener más cortes.',
 	},
 	ru: {
-		title: 'Огранка',
+		title: 'Стол для огранки самоцветов',
 		lede: 'Прибыль определяет не то, гранить или нет, а то, насколько хорошо. Прирост огранки и выход руды задают стоимость после огранки, затем оценка умножает на 0,1–2,0. База — 70.',
 		stageNames: ['Начало', 'Расширение I', 'Расширение II'],
 		limitsTitle: 'Условия, запрещающие огранку',
@@ -625,7 +625,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: 'Данные из декомпилированных таблиц инструмента сообщества. Это его охват; в игре огранок может быть больше.',
 	},
 	'pt-BR': {
-		title: 'Lapidação',
+		title: 'Mesa de Lapidação',
 		lede: 'O que decide o lucro não é lapidar ou não, mas quão bem. O ganho do corte e o aproveitamento do minério definem o valor lapidado, e a pontuação multiplica por 0,1–2,0. 70 é a base.',
 		stageNames: ['Inicial', 'Expansão I', 'Expansão II'],
 		limitsTitle: 'Condições que impedem a lapidação',

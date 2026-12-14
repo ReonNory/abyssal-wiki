@@ -204,6 +204,17 @@
   "ru": "Вильгельмина, заведующая Каталогом Хуаньиня",
   "zh-Hant": "威廉明娜，寰茵目錄長"
  },
+ "宝石刻面台": {
+  "de": "Edelstein-Facettentisch",
+  "en": "Gem Faceting Table",
+  "es": "Mesa de facetado de gemas",
+  "fr": "Table de facettage",
+  "ja": "宝石ファセット加工台",
+  "ko": "보석 커팅 작업대",
+  "pt-BR": "Mesa de Lapidação",
+  "ru": "Стол для огранки самоцветов",
+  "zh-Hant": "寶石刻面台"
+ },
  "宝石饲育者": {
   "de": "Edelsteinzüchter",
   "en": "Gem Breeder",
@@ -699,6 +710,17 @@
   "pt-BR": "Comerciante do Mercado Terracota",
   "ru": "Рыночный торговец",
   "zh-Hant": "集市商人"
+ },
+ "饰品制作台": {
+  "de": "Schmuckwerkbank",
+  "en": "Jewellery Bench",
+  "es": "Mesa de fabricación de joyas",
+  "fr": "Établi de bijouterie",
+  "ja": "装飾品製作台",
+  "ko": "장식품 제작대",
+  "pt-BR": "Bancada de Joias",
+  "ru": "Верстак для изготовления украшений",
+  "zh-Hant": "飾品製作台"
  },
  "香水大师": {
   "de": "Meisterparfümeur",

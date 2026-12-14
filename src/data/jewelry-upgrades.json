@@ -1,0 +1,69 @@
+{
+ "groups": [
+  {
+   "key": "jewelryType",
+   "licence": "祖母绿执照",
+   "unlock": "解锁项链制作。",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 600,
+     "minutes": 60,
+     "materials": [
+      400
+     ],
+     "matKinds": [
+      "base"
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 1200,
+     "minutes": 90,
+     "materials": [
+      600,
+      80
+     ],
+     "matKinds": null
+    },
+    {
+     "level": 3,
+     "coin": 2400,
+     "minutes": 120,
+     "materials": [
+      1000,
+      160
+     ],
+     "matKinds": null
+    }
+   ]
+  },
+  {
+   "key": "componentAtlas",
+   "licence": "金执照",
+   "unlock": "新增28种组件。",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 300,
+     "minutes": 30,
+     "materials": [
+      1000
+     ],
+     "matKinds": [
+      "rock"
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 600,
+     "minutes": 60,
+     "materials": [
+      300
+     ],
+     "matKinds": null
+    }
+   ]
+  }
+ ]
+}
