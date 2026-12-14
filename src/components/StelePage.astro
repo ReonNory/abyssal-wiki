@@ -1,6 +1,13 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { STELE_TITLES, STELE_DESCS, type LocaleKey } from '../i18n/stele';
+import {
+	STELE_TITLES,
+	STELE_DESCS,
+	STELE_UPGRADE_NAMES,
+	STELE_TABLE,
+	type LocaleKey,
+} from '../i18n/stele';
+import upgradesData from '../data/stele-upgrades.json';
 
 interface Props {
 	locale: LocaleKey;
@@ -10,8 +17,16 @@ const { locale, slug } = Astro.props;
 const title = STELE_TITLES[locale]?.[slug];
 if (!title) throw new Error(`Unknown stele page: ${slug}`);
 const desc = STELE_DESCS[locale]?.[slug] ?? '';
+const ui = STELE_TABLE[locale];
+const upgradeNames = STELE_UPGRADE_NAMES[locale];
+const upgrades = (upgradesData as any)[slug] ?? [];
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+/** 材料只有克数（资产里读不出种类），多种材料用「+」连起来 */
+function materialsText(grams: number[]): string {
+	return grams.map((g) => `${g} g`).join(' + ');
+}
 ---
 
 <StarlightPage frontmatter={{ title, description: desc }}>
@@ -27,6 +42,37 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		</header>
 
 		<p class="lede">{desc}</p>
+
+		{upgrades.map((u: any) => (
+			<section class="upgrade">
+				<h2>{upgradeNames?.[u.key] ?? u.key}</h2>
+				<div class="table-wrap">
+					<table class="upg-table">
+						<thead>
+							<tr>
+								<th>{ui.level}</th>
+								<th>{ui.license}</th>
+								<th>{ui.coin}</th>
+								<th>{ui.time}</th>
+								<th>{ui.materials}</th>
+							</tr>
+						</thead>
+						<tbody>
+							{u.levels.map((lv: any) => (
+								<tr>
+									<td>{lv.level}</td>
+									{/* 执照要求资产里没有，先空着（用户确认） */}
+									<td class="unknown">—</td>
+									<td class="num">{lv.coin}</td>
+									<td>{ui.hours(lv.minutes / 60)}</td>
+									<td>{materialsText(lv.materials)}</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+				</div>
+			</section>
+		))}
 	</div>
 </StarlightPage>
 
@@ -63,7 +109,59 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 	.lede {
 		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-sm);
-		margin-block: 0;
+		margin-block: 0 1.6rem;
 		max-width: 48rem;
+	}
+
+	.upgrade {
+		margin-block: 1.6rem 0;
+	}
+	.upgrade h2 {
+		font-size: 1.05rem;
+		margin-block: 0 0.5rem;
+	}
+	/* 横向滚动的兜底挪到外层（Starlight 给 table 设了 display:block + overflow-x:auto，
+	   那会让表格内部按内容宽度排版、右侧空出一截） */
+	.table-wrap {
+		overflow-x: auto;
+	}
+	.upg-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: var(--sl-text-sm);
+		display: table;
+	}
+	@media (max-width: 48rem) {
+		.upg-table { min-width: 26rem; }
+	}
+	.upg-table th {
+		text-align: left;
+		padding: 0.4rem 0.55rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		background: var(--sl-color-bg-nav);
+		white-space: nowrap;
+		font-size: var(--sl-text-xs);
+	}
+	.upg-table td {
+		padding: 0.4rem 0.55rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		vertical-align: top;
+	}
+	.upg-table tbody tr:hover {
+		background: var(--sl-color-gray-6);
+	}
+	.upg-table th:nth-child(1),
+	.upg-table td:nth-child(1) { width: 4rem; }
+	.upg-table th:nth-child(2),
+	.upg-table td:nth-child(2) { width: 7rem; }
+	.upg-table th:nth-child(3),
+	.upg-table td:nth-child(3) { width: 8rem; }
+	.upg-table th:nth-child(4),
+	.upg-table td:nth-child(4) { width: 7rem; }
+	.num {
+		font-variant-numeric: tabular-nums;
+	}
+	.unknown {
+		color: var(--sl-color-gray-4);
 	}
 </style>

@@ -1,0 +1,212 @@
+{
+ "_note": "三座石碑的升级项目。数据从游戏包 HouseUpgradeUnit_<石碑>.uasset 的字节里解析（scripts/parse-stele-upgrades.py）。每级只有千年币 / 用时（分钟）/ 材料克数；执照要求与材料种类在资产里读不出来，用户 2026-12-14 说先空着。",
+ "unity": [
+  {
+   "key": "growth",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 1100,
+     "minutes": 60,
+     "materials": [
+      400
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 3600,
+     "minutes": 90,
+     "materials": [
+      900,
+      100
+     ]
+    },
+    {
+     "level": 3,
+     "coin": 11000,
+     "minutes": 120,
+     "materials": [
+      300,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fragment",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 900,
+     "minutes": 60,
+     "materials": [
+      450
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 3600,
+     "minutes": 90,
+     "materials": [
+      120
+     ]
+    },
+    {
+     "level": 3,
+     "coin": 10000,
+     "minutes": 120,
+     "materials": [
+      300,
+      60
+     ]
+    }
+   ]
+  }
+ ],
+ "catalyst": [
+  {
+   "key": "rite",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 450,
+     "minutes": 60,
+     "materials": [
+      3000
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 1800,
+     "minutes": 90,
+     "materials": [
+      5000,
+      500
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noble",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 900,
+     "minutes": 60,
+     "materials": [
+      450
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 3600,
+     "minutes": 90,
+     "materials": [
+      120
+     ]
+    },
+    {
+     "level": 3,
+     "coin": 10000,
+     "minutes": 120,
+     "materials": [
+      300,
+      60
+     ]
+    }
+   ]
+  }
+ ],
+ "radiant": [
+  {
+   "key": "quality",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 1100,
+     "minutes": 60,
+     "materials": [
+      400
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 3600,
+     "minutes": 90,
+     "materials": [
+      900,
+      100
+     ]
+    },
+    {
+     "level": 3,
+     "coin": 11000,
+     "minutes": 120,
+     "materials": [
+      300,
+      80
+     ]
+    }
+   ]
+  },
+  {
+   "key": "leap",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 1400,
+     "minutes": 60,
+     "materials": [
+      500
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 4500,
+     "minutes": 90,
+     "materials": [
+      160
+     ]
+    },
+    {
+     "level": 3,
+     "coin": 13500,
+     "minutes": 120,
+     "materials": [
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fragment",
+   "levels": [
+    {
+     "level": 1,
+     "coin": 900,
+     "minutes": 60,
+     "materials": [
+      450
+     ]
+    },
+    {
+     "level": 2,
+     "coin": 3600,
+     "minutes": 90,
+     "materials": [
+      120
+     ]
+    },
+    {
+     "level": 3,
+     "coin": 10000,
+     "minutes": 120,
+     "materials": [
+      300,
+      60
+     ]
+    }
+   ]
+  }
+ ]
+}

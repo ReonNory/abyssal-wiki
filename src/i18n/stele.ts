@@ -33,8 +33,7 @@ export const STELE_TITLES: Record<LocaleKey, Record<string, string>> = {
 	'pt-BR': { unity: 'Estela da União', catalyst: 'Estela Catalisadora', radiant: 'Estela Radiante' },
 };
 
-/** 游戏内石碑界面上的那句介绍（locres 原文） */
-export const STELE_DESCS: Record<LocaleKey, Record<string, string>> = {
+/** 游戏内石碑界面上的那句介绍（locres 原文） */export const STELE_DESCS: Record<LocaleKey, Record<string, string>> = {
 	'zh-CN': {
 		unity: '合一石碑对应金属“水银”，能让矿石表面生长出相同矿物类型的新结构。',
 		catalyst: '催化石碑对应金属“银”，能将多个矿石转化为单个高价值矿石。',
@@ -84,5 +83,122 @@ export const STELE_DESCS: Record<LocaleKey, Record<string, string>> = {
 		unity: 'A Estela da União corresponde ao metal "mercúrio" e faz crescer novas estruturas do mesmo tipo de mineral na superfície do minério.',
 		catalyst: 'A Estela Catalisadora corresponde ao metal "prata" e pode transformar vários minérios em uma única peça de alto valor.',
 		radiant: 'A radiância corresponde ao metal "ouro" e pode melhorar a qualidade do minério.',
+	},
+};
+
+/** 六个升级项的官方译名（locres 里都有，scripts/lookup-zh.py 查的） */
+export const STELE_UPGRADE_NAMES: Record<LocaleKey, Record<string, string>> = {
+	'zh-CN': { growth: '生长规模', fragment: '余料效率', rite: '仪式承载量', noble: '贵金属用量', quality: '可放置品质', leap: '品质跃升' },
+	en: {
+		growth: 'Growth Scale',
+		fragment: 'Fragment Efficiency',
+		rite: 'Rite Capacity',
+		noble: 'Precious Metal Use',
+		quality: 'Accepted Ore Quality',
+		leap: 'Quality Leap',
+	},
+	'zh-Hant': { growth: '生長規模', fragment: '餘料效率', rite: '儀式承載量', noble: '貴金屬用量', quality: '可放置品質', leap: '品質躍升' },
+	ja: {
+		growth: '成長規模',
+		fragment: '端材消費量',
+		rite: '儀式に投入できる鉱石数',
+		noble: '貴金属の使用量',
+		quality: '置ける鉱石の品質',
+		leap: '品質の2段階上昇',
+	},
+	ko: { growth: '성장 규모', fragment: '파편 효율', rite: '의식 수용량', noble: '귀금속 사용량', quality: '배치 가능 품질', leap: '품질 도약' },
+	de: {
+		growth: 'Wachstumsumfang',
+		fragment: 'Bruchstückeffizienz',
+		rite: 'Ritualkapazität',
+		noble: 'Edelmetallverbrauch',
+		quality: 'Zulässige Erzqualität',
+		leap: 'Qualitätssprung',
+	},
+	fr: {
+		growth: 'Ampleur de la croissance',
+		fragment: 'Efficacité des fragments',
+		rite: 'Capacité du rituel',
+		noble: 'Consommation de métal précieux',
+		quality: 'Qualité admise',
+		leap: 'Bond de qualité',
+	},
+	es: {
+		growth: 'Escala de crecimiento',
+		fragment: 'Eficiencia de fragmentos',
+		rite: 'Capacidad del ritual',
+		noble: 'Consumo de metal noble',
+		quality: 'Calidad admitida',
+		leap: 'Salto de calidad',
+	},
+	ru: {
+		growth: 'Масштаб роста',
+		fragment: 'Расход осколков',
+		rite: 'Вместимость ритуала',
+		noble: 'Расход благородного металла',
+		quality: 'Допустимое качество',
+		leap: 'Скачок качества',
+	},
+	'pt-BR': {
+		growth: 'Escala de Crescimento',
+		fragment: 'Eficiência de Fragmentos',
+		rite: 'Capacidade do Ritual',
+		noble: 'Consumo de metal precioso',
+		quality: 'Qualidade aceita',
+		leap: 'Salto de Qualidade',
+	},
+};
+
+/** 升级表格的列头 + 时长写法（游戏里是「1 小时 / 1.5 小时」这种） */
+export interface SteleTableUI {
+	level: string;
+	license: string;
+	coin: string;
+	time: string;
+	materials: string;
+	/** 传入小时数（0.5 的倍数），返回界面写法 */
+	hours: (h: number) => string;
+}
+
+export const STELE_TABLE: Record<LocaleKey, SteleTableUI> = {
+	'zh-CN': {
+		level: '等级', license: '执照', coin: '千年币', time: '用时', materials: '材料',
+		hours: (h) => `${h} 小时`,
+	},
+	en: {
+		level: 'Level', license: 'Licence', coin: 'Millennium Coin', time: 'Time', materials: 'Materials',
+		hours: (h) => (h === 1 ? '1 hour' : `${h} hours`),
+	},
+	'zh-Hant': {
+		level: '等級', license: '執照', coin: '千年幣', time: '耗時', materials: '材料',
+		hours: (h) => `${h} 小時`,
+	},
+	ja: {
+		level: 'レベル', license: 'ライセンス', coin: '千年貨', time: '所要時間', materials: '材料',
+		hours: (h) => `${h} 時間`,
+	},
+	ko: {
+		level: '레벨', license: '면허', coin: '천년화폐', time: '소요 시간', materials: '재료',
+		hours: (h) => `${h}시간`,
+	},
+	de: {
+		level: 'Stufe', license: 'Lizenz', coin: 'Jahrtausendmünze', time: 'Dauer', materials: 'Material',
+		hours: (h) => (h === 1 ? '1 Stunde' : `${h} Stunden`),
+	},
+	fr: {
+		level: 'Niveau', license: 'Licence', coin: 'Pièce millénaire', time: 'Durée', materials: 'Matériaux',
+		hours: (h) => (h === 1 ? '1 heure' : `${h} heures`),
+	},
+	es: {
+		level: 'Nivel', license: 'Licencia', coin: 'Moneda milenaria', time: 'Duración', materials: 'Materiales',
+		hours: (h) => (h === 1 ? '1 hora' : `${h} horas`),
+	},
+	ru: {
+		level: 'Уровень', license: 'Лицензия', coin: 'Монета тысячелетия', time: 'Время', materials: 'Материалы',
+		hours: (h) => `${h} ч`,
+	},
+	'pt-BR': {
+		level: 'Nível', license: 'Licença', coin: 'Moeda do Milênio', time: 'Duração', materials: 'Materiais',
+		hours: (h) => (h === 1 ? '1 hora' : `${h} horas`),
 	},
 };
