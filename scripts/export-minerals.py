@@ -26,6 +26,13 @@ wb = openpyxl.load_workbook(SRC, data_only=True)
 records = []
 
 
+def norm_grade(s: str) -> str:
+    """把等级统一成「N 级」（Excel 里有过 `10级` 没空格的写法，筛选时按数字比较会出错）。"""
+    s = (s or "").strip()
+    m = re.match(r"^(\d+)\s*级$", s)
+    return f"{m.group(1)} 级" if m else s
+
+
 def cell(row, idx):
     v = row[idx] if idx < len(row) else None
     if v is None:
@@ -88,7 +95,7 @@ for ws in wb.worksheets:
             "category": current_category,
             "name": name,
             "nameEn": "",
-            "grade": cell(row, 2),
+            "grade": norm_grade(cell(row, 2)),
             "hardness": cell(row, 3),
             "toughness": cell(row, 4),
             "unitPrice": cell(row, 5),

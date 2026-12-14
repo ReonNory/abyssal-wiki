@@ -1,4 +1,4 @@
-﻿/**
+/**
  * 矿物页的多语言文案。
  * - 列头等术语优先采用游戏本地化里的官方译名
  * - wiki 自己写的说明句为人工翻译
@@ -19,7 +19,9 @@ export type LocaleKey =
 export interface MineralsUI {
 	title: string;
 	lead: string;
-	searchPlaceholder: string;
+	gradeAny: string;
+	gradeAtLeast: (n: number) => string;
+	colorAny: string;
 	allCategories: string;
 	shown: (n: number, total: number) => string;
 	empty: string;
@@ -61,7 +63,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	'zh-CN': {
 		title: '矿物',
 		lead: '全部矿物的等级、硬度、韧度、单价、刻面效果与购买途径。价格与刻面效果数值正相关——价格越高，吸引力和效果数值越高。',
-		searchPlaceholder: '搜索名称、效果、商人…',
+		gradeAny: '等级：不限',
+		gradeAtLeast: (n) => `${n} 级及以上`,
+		colorAny: '颜色：全部',
 		allCategories: '全部类别',
 		shown: (n, total) => `显示 ${n} / ${total} 种`,
 		empty: '没有匹配的矿物。',
@@ -78,7 +82,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	en: {
 		title: 'Minerals',
 		lead: 'Grade, hardness, toughness, unit price, facet effect and sources for every mineral. Price and facet-effect values are positively correlated — the higher the price, the stronger the effect.',
-		searchPlaceholder: 'Search name, effect, merchant…',
+		gradeAny: 'Grade: any',
+		gradeAtLeast: (n) => `Grade ${n}+`,
+		colorAny: 'Color: all',
 		allCategories: 'All categories',
 		shown: (n, total) => `Showing ${n} / ${total}`,
 		empty: 'No matching minerals.',
@@ -107,7 +113,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	'zh-Hant': {
 		title: '礦物',
 		lead: '全部礦物的等級、硬度、韌度、單價、刻面效果與購買途徑。價格與刻面效果數值正相關——價格越高，吸引力與效果數值越高。',
-		searchPlaceholder: '搜尋名稱、效果、商人…',
+		gradeAny: '等級：不限',
+		gradeAtLeast: (n) => `${n} 級以上`,
+		colorAny: '顏色：全部',
 		allCategories: '全部類別',
 		shown: (n, total) => `顯示 ${n} / ${total} 筆`,
 		empty: '沒有符合的礦物。',
@@ -136,7 +144,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	ja: {
 		title: '鉱物',
 		lead: '全鉱物の等級・硬度・靭度・単価・ファセット効果・入手経路。価格とファセット効果値は正の相関があり、価格が高いほど効果も強くなる。',
-		searchPlaceholder: '名前・効果・商人で検索…',
+		gradeAny: '等級：指定なし',
+		gradeAtLeast: (n) => `等級 ${n} 以上`,
+		colorAny: '色：すべて',
 		allCategories: 'すべてのカテゴリ',
 		shown: (n, total) => `${n} / ${total} 件を表示`,
 		empty: '該当する鉱物がありません。',
@@ -165,7 +175,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	ko: {
 		title: '광물',
 		lead: '모든 광물의 등급, 경도, 인성, 단가, 면 효과와 입수 경로. 가격과 면 효과 수치는 양의 상관관계가 있어 가격이 높을수록 효과도 강하다.',
-		searchPlaceholder: '이름, 효과, 상인 검색…',
+		gradeAny: '등급: 제한 없음',
+		gradeAtLeast: (n) => `등급 ${n} 이상`,
+		colorAny: '색: 전체',
 		allCategories: '모든 분류',
 		shown: (n, total) => `${n} / ${total}개 표시`,
 		empty: '일치하는 광물이 없습니다.',
@@ -194,7 +206,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	de: {
 		title: 'Mineralien',
 		lead: 'Stufe, Härte, Zähigkeit, Stückpreis, Facettenschliff-Effekt und Bezugsquellen aller Minerale. Preis und Effektwert korrelieren positiv — je teurer, desto stärker der Effekt.',
-		searchPlaceholder: 'Name, Effekt, Händler suchen…',
+		gradeAny: 'Stufe: beliebig',
+		gradeAtLeast: (n) => `Ab Stufe ${n}`,
+		colorAny: 'Farbe: alle',
 		allCategories: 'Alle Kategorien',
 		shown: (n, total) => `${n} / ${total} angezeigt`,
 		empty: 'Keine passenden Minerale.',
@@ -223,7 +237,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	fr: {
 		title: 'Minéraux',
 		lead: 'Niveau, dureté, ténacité, prix unitaire, effet de taille et sources de chaque minéral. Prix et effet sont corrélés positivement — plus le prix est élevé, plus l’effet est fort.',
-		searchPlaceholder: 'Rechercher un nom, un effet, un marchand…',
+		gradeAny: 'Niveau : indifférent',
+		gradeAtLeast: (n) => `Niveau ${n}+`,
+		colorAny: 'Couleur : toutes',
 		allCategories: 'Toutes les catégories',
 		shown: (n, total) => `${n} / ${total} affichés`,
 		empty: 'Aucun minéral correspondant.',
@@ -252,7 +268,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	es: {
 		title: 'Minerales',
 		lead: 'Nivel, dureza, tenacidad, precio unitario, efecto de facetado y fuentes de cada mineral. Precio y efecto están correlacionados positivamente: cuanto mayor el precio, más fuerte el efecto.',
-		searchPlaceholder: 'Buscar nombre, efecto, mercader…',
+		gradeAny: 'Nivel: cualquiera',
+		gradeAtLeast: (n) => `Nivel ${n}+`,
+		colorAny: 'Color: todos',
 		allCategories: 'Todas las categorías',
 		shown: (n, total) => `Mostrando ${n} / ${total}`,
 		empty: 'Ningún mineral coincide.',
@@ -281,7 +299,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	ru: {
 		title: 'Минералы',
 		lead: 'Уровень, твёрдость, вязкость, цена за единицу, эффект огранки и источники для каждого минерала. Цена и сила эффекта связаны: чем выше цена, тем сильнее эффект.',
-		searchPlaceholder: 'Поиск по названию, эффекту, торговцу…',
+		gradeAny: 'Уровень: любой',
+		gradeAtLeast: (n) => `Уровень ${n}+`,
+		colorAny: 'Цвет: все',
 		allCategories: 'Все категории',
 		shown: (n, total) => `Показано ${n} / ${total}`,
 		empty: 'Подходящих минералов нет.',
@@ -310,7 +330,9 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 	'pt-BR': {
 		title: 'Minerais',
 		lead: 'Nível, dureza, tenacidade, preço unitário, efeito de lapidação e fontes de cada mineral. Preço e efeito são positivamente correlacionados — quanto maior o preço, mais forte o efeito.',
-		searchPlaceholder: 'Buscar nome, efeito, comerciante…',
+		gradeAny: 'Nível: qualquer',
+		gradeAtLeast: (n) => `Nível ${n}+`,
+		colorAny: 'Cor: todas',
 		allCategories: 'Todas as categorias',
 		shown: (n, total) => `Mostrando ${n} / ${total}`,
 		empty: 'Nenhum mineral correspondente.',

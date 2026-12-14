@@ -108,14 +108,19 @@ function licenseLabel(l: string) {
 	return (valueMap as Record<string, Record<string, string>>)[l]?.[locale] ?? zh;
 }
 
-function searchText(m: (typeof minerals)[number]) {
-	const src = Object.values(m.sources).flat().join(' ');
-	return [
-		m.name, m.nameEn, localName(m.name), localCategory(m.category),
-		localEffect(m.effect), m.color, src,
-		m.special.join(' '), m.commission.join(' '), m.tempChanges.join(' '),
-	].join(' ').toLowerCase();
-}
+// 筛选：等级按「最低等级」比较（游戏里的委托给的是最低要求，≥ N 级）；
+// 颜色只列单色——复合色按「名字里含这个单色」归类（委托要蓝，蓝紫色/淡蓝色都算）。
+const BASE_COLORS = ['白色', '橙色', '红色', '黄色', '绿色', '青色', '蓝色', '紫色'];
+const colorOptions = BASE_COLORS.filter((c) =>
+	minerals.some((m) => (m.color ?? '').includes(c[0])),
+);
+const gradeValues = [
+	...new Set(
+		minerals
+			.map((m) => Number((m.grade.match(/\d+/) ?? [0])[0]))
+			.filter((n) => n > 0),
+	),
+].sort((a, b) => a - b);
 ---
 
 <StarlightPage frontmatter={{ title: pageTitle, description: ui.lead }}>
@@ -134,7 +139,6 @@ function searchText(m: (typeof minerals)[number]) {
 	)}
 
 	<div class="mineral-toolbar">
-		<input id="mineral-search" type="search" placeholder={ui.searchPlaceholder} aria-label={ui.searchPlaceholder} />
 		{!category && (
 			<select id="mineral-category" aria-label={ui.allCategories}>
 				<option value="">{ui.allCategories}（{minerals.length}）</option>
@@ -143,6 +147,18 @@ function searchText(m: (typeof minerals)[number]) {
 				))}
 			</select>
 		)}
+		<select id="mineral-grade" aria-label={ui.cols.grade}>
+			<option value="">{ui.gradeAny}</option>
+			{gradeValues.map((n) => (
+				<option value={n}>{ui.gradeAtLeast(n)}</option>
+			))}
+		</select>
+		<select id="mineral-color" aria-label={ui.cols.color}>
+			<option value="">{ui.colorAny}</option>
+			{colorOptions.map((c) => (
+				<option value={c[0]}>{hv(c)}</option>
+			))}
+		</select>
 		<span id="mineral-count" class="mineral-count"></span>
 	</div>
 
@@ -175,7 +191,7 @@ function searchText(m: (typeof minerals)[number]) {
 						</tr>
 					)}
 					{grouped.get(cat)!.map((m) => (
-						<tr data-category={cat} data-search={searchText(m)}>
+						<tr data-category={cat} data-grade={(m.grade.match(/\d+/) ?? [''])[0]} data-color={m.color}>
 							<td class="sticky-col name-cell">{localName(m.name)}</td>
 							<td class="center">{m.grade.replace(/\s*级$/, '')}</td>
 							<td class="center num">{m.hardness}</td>
@@ -282,7 +298,6 @@ function searchText(m: (typeof minerals)[number]) {
 		align-items: center;
 		margin-block: 1rem;
 	}
-	.mineral-toolbar input,
 	.mineral-toolbar select {
 		padding: 0.45rem 0.7rem;
 		border: 1px solid var(--sl-color-gray-5);
@@ -290,10 +305,6 @@ function searchText(m: (typeof minerals)[number]) {
 		background: var(--sl-color-bg-nav);
 		color: var(--sl-color-white);
 		font-size: var(--sl-text-sm);
-	}
-	.mineral-toolbar input {
-		min-width: 15rem;
-		flex: 1 1 15rem;
 	}
 	.mineral-count {
 		color: var(--sl-color-gray-3);
@@ -429,7 +440,8 @@ function searchText(m: (typeof minerals)[number]) {
 </style>
 
 <script>
-	const input = document.getElementById('mineral-search') as HTMLInputElement | null;
+	const gradeSelect = document.getElementById('mineral-grade') as HTMLSelectElement | null;
+	const colorSelect = document.getElementById('mineral-color') as HTMLSelectElement | null;
 	const select = document.getElementById('mineral-category') as HTMLSelectElement | null;
 	const countEl = document.getElementById('mineral-count');
 	const emptyEl = document.getElementById('mineral-empty');
@@ -437,12 +449,16 @@ function searchText(m: (typeof minerals)[number]) {
 	const groups = Array.from(document.querySelectorAll<HTMLTableSectionElement>('tbody[data-group]'));
 
 	function apply() {
-		const q = (input?.value ?? '').trim().toLowerCase();
 		const cat = select?.value ?? '';
+		const minGrade = Number(gradeSelect?.value ?? 0);
+		const color = colorSelect?.value ?? '';
 		let visible = 0;
 		for (const row of rows) {
-			const hay = row.dataset.search ?? '';
-			const match = (!q || hay.includes(q)) && (!cat || row.dataset.category === cat);
+			const grade = Number(row.dataset.grade ?? 0);
+			const match =
+				(!cat || row.dataset.category === cat) &&
+				(!minGrade || grade >= minGrade) &&
+				(!color || (row.dataset.color ?? '').includes(color));
 			row.hidden = !match;
 			if (match) visible++;
 		}
@@ -453,7 +469,8 @@ function searchText(m: (typeof minerals)[number]) {
 		if (countEl) countEl.textContent = `${visible} / ${rows.length}`;
 		if (emptyEl) emptyEl.hidden = visible !== 0;
 	}
-	input?.addEventListener('input', apply);
+	gradeSelect?.addEventListener('change', apply);
+	colorSelect?.addEventListener('change', apply);
 	select?.addEventListener('change', apply);
 	apply();
 </script>
