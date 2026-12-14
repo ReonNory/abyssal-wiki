@@ -66,7 +66,10 @@
   "zh": "喷液装置",
   "descZh": "可装载不同液罐，对矿石进行酸蚀，腐化抑制等作用。",
   "locName": "/E6E5F0394143A8D99DD972B6120DF3A5",
-  "locDesc": "/DD1EB10C4A2A39326AB733994D56FAE0"
+  "locDesc": "/DD1EB10C4A2A39326AB733994D56FAE0",
+  "price": 500,
+  "count": 1,
+  "license": "银执照"
  },
  {
   "id": "ActivationDetector",
@@ -149,7 +152,10 @@
   "zh": "遗物指南针",
   "descZh": "持有指南针对准矿石，若矿石中藏有遗物，指针将不停颤动。",
   "locName": "/3837415B404B6A9F1AEE84BB4F4365B1",
-  "locDesc": "/0C03EEC54F2CE24F63BB95BF60A6B08C"
+  "locDesc": "/0C03EEC54F2CE24F63BB95BF60A6B08C",
+  "price": 500,
+  "count": 1,
+  "license": "银执照"
  },
  {
   "id": "Chisel_Shovel",

@@ -24,7 +24,10 @@
   "id": "SawBlade_Steel",
   "zh": "制作图纸：钢锯条",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
-  "group": "锯条"
+  "group": "锯条",
+  "price": 1200,
+  "count": 1,
+  "license": "银执照"
  },
  {
   "id": "SawBlade_Emery",
@@ -42,7 +45,10 @@
   "id": "SawBlade_Mk2",
   "zh": "制作图纸：精钢锯条",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
-  "group": "锯条"
+  "group": "锯条",
+  "price": 1900,
+  "count": 1,
+  "license": "银执照"
  },
  {
   "id": "FuelCanister_HighTemp_Mk2",
@@ -96,13 +102,19 @@
   "id": "SprayCan_Suppress",
   "zh": "制作图纸：抑制剂液罐",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
-  "group": "液罐"
+  "group": "液罐",
+  "price": 800,
+  "count": 1,
+  "license": "银执照"
  },
  {
   "id": "SprayCan_Acid",
   "zh": "制作图纸：酸液罐",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
-  "group": "液罐"
+  "group": "液罐",
+  "price": 800,
+  "count": 1,
+  "license": "银执照"
  },
  {
   "id": "RepairCan",

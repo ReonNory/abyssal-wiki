@@ -24,7 +24,10 @@
   "id": "SawBlade_Steel",
   "zh": "钢锯条",
   "descZh": "兼顾硬度与寿命的锯条，适合加工岩石。",
-  "group": "锯条"
+  "group": "锯条",
+  "price": 50,
+  "count": 5,
+  "license": "银执照"
  },
  {
   "id": "SawBlade_Emery",
@@ -42,7 +45,10 @@
   "id": "SawBlade_Mk2",
   "zh": "精钢锯条",
   "descZh": "反复锻打的精钢锯条，能切开绝大多数岩石，且经久耐用。",
-  "group": "锯条"
+  "group": "锯条",
+  "price": 80,
+  "count": 5,
+  "license": "银执照"
  },
  {
   "id": "FuelCanister_HighTemp_Mk2",
@@ -96,13 +102,19 @@
   "id": "SprayCan_Suppress",
   "zh": "抑制剂液罐",
   "descZh": "用于喷液装置的一种液罐。\n能抑制腐化的扩散，但不能逆转腐化。",
-  "group": "液罐"
+  "group": "液罐",
+  "price": 35,
+  "count": 3,
+  "license": "银执照"
  },
  {
   "id": "SprayCan_Acid",
   "zh": "酸液罐",
   "descZh": "用于喷液装置的一种液罐。\n其中存储的酸液可用于处理酸抗性弱的矿物。",
-  "group": "液罐"
+  "group": "液罐",
+  "price": 35,
+  "count": 4,
+  "license": "银执照"
  },
  {
   "id": "RepairCan_Common",
