@@ -289,6 +289,11 @@ const PAINTINGS = [
 		</div>
 	)}
 
+	{/* 顶灯：素材从玩家游戏内截图里抠出来的吊灯（AbandonedBar 的 SM_Lamp_b/c，贴图 T_Lamp_A） */}
+	<div class="ceiling-lamp" aria-hidden="true">
+		<img src={`${BASE}/bg/lamp.png`} alt="" width="137" height="114" />
+	</div>
+
 	<button
 		class="awareness"
 		id="awareness-toggle"
@@ -337,13 +342,59 @@ const PAINTINGS = [
 		</div>
 		<div class="board"></div>
 	</div>
+
+	<div class="lamp-glow" aria-hidden="true"></div>
 </div>
 
 <style>
 	.shelf-home {
-		padding: clamp(2rem, 5vw, 4.5rem) clamp(1rem, 4vw, 3rem) clamp(3rem, 6vw, 5rem);
+		padding: 0 clamp(1rem, 4vw, 3rem) clamp(3rem, 6vw, 5rem);
 		min-height: 58vh;
 		position: relative;
+		overflow-x: clip;
+	}
+
+	/* ── 顶灯 ──
+	   从内容区顶端垂下来的一盏吊灯，下面打一片暖色的光落在墙和书架上。
+	   光束是纯 CSS 的 radial-gradient + screen 混合，不挡点击。 */
+	.ceiling-lamp {
+		position: relative;
+		z-index: 3;
+		width: clamp(110px, 13vw, 180px);
+		margin: 0 auto clamp(0.5rem, 1.5vw, 1rem);
+		line-height: 0;
+		pointer-events: none;
+	}
+	.ceiling-lamp img {
+		display: block;
+		width: 100%;
+		height: auto;
+		filter: drop-shadow(0 0 22px rgba(255, 186, 108, 0.3));
+	}
+	/* 灯光：从灯罩下沿往下散开的暖色光，叠在墙纸、画和书上。
+	   条件写死在整块首页上（避免矩形硬边），用 mask 把上下边缘羽化掉。 */
+	.lamp-glow {
+		position: absolute;
+		inset: 0;
+		z-index: 2;
+		pointer-events: none;
+		background:
+			radial-gradient(
+				ellipse 15% 7% at 50% 15%,
+				rgba(255, 224, 168, 0.45) 0%,
+				rgba(255, 205, 140, 0.18) 45%,
+				transparent 72%
+			),
+			radial-gradient(
+				ellipse 52% 58% at 50% 22%,
+				rgba(255, 204, 136, 0.26) 0%,
+				rgba(255, 188, 118, 0.13) 30%,
+				rgba(255, 180, 108, 0.05) 52%,
+				transparent 70%
+			);
+		mix-blend-mode: screen;
+		-webkit-mask-image: linear-gradient(to bottom, transparent 0, black 8%, black 92%, transparent 100%);
+		mask-image: linear-gradient(to bottom, transparent 0, black 8%, black 92%, transparent 100%);
 	}
 
 	/* ── 背景墙上的画 ──
@@ -529,7 +580,7 @@ const PAINTINGS = [
 
 	.shelf-head {
 		max-width: 60rem;
-		margin: 0 auto clamp(2rem, 5vw, 3.5rem);
+		margin: clamp(0.5rem, 1.5vw, 1rem) auto clamp(2rem, 5vw, 3.5rem);
 		text-align: center;
 		position: relative;
 		z-index: 1;
