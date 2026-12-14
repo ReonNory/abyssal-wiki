@@ -339,6 +339,17 @@
   "ru": "Торговец разными товарами",
   "zh-Hant": "雜貨商"
  },
+ "杂项": {
+  "de": "Sonstiges",
+  "en": "Miscellany",
+  "es": "Varios",
+  "fr": "Divers",
+  "ja": "その他",
+  "ko": "기타",
+  "pt-BR": "Diversos",
+  "ru": "Разное",
+  "zh-Hant": "雜項"
+ },
  "梅森，工具商": {
   "de": "Mason, Werkzeughändler",
   "en": "Mason, Ironmonger",
@@ -608,9 +619,6 @@
   "pt-BR": "Reinhold, Ex-Manco",
   "ru": "Рейнгольд, бывший хромоногий",
   "zh-Hant": "萊因霍爾德，前跛行者"
- },
- "设定整理": {
-  "zh-Hant": "設定整理"
  },
  "货源": {
   "de": "Bezugsquellen",

@@ -1,6 +1,6 @@
 /**
- * 「设定整理」页的文案。
- * 这一页专门用来补充游戏内容（世界观、设定、名词解释等），内容陆续补。
+ * 「杂项」页的文案（原「设定整理」）。
+ * 这一页是**杂项筐**：不好归类的内容都放这里（世界观、设定、名词解释、难度说明等），内容陆续补。
  * 难度说明部分的名词全部取游戏本地化的官方译名（scripts/lookup-zh.py 查的）。
  */
 export type LocaleKey =
@@ -16,16 +16,16 @@ export type LocaleKey =
 	| 'pt-BR';
 
 export const LORE_TITLES: Record<LocaleKey, string> = {
-	'zh-CN': '设定整理',
-	en: 'Lore notes',
-	'zh-Hant': '設定整理',
-	ja: '設定整理',
-	ko: '설정 정리',
-	de: 'Weltnotizen',
-	fr: 'Notes de lore',
-	es: 'Notas de trasfondo',
-	ru: 'Заметки о мире',
-	'pt-BR': 'Notas de ambientação',
+	'zh-CN': '杂项',
+	en: 'Miscellany',
+	'zh-Hant': '雜項',
+	ja: 'その他',
+	ko: '기타',
+	de: 'Sonstiges',
+	fr: 'Divers',
+	es: 'Varios',
+	ru: 'Разное',
+	'pt-BR': 'Diversos',
 };
 
 /** 难度说明：小标题（中文按用户给的说法「难度选择」，其余语言取 locres 的「选择难度」译名） */

@@ -53,6 +53,9 @@ UI_LABELS = {
                  'fr': 'Propriétés des minéraux', 'es': 'Propiedades de los minerales', 'ru': 'Свойства минералов', 'pt-BR': 'Propriedades dos minerais'},
     '其他知识': {'en': 'Miscellanea', 'ja': 'その他の知識', 'ko': '그 밖의 지식', 'de': 'Sonstiges Wissen',
                  'fr': 'Autres connaissances', 'es': 'Otros conocimientos', 'ru': 'Прочие знания', 'pt-BR': 'Outros conhecimentos'},
+    # 杂项筐（原「设定整理」）：locres 里没有，手写
+    '杂项': {'en': 'Miscellany', 'ja': 'その他', 'ko': '기타', 'de': 'Sonstiges',
+             'fr': 'Divers', 'es': 'Varios', 'ru': 'Разное', 'pt-BR': 'Diversos'},
     '刻面加工': {'en': 'Faceting', 'ja': 'ファセット加工', 'ko': '패싯 가공', 'de': 'Facettieren',
                  'fr': 'Facettage', 'es': 'Facetado', 'ru': 'Огранка', 'pt-BR': 'Facetamento'},
     '成就': {'en': 'Achievements', 'ja': '実績', 'ko': '업적', 'de': 'Erfolge',
