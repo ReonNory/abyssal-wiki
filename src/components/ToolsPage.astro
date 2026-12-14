@@ -54,27 +54,25 @@ function toolName(it: any) {
 	}
 	.tool-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
-		gap: 0.75rem;
+		grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+		gap: 0.35rem 1rem;
 	}
 	/* 清掉 Starlight 给「非第一个块」的 margin-top */
 	.tool-grid > * {
 		margin-block: 0;
 	}
+	/* 名字 + 图标，不用卡片底框（用户 2026-12-15 要求；以后还要在各工具下补升级项和消耗） */
 	.tool {
 		display: flex;
-		flex-direction: column;
 		align-items: center;
 		gap: 0.6rem;
-		padding: 1rem 0.6rem 0.8rem;
-		border: 1px solid var(--sl-color-gray-6);
-		border-radius: 0.5rem;
-		background: var(--sl-color-bg-nav);
+		padding: 0.25rem 0;
 	}
 	.tool-icon {
 		display: block;
-		width: 3.6rem;
-		height: 3.6rem;
+		flex: none;
+		width: 2.4rem;
+		height: 2.4rem;
 		background-color: var(--sl-color-accent-high);
 		-webkit-mask: var(--icon) center / contain no-repeat;
 		mask: var(--icon) center / contain no-repeat;
@@ -83,7 +81,6 @@ function toolName(it: any) {
 		font-size: var(--sl-text-sm);
 		font-weight: 600;
 		color: var(--sl-color-white);
-		text-align: center;
 		line-height: 1.4;
 	}
 </style>
