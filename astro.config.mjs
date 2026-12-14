@@ -57,11 +57,16 @@ const SIDEBAR_ICONS = [
 
 const SIDEBAR_ICON_CSS = SIDEBAR_ICONS.map(({ href, icon }) => {
 	const url = `${SITE_BASE || ''}${icon}`;
+	// 用 mask + currentColor 而不是直接把 PNG 当背景：
+	// 侧边栏选中项背景会变成米黄、文字转深色，白色图会看不见（用户 2026-12-14 指出）。
+	// 这样做图标颜色始终跟文字一致，选中/悬停都自动跟着变。
 	return (
 		`nav a[href$="${href}"]::after{` +
 		`content:"";display:inline-block;width:13px;height:13px;` +
 		`margin-inline-start:.45em;vertical-align:-2px;opacity:.8;` +
-		`background:url("${url}") center/contain no-repeat}`
+		`background-color:currentColor;` +
+		`-webkit-mask:url("${url}") center / contain no-repeat;` +
+		`mask:url("${url}") center / contain no-repeat}`
 	);
 }).join('\n');
 
