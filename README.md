@@ -38,6 +38,10 @@ npx astro dev stop           # 停止
 
 没翻译的页面不用急着建——某语言访问不存在的页时，Starlight 会回退显示中文原文并提示「此页尚未翻译」。
 
+## 语言入口
+
+根路径 `/`（线上 `/abyssal-wiki/`）的 `index.html` 里有一段前端语言检测跳转脚本（只在根路径的 `head` 注入，见 `src/components/Head.astro` 的 `isRoot`）：优先读取用户在语言选择器里手动选过的语言（localStorage `abyssal-wiki-lang`），没有才按 `navigator.languages` / `navigator.language` 匹配；未命中或检测失败回退 `/en/`，匹配简体中文则留在根。脚本只在根路径触发一次（`location.replace`），带语言前缀的页面不注入跳转脚本、各自 URL 可直接访问；搜索引擎爬虫 UA 不跳转，`hreflang` 标签保持不变。
+
 ### 新增一个页面
 
 1. 在 `src/content/docs/` 建 `新页面.md`，开头必须有 frontmatter：
