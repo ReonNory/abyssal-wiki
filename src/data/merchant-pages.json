@@ -300,6 +300,13 @@
   "descZh": "来历不明的商人。",
   "descs": {}
  },
+ "珠宝协会外勤员": {
+  "slug": "association-officer",
+  "group": "其他客人",
+  "ore": false,
+  "descZh": "",
+  "descs": {}
+ },
  "莱因霍尔德，前跛行者": {
   "slug": "reinhold-former-limper",
   "group": "委托人",

@@ -292,6 +292,7 @@ export default defineConfig({
 							items: [
 								{ label: '异象研究者', link: '/merchants/anomaly-researcher' },
 								{ label: '神秘商人', link: '/merchants/mystery-merchant' },
+								{ label: '珠宝协会外勤员', link: '/merchants/association-officer' },
 							],
 						},
 					],

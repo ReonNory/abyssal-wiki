@@ -13,6 +13,22 @@ import merchantsData from '../data/merchants.json';
 import merchantsValues from '../data/merchants-values.json';
 import attrsI18n from '../data/attrs-i18n.json';
 import mineralsI18n from '../data/minerals-i18n.json';
+import associationFees from '../data/association-fees.json';
+
+// 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）
+const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string }> = {
+	'zh-CN': { title: '执照手续费', licCol: '执照', feeCol: '手续费' },
+	en: { title: 'Licence fees', licCol: 'Licence', feeCol: 'Fee' },
+	'zh-Hant': { title: '執照手續費', licCol: '執照', feeCol: '手續費' },
+	ja: { title: 'ライセンス手数料', licCol: 'ライセンス', feeCol: '手数料' },
+	ko: { title: '면허 수수료', licCol: '면허', feeCol: '수수료' },
+	de: { title: 'Lizenzgebühren', licCol: 'Lizenz', feeCol: 'Gebühr' },
+	fr: { title: 'Frais de licence', licCol: 'Licence', feeCol: 'Frais' },
+	es: { title: 'Tasas de licencia', licCol: 'Licencia', feeCol: 'Tasa' },
+	ru: { title: 'Лицензионные сборы', licCol: 'Лицензия', feeCol: 'Сбор' },
+	'pt-BR': { title: 'Taxas de licença', licCol: 'Licença', feeCol: 'Taxa' },
+};
+// 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）；取值用 FEE_UI[locale]，见下方 feeUi
 
 // 商人描述等散装文本的多语言（scripts/build-merchants-values.py 生成：
 // 15 条描述里 12 条取游戏官方译名，3 条是我们自己写的、英文手写在脚本里）
@@ -381,6 +397,7 @@ const UI: Record<string, {
 	},
 };
 const ui = UI[locale] ?? UI['zh-CN'];
+const feeUi = FEE_UI[locale] ?? FEE_UI['zh-CN'];
 
 // 千年币图标（从游戏纹理 T_Icon_Coin1 提取）
 const COIN = `${import.meta.env.BASE_URL}currency/millennial-note.png`;
@@ -471,7 +488,7 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 
 			{info.descZh ? (
 				<p class="desc">{merchantDesc(info.descZh)}</p>
-			) : oreInfo || supplyTotal ? null : (
+			) : oreInfo || supplyTotal || slug === 'association-officer' ? null : (
 				<p class="desc empty">{ui.empty}</p>
 			)}
 
@@ -555,6 +572,41 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 					</table>
 					<p class="note">{ui.note}</p>
 				</>
+			) : null}
+
+			{/* 珠宝协会外勤员：各执照的登记手续费（目前只有铜执照有确切数值） */}
+			{slug === 'association-officer' ? (
+				<section class="fees">
+					<h2>{feeUi.title}</h2>
+					<table class="tier-table">
+						<thead>
+							<tr>
+								<th scope="col">{feeUi.licCol}</th>
+								<th scope="col">{feeUi.feeCol}</th>
+							</tr>
+						</thead>
+						<tbody>
+							{associationFees.map((f: any) => (
+								<tr>
+									<th scope="row">
+										{licOf(f.lic) ? (
+											<span
+												class="lic"
+												style={`--lic:${licOf(f.lic)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+											>
+												{licLabel(f.lic)}
+												<i class="lic-icon" aria-hidden="true" />
+											</span>
+										) : (
+											licLabel(f.lic)
+										)}
+									</th>
+									<td>{f.fee == null ? '—' : f.fee}</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+				</section>
 			) : null}
 		</>
 	) : (

@@ -771,6 +771,27 @@
     "pt-BR": "Um mercador de origem desconhecida."
    },
    "locName": "/F1E7CD654ECD0C65FDFF579EFE7BD0A9"
+  },
+  {
+   "group": "其他客人",
+   "zh": "珠宝协会外勤员",
+   "names": {
+    "en": "Guild Assessor",
+    "zh-Hant": "珠寶協會外勤員",
+    "ja": "宝石協会の担当者",
+    "ko": "보석 협회 외근원",
+    "de": "Außendienstmitarbeiter des Juwelierverbands",
+    "fr": "Agent de terrain de l’Association des Joailliers",
+    "es": "Agente de la Asociación de Joyería",
+    "ru": "Выездной сотрудник Ассоциации ювелиров",
+    "pt-BR": "Agente da Associação"
+   },
+   "anchor": "珠宝协会外勤员",
+   "oreCount": null,
+   "licCount": null,
+   "descZh": "",
+   "descs": {},
+   "locName": "/408AE029460E4112507723BCE9BF8449"
   }
  ]
 }

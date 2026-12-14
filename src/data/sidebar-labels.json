@@ -416,6 +416,17 @@
   "ru": "Знания ювелира",
   "zh-Hant": "珠寶匠常識"
  },
+ "珠宝协会外勤员": {
+  "de": "Außendienstmitarbeiter des Juwelierverbands",
+  "en": "Guild Assessor",
+  "es": "Agente de la Asociación de Joyería",
+  "fr": "Agent de terrain de l’Association des Joailliers",
+  "ja": "宝石協会の担当者",
+  "ko": "보석 협회 외근원",
+  "pt-BR": "Agente da Associação",
+  "ru": "Выездной сотрудник Ассоциации ювелиров",
+  "zh-Hant": "珠寶協會外勤員"
+ },
  "生体组织": {
   "de": "Biologisches Gewebe",
   "en": "Living Tissue",
@@ -575,6 +586,9 @@
   "pt-BR": "Reinhold, Ex-Manco",
   "ru": "Рейнгольд, бывший хромоногий",
   "zh-Hant": "萊因霍爾德，前跛行者"
+ },
+ "设定整理": {
+  "zh-Hant": "設定整理"
  },
  "货源": {
   "de": "Bezugsquellen",
