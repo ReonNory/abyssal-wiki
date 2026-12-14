@@ -422,16 +422,16 @@
  "如果你認識礦物獵人，可以向他打聽。": {
   "zh-Hant": "如果你認識礦物獵人，可以向他打聽。"
  },
- "姐姐在大图书馆的同事。": {
-  "de": "Eine Kollegin deiner Schwester in der Großen Bibliothek.",
-  "en": "A colleague of your sister's at the Great Library.",
-  "es": "Una colega de tu hermana en la Gran Biblioteca.",
-  "fr": "Une collègue de votre sœur à la Grande Bibliothèque.",
-  "ja": "大図書館に勤める姉の同僚。",
-  "ko": "대도서관에서 일하는 누나의 동료.",
-  "pt-BR": "Uma colega da sua irmã na Grande Biblioteca.",
-  "ru": "Коллега вашей сестры из Великой библиотеки.",
-  "zh-Hant": "姊姊在大圖書館的同事。"
+ "姐姐在大图书馆的老同事。": {
+  "de": "Eine alte Kollegin deiner Schwester in der Großen Bibliothek.",
+  "en": "An old colleague of your sister's at the Great Library.",
+  "es": "Una antigua colega de tu hermana en la Gran Biblioteca.",
+  "fr": "Une ancienne collègue de votre sœur à la Grande Bibliothèque.",
+  "ja": "大図書館に勤める姉の昔の同僚。",
+  "ko": "대도서관에서 일하는 누나의 옛 동료.",
+  "pt-BR": "Uma antiga colega da sua irmã na Grande Biblioteca.",
+  "ru": "Старая коллега вашей сестры из Великой библиотеки.",
+  "zh-Hant": "姊姊在大圖書館的老同事。"
  },
  "委托人": {
   "de": "Auftraggeber",

@@ -643,18 +643,8 @@
    "anchor": "奥利弗",
    "oreCount": null,
    "licCount": null,
-   "descZh": "姐姐在大图书馆的同事。",
-   "descs": {
-    "en": "You have given the atlas vertebra to Oliver for the Great Library to study. Now you need only wait for their conclusions.",
-    "zh-Hant": "你已經把寰椎交給奧利弗，由大圖書館研究，現在只需要等待結論。",
-    "ja": "環椎をオリバーに渡し、大図書館で調べてもらうことになった。あとは結果を待つだけだ。",
-    "ko": "환추를 올리버에게 넘겨 대도서관에서 연구하게 했다. 이제 결과를 기다리기만 하면 된다.",
-    "de": "Du hast Oliver den Atlaswirbel zur Untersuchung durch die Große Bibliothek übergeben. Jetzt musst du nur noch auf das Ergebnis warten.",
-    "fr": "Vous avez remis l’Atlas à Oliver pour que la Grande Bibliothèque l’étudie. Il ne reste plus qu’à attendre ses conclusions.",
-    "es": "Has entregado la Vértebra atlas a Oliver para que la estudie la Gran Biblioteca. Ahora solo queda esperar sus conclusiones.",
-    "ru": "Вы передали атлант Оливеру для изучения в Великой библиотеке. Теперь остаётся лишь ждать результатов.",
-    "pt-BR": "Você entregou o atlas a Oliver para que a Grande Biblioteca o estudasse. Agora, basta aguardar as conclusões."
-   },
+   "descZh": "姐姐在大图书馆的老同事。",
+   "descs": {},
    "locName": "/5681A6EE49BD2A594242B39443E6A290"
   },
   {
