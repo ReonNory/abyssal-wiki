@@ -479,7 +479,7 @@ const mapItem = (t: any) => ({
 
 let supplyTitle = ui.supplies;
 let supplyGroups: { title: string; note: string; items: any[] }[] = [];
-if (slug === 'merchant-16') {
+if (slug === 'tea-merchant') {
 	supplyGroups = [
 		{ title: ui.normal, note: ui.normalNote, items: (indulgences as any[]).filter((x: any) => !x.special) },
 		{ title: ui.special, note: ui.specialNote, items: (indulgences as any[]).filter((x: any) => x.special) },

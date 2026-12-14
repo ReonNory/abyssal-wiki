@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """列出某个 dist 页面 main 区域里含汉字的文本片段（带上下一小段上下文）。
 
-用法：python scripts/find-cjk.py en/merchants/merchant-16
+用法：python scripts/find-cjk.py en/merchants/tea-merchant
 """
 import re
 import sys

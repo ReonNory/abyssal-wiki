@@ -263,7 +263,7 @@ export default defineConfig({
 							collapsed: true,
 							items: [
 								{ label: '梅森，工具商', link: '/merchants/mason-ironmonger' },
-								{ label: '“茶商”卡玛拉·萨赫尼', link: '/merchants/merchant-16' },
+								{ label: '“茶商”卡玛拉·萨赫尼', link: '/merchants/tea-merchant' },
 								{ label: '卖书的放贷人', link: '/merchants/book-selling-moneylender' },
 							],
 						},
