@@ -25,6 +25,18 @@ WRAPPERS = '\u201c\u201d"\u300c\u300d\u300e\u300f\u2018\u2019\''
 
 # 这 4 条游戏里没有，手写 9 种
 MANUAL = {
+    # 内贼（2026-12-15 用户截图，locres /676DCA0848CFE3D29B8FF5ABA810CE32）
+    "开尔文父子石化的员工，从公司管辖的矿工手里低价收走这些矿石，再转手卖给你——再自然不过的生意。\n这些矿石未经鉴定，甚至可能毫无价值。不过也可能藏有稀有的宝石。": {
+        "en": "An employee of Kelvin & Son Petrochemical, who buys these ores at low prices from the company's miners and then sells them to you—a perfectly natural business.\nThese ores are unappraised and may even be worthless. But they might also contain rare gems.",
+        "zh-Hant": "開爾文父子石化的員工，從公司管轄的礦工手裡低價收走這些礦石，再轉手賣給你——再自然不過的生意。\n這些礦石未經鑑定，甚至可能毫無價值。不過也可能藏有稀有的寶石。",
+        "ja": "ケルビン父子石油化学の社員。会社の管轄下にいる鉱夫から鉱石を安く買い上げ、あなたに転売する。まったくありふれた商売だ。\n鉱石は未鑑定で、何の価値もないかもしれない。だが、珍しい宝石が隠れているかもしれない。",
+        "ko": "켈빈 앤 선 석유화학의 직원으로, 회사 관할 광부들에게서 이 광석을 싸게 사들여 당신에게 되파는 건 지극히 자연스러운 장사다.\n이 광석들은 감정되지 않았으며, 심지어 가치가 없을 수도 있다. 하지만 희귀한 보석이 숨겨져 있을 수도 있다.",
+        "de": "Ein Angestellter von Kelvin & Sohn Petrochemie kauft den Bergleuten des Unternehmens diese Erze günstig ab und verkauft sie an dich weiter. Ein ganz normales Geschäft.\nDie Erze sind ungeprüft und könnten wertlos sein. Sie könnten aber auch seltene Edelsteine enthalten.",
+        "fr": "Employé de Kelvin & Fils Pétrochimie, il rachète ces minerais à bas prix aux mineurs qui travaillent sous l’autorité de la compagnie, puis vous les revend. Une affaire tout ce qu’il y a de plus naturel.\nCes minerais n’ont pas été identifiés. Ils pourraient ne rien valoir, tout comme ils pourraient renfermer des gemmes rares.",
+        "es": "Empleado de Kelvin & Sons Petroquímica. Compra estas menas a bajo precio a los mineros que trabajan bajo el control de la empresa y luego te las revende. El negocio más natural del mundo.\nEstas menas no se han identificado. Podrían no valer nada, aunque también podrían esconder gemas raras.",
+        "ru": "Сотрудник компании «Кельвин и сын — Петрохимия» дёшево скупает эту руду у шахтёров компании и перепродаёт её вам. Самая обычная сделка.\nРуду ещё не проверяли. Она может ничего не стоить, а может скрывать редкие самоцветы.",
+        "pt-BR": "Um funcionário da Petroquímica Kelvin & Filho compra minério barato dos mineiros da companhia e o revende a você. Um negócio perfeitamente natural.\nOs minérios não foram avaliados e podem não valer nada. Mas também podem esconder gemas raras.",
+    },
     # 梅森的新简介（2026-12-15 用户根据游戏内台词改；来源文本 /76BA1C96… 的官方九语言口径，缩成名词短语）
     '住在两个社区旁的工具商': {
         'en': 'A tool merchant who lives near the two neighbourhoods',
