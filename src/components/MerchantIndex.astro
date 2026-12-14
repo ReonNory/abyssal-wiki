@@ -203,6 +203,11 @@ function desc(it: any) {
 	@media (max-width: 48rem) {
 		.merchant-grid { grid-template-columns: minmax(0, 1fr); }
 	}
+	/* 清掉 Starlight 给「非第一个块」偷偷加的 margin-top: 16px——
+	   在网格里表现为每行第一张以外的卡片整体下移 16px、看着矮一截（记忆坑 #9） */
+	.merchant-grid > * {
+		margin-block: 0;
+	}
 	.merchant-card {
 		display: flex;
 		flex-direction: column;

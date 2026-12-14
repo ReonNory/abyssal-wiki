@@ -658,6 +658,10 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
 		gap: 0.7rem;
 	}
+	/* 清掉 Starlight 给「非第一个块」加的 margin-top: 16px，否则网格里除第一张外都会下移 */
+	.ind-grid > * {
+		margin-block: 0;
+	}
 	.ind {
 		border: 1px solid var(--sl-color-gray-6);
 		border-radius: 0.5rem;
