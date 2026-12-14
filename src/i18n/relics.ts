@@ -22,6 +22,7 @@ export interface RelicsUI {
 	/** 数据里 effect 字段为「特殊/无属性」时的显示写法（可选，缺省用中文原样） */
 	specialNoAttr?: string;
 	cols: { effect: string; name: string; en: string; desc: string };
+	/** 下面这几个是原来「说明」段落用的，用户 2026-12-14 要求删掉，页面已不渲染，字段保留以便恢复 */
 	sectionTitle: string;
 	ruleTitle: string;
 	rule1: { t: string; b: string; note: string };

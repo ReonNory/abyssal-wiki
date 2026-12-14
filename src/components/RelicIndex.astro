@@ -115,26 +115,6 @@ function effectLabel(r: any): string {
 				</tbody>
 			</table>
 		</section>
-
-		<h2>{ui.ruleTitle}</h2>
-		<div class="rule-grid">
-			<div class="rule-card">
-				<div class="rule-title">{ui.rule1.t}</div>
-				<p>{ui.rule1.b}</p>
-				<p class="dim">{ui.rule1.note}</p>
-			</div>
-			<div class="rule-card">
-				<div class="rule-title">{ui.rule2.t}</div>
-				<p>{ui.rule2.b}</p>
-				<p class="dim">{ui.rule2.note}</p>
-			</div>
-			<div class="rule-card">
-				<div class="rule-title">{ui.rule3.t}</div>
-				<p>{ui.rule3.b}</p>
-			</div>
-		</div>
-
-		<p class="source-note">{ui.note}</p>
 	</div>
 </StarlightPage>
 
@@ -153,7 +133,6 @@ function effectLabel(r: any): string {
 		margin-block: 0 1.25rem;
 		max-width: 48rem;
 	}
-	.dim { color: var(--sl-color-gray-3); }
 	/* 横向滚动的兜底挪到外层，窄屏时仍可滚动 */
 	.relic-section {
 		margin-block: 0 1.5rem;
@@ -201,33 +180,6 @@ function effectLabel(r: any): string {
 	.name-cell { font-weight: 600; white-space: nowrap; }
 	.desc-cell {
 		color: var(--sl-color-gray-2);
-		font-size: var(--sl-text-xs);
-	}
-	.rule-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-		gap: 0.9rem;
-		margin-block: 0.75rem;
-	}
-	.rule-card {
-		border: 1px solid var(--sl-color-gray-6);
-		border-radius: 0.5rem;
-		padding: 0.85rem 1rem;
-		background: var(--sl-color-bg-nav);
-	}
-	.rule-card p {
-		margin-block: 0.35rem 0;
-		font-size: var(--sl-text-sm);
-	}
-	.rule-title {
-		font-weight: 700;
-		color: var(--sl-color-white);
-	}
-	.source-note {
-		margin-top: 2rem;
-		padding-top: 0.75rem;
-		border-top: 1px solid var(--sl-color-gray-6);
-		color: var(--sl-color-gray-3);
 		font-size: var(--sl-text-xs);
 	}
 </style>
