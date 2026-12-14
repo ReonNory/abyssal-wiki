@@ -14,6 +14,7 @@ import merchantsValues from '../data/merchants-values.json';
 import attrsI18n from '../data/attrs-i18n.json';
 import mineralsI18n from '../data/minerals-i18n.json';
 import associationFees from '../data/association-fees.json';
+import loans from '../data/loans.json';
 
 // 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）
 // allureCol = 店铺吸引力，官方译名取自 locres（ShopAttraction 相关条目）
@@ -71,6 +72,20 @@ const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; re
 	},
 };
 // 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）；取值用 FEE_UI[locale]，见下方 feeUi
+
+// 放贷人页面的贷款表文案（2026-12-15 新增：用户提供金执照借款档位截图）
+const LOAN_UI: Record<string, { title: string; licCol: string; amountCol: string; rateCol: string; termCol: string; days: (n: number) => string; note: string }> = {
+	'zh-CN': { title: '贷款', licCol: '执照', amountCol: '可借金额', rateCol: '利率', termCol: '结清期限', days: (n) => `${n} 天`, note: '目前只记录了金执照档位；其余执照待补。' },
+	en: { title: 'Loans', licCol: 'Licence', amountCol: 'Loan amounts', rateCol: 'Interest', termCol: 'Repayment term', days: (n) => `${n} days`, note: 'Only the Gold tier is recorded so far.' },
+	'zh-Hant': { title: '貸款', licCol: '執照', amountCol: '可借金額', rateCol: '利率', termCol: '結清期限', days: (n) => `${n} 天`, note: '目前只記錄了金執照檔位；其餘執照待補。' },
+	ja: { title: '貸付', licCol: 'ライセンス', amountCol: '借入可能額', rateCol: '利率', termCol: '返済期限', days: (n) => `${n} 日`, note: '現在は金ライセンスの段階のみ記録しています。' },
+	ko: { title: '대출', licCol: '면허', amountCol: '대출 가능 금액', rateCol: '이자율', termCol: '상환 기한', days: (n) => `${n}일`, note: '현재는 금 면허 등급만 기록되어 있습니다.' },
+	de: { title: 'Kredite', licCol: 'Lizenz', amountCol: 'Kreditbeträge', rateCol: 'Zinssatz', termCol: 'Laufzeit', days: (n) => `${n} Tage`, note: 'Bisher ist nur die Goldlizenz erfasst.' },
+	fr: { title: 'Prêts', licCol: 'Licence', amountCol: 'Montants du prêt', rateCol: 'Taux d’intérêt', termCol: 'Durée du remboursement', days: (n) => `${n} jours`, note: 'Seul le palier Licence d’or est enregistré pour l’instant.' },
+	es: { title: 'Préstamos', licCol: 'Licencia', amountCol: 'Montos del préstamo', rateCol: 'Interés', termCol: 'Plazo de pago', days: (n) => `${n} días`, note: 'Por ahora solo está registrado el nivel de Licencia Oro.' },
+	ru: { title: 'Займы', licCol: 'Лицензия', amountCol: 'Сумма займа', rateCol: 'Процент', termCol: 'Срок погашения', days: (n) => `${n} дн.`, note: 'Пока записан только уровень «Золотая лицензия».' },
+	'pt-BR': { title: 'Empréstimos', licCol: 'Licença', amountCol: 'Valores do empréstimo', rateCol: 'Juros', termCol: 'Prazo de pagamento', days: (n) => `${n} dias`, note: 'Por enquanto, apenas o nível Licença de Ouro está registrado.' },
+};
 
 // 商人描述等散装文本的多语言（scripts/build-merchants-values.py 生成：
 // 15 条描述里 12 条取游戏官方译名，3 条是我们自己写的、英文手写在脚本里）
@@ -441,6 +456,7 @@ const UI: Record<string, {
 };
 const ui = UI[locale] ?? UI['zh-CN'];
 const feeUi = FEE_UI[locale] ?? FEE_UI['zh-CN'];
+const loanUi = LOAN_UI[locale] ?? LOAN_UI['zh-CN'];
 
 // 千年币图标（从游戏纹理 T_Icon_Coin1 提取）
 // ⚠️ BASE_URL 线上是 '/abyssal-wiki'（结尾没有斜杠），直接后面接 'currency/...' 会拼成
@@ -598,6 +614,46 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 						</div>
 					))}
 					<p class="note">{ui.price}</p>
+				</section>
+			) : null}
+
+			{/* 放贷人的贷款档位（2026-12-15 用户提供金执照截图：600 / 800 / 1,500，20%，4 天） */}
+			{slug === 'book-selling-moneylender' ? (
+				<section class="loans">
+					<h2>{loanUi.title}</h2>
+					<table class="tier-table">
+						<thead>
+							<tr>
+								<th scope="col">{loanUi.licCol}</th>
+								<th scope="col">{loanUi.amountCol}</th>
+								<th scope="col">{loanUi.rateCol}</th>
+								<th scope="col">{loanUi.termCol}</th>
+							</tr>
+						</thead>
+						<tbody>
+							{loans.map((l: any) => (
+								<tr>
+									<th scope="row">
+										{licOf(l.lic) ? (
+											<span
+												class="lic"
+												style={`--lic:${licOf(l.lic)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+											>
+												{licLabel(l.lic)}
+												<i class="lic-icon" aria-hidden="true" />
+											</span>
+										) : (
+											licLabel(l.lic)
+										)}
+									</th>
+									<td>{l.amounts.map((n: number) => n.toLocaleString('zh-CN')).join(' / ')}</td>
+									<td>{l.rate}%</td>
+									<td>{loanUi.days(l.days)}</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+					<p class="note">{loanUi.note}</p>
 				</section>
 			) : null}
 
@@ -777,6 +833,10 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		white-space: pre-line;
 	}
 	.desc.empty { color: var(--sl-color-gray-4); }
+
+	/* 放贷人的贷款表（2026-12-15 新增） */
+	.loans { margin-block: 0 2rem; }
+	.loans h2 { font-size: 1.05rem; margin-block: 0 0.75rem; }
 
 	/* 供应清单 */
 	.supply { margin-block: 0 2rem; }
