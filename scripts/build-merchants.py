@@ -115,6 +115,18 @@ HAND_DESC = {
         "ru": "Жители Нижнего города в основном бедны, а шахтёры — самые обездоленные из них. Поэтому те, у кого есть хоть какая-то инициатива, часто пытаются обойти многочисленных посредников и договориться о прямой продаже.",
         "pt-BR": "Os moradores do Distrito Inferior costumam ser pobres, e os mineiros estão entre os que mais sofrem. Por isso, os que têm alguma iniciativa tentam contornar os muitos intermediários para negociar diretamente.",
     },
+    "集市商人": {
+        "zh-CN": "这名商人常在红陶集市出没，偶尔也会把那里的滞销矿物带到这里。",
+        "en": "This merchant often appears at the Terracotta Market and occasionally brings unsold minerals from there here.",
+        "zh-Hant": "這名商人常在紅陶集市出沒，偶爾也會把那裡的滯銷礦物帶到這裡。",
+        "ja": "紅陶市によく顔を出す商人。ときどき、そこで売れ残った鉱物をここへ持ち込む。",
+        "ko": "홍도 시장에 자주 모습을 드러내는 상인. 가끔 그곳에서 팔리지 않고 남은 광물을 이곳으로 가져옵니다.",
+        "de": "Dieser Händler ist oft auf dem Terrakotta-Basar anzutreffen. Gelegentlich bringt er Mineralien mit, die dort liegen geblieben sind.",
+        "fr": "Ce marchand rôde souvent au Bazar de la Poterie Rouge et apporte parfois ici les minerais invendus de là-bas.",
+        "es": "Este comerciante suele dejarse ver por el Bazar de Cerámica Roja. De vez en cuando trae aquí las menas que no ha logrado vender allí.",
+        "ru": "Этот торговец часто бывает на Базаре красной керамики. Иногда он привозит оттуда залежавшиеся минералы.",
+        "pt-BR": "Este comerciante aparece muito no Mercado Terracota. Às vezes traz para cá os minerais que não venderam por lá.",
+    },
     "神秘商人": {
         "zh-CN": "来历不明的商人。",
         "en": "A merchant of unknown origin.",
