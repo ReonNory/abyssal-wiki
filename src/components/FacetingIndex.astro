@@ -161,6 +161,7 @@ const TIER_COL: Record<string, string> = {
 			style={`--icon:url('${BASE}/icons/facet-table.png')`}
 			aria-hidden="true"></span>
 	</header>
+	<p class="intro">{ui.intro}</p>
 	<p class="lede">{ui.lede}</p>
 
 	<h2>{ui.limitsTitle}</h2>
@@ -517,6 +518,13 @@ const TIER_COL: Record<string, string> = {
 </script>
 
 <style>
+	/* 游戏里「工位升级」界面的那行设备简介（官方九语言，取自 locres） */
+	.intro {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-base);
+		margin-block: 0 0.5rem;
+		max-width: 48rem;
+	}
 	.lede {
 		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-sm);

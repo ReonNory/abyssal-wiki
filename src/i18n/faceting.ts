@@ -9,6 +9,7 @@ export type LocaleKey =
 export interface FacetingUI {
 	title: string;
 	lede: string;
+	intro: string;
 	stageNames: string[];
 	limitsTitle: string;
 	limits: string[];
@@ -69,6 +70,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	'zh-CN': {
 		title: '宝石刻面台',
 		lede: '决定收益的不是「切不切」，是切得好不好。刻法增益和矿石利用率共同决定切后价，评分再乘一个 0.1 ~ 2.0 的系数。70 分是基准。',
+		intro: '将原石切割为透明刻面宝石的设备。', // zh-CN
 		stageNames: ['初始', '拓展Ⅰ', '拓展Ⅱ'],
 		limitsTitle: '不可切割的条件',
 		limits: [
@@ -144,6 +146,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	en: {
 		title: 'Gem Faceting Table',
 		lede: 'What decides profit is not whether to cut, but how well. Cut gain and ore utilization set the cut value, and the score then multiplies it by 0.1–2.0. 70 is the baseline.',
+		intro: 'Equipment for cutting raw stones into transparent faceted gems.', // en
 		stageNames: ['Initial', 'Expansion I', 'Expansion II'],
 		limitsTitle: 'Conditions that block cutting',
 		limits: [
@@ -225,6 +228,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	'zh-Hant': {
 		title: '寶石刻面台',
 		lede: '決定收益的不是「切不切」，而是切得好不好。刻法增益與礦石利用率共同決定切後價，評分再乘一個 0.1 ~ 2.0 的係數。70 分是基準。',
+		intro: '將原石切割為透明刻面寶石的設備。', // zh-Hant
 		stageNames: ['初始', '拓展Ⅰ', '拓展Ⅱ'],
 		limitsTitle: '不可切割的條件',
 		limits: [
@@ -306,6 +310,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	ja: {
 		title: '宝石ファセット加工台',
 		lede: '収益を決めるのは「切るかどうか」ではなく「どれだけ上手く切るか」です。カットのゲインと鉱石の利用率が切った後の価格を決め、評価が 0.1〜2.0 の係数を掛けます。70 が基準です。',
+		intro: '原石にファセットカットを施し、透明な宝石に仕上げる設備。', // ja
 		stageNames: ['初期', '拡張Ⅰ', '拡張Ⅱ'],
 		limitsTitle: 'カットできない条件',
 		limits: [
@@ -387,6 +392,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	ko: {
 		title: '보석 커팅 작업대',
 		lede: '수익을 좌우하는 것은 자를지 여부가 아니라 얼마나 잘 자르는가입니다. 컷 이득과 광석 활용률이 가공품 가격을 정하고, 점수가 0.1~2.0의 계수를 곱합니다. 70이 기준입니다.',
+		intro: '원석을 커팅해 투명한 패싯 보석으로 가공하는 장비.', // ko
 		stageNames: ['초기', '확장Ⅰ', '확장Ⅱ'],
 		limitsTitle: '가공할 수 없는 조건',
 		limits: [
@@ -435,6 +441,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	de: {
 		title: 'Edelstein-Facettentisch',
 		lede: 'Entscheidend ist nicht, ob geschliffen wird, sondern wie gut. Schliffgewinn und Erzausbeute bestimmen den Wert nach dem Schliff, danach multipliziert die Bewertung mit 0,1–2,0. 70 ist die Basis.',
+		intro: 'Eine Vorrichtung, mit der Rohsteine zu transparenten, facettierten Edelsteinen geschliffen werden.', // de
 		stageNames: ['Anfang', 'Erweiterung I', 'Erweiterung II'],
 		limitsTitle: 'Bedingungen, die Schleifen verhindern',
 		limits: [
@@ -483,6 +490,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	fr: {
 		title: 'Table de facettage',
 		lede: 'Ce qui décide du profit n’est pas de tailler ou non, mais de bien tailler. Le gain de taille et le rendement du minerai déterminent la valeur taillée, puis le score multiplie par 0,1 à 2,0. 70 est la base.',
+		intro: 'Équipement pour tailler les pierres brutes en gemmes facettées transparentes.', // fr
 		stageNames: ['Initial', 'Extension I', 'Extension II'],
 		limitsTitle: 'Conditions bloquant la taille',
 		limits: [
@@ -531,6 +539,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	es: {
 		title: 'Mesa de facetado de gemas',
 		lede: 'Lo que decide el beneficio no es si cortar, sino qué tan bien. La ganancia del corte y el rendimiento del mineral fijan el valor tallado, y luego la puntuación multiplica por 0,1–2,0. 70 es la base.',
+		intro: 'Equipo para tallar piedras en bruto y convertirlas en gemas facetadas transparentes.', // es
 		stageNames: ['Inicial', 'Expansión I', 'Expansión II'],
 		limitsTitle: 'Condiciones que impiden tallar',
 		limits: [
@@ -579,6 +588,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	ru: {
 		title: 'Стол для огранки самоцветов',
 		lede: 'Прибыль определяет не то, гранить или нет, а то, насколько хорошо. Прирост огранки и выход руды задают стоимость после огранки, затем оценка умножает на 0,1–2,0. База — 70.',
+		intro: 'Оборудование для превращения необработанных камней в прозрачные огранённые самоцветы.', // ru
 		stageNames: ['Начало', 'Расширение I', 'Расширение II'],
 		limitsTitle: 'Условия, запрещающие огранку',
 		limits: [
@@ -627,6 +637,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 	'pt-BR': {
 		title: 'Mesa de Lapidação',
 		lede: 'O que decide o lucro não é lapidar ou não, mas quão bem. O ganho do corte e o aproveitamento do minério definem o valor lapidado, e a pontuação multiplica por 0,1–2,0. 70 é a base.',
+		intro: 'Equipamento que transforma pedras brutas em gemas transparentes lapidadas.', // pt-BR
 		stageNames: ['Inicial', 'Expansão I', 'Expansão II'],
 		limitsTitle: 'Condições que impedem a lapidação',
 		limits: [
