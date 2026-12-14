@@ -584,9 +584,12 @@ const TIER_COL: Record<string, string> = {
 	}
 	/* 表格样式对齐石碑页（生长规模那几张表）：给表头加底色、单元格左右留白统一 1rem。
 	   display:table 是必须的——Starlight 给内容里的 table 设了 display:block + overflow-x:auto，
-	   那样表格元素本身宽 100%、内部列却按内容宽度排，右侧空出一大截（记忆坑 #13） */
+	   那样表格元素本身宽 100%、内部列却按内容宽度排，右侧空出一大截（记忆坑 #13）。
+	   table-layout:fixed + 百分比列宽是为了让「记忆能力」和「余料回收率」这两张同构的表列对齐
+	   （用户 2026-12-14 指出：各表按内容分配宽度，同一列位置不一样，看着乱） */
 	.forge-table {
 		display: table;
+		table-layout: fixed;
 		width: 100%;
 		border-collapse: collapse;
 		margin-block: 0.7rem 0;
@@ -605,6 +608,19 @@ const TIER_COL: Record<string, string> = {
 		font-weight: 600;
 		white-space: nowrap;
 	}
+	/* 列宽：等级 / 执照·效果 / 千年币 / 用时 / 材料 / 解锁切法 */
+	.forge-table th:nth-child(1),
+	.forge-table td:nth-child(1) { width: 7%; }
+	.forge-table th:nth-child(2),
+	.forge-table td:nth-child(2) { width: 26%; }
+	.forge-table th:nth-child(3),
+	.forge-table td:nth-child(3) { width: 10%; }
+	.forge-table th:nth-child(4),
+	.forge-table td:nth-child(4) { width: 12%; }
+	.forge-table th:nth-child(5),
+	.forge-table td:nth-child(5) { width: 15%; }
+	.forge-table th:nth-child(6),
+	.forge-table td:nth-child(6) { width: 30%; }
 	.forge-table tbody tr:hover { background: var(--sl-color-gray-6); }
 	.forge-table .center, .forge-table th.center { text-align: center; }
 	.forge-table .num, .forge-table th.num { text-align: right; }
@@ -702,7 +718,7 @@ const TIER_COL: Record<string, string> = {
 		color: var(--sl-color-gray-2);
 	}
 
-	.cut-table { display: table; width: 100%; border-collapse: collapse; font-size: var(--sl-text-sm); margin-block: 0.5rem 1.5rem; }
+	.cut-table { display: table; table-layout: fixed; width: 100%; border-collapse: collapse; font-size: var(--sl-text-sm); margin-block: 0.5rem 1.5rem; }
 	.cut-table th {
 		text-align: left;
 		padding: 0.45rem 1rem;
@@ -711,7 +727,19 @@ const TIER_COL: Record<string, string> = {
 		white-space: nowrap;
 		font-size: var(--sl-text-xs);
 	}
-	.cut-table td { padding: 0.45rem 1rem; border-bottom: 1px solid var(--sl-color-gray-6); }
+	/* 单元格也用左对齐：原来 th 左对齐、td 按内容居中，表头和数据看着是错开的 */
+	.cut-table td { text-align: left; padding: 0.45rem 1rem; border-bottom: 1px solid var(--sl-color-gray-6); }
+	/* 列宽固定，保证表头与数据列对齐 */
+	.cut-table th:nth-child(1),
+	.cut-table td:nth-child(1) { width: 22%; }
+	.cut-table th:nth-child(2),
+	.cut-table td:nth-child(2) { width: 16%; }
+	.cut-table th:nth-child(3),
+	.cut-table td:nth-child(3) { width: 12%; }
+	.cut-table th:nth-child(4),
+	.cut-table td:nth-child(4) { width: 20%; }
+	.cut-table th:nth-child(5),
+	.cut-table td:nth-child(5) { width: 30%; }
 	.cut-table tbody tr:hover { background: var(--sl-color-gray-6); }
 	.cut-zh { font-weight: 600; white-space: nowrap; }
 	.gain { color: #5fd39a; font-weight: 700; }
