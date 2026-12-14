@@ -793,7 +793,8 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 <style is:global>
 	/* 原矿商人页的执照表：矿物名很长，默认 45rem 内容宽会让两侧大片留白。
 	   118rem 是矿物 / 石碑 / 刻面页的同档宽度（2026-12-14 统一） */
-	body:has(.tier-table) {
+	body:has(.tier-table),
+	body:has(.ind-grid) {
 		--sl-content-width: 118rem;
 	}
 </style>
