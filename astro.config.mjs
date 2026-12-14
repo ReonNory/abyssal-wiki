@@ -127,7 +127,7 @@ const ICON_VARS_CSS = `:root{--icon-document:url("${SITE_BASE || ''}/icons/docum
 // 首页书架的背景图。CSS 里手写 url('/xxx') 不会自动带 base 前缀（线上会 404），
 // 所以在这里统一拼好，组件通过 var(--bg-*) 引用。
 const BG_VARS_CSS =
-	`:root{--bg-wallpaper:url("${SITE_BASE || ''}/bg/wallpaper.jpg");` +
+	`:root{--bg-wallpaper:url("${SITE_BASE || ''}/bg/wallpaper.webp");` +
 	`--bg-shelfwood:url("${SITE_BASE || ''}/books/shelf-wood.jpg");` +
 	// 全站背景魔法阵（除首页）：从石碑界面提取的 T_Rune_01
 	`--bg-rune:url("${SITE_BASE || ''}/icons/steles/rune-circle.png");}`;

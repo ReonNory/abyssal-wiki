@@ -81,8 +81,8 @@ def save(tex, slug, title, tag):
     scale = min(1, MAX_SIDE / max(img.size))
     if scale < 1:
         img = img.resize((round(img.width * scale), round(img.height * scale)), Image.LANCZOS)
-    dest = OUT / f'{slug}{tag}.jpg'
-    img.save(dest, quality=88, optimize=True, progressive=True)
+    dest = OUT / f'{slug}{tag}.webp'
+    img.save(dest, format='WEBP', quality=82, method=6)
     print(f'{title:8s} {tex:34s} -> {dest.name:22s} {img.size[0]}x{img.size[1]}  {dest.stat().st_size // 1024}KB')
 
 
