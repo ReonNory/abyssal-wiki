@@ -45,7 +45,7 @@ export interface FacetingUI {
 		cuts: { title: string; desc: string };
 		recovery: { title: string; desc: string };
 		/** 1.0.6 新增：三级凹面切割升级线 */
-		concave: { title: string; desc: string };
+		concave: { title: string; desc: string; wheel: string };
 		memoryEffects: string[];
 		recoveryRates: string[];
 		/** 批次 1（开局自带）的「执照」栏写法，缺省用中文 */
@@ -134,6 +134,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			concave: {
 				title: '凹面切割',
 				desc: '用窄磨轮在宝石边缘开槽。磨完外形后，按住切割键进刀，在指针到达完美区时松开。',
+				wheel: '凹面磨轮配件：待更新',
 			},
 			memoryEffects: ['沿用最佳成绩时扣 10 分', '扣分降为 5 分', '不再扣分'],
 			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],
@@ -220,6 +221,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			concave: {
 				title: 'Concave Cutting',
 				desc: "Use a narrow grinding wheel to cut grooves along the edge of the gem. Once you've shaped the gem, hold the cut button to advance the wheel. Release it when the pointer reaches the perfect zone.",
+				wheel: 'Concave wheel accessory: to be updated',
 			},
 			memoryEffects: ['−10 points when reusing a best result', 'Penalty reduced to 5 points', 'No penalty'],
 			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],
@@ -306,6 +308,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			concave: {
 				title: '凹面切割',
 				desc: '用窄磨輪在寶石邊緣開槽。磨好外形後，按住切割鍵進刀，在指針到達完美區時放開。',
+				wheel: '凹面磨輪配件：待更新',
 			},
 			memoryEffects: ['沿用最佳成績時扣 10 分', '扣分降為 5 分', '不再扣分'],
 			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],
@@ -392,6 +395,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			concave: {
 				title: 'コンケーブカット',
 				desc: '幅の狭い砥石で宝石の縁に溝を切る。外形を整えたら、カットボタンを長押しして削り進め、針がパーフェクトの範囲に入ったら離す。',
+				wheel: 'コンケーブ砥石パーツ：更新予定',
 			},
 			memoryEffects: ['最高記録の利用時に −10 点', '控除が 5 点に減少', '控除なし'],
 			recoveryRates: ['100% → 150%', '150% → 200%', '200% → 250%', '250% → 300%'],
