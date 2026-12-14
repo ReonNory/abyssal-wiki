@@ -35,6 +35,16 @@ MANUAL = {
         'es': 'Compra diversos minerales procesados a un precio justo.',
         'ru': 'Скупает различные обработанные руды по честной цене.',
         'pt-BR': 'Compra diversos minérios processados a um preço justo.'},
+    '自称是这个城市里能提供信用的少数人。': {
+        'en': 'Claims to be one of the few in this city who can still extend credit.',
+        'zh-Hant': '自稱是這個城市裡能提供信用的少數人。',
+        'ja': 'この街でまだ信用を提供できる数少ない一人だと自称している。',
+        'ko': '이 도시에서 아직 신용을 제공할 수 있는 몇 안 되는 사람 중 하나라고 자처한다.',
+        'de': 'Behauptet, einer der wenigen in dieser Stadt zu sein, die noch Kredit gewähren.',
+        'fr': 'Se présente comme l’un des rares à pouvoir encore accorder du crédit dans cette ville.',
+        'es': 'Dice ser una de las pocas personas de esta ciudad que aún puede ofrecer crédito.',
+        'ru': 'Утверждает, что он один из немногих в этом городе, кто ещё может дать кредит.',
+        'pt-BR': 'Diz ser uma das poucas pessoas nesta cidade que ainda podem conceder crédito.'},
     '姐姐在大图书馆的老同事。': {
         'en': "An old colleague of your sister's at the Great Library.",
         'zh-Hant': '姊姊在大圖書館的老同事。',

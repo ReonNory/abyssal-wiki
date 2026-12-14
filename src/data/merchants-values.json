@@ -258,17 +258,6 @@
   "ru": "Среди множества драгоценных минералов кристаллы относительно доступны по цене, но редкие гигантские жеоды всё ещё могут принести немалую сумму.",
   "zh-Hant": "在眾多寶石級礦物中，水晶的價格相對親民，不過珍稀的巨型晶洞依然能夠售出不菲的價格。"
  },
- "在失忆热疫情期间愈发活跃的放贷人，平日多以一名书商的身份出现。": {
-  "de": "Ein Geldverleiher, der während der Amnesiefieber-Epidemie immer aktiver wurde. Meist tritt er als Buchhändler auf.",
-  "en": "A moneylender whose business has flourished during the Lethe Fever epidemic. Most days, he goes about as a bookseller.",
-  "es": "Prestamista cada vez más activo durante la epidemia de fiebre amnésica. Suele presentarse como librero.",
-  "fr": "Prêteur dont l’activité s’est intensifiée pendant l’épidémie de fièvre amnésique. Il se présente le plus souvent en libraire.",
-  "ja": "記憶喪失熱の流行中に商いを広げた金貸し。普段は書店主として人前に出ることが多い。",
-  "ko": "실열병이 유행하는 동안 더욱 활발히 활동한 대금업자. 평소에는 서적상으로 모습을 드러낸다.",
-  "pt-BR": "Um credor cujos negócios cresceram durante a epidemia da Febre do Esquecimento. No dia a dia, costuma aparecer como livreiro.",
-  "ru": "Ростовщик, ставший особенно активным во время эпидемии амнезической лихорадки, обычно появляется под видом продавца книг.",
-  "zh-Hant": "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。"
- },
  "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。": {
   "zh-Hant": "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。"
  },
@@ -1650,6 +1639,17 @@
   "pt-BR": "Prata Nativa",
   "ru": "Самородное серебро",
   "zh-Hant": "自然銀"
+ },
+ "自称是这个城市里能提供信用的少数人。": {
+  "de": "Behauptet, einer der wenigen in dieser Stadt zu sein, die noch Kredit gewähren.",
+  "en": "Claims to be one of the few in this city who can still extend credit.",
+  "es": "Dice ser una de las pocas personas de esta ciudad que aún puede ofrecer crédito.",
+  "fr": "Se présente comme l’un des rares à pouvoir encore accorder du crédit dans cette ville.",
+  "ja": "この街でまだ信用を提供できる数少ない一人だと自称している。",
+  "ko": "이 도시에서 아직 신용을 제공할 수 있는 몇 안 되는 사람 중 하나라고 자처한다.",
+  "pt-BR": "Diz ser uma das poucas pessoas nesta cidade que ainda podem conceder crédito.",
+  "ru": "Утверждает, что он один из немногих в этом городе, кто ещё может дать кредит.",
+  "zh-Hant": "自稱是這個城市裡能提供信用的少數人。"
  },
  "花岗岩": {
   "de": "Granit",

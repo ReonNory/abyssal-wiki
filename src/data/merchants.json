@@ -419,18 +419,8 @@
    "anchor": "放贷人",
    "oreCount": null,
    "licCount": null,
-   "descZh": "在失忆热疫情期间愈发活跃的放贷人，平日多以一名书商的身份出现。",
-   "descs": {
-    "en": "A moneylender whose business has flourished during the Lethe Fever epidemic. Most days, he goes about as a bookseller.",
-    "zh-Hant": "在失憶熱疫情期間愈發活躍的放貸人，平日多以一名書商的身份出現。",
-    "ja": "記憶喪失熱の流行中に商いを広げた金貸し。普段は書店主として人前に出ることが多い。",
-    "ko": "실열병이 유행하는 동안 더욱 활발히 활동한 대금업자. 평소에는 서적상으로 모습을 드러낸다.",
-    "de": "Ein Geldverleiher, der während der Amnesiefieber-Epidemie immer aktiver wurde. Meist tritt er als Buchhändler auf.",
-    "fr": "Prêteur dont l’activité s’est intensifiée pendant l’épidémie de fièvre amnésique. Il se présente le plus souvent en libraire.",
-    "es": "Prestamista cada vez más activo durante la epidemia de fiebre amnésica. Suele presentarse como librero.",
-    "ru": "Ростовщик, ставший особенно активным во время эпидемии амнезической лихорадки, обычно появляется под видом продавца книг.",
-    "pt-BR": "Um credor cujos negócios cresceram durante a epidemia da Febre do Esquecimento. No dia a dia, costuma aparecer como livreiro."
-   },
+   "descZh": "自称是这个城市里能提供信用的少数人。",
+   "descs": {},
    "locName": "/A9A3C50548477369E9A5FBA1397525AB",
    "locDesc": "/31B53767495A466AFE20AE82F094B5F2"
   },
