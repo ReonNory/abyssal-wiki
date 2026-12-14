@@ -143,6 +143,13 @@ function desc(it: any) {
 	// 不能用 it.descs 打头：那是旧版描述（陶质偶像 / 委托文本）的残留译文，会和中文页说的不是一回事。
 	return (hantMap as Record<string, Record<string, string>>)[it.descZh]?.[locale] || it.descs?.[locale] || it.descZh;
 }
+// 卡片底部链接文案：卖东西的（有矿石货单的原矿商人、以及杂货商三人）都叫「分档货单」，
+// 其余有详情页的商人（委托人 / 收购商 / 其他客人）仍叫「详情」（用户 2026-12-15 要求）
+function detailLabel(it: any) {
+	const page: any = (merchantPages as any)[it.zh];
+	if ((merchantOres as any)[it.zh] || page?.group === '杂货商') return ui.detail;
+	return ui.detailOther;
+}
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
@@ -186,7 +193,7 @@ function desc(it: any) {
 							{desc(it) && <p class="desc">{desc(it)}</p>}
 							{(merchantPages as any)[it.zh] && ui.detail ? (
 								<a class="detail" href={`${BASE}${LP}/merchants/${(merchantPages as any)[it.zh].slug}`}>
-									<span class="detail-text">{(merchantOres as any)[it.zh] ? ui.detail : ui.detailOther} →</span>
+									<span class="detail-text">{detailLabel(it)} →</span>
 								</a>
 							) : null}
 						</article>
