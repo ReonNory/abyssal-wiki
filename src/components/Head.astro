@@ -21,6 +21,84 @@ if (!route.endsWith('/') && !route.endsWith('.html')) route += '/';
 
 const entry = (pageFonts as Record<string, { id: string; range: string }>)[route];
 
+// ── 语言自动跳转（2026-12-15）─────────────────────────────────────────────
+// 根路径 `/`（线上 `/abyssal-wiki/`）的 index.html 里才注入跳转脚本（isRoot）；
+// 带语言前缀的页面（/en/、/zh-Hant/…）不注入、不跳转，各自 URL 可直接访问、可被收录。
+// 手动切换优先：所有页面的语言下拉监听 change（捕获阶段，先于 Starlight 自己的跳转），
+// 把用户手动选的语言写进 localStorage；根路径检测时优先用它，没有才按 navigator.languages 匹配。
+const LANG_KEY = 'abyssal-wiki-lang';
+const isRoot = route === '/';
+
+const LANG_STORE_SCRIPT = `(function () {
+  var KEY = ${JSON.stringify(LANG_KEY)};
+  var BASE = ${JSON.stringify(BASE)};
+  var DIRS = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+  function localeFromPath(value) {
+    if (!value) return 'zh-CN';
+    var path = String(value).split('#')[0].split('?')[0];
+    if (BASE && path.indexOf(BASE + '/') === 0) path = path.slice(BASE.length);
+    else if (BASE && path === BASE) path = '/';
+    var seg = path.split('/')[1] || '';
+    for (var i = 0; i < DIRS.length; i++) {
+      if (DIRS[i].toLowerCase() === seg.toLowerCase()) return DIRS[i];
+    }
+    return 'zh-CN';
+  }
+  document.addEventListener('change', function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== 'SELECT' || !t.closest || !t.closest('starlight-lang-select')) return;
+    try {
+      localStorage.setItem(KEY, localeFromPath(t.value));
+    } catch (err) {}
+  }, true);
+})();`;
+
+const ROOT_REDIRECT_SCRIPT = `(function () {
+  var KEY = ${JSON.stringify(LANG_KEY)};
+  var BASE = ${JSON.stringify(BASE)};
+  var p = location.pathname;
+  var root = BASE ? BASE + '/' : '/';
+  if (p !== root && p !== BASE) return;
+  var ua = '';
+  try { ua = navigator.userAgent || ''; } catch (err) {}
+  // 爬虫不跳转：根页面始终把简体中文内容提供给搜索引擎（hreflang 标签保持不动）
+  if (/googlebot|bingbot|yandexbot|duckduckbot|baiduspider|applebot|petalbot|sogou|exabot|facebot|twitterbot|slackbot|discordbot|telegrambot|linkedinbot|semrush|ahrefs|pagespeed|crawler|spider/i.test(ua)) return;
+  var LANGS = ['zh-CN', 'en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
+  function match(raw) {
+    if (!raw) return null;
+    var s = String(raw).toLowerCase().replace(/_/g, '-');
+    var base = s.split('-')[0];
+    if (base === 'zh') {
+      if (s.indexOf('hant') !== -1 || s.indexOf('-tw') !== -1 || s.indexOf('-hk') !== -1 || s.indexOf('-mo') !== -1) return 'zh-Hant';
+      return 'zh-CN';
+    }
+    if (base === 'pt') return 'pt-BR';
+    if (base === 'en' || base === 'ja' || base === 'ko' || base === 'de' || base === 'fr' || base === 'es' || base === 'ru') return base;
+    return null;
+  }
+  var lang = null;
+  try {
+    var saved = localStorage.getItem(KEY);
+    if (saved && LANGS.indexOf(saved) !== -1) lang = saved;
+  } catch (err) {}
+  if (!lang) {
+    var list = [];
+    try {
+      if (navigator.languages && navigator.languages.length) list = Array.prototype.slice.call(navigator.languages);
+      if (!list.length && navigator.language) list = [navigator.language];
+    } catch (err) {}
+    for (var i = 0; i < list.length; i++) {
+      var m = match(list[i]);
+      if (m) { lang = m; break; }
+    }
+  }
+  if (!lang) lang = 'en';
+  if (lang === 'zh-CN') return;
+  var target = (BASE || '') + '/' + lang + '/';
+  if (target === p) return;
+  location.replace(target);
+})();`;
+
 function face(file: string, weight: number, range: string) {
 	return (
 		`@font-face{font-family:'Source Han Serif CN';` +
@@ -57,6 +135,11 @@ if (entry) {
 {head.map(({ tag: Tag, attrs, content }) => (
 	<Tag {...attrs} set:html={content} />
 ))}
+
+{/* 所有页面：语言下拉手动切换时记到 localStorage（根路径跳转优先用） */}
+<script is:inline set:html={LANG_STORE_SCRIPT} />
+{/* 仅根路径 index.html：按手动偏好 / 浏览器语言自动跳转 */}
+{isRoot && <script is:inline set:html={ROOT_REDIRECT_SCRIPT} />}
 
 {fontPreload && (
 	<link
