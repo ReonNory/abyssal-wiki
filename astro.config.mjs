@@ -35,6 +35,19 @@ function withHant(items) {
 const SITE_URL = process.env.SITE_URL;
 const SITE_BASE = process.env.SITE_BASE;
 
+// SEO：站点绝对地址（本地构建没设 SITE_URL 时用线上地址兜底）
+const SITE_ABS = `${SITE_URL || 'https://reonnory.github.io'}${SITE_BASE || ''}`;
+const OG_IMAGE = `${SITE_ABS}/og-cover.jpg`;
+const SITE_JSONLD = JSON.stringify({
+	'@context': 'https://schema.org',
+	'@type': 'WebSite',
+	name: '朱红馆书架',
+	alternateName: 'Abyssal Lapidary Wiki',
+	url: `${SITE_ABS}/`,
+	description: '地渊珠宝匠的资料整理站 —— 矿物、赌石、刻面与遗物数据。',
+	inLanguage: ['zh-CN', 'en', 'zh-TW', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'],
+});
+
 // ─────────────────────────────────────────────────────────────
 // 字体分片（2026-12-14）：不再给所有语言共用一份简体中文字体。
 // 文件由 scripts/build-fonts.ps1 生成，字符集由 scripts/gen-font-shards.py 从 dist 收集。
@@ -174,6 +187,33 @@ export default defineConfig({
 					// 所以这段是唯一入口，改动它等于改全站配色。
 					tag: 'script',
 					content: `try{localStorage.setItem('starlight-theme','dark')}catch(e){}document.documentElement.dataset.theme='dark';`,
+				},
+				{
+					// 社交分享图（1200×630，首页截图，scripts 里没脚本——直接来自 .tmp 的截图转 jpg）
+					tag: 'meta',
+					attrs: { property: 'og:image', content: OG_IMAGE },
+				},
+				{
+					tag: 'meta',
+					attrs: { property: 'og:image:width', content: '1200' },
+				},
+				{
+					tag: 'meta',
+					attrs: { property: 'og:image:height', content: '630' },
+				},
+				{
+					tag: 'meta',
+					attrs: { property: 'og:image:alt', content: '朱红馆书架 —— 地渊珠宝匠资料站' },
+				},
+				{
+					tag: 'meta',
+					attrs: { name: 'twitter:image', content: OG_IMAGE },
+				},
+				{
+					// 结构化数据：站点级 WebSite（多语言）
+					tag: 'script',
+					attrs: { type: 'application/ld+json' },
+					content: SITE_JSONLD,
 				},
 				{
 					// 每页都用到的两个小分片才预加载；大分片交给 unicode-range 按需加载
