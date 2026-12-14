@@ -76,8 +76,9 @@ const cutsInBatch = (n: number) => [
 const batchRows = [
 	{
 		batch: 1,
-		// 批次 1 的「执照」栏不是执照，是「开局自带」，按语言取（licOf 查不到颜色，走 else 分支）
-		licence: ui.forge?.firstBatch ?? '开局自带',
+		// 刻面台本体是开局自带的（所以没有费用），但要用它得先拿到银执照
+		// （用户 2026-12-14 捉虫指出，之前误写成「开局自带」）
+		licence: '银执照',
 		millenniumCoin: null,
 		duration: null,
 		costs: [],
