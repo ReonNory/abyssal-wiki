@@ -566,7 +566,19 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 											<h3>{it.body !== undefined ? `《${itemName(it.zh)}》` : itemName(it.zh)}</h3>
 											{it.price ? <span class="ind-price"><span class="coin-chip"><i class="coin" style={`--coin:url('${COIN}')`}></i></span>{it.price.toLocaleString('zh-CN')}{it.count && it.count > 1 ? <b class="qty">×{it.count}</b> : null}</span> : <span class="ind-price na">{ui.na}</span>}
 										</div>
-										{it.special ? <div class="tag">{indulgenceText(it.special)}</div> : it.license ? <div class="tag">{licLabel(it.license)}</div> : null}
+										{it.special ? (
+											<div class="tag">{indulgenceText(it.special)}</div>
+										) : it.license ? (
+											<div
+												class="tag lic-tag"
+												style={licOf(it.license)
+													? `--lic:${licOf(it.license)!.hex};--lic-icon:url('${BASE}/icons/license.png')`
+													: undefined}
+											>
+												{licOf(it.license) ? <i class="lic-icon" aria-hidden="true" /> : null}
+												{licLabel(it.license)}
+											</div>
+										) : null}
 										{it.descZh ? <p class="ind-desc">{itemDesc(it.zh, it.descZh)}</p> : <p class="ind-desc na">{ui.na}</p>}
 										<div class="ind-eff">
 											{it.effects === null ? null : it.effects.length ? (
@@ -785,13 +797,33 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		font-size: var(--sl-text-xs);
 		color: var(--sl-color-gray-3);
 	}
+	/* 供应卡片里的标签（特殊货 / 执照）。原来只有 11px 的米黄小字、底色和卡片一样，
+	   看着像「看不到」（2026-12-15 用户反馈）→ 做成有底色有边框的徽章 */
 	.tag {
 		align-self: flex-start;
-		font-size: 0.7rem;
-		padding: 0.05em 0.45em;
-		border-radius: 0.25em;
-		background: var(--sl-color-gray-6);
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35em;
+		font-size: 0.75rem;
+		font-weight: 600;
+		line-height: 1.45;
+		padding: 0.08em 0.55em;
+		border-radius: 0.3em;
+		border: 1px solid color-mix(in srgb, var(--sl-color-accent) 50%, transparent);
+		background: color-mix(in srgb, var(--sl-color-accent) 14%, var(--sl-color-bg-nav));
 		color: var(--sl-color-accent-high);
+	}
+	/* 执照标签：按执照色填充 + 执照图标（和原矿表格 .lic 一套），一眼能看见 */
+	.tag.lic-tag {
+		--tint: var(--lic, var(--sl-color-accent));
+		border-color: var(--tint);
+		background: color-mix(in srgb, var(--tint) 22%, var(--sl-color-bg-nav));
+		color: color-mix(in srgb, var(--tint) 45%, var(--sl-color-white));
+	}
+	.tag.lic-tag .lic-icon {
+		width: 1.05em;
+		height: 1.05em;
+		background-color: currentColor;
 	}
 	.ind-grid {
 		display: grid;
