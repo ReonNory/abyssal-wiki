@@ -504,6 +504,17 @@
   "ru": "Охотник за минералами",
   "zh-Hant": "礦物獵人"
  },
+ "矿石仓储": {
+  "de": "Erzlager",
+  "en": "Ore Storage",
+  "es": "Almacén de Minerales",
+  "fr": "Entrepôt de minerai",
+  "ja": "鉱石倉庫",
+  "ko": "광석 창고",
+  "pt-BR": "Depósito de Minério",
+  "ru": "Склад руды",
+  "zh-Hant": "礦石倉儲"
+ },
  "矿石异象": {
   "de": "Erzanomalien",
   "en": "Ore Anomalies",

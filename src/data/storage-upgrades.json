@@ -1,0 +1,295 @@
+{
+ "groups": [
+  {
+   "key": "autoSort",
+   "licence": null,
+   "levels": [
+    {
+     "coin": 160,
+     "minutes": 30,
+     "materials": [
+      1000
+     ],
+     "matKinds": [
+      "rock"
+     ],
+     "level": 1
+    }
+   ]
+  },
+  {
+   "key": "storage1",
+   "licence": null,
+   "levels": [
+    {
+     "coin": 850,
+     "minutes": 60,
+     "materials": [
+      3000
+     ],
+     "matKinds": [
+      "rock"
+     ],
+     "level": 1
+    },
+    {
+     "coin": 1100,
+     "minutes": 60,
+     "materials": [
+      5000,
+      500
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 2
+    },
+    {
+     "coin": 2200,
+     "minutes": 60,
+     "materials": [
+      1000,
+      100
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 3
+    },
+    {
+     "coin": 4500,
+     "minutes": 120,
+     "materials": [
+      1000,
+      200
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 4
+    },
+    {
+     "coin": 9000,
+     "minutes": 120,
+     "materials": [
+      1500,
+      300
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 5
+    },
+    {
+     "coin": 18000,
+     "minutes": 150,
+     "materials": [
+      400,
+      50
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 6
+    }
+   ]
+  },
+  {
+   "key": "storage2",
+   "licence": "银执照",
+   "unlock": {
+    "coin": 1800,
+    "minutes": 60,
+    "materials": [
+     2000,
+     450
+    ],
+    "matKinds": [
+     "rock",
+     "base"
+    ],
+    "level": 1
+   },
+   "levels": [
+    {
+     "coin": 850,
+     "minutes": 60,
+     "materials": [
+      3000
+     ],
+     "matKinds": [
+      "rock"
+     ],
+     "level": 1
+    },
+    {
+     "coin": 1100,
+     "minutes": 60,
+     "materials": [
+      5000,
+      500
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 2
+    },
+    {
+     "coin": 2200,
+     "minutes": 60,
+     "materials": [
+      1000,
+      100
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 3
+    },
+    {
+     "coin": 4500,
+     "minutes": 120,
+     "materials": [
+      1000,
+      200
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 4
+    },
+    {
+     "coin": 9000,
+     "minutes": 120,
+     "materials": [
+      1500,
+      300
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 5
+    },
+    {
+     "coin": 18000,
+     "minutes": 150,
+     "materials": [
+      400,
+      50
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 6
+    }
+   ]
+  },
+  {
+   "key": "storage3",
+   "licence": "水晶执照",
+   "unlock": {
+    "coin": 5500,
+    "minutes": 90,
+    "materials": [
+     3500,
+     850,
+     200
+    ],
+    "matKinds": [
+     "rock",
+     "base",
+     "metal"
+    ],
+    "level": 1
+   },
+   "levels": [
+    {
+     "coin": 850,
+     "minutes": 60,
+     "materials": [
+      3000
+     ],
+     "matKinds": [
+      "rock"
+     ],
+     "level": 1
+    },
+    {
+     "coin": 1100,
+     "minutes": 60,
+     "materials": [
+      5000,
+      500
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 2
+    },
+    {
+     "coin": 2200,
+     "minutes": 60,
+     "materials": [
+      1000,
+      100
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 3
+    },
+    {
+     "coin": 4500,
+     "minutes": 120,
+     "materials": [
+      1000,
+      200
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 4
+    },
+    {
+     "coin": 9000,
+     "minutes": 120,
+     "materials": [
+      1500,
+      300
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 5
+    },
+    {
+     "coin": 18000,
+     "minutes": 150,
+     "materials": [
+      400,
+      50
+     ],
+     "matKinds": [
+      "rock",
+      "base"
+     ],
+     "level": 6
+    }
+   ]
+  }
+ ]
+}

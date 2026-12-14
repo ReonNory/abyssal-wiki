@@ -206,11 +206,15 @@ export default defineConfig({
 					label: '矿物',
 					translations: { en: 'Minerals' },
 					// 11 个大类各自独立成页：/minerals/<slug>
-					items: MINERAL_CATEGORIES.map((c) => ({
-						label: c.zh,
-						translations: { en: c.en },
-						link: `/minerals/${c.slug}`,
-					})),
+					items: [
+						...MINERAL_CATEGORIES.map((c) => ({
+							label: c.zh,
+							translations: { en: c.en },
+							link: `/minerals/${c.slug}`,
+						})),
+						// 矿石仓储不是矿物类别，是店铺设施；按用户 2026-12-14 要求放在矿物组最后一项，不带图标
+						{ label: '矿石仓储', link: '/minerals/storage' },
+					],
 				},
 				{
 					label: '异物',

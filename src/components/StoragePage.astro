@@ -1,0 +1,203 @@
+﻿---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { STORAGE_TITLE, STORAGE_GROUPS, STORAGE_OPEN, type LocaleKey } from '../i18n/storage';
+import { STELE_TABLE, STELE_MATERIALS } from '../i18n/stele';
+import storageData from '../data/storage-upgrades.json';
+import minValues from '../data/minerals-values.json';
+
+interface Props {
+	locale: LocaleKey;
+}
+const { locale } = Astro.props;
+const title = STORAGE_TITLE[locale];
+const names = STORAGE_GROUPS[locale];
+const openLabel = STORAGE_OPEN[locale];
+const ui = STELE_TABLE[locale];
+const matNames = STELE_MATERIALS[locale];
+const groups = (storageData as any).groups;
+
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+function licLabel(cn?: string | null): string {
+	if (!cn) return '—';
+	if (locale === 'zh-CN') return cn;
+	return (minValues as Record<string, Record<string, string>>)[cn]?.[locale] ?? cn;
+}
+
+// 游戏里写的是「30分钟 / 1小时30分钟」，直接按分钟数拼，避免出现「0.5 小时」
+const TIME_UNITS: Record<string, { h: string; m: string }> = {
+	'zh-CN': { h: '小时', m: '分钟' },
+	en: { h: 'h', m: 'min' },
+	'zh-Hant': { h: '小時', m: '分鐘' },
+	ja: { h: '時間', m: '分' },
+	ko: { h: '시간', m: '분' },
+	de: { h: 'Std.', m: 'Min.' },
+	fr: { h: 'h', m: 'min' },
+	es: { h: 'h', m: 'min' },
+	ru: { h: 'ч', m: 'мин' },
+	'pt-BR': { h: 'h', m: 'min' },
+};
+function timeText(minutes: number): string {
+	const u = TIME_UNITS[locale] ?? TIME_UNITS['zh-CN'];
+	const hh = Math.floor(minutes / 60);
+	const mm = minutes % 60;
+	if (hh === 0) return `${mm} ${u.m}`;
+	if (mm === 0) return `${hh} ${u.h}`;
+	return `${hh} ${u.h} ${mm} ${u.m}`;
+}
+
+function gramsText(g: number): string {
+	return g >= 1000 ? `${(g / 1000).toFixed(1)} kg` : `${g} g`;
+}
+function matText(lv: any): string {
+	if (!lv.materials?.length) return '—';
+	return lv.materials
+		.map((g: number, i: number) => {
+			const kind = lv.matKinds?.[i];
+			const name = kind ? matNames?.[kind] ?? kind : '?';
+			return `${name} ${gramsText(g)}`;
+		})
+		.join(' + ');
+}
+---
+
+<StarlightPage frontmatter={{ title }}>
+	<div class="storage-page">
+		{/* 用 cat-header / cat-title 让 custom.css 藏掉自动生成的 h1 */}
+		<header class="cat-header">
+			<h1 class="cat-title">{title}</h1>
+			<span
+				class="page-icon"
+				style={`--icon:url('${BASE}/icons/storage.png')`}
+				aria-hidden="true"></span>
+		</header>
+
+		{groups.map((g: any) => (
+			<section class="upgrade">
+				<h2>{names?.[g.key] ?? g.key}</h2>
+				<div class="table-wrap">
+					<table class="upg-table">
+						<thead>
+							<tr>
+								<th>{ui.level}</th>
+								<th>{ui.license}</th>
+								<th class="num">{ui.coin}</th>
+								<th>{ui.time}</th>
+								<th>{ui.materials}</th>
+							</tr>
+						</thead>
+						<tbody>
+							{g.unlock ? (
+								<tr class="unlock-row">
+									<td>{openLabel}</td>
+									<td>{licLabel(g.licence)}</td>
+									<td class="num">{g.unlock.coin}</td>
+									<td>{timeText(g.unlock.minutes)}</td>
+									<td>{matText(g.unlock)}</td>
+								</tr>
+							) : null}
+							{g.levels.map((lv: any) => (
+								<tr>
+									<td>{lv.level}</td>
+									<td>—</td>
+									<td class="num">{lv.coin}</td>
+									<td>{timeText(lv.minutes)}</td>
+									<td>{matText(lv)}</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+				</div>
+			</section>
+		))}
+	</div>
+</StarlightPage>
+
+<style is:global>
+	body:has(.storage-page) {
+		--sl-content-width: 118rem;
+	}
+</style>
+
+<style>
+	.cat-header {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.9rem;
+		margin-block: 0 1.4rem;
+		padding-bottom: 0.7rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+	}
+	.cat-header > * {
+		margin-block: 0;
+	}
+	.cat-title {
+		margin: 0;
+		font-size: 2.6rem;
+		font-weight: 700;
+		line-height: 1.15;
+		color: var(--sl-color-white);
+	}
+	/* 图标跟标题同色（白色），和石碑页一套做法 */
+	.page-icon {
+		width: 58px;
+		height: 58px;
+		flex: none;
+		background-color: var(--sl-color-white);
+		-webkit-mask: var(--icon) center / contain no-repeat;
+		mask: var(--icon) center / contain no-repeat;
+	}
+
+	.upgrade {
+		margin-block: 1.6rem 0;
+	}
+	.upgrade h2 {
+		font-size: 1.05rem;
+		margin-block: 0 0.5rem;
+	}
+	.table-wrap {
+		overflow-x: auto;
+	}
+	.upg-table {
+		display: table;
+		table-layout: fixed;
+		width: 100%;
+		border-collapse: collapse;
+		font-size: var(--sl-text-sm);
+	}
+	.upg-table th {
+		text-align: left;
+		padding: 0.45rem 1rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		background: var(--sl-color-bg-nav);
+		white-space: nowrap;
+		font-size: var(--sl-text-xs);
+	}
+	.upg-table td {
+		padding: 0.45rem 1rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		text-align: left;
+		vertical-align: top;
+	}
+	.upg-table tbody tr:hover {
+		background: var(--sl-color-gray-6);
+	}
+	.upg-table th:nth-child(1),
+	.upg-table td:nth-child(1) { width: 8%; }
+	.upg-table th:nth-child(2),
+	.upg-table td:nth-child(2) { width: 14%; }
+	.upg-table th:nth-child(3),
+	.upg-table td:nth-child(3) { width: 12%; }
+	.upg-table th:nth-child(4),
+	.upg-table td:nth-child(4) { width: 14%; }
+	.upg-table th:nth-child(5),
+	.upg-table td:nth-child(5) { width: 52%; }
+	.num {
+		font-variant-numeric: tabular-nums;
+		text-align: right;
+	}
+	.unlock-row td {
+		font-weight: 600;
+	}
+</style>
