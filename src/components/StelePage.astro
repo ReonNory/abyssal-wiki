@@ -144,28 +144,21 @@ function materialsText(grams: number[]): string {
 	}
 	.upg-table th {
 		text-align: left;
-		padding: 0.4rem 0.55rem;
+		padding: 0.45rem 1rem;
 		border-bottom: 1px solid var(--sl-color-gray-5);
 		background: var(--sl-color-bg-nav);
 		white-space: nowrap;
 		font-size: var(--sl-text-xs);
 	}
 	.upg-table td {
-		padding: 0.4rem 0.55rem;
+		padding: 0.45rem 1rem;
 		border-bottom: 1px solid var(--sl-color-gray-6);
 		vertical-align: top;
 	}
 	.upg-table tbody tr:hover {
 		background: var(--sl-color-gray-6);
 	}
-	.upg-table th:nth-child(1),
-	.upg-table td:nth-child(1) { width: 4rem; }
-	.upg-table th:nth-child(2),
-	.upg-table td:nth-child(2) { width: 7rem; }
-	.upg-table th:nth-child(3),
-	.upg-table td:nth-child(3) { width: 8rem; }
-	.upg-table th:nth-child(4),
-	.upg-table td:nth-child(4) { width: 7rem; }
+	/* 列宽不写死：内容区放宽到 118rem 后，固定列宽会把剩余空间全堆在最后一列 */
 	.num {
 		font-variant-numeric: tabular-nums;
 	}
