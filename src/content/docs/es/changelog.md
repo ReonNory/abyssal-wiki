@@ -8,7 +8,7 @@ description: La versión del juego a la que corresponden los datos, cómo afecta
 | Elemento | Valor |
 | --- | --- |
 | Versión del juego | 1.0.6 |
-| Steam buildid | 27371074 |
+| Steam buildid | 27375866 |
 | Última calibración | 2026-12-14 |
 
 Los datos vienen de tres fuentes: una hoja «Referencia rápida de gemas (versión final)» preparada por un amigo, los resultados descompilados de una herramienta de consulta de la comunidad, y el desempaquetado del propio juego (textos de localización y recursos). Las tallas de facetas y las mejoras del banco de facetado se leyeron directamente de los recursos del juego.
