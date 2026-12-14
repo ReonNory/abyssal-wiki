@@ -34,11 +34,13 @@ sys.stdout.reconfigure(encoding="utf-8")
 SRC = os.path.join(root, ".tools", "stele-upg")
 OUT = os.path.join(root, "src", "data", "stele-upgrades.json")
 
-# 石碑 slug -> (源文件里的中文名, 升级项的 key 顺序（按游戏界面从上到下）)
+# 石碑 slug -> (源文件里的中文名, 升级项的 key 顺序（按游戏界面从上到下）, 可能用到的材料 key)
+# 材料集合取自资产里的软引用列表（Material_BaseMetal / NobleCrystal / NobleMetal / Rock / Corundum），
+# 但「哪一级用哪一种」读不出来——每级只有克数。用户在页面上看到的是这个集合。
 STELES = {
-    "unity": ("合一石碑", ["growth", "fragment"]),
-    "catalyst": ("催化石碑", ["rite", "noble"]),
-    "radiant": ("辐光石碑", ["quality", "leap", "fragment"]),
+    "unity": ("合一石碑", ["growth", "fragment"], ["base", "crystal", "metal"]),
+    "catalyst": ("催化石碑", ["rite", "noble"], ["base", "crystal", "metal", "rock"]),
+    "radiant": ("辐光石碑", ["quality", "leap", "fragment"], ["base", "corundum", "crystal", "metal"]),
 }
 
 
@@ -67,7 +69,7 @@ def scan_levels(data):
     return levels
 
 
-def group_items(levels, keys):
+def group_items(levels, keys, materials):
     """千年币回落的那个块，是下一个升级项的第一级。"""
     groups = []
     cur = []
@@ -92,7 +94,7 @@ def group_items(levels, keys):
                 "minutes": lv["minutes"],
                 "materials": lv["materials"],
             })
-        out.append({"key": key, "levels": levels_out})
+        out.append({"key": key, "mayUse": materials, "levels": levels_out})
     return out
 
 
@@ -102,13 +104,13 @@ def main():
         "（scripts/parse-stele-upgrades.py）。每级只有千年币 / 用时（分钟）/ 材料克数；"
         "执照要求与材料种类在资产里读不出来，用户 2026-12-14 说先空着。")}
 
-    for slug, (cn, keys) in STELES.items():
+    for slug, (cn, keys, mats) in STELES.items():
         p = os.path.join(SRC, "HouseUpgradeUnit_%s.uasset" % cn)
         if not os.path.exists(p):
             raise SystemExit("没找到 %s，先导出资产" % p)
         data = io.open(p, "rb").read()
         levels = scan_levels(data)
-        result[slug] = group_items(levels, keys)
+        result[slug] = group_items(levels, keys, mats)
         print("%s: %d 项 —— %s" % (
             cn, len(result[slug]),
             ", ".join("%s(%d级)" % (g["key"], len(g["levels"])) for g in result[slug])))

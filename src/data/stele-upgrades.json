@@ -3,6 +3,11 @@
  "unity": [
   {
    "key": "growth",
+   "mayUse": [
+    "base",
+    "crystal",
+    "metal"
+   ],
    "levels": [
     {
      "level": 1,
@@ -34,6 +39,11 @@
   },
   {
    "key": "fragment",
+   "mayUse": [
+    "base",
+    "crystal",
+    "metal"
+   ],
    "levels": [
     {
      "level": 1,
@@ -66,6 +76,12 @@
  "catalyst": [
   {
    "key": "rite",
+   "mayUse": [
+    "base",
+    "crystal",
+    "metal",
+    "rock"
+   ],
    "levels": [
     {
      "level": 1,
@@ -88,6 +104,12 @@
   },
   {
    "key": "noble",
+   "mayUse": [
+    "base",
+    "crystal",
+    "metal",
+    "rock"
+   ],
    "levels": [
     {
      "level": 1,
@@ -120,6 +142,12 @@
  "radiant": [
   {
    "key": "quality",
+   "mayUse": [
+    "base",
+    "corundum",
+    "crystal",
+    "metal"
+   ],
    "levels": [
     {
      "level": 1,
@@ -151,6 +179,12 @@
   },
   {
    "key": "leap",
+   "mayUse": [
+    "base",
+    "corundum",
+    "crystal",
+    "metal"
+   ],
    "levels": [
     {
      "level": 1,
@@ -180,6 +214,12 @@
   },
   {
    "key": "fragment",
+   "mayUse": [
+    "base",
+    "corundum",
+    "crystal",
+    "metal"
+   ],
    "levels": [
     {
      "level": 1,

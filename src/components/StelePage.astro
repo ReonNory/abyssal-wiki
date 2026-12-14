@@ -5,6 +5,8 @@ import {
 	STELE_DESCS,
 	STELE_UPGRADE_NAMES,
 	STELE_TABLE,
+	STELE_MATERIALS,
+	STELE_MAYUSE,
 	type LocaleKey,
 } from '../i18n/stele';
 import upgradesData from '../data/stele-upgrades.json';
@@ -19,6 +21,8 @@ if (!title) throw new Error(`Unknown stele page: ${slug}`);
 const desc = STELE_DESCS[locale]?.[slug] ?? '';
 const ui = STELE_TABLE[locale];
 const upgradeNames = STELE_UPGRADE_NAMES[locale];
+const matNames = STELE_MATERIALS[locale];
+const mayUseLabel = STELE_MAYUSE[locale];
 const upgrades = (upgradesData as any)[slug] ?? [];
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -46,6 +50,12 @@ function materialsText(grams: number[]): string {
 		{upgrades.map((u: any) => (
 			<section class="upgrade">
 				<h2>{upgradeNames?.[u.key] ?? u.key}</h2>
+				{/* 每级具体用哪种材料在资产里读不出来，只能给出该项可能用到的材料集合 */}
+				{u.mayUse?.length ? (
+					<p class="mayuse">
+						{mayUseLabel}: {u.mayUse.map((k: string) => matNames?.[k] ?? k).join(' / ')}
+					</p>
+				) : null}
 				<div class="table-wrap">
 					<table class="upg-table">
 						<thead>
@@ -127,6 +137,11 @@ function materialsText(grams: number[]): string {
 	.upgrade h2 {
 		font-size: 1.05rem;
 		margin-block: 0 0.5rem;
+	}
+	.mayuse {
+		margin-block: 0 0.5rem;
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
 	}
 	/* 横向滚动的兜底挪到外层（Starlight 给 table 设了 display:block + overflow-x:auto，
 	   那会让表格内部按内容宽度排版、右侧空出一截） */

@@ -202,3 +202,31 @@ export const STELE_TABLE: Record<LocaleKey, SteleTableUI> = {
 		hours: (h) => (h === 1 ? '1 hora' : `${h} horas`),
 	},
 };
+
+/** 材料种类的官方译名（沿用矿物分类的译名，见 minerals-i18n.json 的 categories） */
+export const STELE_MATERIALS: Record<LocaleKey, Record<string, string>> = {
+	'zh-CN': { base: '贱金属', crystal: '贵晶', metal: '贵金属', rock: '岩石', corundum: '刚玉' },
+	en: { base: 'Base Metals', crystal: 'Noble Crystal', metal: 'Precious Metals', rock: 'Rock', corundum: 'Corundum' },
+	'zh-Hant': { base: '賤金屬', crystal: '貴晶', metal: '貴金屬', rock: '岩石', corundum: '剛玉' },
+	ja: { base: '卑金属', crystal: '貴晶', metal: '貴金属', rock: '岩石', corundum: '剛玉' },
+	ko: { base: '비귀금속', crystal: '귀정', metal: '귀금속', rock: '암석', corundum: '강옥' },
+	de: { base: 'Unedles Metall', crystal: 'Edelkristall', metal: 'Edelmetall', rock: 'Gestein', corundum: 'Korund' },
+	fr: { base: 'Métaux communs', crystal: 'Cristal précieux', metal: 'Métaux précieux', rock: 'Roche', corundum: 'Corindon' },
+	es: { base: 'Metal base', crystal: 'Cristal noble', metal: 'Metal precioso', rock: 'Roca', corundum: 'Corindón' },
+	ru: { base: 'Неблагородные металлы', crystal: 'Драгоценный кристалл', metal: 'Благородные металлы', rock: 'Порода', corundum: 'Корунд' },
+	'pt-BR': { base: 'Metais Comuns', crystal: 'Cristal Nobre', metal: 'Metais Preciosos', rock: 'Rocha', corundum: 'Coríndon' },
+};
+
+/** 升级项下面那行「可能用到的材料」的标签 */
+export const STELE_MAYUSE: Record<LocaleKey, string> = {
+	'zh-CN': '可能用到的材料',
+	en: 'Materials it may use',
+	'zh-Hant': '可能用到的材料',
+	ja: '使用する可能性のある材料',
+	ko: '사용할 수 있는 재료',
+	de: 'Mögliche Materialien',
+	fr: 'Matériaux possibles',
+	es: 'Materiales posibles',
+	ru: 'Возможные материалы',
+	'pt-BR': 'Materiais possíveis',
+};
