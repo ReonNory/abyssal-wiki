@@ -144,6 +144,7 @@ function desc(it: any) {
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
+	<div class="merchant-page">
 	<p class="lede">{ui.lede}</p>
 
 	{GROUPS.map((g) => {
@@ -174,7 +175,15 @@ function desc(it: any) {
 	})}
 
 	<p class="source-note">{ui.note}</p>
+	</div>
 </StarlightPage>
+
+<style is:global>
+	/* 货源总览放宽内容区：一行能放 3 张卡片（用户 2026-12-14 要求提高利用率） */
+	body:has(.merchant-page) {
+		--sl-content-width: 118rem;
+	}
+</style>
 
 <style>
 	.lede { color: var(--sl-color-gray-2); font-size: var(--sl-text-sm); margin-block: 0 1.5rem; max-width: 48rem; }
@@ -182,10 +191,21 @@ function desc(it: any) {
 	.group h2 { font-size: 1.05rem; margin-block: 0 0.6rem; }
 	.merchant-grid {
 		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+		/* 一行 3 张卡片（用户 2026-12-14 要求），窄屏依次降级 */
+		grid-template-columns: repeat(3, minmax(0, 1fr));
 		gap: 0.7rem;
+		/* 所有行等高：不然「有描述 / 没描述」的卡片高矮不一，看着参差 */
+		grid-auto-rows: 1fr;
+	}
+	@media (max-width: 72rem) {
+		.merchant-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	}
+	@media (max-width: 48rem) {
+		.merchant-grid { grid-template-columns: minmax(0, 1fr); }
 	}
 	.merchant-card {
+		display: flex;
+		flex-direction: column;
 		border: 1px solid var(--sl-color-gray-6);
 		border-radius: 0.5rem;
 		padding: 0.7rem 0.9rem;
@@ -214,6 +234,8 @@ function desc(it: any) {
 	}
 	.desc {
 		margin: 0;
+		/* 撑开中间，让「详情」链接贴到卡片底部，等高时更整齐 */
+		flex: 1;
 		font-size: var(--sl-text-xs);
 		color: var(--sl-color-gray-2);
 		line-height: 1.6;
