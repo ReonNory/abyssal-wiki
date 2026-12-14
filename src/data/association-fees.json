@@ -1,38 +1,47 @@
 [
  {
   "lic": "铜执照",
-  "fee": 50
+  "fee": 50,
+  "rep": null
  },
  {
   "lic": "银执照",
-  "fee": null
+  "fee": null,
+  "rep": 40
  },
  {
   "lic": "金执照",
-  "fee": null
+  "fee": null,
+  "rep": null
  },
  {
   "lic": "水晶执照",
-  "fee": null
+  "fee": null,
+  "rep": null
  },
  {
   "lic": "祖母绿执照",
-  "fee": null
+  "fee": null,
+  "rep": null
  },
  {
   "lic": "蓝宝石执照",
-  "fee": null
+  "fee": null,
+  "rep": null
  },
  {
   "lic": "红宝石执照",
-  "fee": null
+  "fee": null,
+  "rep": null
  },
  {
   "lic": "钻石执照",
-  "fee": null
+  "fee": null,
+  "rep": null
  },
  {
   "lic": "大师执照",
-  "fee": null
+  "fee": null,
+  "rep": null
  }
 ]
