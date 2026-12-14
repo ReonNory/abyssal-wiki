@@ -17,7 +17,7 @@ The site only records prices at **Standard** difficulty. The game has three diff
 
 ## How game updates affect the data
 
-Only updates that change numbers or overturn existing conclusions are listed. Events and announcements alone are not.
+What do you mean the game data I hadn't finished got hot-updated while I was asleep?
 
 ### 1.0.6
 

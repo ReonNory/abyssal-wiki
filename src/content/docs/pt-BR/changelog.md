@@ -17,7 +17,7 @@ O site registra preços apenas na dificuldade **Padrão**. O jogo tem três difi
 
 ## Como as atualizações do jogo afetam os dados
 
-Só são registradas atualizações que mudam números ou derrubam conclusões anteriores. Eventos e anúncios isolados não entram.
+Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualização a quente enquanto eu dormia?
 
 ### 1.0.6
 

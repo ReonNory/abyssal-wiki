@@ -17,7 +17,7 @@ Le site n'enregistre que les prix en difficulté **Standard**. Le jeu propose tr
 
 ## Effet des mises à jour du jeu sur les données
 
-Seules les mises à jour qui changent des chiffres ou renversent des conclusions sont notées. Les événements et annonces seuls ne le sont pas.
+Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à jour à chaud pendant que je dormais ?
 
 ### 1.0.6
 

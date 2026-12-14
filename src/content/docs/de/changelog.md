@@ -17,7 +17,7 @@ Die Seite erfasst Preise nur auf Schwierigkeit **Standard**. Das Spiel kennt dre
 
 ## Wie Spiel-Updates die Daten beeinflussen
 
-Erfasst werden nur Updates, die Zahlen ändern oder bestehende Schlüsse umwerfen. Reine Events und Ankündigungen bleiben außen vor.
+Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war, im Schlaf ein Hotfix bekamen?
 
 ### 1.0.6
 

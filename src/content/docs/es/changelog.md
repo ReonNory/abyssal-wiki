@@ -17,7 +17,7 @@ El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres 
 
 ## Cómo afectan las actualizaciones del juego a los datos
 
-Solo se registran las actualizaciones que cambian cifras o invalidan conclusiones previas. Los eventos y anuncios por sí solos no se incluyen.
+¿Cómo que los datos del juego que aún no había terminado se actualizaron en caliente mientras dormía?
 
 ### 1.0.6
 
