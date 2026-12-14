@@ -230,3 +230,63 @@ export const STELE_MAYUSE: Record<LocaleKey, string> = {
 	ru: 'Возможные материалы',
 	'pt-BR': 'Materiais possíveis',
 };
+
+/** 催化石碑的输出矿种价值表（88 种，数据来自用户提供的实装表） */
+export interface CatalystOutputsUI {
+	title: string;
+	desc: string;
+	cols: { ore: string; est: string; tierDiff: string; ratio: string };
+}
+
+export const CATALYST_OUTPUTS: Record<LocaleKey, CatalystOutputsUI> = {
+	'zh-CN': {
+		title: '输出矿种价值表',
+		desc: '催化石碑会把投入矿石的原始价值总和换算成估值，输出与估值最接近的矿种。下表是 88 种可输出矿种及其估值，按估值升序排列。',
+		cols: { ore: '矿种', est: '估值', tierDiff: '档位差', ratio: '倍数' },
+	},
+	en: {
+		title: 'Output ore values',
+		desc: 'The Catalyst Stele converts the total base value of the ore you put in into an estimate, then outputs the ore closest to that estimate. These are the 88 possible outputs, sorted by estimate.',
+		cols: { ore: 'Ore', est: 'Estimate', tierDiff: 'Tier gap', ratio: 'Ratio' },
+	},
+	'zh-Hant': {
+		title: '輸出礦種價值表',
+		desc: '催化石碑會把投入礦石的原始價值總和換算成估值，輸出與估值最接近的礦種。下表是 88 種可輸出礦種及其估值，依估值升序排列。',
+		cols: { ore: '礦種', est: '估值', tierDiff: '檔位差', ratio: '倍數' },
+	},
+	ja: {
+		title: '出力鉱石の価値表',
+		desc: '触媒の石碑は、入れた鉱石の元の価値の合計を推定値に換算し、その推定値に最も近い鉱石を出力します。以下は出力可能な 88 種の鉱石とその推定値です（推定値の昇順）。',
+		cols: { ore: '鉱石', est: '推定値', tierDiff: '段階差', ratio: '倍率' },
+	},
+	ko: {
+		title: '출력 광물 가치표',
+		desc: '촉매 비석은 넣은 광석의 원래 가치 합계를 추정치로 환산한 뒤, 그 추정치에 가장 가까운 광물을 출력합니다. 아래는 출력 가능한 88종의 광물과 추정치입니다(추정치 오름차순).',
+		cols: { ore: '광물', est: '추정치', tierDiff: '단계 차이', ratio: '배율' },
+	},
+	de: {
+		title: 'Wertetabelle der Ausgabeerze',
+		desc: 'Die Katalysestele rechnet die Summe des Grundwerts der eingelegten Erze in eine Schätzung um und gibt das Erz aus, das dieser Schätzung am nächsten liegt. Hier sind die 88 möglichen Ausgaben, nach Schätzung aufsteigend sortiert.',
+		cols: { ore: 'Erz', est: 'Schätzung', tierDiff: 'Stufenabstand', ratio: 'Faktor' },
+	},
+	fr: {
+		title: 'Valeurs des minerais produits',
+		desc: 'La stèle de catalyse convertit la valeur de base totale du minerai placé en une estimation, puis produit le minerai le plus proche de cette estimation. Voici les 88 productions possibles, classées par estimation croissante.',
+		cols: { ore: 'Minerai', est: 'Estimation', tierDiff: 'Écart de palier', ratio: 'Rapport' },
+	},
+	es: {
+		title: 'Valores de los minerales producidos',
+		desc: 'El monolito catalizador convierte la suma del valor base del mineral introducido en una estimación y produce el mineral más cercano a esa estimación. Estos son los 88 resultados posibles, ordenados por estimación ascendente.',
+		cols: { ore: 'Mineral', est: 'Estimación', tierDiff: 'Diferencia de nivel', ratio: 'Proporción' },
+	},
+	ru: {
+		title: 'Таблица ценности выдаваемых руд',
+		desc: 'Каталитическая стела пересчитывает суммарную базовую ценность заложенной руды в оценку и выдаёт руду, ближайшую к этой оценке. Ниже — 88 возможных результатов по возрастанию оценки.',
+		cols: { ore: 'Руда', est: 'Оценка', tierDiff: 'Разрыв ступени', ratio: 'Кратность' },
+	},
+	'pt-BR': {
+		title: 'Valores dos minérios produzidos',
+		desc: 'A Estela Catalisadora converte a soma do valor base do minério colocado em uma estimativa e produz o minério mais próximo dessa estimativa. Estes são os 88 resultados possíveis, em ordem crescente de estimativa.',
+		cols: { ore: 'Minério', est: 'Estimativa', tierDiff: 'Diferença de nível', ratio: 'Proporção' },
+	},
+};

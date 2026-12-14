@@ -7,9 +7,11 @@ import {
 	STELE_TABLE,
 	STELE_MATERIALS,
 	STELE_MAYUSE,
+	CATALYST_OUTPUTS,
 	type LocaleKey,
 } from '../i18n/stele';
 import upgradesData from '../data/stele-upgrades.json';
+import catalystOres from '../data/catalyst-ores.json';
 
 interface Props {
 	locale: LocaleKey;
@@ -24,6 +26,13 @@ const upgradeNames = STELE_UPGRADE_NAMES[locale];
 const matNames = STELE_MATERIALS[locale];
 const mayUseLabel = STELE_MAYUSE[locale];
 const upgrades = (upgradesData as any)[slug] ?? [];
+const outputsUI = CATALYST_OUTPUTS[locale];
+const isCatalyst = slug === 'catalyst';
+
+function oreName(o: any): string {
+	if (locale === 'zh-CN') return o.zh;
+	return o.names?.[locale] || o.zh;
+}
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -46,6 +55,35 @@ function materialsText(grams: number[]): string {
 		</header>
 
 		<p class="lede">{desc}</p>
+
+		{isCatalyst && (
+			<section class="outputs">
+				<h2>{outputsUI.title}</h2>
+				<p class="mayuse">{outputsUI.desc}</p>
+				<div class="table-wrap">
+					<table class="upg-table">
+						<thead>
+							<tr>
+								<th>{outputsUI.cols.ore}</th>
+								<th class="num">{outputsUI.cols.est}</th>
+								<th class="num">{outputsUI.cols.tierDiff}</th>
+								<th class="num">{outputsUI.cols.ratio}</th>
+							</tr>
+						</thead>
+						<tbody>
+							{catalystOres.map((o: any) => (
+								<tr>
+									<td>{oreName(o)}</td>
+									<td class="num">{o.est.toFixed(2)}</td>
+									<td class="num">{o.tierDiff == null ? '—' : o.tierDiff.toFixed(2)}</td>
+									<td class="num">{o.ratio == null ? '—' : o.ratio.toFixed(3)}</td>
+								</tr>
+							))}
+						</tbody>
+					</table>
+				</div>
+			</section>
+		)}
 
 		{upgrades.map((u: any) => (
 			<section class="upgrade">
@@ -176,6 +214,11 @@ function materialsText(grams: number[]): string {
 	/* 列宽不写死：内容区放宽到 118rem 后，固定列宽会把剩余空间全堆在最后一列 */
 	.num {
 		font-variant-numeric: tabular-nums;
+		text-align: right;
+	}
+	/* 催化石碑的输出矿种表：88 行，行高略收紧一点 */
+	.outputs {
+		margin-block: 0 2rem;
 	}
 	.unknown {
 		color: var(--sl-color-gray-4);

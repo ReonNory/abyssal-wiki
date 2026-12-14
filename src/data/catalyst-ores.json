@@ -1,0 +1,1674 @@
+[
+ {
+  "order": 1,
+  "zh": "烟晶",
+  "nameEn": "SmokyQuartz",
+  "est": 14.49,
+  "tierDiff": null,
+  "ratio": null,
+  "names": {
+   "en": "Smoky Quartz",
+   "zh-Hant": "煙晶",
+   "ja": "スモーキークォーツ",
+   "ko": "연수정",
+   "de": "Rauchquarz",
+   "fr": "Quartz fumé",
+   "es": "Cristal Ahumado",
+   "ru": "Дымчатый кварц",
+   "pt-BR": "Quartzo Fumê"
+  }
+ },
+ {
+  "order": 2,
+  "zh": "紫水晶",
+  "nameEn": "Amethyst",
+  "est": 16.3,
+  "tierDiff": 1.81,
+  "ratio": 1.125,
+  "names": {
+   "en": "Amethyst",
+   "zh-Hant": "紫水晶",
+   "ja": "アメジスト",
+   "ko": "자수정",
+   "de": "Amethyst",
+   "fr": "Améthyste",
+   "es": "Amatista",
+   "ru": "Аметист",
+   "pt-BR": "Ametista"
+  }
+ },
+ {
+  "order": 3,
+  "zh": "绿碧玺",
+  "nameEn": "GreenTourmaline",
+  "est": 18.11,
+  "tierDiff": 1.81,
+  "ratio": 1.111,
+  "names": {
+   "en": "Verdelite",
+   "zh-Hant": "綠碧璽",
+   "ja": "グリーントルマリン",
+   "ko": "녹색 전기석",
+   "de": "Grüner Turmalin",
+   "fr": "Tourmaline verte",
+   "es": "Turmalina verde",
+   "ru": "Зелёный турмалин",
+   "pt-BR": "Verdelita"
+  }
+ },
+ {
+  "order": 4,
+  "zh": "黄水晶",
+  "nameEn": "Citrine",
+  "est": 19.2,
+  "tierDiff": 1.09,
+  "ratio": 1.06,
+  "names": {
+   "en": "Citrine",
+   "zh-Hant": "黃水晶",
+   "ja": "シトリン",
+   "ko": "황수정",
+   "de": "Citrin",
+   "fr": "Citrine",
+   "es": "Citrino",
+   "ru": "Цитрин",
+   "pt-BR": "Citrino"
+  }
+ },
+ {
+  "order": 5,
+  "zh": "白水晶",
+  "nameEn": "RockCrystal",
+  "est": 50.72,
+  "tierDiff": 31.52,
+  "ratio": 2.642,
+  "names": {
+   "en": "Rock Crystal",
+   "zh-Hant": "白水晶",
+   "ja": "無色水晶",
+   "ko": "백수정",
+   "de": "Bergkristall",
+   "fr": "Cristal de roche",
+   "es": "Cristal de roca",
+   "ru": "Горный хрусталь",
+   "pt-BR": "Cristal de Rocha"
+  }
+ },
+ {
+  "order": 6,
+  "zh": "闪电水晶",
+  "nameEn": "Boltglass",
+  "est": 68.83,
+  "tierDiff": 18.11,
+  "ratio": 1.357,
+  "names": {
+   "en": "Lightning Crystal",
+   "zh-Hant": "閃電水晶",
+   "ja": "稲妻水晶",
+   "ko": "번개 수정",
+   "de": "Blitzquarz",
+   "fr": "Cristal de foudre",
+   "es": "Cuarzo de rayos",
+   "ru": "Молниевый кварц",
+   "pt-BR": "Cristal de Relâmpago"
+  }
+ },
+ {
+  "order": 7,
+  "zh": "雄黄",
+  "nameEn": "Realgar",
+  "est": 79.7,
+  "tierDiff": 10.87,
+  "ratio": 1.158,
+  "names": {
+   "en": "Realgar",
+   "zh-Hant": "雄黃",
+   "ja": "鶏冠石",
+   "ko": "웅황",
+   "de": "Realgar",
+   "fr": "Réalgar",
+   "es": "Rejalgar",
+   "ru": "Реальгар",
+   "pt-BR": "Realgar"
+  }
+ },
+ {
+  "order": 8,
+  "zh": "丰饶晶母·白水晶",
+  "nameEn": "RockCrystalBroodstone",
+  "est": 90.57,
+  "tierDiff": 10.87,
+  "ratio": 1.136,
+  "names": {
+   "en": "Rock-Crystal Broodstone",
+   "zh-Hant": "豐饒晶母·白水晶",
+   "ja": "豊穣晶母・白水晶",
+   "ko": "풍요의 수정 모체·백수정",
+   "de": "Bergkristall-Brutstein",
+   "fr": "Matrice cristalline d’abondance · Cristal de roche",
+   "es": "Cristal madre de la abundancia · Cristal de roca",
+   "ru": "Плодородный материнский кристалл · горный хрусталь",
+   "pt-BR": "Cristal-Mãe Fértil: Cristal de Rocha"
+  }
+ },
+ {
+  "order": 9,
+  "zh": "丰饶晶母·紫水晶",
+  "nameEn": "AmethystBroodstone",
+  "est": 97.81,
+  "tierDiff": 7.25,
+  "ratio": 1.08,
+  "names": {
+   "en": "Amethyst Broodstone",
+   "zh-Hant": "豐饒晶母·紫水晶",
+   "ja": "豊穣晶母・アメジスト",
+   "ko": "풍요의 수정 모체·자수정",
+   "de": "Amethyst-Brutstein",
+   "fr": "Matrice cristalline d’abondance · Améthyste",
+   "es": "Cristal madre de la abundancia · Amatista",
+   "ru": "Плодородный материнский кристалл · Аметист",
+   "pt-BR": "Cristal-Mãe Fértil: Ametista"
+  }
+ },
+ {
+  "order": 10,
+  "zh": "朱砂",
+  "nameEn": "Cinnabar",
+  "est": 101.43,
+  "tierDiff": 3.62,
+  "ratio": 1.037,
+  "names": {
+   "en": "Cinnabar",
+   "zh-Hant": "硃砂",
+   "ja": "辰砂",
+   "ko": "주사",
+   "de": "Zinnober",
+   "fr": "Cinabre",
+   "es": "Cinabrio",
+   "ru": "Киноварь",
+   "pt-BR": "Cinábrio"
+  }
+ },
+ {
+  "order": 11,
+  "zh": "丰饶晶母·黄水晶",
+  "nameEn": "CitrineBroodstone",
+  "est": 108.68,
+  "tierDiff": 7.25,
+  "ratio": 1.071,
+  "names": {
+   "en": "Citrine Broodstone",
+   "zh-Hant": "豐饒晶母·黃水晶",
+   "ja": "豊穣晶母・シトリン",
+   "ko": "풍요의 수정 모체·황수정",
+   "de": "Citrin-Brutstein",
+   "fr": "Matrice cristalline d’abondance · Citrine",
+   "es": "Cristal madre de la abundancia · Citrino",
+   "ru": "Плодородный материнский кристалл · Цитрин",
+   "pt-BR": "Cristal-Mãe Fértil: Citrino"
+  }
+ },
+ {
+  "order": 12,
+  "zh": "天穹水晶",
+  "nameEn": "Firmamentspar",
+  "est": 260.83,
+  "tierDiff": 152.15,
+  "ratio": 2.4,
+  "names": {
+   "en": "Firmament Crystal",
+   "zh-Hant": "天穹水晶",
+   "ja": "天穹水晶",
+   "ko": "천궁 수정",
+   "de": "Himmelskristall",
+   "fr": "Cristal de la voûte céleste",
+   "es": "Cuarzo del firmamento",
+   "ru": "Кристалл небосвода",
+   "pt-BR": "Cristal do Firmamento"
+  }
+ },
+ {
+  "order": 13,
+  "zh": "蛰金",
+  "nameEn": "DormantGold",
+  "est": 326.04,
+  "tierDiff": 65.21,
+  "ratio": 1.25,
+  "names": {
+   "en": "Dormant Gold",
+   "zh-Hant": "蟄金",
+   "ja": "眠り金",
+   "ko": "잠든 금",
+   "de": "Schlummergold",
+   "fr": "Or dormant",
+   "es": "Oro durmiente",
+   "ru": "Дремлющее золото",
+   "pt-BR": "Ouro Dormente"
+  }
+ },
+ {
+  "order": 14,
+  "zh": "尖晶石",
+  "nameEn": "Spinel",
+  "est": 398.49,
+  "tierDiff": 72.45,
+  "ratio": 1.222,
+  "names": {
+   "en": "Spinel",
+   "zh-Hant": "尖晶石",
+   "ja": "スピネル",
+   "ko": "스피넬",
+   "de": "Spinell",
+   "fr": "Spinelle",
+   "es": "Espinela",
+   "ru": "Шпинель",
+   "pt-BR": "Espinélio"
+  }
+ },
+ {
+  "order": 15,
+  "zh": "蓝锆石",
+  "nameEn": "BlueZircon",
+  "est": 434.72,
+  "tierDiff": 36.23,
+  "ratio": 1.091,
+  "names": {
+   "en": "Blue Zircon",
+   "zh-Hant": "藍鋯石",
+   "ja": "ブルージルコン",
+   "ko": "블루 지르콘",
+   "de": "Blauer Zirkon",
+   "fr": "Zircon bleu",
+   "es": "Circón azul",
+   "ru": "Голубой циркон",
+   "pt-BR": "Zircão Azul"
+  }
+ },
+ {
+  "order": 16,
+  "zh": "橄榄石",
+  "nameEn": "Olivine",
+  "est": 434.72,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Peridot",
+   "zh-Hant": "橄欖石",
+   "ja": "橄欖石",
+   "ko": "감람석",
+   "de": "Olivin",
+   "fr": "Olivine",
+   "es": "Peridoto",
+   "ru": "Оливин",
+   "pt-BR": "Peridoto"
+  }
+ },
+ {
+  "order": 17,
+  "zh": "金红石",
+  "nameEn": "Rutile",
+  "est": 470.95,
+  "tierDiff": 36.23,
+  "ratio": 1.083,
+  "names": {
+   "en": "Rutile",
+   "zh-Hant": "金紅石",
+   "ja": "金紅石",
+   "ko": "금홍석",
+   "de": "Rutil",
+   "fr": "Rutile",
+   "es": "Rutilo",
+   "ru": "Рутил",
+   "pt-BR": "Rutilo"
+  }
+ },
+ {
+  "order": 18,
+  "zh": "萤石",
+  "nameEn": "Fluorite",
+  "est": 507.17,
+  "tierDiff": 36.23,
+  "ratio": 1.077,
+  "names": {
+   "en": "Fluorite",
+   "zh-Hant": "螢石",
+   "ja": "蛍石",
+   "ko": "형석",
+   "de": "Fluorit",
+   "fr": "Fluorite",
+   "es": "Fluorita",
+   "ru": "Флюорит",
+   "pt-BR": "Fluorita"
+  }
+ },
+ {
+  "order": 19,
+  "zh": "霓蓝碧玺",
+  "nameEn": "ParaibaTourmaline",
+  "est": 507.17,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Neon-blue Tourmaline",
+   "zh-Hant": "霓藍碧璽",
+   "ja": "ネオンブルートルマリン",
+   "ko": "네온 블루 투르말린",
+   "de": "Neonblauer Turmalin",
+   "fr": "Tourmaline bleu néon",
+   "es": "Turmalina azul neón",
+   "ru": "Неоново-синий турмалин",
+   "pt-BR": "Turmalina Azul-Neon"
+  }
+ },
+ {
+  "order": 20,
+  "zh": "斋戒石",
+  "nameEn": "Savorbane",
+  "est": 507.17,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Lenten Stone",
+   "zh-Hant": "齋戒石",
+   "ja": "斎戒の石",
+   "ko": "금식석",
+   "de": "Fastenstein",
+   "fr": "Pierre de jeûne",
+   "es": "Piedra del ayuno",
+   "ru": "Постный камень",
+   "pt-BR": "Pedra do Jejum"
+  }
+ },
+ {
+  "order": 21,
+  "zh": "金色锆石",
+  "nameEn": "GoldenZircon",
+  "est": 579.63,
+  "tierDiff": 72.45,
+  "ratio": 1.143,
+  "names": {
+   "en": "Golden Zircon",
+   "zh-Hant": "金色鋯石",
+   "ja": "ゴールデンジルコン",
+   "ko": "황금색 지르콘",
+   "de": "Goldener Zirkon",
+   "fr": "Zircon doré",
+   "es": "Circón dorado",
+   "ru": "Золотистый циркон",
+   "pt-BR": "Zircão Dourado"
+  }
+ },
+ {
+  "order": 22,
+  "zh": "金之梦",
+  "nameEn": "DreamOfGold",
+  "est": 615.85,
+  "tierDiff": 36.23,
+  "ratio": 1.063,
+  "names": {
+   "en": "Gold's Dream",
+   "zh-Hant": "金之夢",
+   "ja": "金の夢",
+   "ko": "금의 꿈",
+   "de": "Goldtraum",
+   "fr": "Rêve d'or",
+   "es": "Sueño del oro",
+   "ru": "Сон золота",
+   "pt-BR": "Sonho do Ouro"
+  }
+ },
+ {
+  "order": 23,
+  "zh": "模仿者",
+  "nameEn": "MimicStone",
+  "est": 615.85,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Mimic",
+   "zh-Hant": "模仿者",
+   "ja": "模倣者",
+   "ko": "모방자",
+   "de": "Nachahmer",
+   "fr": "Imitateur",
+   "es": "Imitador",
+   "ru": "Подражатель",
+   "pt-BR": "Imitador"
+  }
+ },
+ {
+  "order": 24,
+  "zh": "第三城鎏晶",
+  "nameEn": "ThirdCityGilt",
+  "est": 652.08,
+  "tierDiff": 36.23,
+  "ratio": 1.059,
+  "names": {
+   "en": "Third City Gilt",
+   "zh-Hant": "第三城鎏晶",
+   "ja": "第三都市の金彩晶",
+   "ko": "제3도시 금빛 수정",
+   "de": "Vergoldeter Kristall der Dritten Stadt",
+   "fr": "Cristal doré de la Troisième Cité",
+   "es": "Cristal dorado de la Tercera Ciudad",
+   "ru": "Позолоченный кристалл Третьего города",
+   "pt-BR": "Cristal Dourado da Terceira Cidade"
+  }
+ },
+ {
+  "order": 25,
+  "zh": "星腔水晶",
+  "nameEn": "Starhollow",
+  "est": 688.31,
+  "tierDiff": 36.23,
+  "ratio": 1.056,
+  "names": {
+   "en": "Starhollow Crystal",
+   "zh-Hant": "星腔水晶",
+   "ja": "星腔水晶",
+   "ko": "별 공동 수정",
+   "de": "Sternhöhlenkristall",
+   "fr": "Cristal de cavité stellaire",
+   "es": "Cuarzo de cavidad estelar",
+   "ru": "Кристалл звёздной полости",
+   "pt-BR": "Cristal da Cavidade Estelar"
+  }
+ },
+ {
+  "order": 26,
+  "zh": "弥石",
+  "nameEn": "MendingStone",
+  "est": 724.53,
+  "tierDiff": 36.23,
+  "ratio": 1.053,
+  "names": {
+   "en": "Mending Stone",
+   "zh-Hant": "彌石",
+   "ja": "修復石",
+   "ko": "복원석",
+   "de": "Reparaturstein",
+   "fr": "Pierre réparatrice",
+   "es": "Piedra reparadora",
+   "ru": "Камень восстановления",
+   "pt-BR": "Pedra Reparadora"
+  }
+ },
+ {
+  "order": 27,
+  "zh": "石榴石",
+  "nameEn": "RedGarnet",
+  "est": 724.53,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Garnet",
+   "zh-Hant": "石榴石",
+   "ja": "ガーネット",
+   "ko": "석류석",
+   "de": "Granat",
+   "fr": "Grenat",
+   "es": "Granate",
+   "ru": "Гранат",
+   "pt-BR": "Granada"
+  }
+ },
+ {
+  "order": 28,
+  "zh": "磷灰石",
+  "nameEn": "Apatite",
+  "est": 760.76,
+  "tierDiff": 36.23,
+  "ratio": 1.05,
+  "names": {
+   "en": "Apatite",
+   "zh-Hant": "磷灰石",
+   "ja": "アパタイト",
+   "ko": "인회석",
+   "de": "Apatit",
+   "fr": "Apatite",
+   "es": "Apatito",
+   "ru": "Апатит",
+   "pt-BR": "Apatita"
+  }
+ },
+ {
+  "order": 29,
+  "zh": "黄玉",
+  "nameEn": "Topaz",
+  "est": 760.76,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Topaz",
+   "zh-Hant": "黃玉",
+   "ja": "トパーズ",
+   "ko": "황옥",
+   "de": "Topas",
+   "fr": "Topaze",
+   "es": "Topacio",
+   "ru": "Топаз",
+   "pt-BR": "Topázio"
+  }
+ },
+ {
+  "order": 30,
+  "zh": "静默石",
+  "nameEn": "HushStone",
+  "est": 796.99,
+  "tierDiff": 36.23,
+  "ratio": 1.048,
+  "names": {
+   "en": "Hushstone",
+   "zh-Hant": "靜默石",
+   "ja": "サイレンスストーン",
+   "ko": "침묵석",
+   "de": "Stiller Stein",
+   "fr": "Pierre du silence",
+   "es": "Piedra del silencio",
+   "ru": "Камень тишины",
+   "pt-BR": "Pedra do Silêncio"
+  }
+ },
+ {
+  "order": 31,
+  "zh": "玫红碧玺",
+  "nameEn": "PinkTourmaline",
+  "est": 833.21,
+  "tierDiff": 36.23,
+  "ratio": 1.045,
+  "names": {
+   "en": "Rose-Pink Tourmaline",
+   "zh-Hant": "玫紅碧璽",
+   "ja": "ローズピンクトルマリン",
+   "ko": "장밋빛 전기석",
+   "de": "Rosenroter Turmalin",
+   "fr": "Tourmaline rose vif",
+   "es": "Turmalina rosa intenso",
+   "ru": "Малиновый турмалин",
+   "pt-BR": "Turmalina Rosa-Intenso"
+  }
+ },
+ {
+  "order": 32,
+  "zh": "铬透辉石",
+  "nameEn": "ChromeDiopside",
+  "est": 869.44,
+  "tierDiff": 36.23,
+  "ratio": 1.043,
+  "names": {
+   "en": "Chrome Diopside",
+   "zh-Hant": "鉻透輝石",
+   "ja": "クロムダイオプサイド",
+   "ko": "크롬 투휘석",
+   "de": "Chromdiopsid",
+   "fr": "Diopside chromifère",
+   "es": "Diópsido de cromo",
+   "ru": "Хромдиопсид",
+   "pt-BR": "Diopsídio de Cromo"
+  }
+ },
+ {
+  "order": 33,
+  "zh": "海蓝宝石",
+  "nameEn": "Aquamarine",
+  "est": 905.67,
+  "tierDiff": 36.23,
+  "ratio": 1.042,
+  "names": {
+   "en": "Aquamarine",
+   "zh-Hant": "海藍寶石",
+   "ja": "アクアマリン",
+   "ko": "아쿠아마린",
+   "de": "Aquamarin",
+   "fr": "Aigue-marine",
+   "es": "Aguamarina",
+   "ru": "Аквамарин",
+   "pt-BR": "Água-Marinha"
+  }
+ },
+ {
+  "order": 34,
+  "zh": "断代刚玉",
+  "nameEn": "EpochCorundum",
+  "est": 905.67,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Pre-Epoch Corundum",
+   "zh-Hant": "斷代剛玉",
+   "ja": "断代剛玉",
+   "ko": "단절 강옥",
+   "de": "Epochenkorund",
+   "fr": "Corindon des ères révolues",
+   "es": "Corindón anterior a la Ruptura",
+   "ru": "Корунд ушедшей эпохи",
+   "pt-BR": "Coríndon Pré-Ruptura"
+  }
+ },
+ {
+  "order": 35,
+  "zh": "摩根石",
+  "nameEn": "Morganite",
+  "est": 905.67,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Morganite",
+   "zh-Hant": "摩根石",
+   "ja": "モルガナイト",
+   "ko": "모거나이트",
+   "de": "Morganit",
+   "fr": "Morganite",
+   "es": "Morganita",
+   "ru": "Морганит",
+   "pt-BR": "Morganita"
+  }
+ },
+ {
+  "order": 36,
+  "zh": "方柱石",
+  "nameEn": "Scapolite",
+  "est": 905.67,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Scapolite",
+   "zh-Hant": "方柱石",
+   "ja": "スキャポライト",
+   "ko": "스캐폴라이트",
+   "de": "Skapolith",
+   "fr": "Scapolite",
+   "es": "Escapolita",
+   "ru": "Скаполит",
+   "pt-BR": "Escapolita"
+  }
+ },
+ {
+  "order": 37,
+  "zh": "紫牙乌",
+  "nameEn": "Rhodolite",
+  "est": 941.89,
+  "tierDiff": 36.23,
+  "ratio": 1.04,
+  "names": {
+   "en": "Rhodolite",
+   "zh-Hant": "紫牙烏",
+   "ja": "ロードライトガーネット",
+   "ko": "로돌라이트",
+   "de": "Rhodolith",
+   "fr": "Rhodolite",
+   "es": "Granate rodolita",
+   "ru": "Альмандин",
+   "pt-BR": "Rodolita"
+  }
+ },
+ {
+  "order": 38,
+  "zh": "锰铝榴石",
+  "nameEn": "Spessartine",
+  "est": 941.89,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Spessartine",
+   "zh-Hant": "錳鋁榴石",
+   "ja": "スペサルティンガーネット",
+   "ko": "스페사르틴",
+   "de": "Spessartin",
+   "fr": "Spessartine",
+   "es": "Espesartina",
+   "ru": "Спессартин",
+   "pt-BR": "Espessartita"
+  }
+ },
+ {
+  "order": 39,
+  "zh": "暮蓝石",
+  "nameEn": "Tanzanite",
+  "est": 1050.57,
+  "tierDiff": 108.68,
+  "ratio": 1.115,
+  "names": {
+   "en": "Duskstone",
+   "zh-Hant": "暮藍石",
+   "ja": "暮藍石",
+   "ko": "황혼석",
+   "de": "Dämmerblaustein",
+   "fr": "Pierre du crépuscule",
+   "es": "Piedra crepuscular",
+   "ru": "Сумеречный камень",
+   "pt-BR": "Pedra do Crepúsculo"
+  }
+ },
+ {
+  "order": 40,
+  "zh": "祖母绿",
+  "nameEn": "Emerald",
+  "est": 1557.74,
+  "tierDiff": 507.17,
+  "ratio": 1.483,
+  "names": {
+   "en": "Emerald",
+   "zh-Hant": "祖母綠",
+   "ja": "エメラルド",
+   "ko": "에메랄드",
+   "de": "Smaragd",
+   "fr": "Émeraude",
+   "es": "Esmeralda",
+   "ru": "Изумруд",
+   "pt-BR": "Esmeralda"
+  }
+ },
+ {
+  "order": 41,
+  "zh": "绿食色者",
+  "nameEn": "GreenChromavore",
+  "est": 1666.42,
+  "tierDiff": 108.68,
+  "ratio": 1.07,
+  "names": {
+   "en": "Green Chromophage",
+   "zh-Hant": "綠食色者",
+   "ja": "緑の色喰い",
+   "ko": "녹색 식색자",
+   "de": "Grüner Farbenfresser",
+   "fr": "Dévoreur de vert",
+   "es": "Cromófago verde",
+   "ru": "Зелёный цветоед",
+   "pt-BR": "Cromófago Verde"
+  }
+ },
+ {
+  "order": 42,
+  "zh": "金绿宝石",
+  "nameEn": "Chrysoberyl",
+  "est": 1702.65,
+  "tierDiff": 36.23,
+  "ratio": 1.022,
+  "names": {
+   "en": "Chrysoberyl",
+   "zh-Hant": "金綠寶石",
+   "ja": "クリソベリル",
+   "ko": "금록석",
+   "de": "Chrysoberyll",
+   "fr": "chrysobéryl",
+   "es": "Crisoberilo",
+   "ru": "Хризоберилл",
+   "pt-BR": "Crisoberilo"
+  }
+ },
+ {
+  "order": 43,
+  "zh": "蓝食色者",
+  "nameEn": "BlueChromavore",
+  "est": 1738.88,
+  "tierDiff": 36.23,
+  "ratio": 1.021,
+  "names": {
+   "en": "Blue Chromophage",
+   "zh-Hant": "藍食色者",
+   "ja": "青の色喰い",
+   "ko": "푸른 식색자",
+   "de": "Blauer Farbenfresser",
+   "fr": "Dévoreur de bleu",
+   "es": "Cromófago azul",
+   "ru": "Синий цветоед",
+   "pt-BR": "Cromófago Azul"
+  }
+ },
+ {
+  "order": 44,
+  "zh": "蓝宝石",
+  "nameEn": "Sapphire",
+  "est": 1847.56,
+  "tierDiff": 108.68,
+  "ratio": 1.062,
+  "names": {
+   "en": "Sapphire",
+   "zh-Hant": "藍寶石",
+   "ja": "サファイア",
+   "ko": "사파이어",
+   "de": "Saphir",
+   "fr": "Saphir",
+   "es": "Zafiro",
+   "ru": "Сапфир",
+   "pt-BR": "Safira"
+  }
+ },
+ {
+  "order": 45,
+  "zh": "红食色者",
+  "nameEn": "RedChromavore",
+  "est": 2064.92,
+  "tierDiff": 217.36,
+  "ratio": 1.118,
+  "names": {
+   "en": "Red Chromophage",
+   "zh-Hant": "紅食色者",
+   "ja": "赤の色喰い",
+   "ko": "붉은 식색자",
+   "de": "Roter Farbenfresser",
+   "fr": "Dévoreur de rouge",
+   "es": "Cromófago rojo",
+   "ru": "Красный цветоед",
+   "pt-BR": "Cromófago Vermelho"
+  }
+ },
+ {
+  "order": 46,
+  "zh": "红宝石",
+  "nameEn": "Ruby",
+  "est": 2064.92,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Ruby",
+   "zh-Hant": "紅寶石",
+   "ja": "ルビー",
+   "ko": "루비",
+   "de": "Rubin",
+   "fr": "Rubis",
+   "es": "Rubí",
+   "ru": "Рубин",
+   "pt-BR": "Rubi"
+  }
+ },
+ {
+  "order": 47,
+  "zh": "钻石",
+  "nameEn": "Diamond",
+  "est": 3187.94,
+  "tierDiff": 1123.03,
+  "ratio": 1.544,
+  "names": {
+   "en": "Diamond",
+   "zh-Hant": "鑽石",
+   "ja": "ダイヤモンド",
+   "ko": "다이아몬드",
+   "de": "Diamant",
+   "fr": "Diamant",
+   "es": "Diamante",
+   "ru": "Алмаз",
+   "pt-BR": "Diamante"
+  }
+ },
+ {
+  "order": 48,
+  "zh": "贵族黄玉",
+  "nameEn": "ImperialTopaz",
+  "est": 3622.66,
+  "tierDiff": 434.72,
+  "ratio": 1.136,
+  "names": {
+   "en": "Imperial Topaz",
+   "zh-Hant": "貴族黃玉",
+   "ja": "インペリアルトパーズ",
+   "ko": "임페리얼 토파즈",
+   "de": "Edeltopas",
+   "fr": "Topaze impériale",
+   "es": "Topacio imperial",
+   "ru": "Императорский топаз",
+   "pt-BR": "Topázio Imperial"
+  }
+ },
+ {
+  "order": 49,
+  "zh": "盲者烛",
+  "nameEn": "BlindMansCandle",
+  "est": 3984.93,
+  "tierDiff": 362.27,
+  "ratio": 1.1,
+  "names": {
+   "en": "Blindman's Candle",
+   "zh-Hant": "盲者燭",
+   "ja": "盲人のろうそく",
+   "ko": "맹인의 촛불",
+   "de": "Kerze des Blinden",
+   "fr": "Bougie de l’aveugle",
+   "es": "Vela del ciego",
+   "ru": "Свеча слепца",
+   "pt-BR": "Vela do Cego"
+  }
+ },
+ {
+  "order": 50,
+  "zh": "蓝锥石",
+  "nameEn": "BlueBenitoite",
+  "est": 3984.93,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Benitoite",
+   "zh-Hant": "藍錐石",
+   "ja": "ベニトアイト",
+   "ko": "베니토아이트",
+   "de": "Benitoit",
+   "fr": "Bénitoïte",
+   "es": "Benitoíta",
+   "ru": "Бенитоит",
+   "pt-BR": "Benitoíta"
+  }
+ },
+ {
+  "order": 51,
+  "zh": "析晶石",
+  "nameEn": "CrystallizationStone",
+  "est": 3984.93,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Crystallising Stone",
+   "zh-Hant": "析晶石",
+   "ja": "晶析石",
+   "ko": "정출석",
+   "de": "Kristallisationsstein",
+   "fr": "Pierre de cristallisation",
+   "es": "Piedra cristalizadora",
+   "ru": "Кристаллизующий камень",
+   "pt-BR": "Pedra de Cristalização"
+  }
+ },
+ {
+  "order": 52,
+  "zh": "硅铍石",
+  "nameEn": "Phenakite",
+  "est": 3984.93,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Phenakite",
+   "zh-Hant": "矽鈹石",
+   "ja": "フェナカイト",
+   "ko": "페나카이트",
+   "de": "Phenakit",
+   "fr": "Phénakite",
+   "es": "Fenaquita",
+   "ru": "Фенакит",
+   "pt-BR": "Fenaquita"
+  }
+ },
+ {
+  "order": 53,
+  "zh": "腐化之母",
+  "nameEn": "MotherOfCorruption",
+  "est": 4347.19,
+  "tierDiff": 362.27,
+  "ratio": 1.091,
+  "names": {
+   "en": "Mother of Corruption",
+   "zh-Hant": "腐化之母",
+   "ja": "腐化の母",
+   "ko": "부패의 어머니",
+   "de": "Mutter der Verderbnis",
+   "fr": "Mère de la corruption",
+   "es": "Madre de la corrupción",
+   "ru": "Мать порчи",
+   "pt-BR": "Mãe da Corrupção"
+  }
+ },
+ {
+  "order": 54,
+  "zh": "红色绿柱石",
+  "nameEn": "RedBeryl",
+  "est": 4347.19,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Red Beryl",
+   "zh-Hant": "紅色綠柱石",
+   "ja": "レッドベリル",
+   "ko": "레드 베릴",
+   "de": "Roter Beryll",
+   "fr": "Béryl rouge",
+   "es": "Berilo rojo",
+   "ru": "Красный берилл",
+   "pt-BR": "Berilo Vermelho"
+  }
+ },
+ {
+  "order": 55,
+  "zh": "磷叶石",
+  "nameEn": "Phosphophyllite",
+  "est": 4709.46,
+  "tierDiff": 362.27,
+  "ratio": 1.083,
+  "names": {
+   "en": "Phosphophyllite",
+   "zh-Hant": "磷葉石",
+   "ja": "フォスフォフィライト",
+   "ko": "포스포필라이트",
+   "de": "Phosphophyllit",
+   "fr": "Phosphophyllite",
+   "es": "Fosfofilita",
+   "ru": "Фосфофиллит",
+   "pt-BR": "Fosfofilita"
+  }
+ },
+ {
+  "order": 56,
+  "zh": "褪金石",
+  "nameEn": "FadingGoldStone",
+  "est": 5071.73,
+  "tierDiff": 362.27,
+  "ratio": 1.077,
+  "names": {
+   "en": "Degilding Stone",
+   "zh-Hant": "褪金石",
+   "ja": "退金石",
+   "ko": "탈금석",
+   "de": "Entgoldungsstein",
+   "fr": "Pierre de dédorure",
+   "es": "Piedra desdoradora",
+   "ru": "Камень обеззолочивания",
+   "pt-BR": "Pedra Desdourante"
+  }
+ },
+ {
+  "order": 57,
+  "zh": "开尔文石",
+  "nameEn": "Kelvinite",
+  "est": 5071.73,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Kelvinite",
+   "zh-Hant": "開爾文石",
+   "ja": "ケルビン石",
+   "ko": "켈빈석",
+   "de": "Kelvinit",
+   "fr": "Kelvinite",
+   "es": "Kelvinita",
+   "ru": "Кельвинит",
+   "pt-BR": "Kelvinita"
+  }
+ },
+ {
+  "order": 58,
+  "zh": "饕餮",
+  "nameEn": "Taotie",
+  "est": 5071.73,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Glutton",
+   "zh-Hant": "饕餮",
+   "ja": "饕餮（とうてつ）",
+   "ko": "대식가",
+   "de": "Nimmersatt",
+   "fr": "Glouton",
+   "es": "Glotón",
+   "ru": "Обжора",
+   "pt-BR": "Glutão"
+  }
+ },
+ {
+  "order": 59,
+  "zh": "蓝钻石",
+  "nameEn": "BlueDiamond",
+  "est": 7245.32,
+  "tierDiff": 2173.6,
+  "ratio": 1.429,
+  "names": {
+   "en": "Blue Diamond",
+   "zh-Hant": "藍鑽石",
+   "ja": "ブルーダイヤモンド",
+   "ko": "블루 다이아몬드",
+   "de": "Blauer Diamant",
+   "fr": "Diamant bleu",
+   "es": "Diamante azul",
+   "ru": "Голубой алмаз",
+   "pt-BR": "Diamante Azul"
+  }
+ },
+ {
+  "order": 60,
+  "zh": "俯首石",
+  "nameEn": "Thrallstone",
+  "est": 7607.59,
+  "tierDiff": 362.27,
+  "ratio": 1.05,
+  "names": {
+   "en": "Kneeling Stone",
+   "zh-Hant": "俯首石",
+   "ja": "服従の石",
+   "ko": "고개 숙이는 돌",
+   "de": "Demutsstein",
+   "fr": "Pierre de soumission",
+   "es": "Piedra de sumisión",
+   "ru": "Камень преклонения",
+   "pt-BR": "Pedra da Submissão"
+  }
+ },
+ {
+  "order": 61,
+  "zh": "粉色钻石",
+  "nameEn": "PinkDiamond",
+  "est": 7969.85,
+  "tierDiff": 362.27,
+  "ratio": 1.048,
+  "names": {
+   "en": "Pink Diamond",
+   "zh-Hant": "粉色鑽石",
+   "ja": "ピンクダイヤモンド",
+   "ko": "핑크 다이아몬드",
+   "de": "Rosa Diamant",
+   "fr": "Diamant rose",
+   "es": "Diamante rosa",
+   "ru": "Розовый алмаз",
+   "pt-BR": "Diamante Rosa"
+  }
+ },
+ {
+  "order": 62,
+  "zh": "识宫青",
+  "nameEn": "Shrineteal",
+  "est": 7969.85,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Shrine Teal",
+   "zh-Hant": "識宮青",
+   "ja": "識宮の青",
+   "ko": "식궁청",
+   "de": "Organizismus-Blau",
+   "fr": "Bleu-vert du Culte",
+   "es": "Azul verdoso del Órgano Consciente",
+   "ru": "Бирюзовый Органознания",
+   "pt-BR": "Azul do Sensório"
+  }
+ },
+ {
+  "order": 63,
+  "zh": "告解石",
+  "nameEn": "Shrivestone",
+  "est": 9418.92,
+  "tierDiff": 1449.06,
+  "ratio": 1.182,
+  "names": {
+   "en": "Shrift Stone",
+   "zh-Hant": "告解石",
+   "ja": "告解石",
+   "ko": "고해석",
+   "de": "Beichtstein",
+   "fr": "Pierre de confession",
+   "es": "Piedra de confesión",
+   "ru": "Камень исповеди",
+   "pt-BR": "Pedra da Confissão"
+  }
+ },
+ {
+  "order": 64,
+  "zh": "钴尖晶石",
+  "nameEn": "CobaltSpinel",
+  "est": 9781.19,
+  "tierDiff": 362.27,
+  "ratio": 1.038,
+  "names": {
+   "en": "Cobalt Spinel",
+   "zh-Hant": "鈷尖晶石",
+   "ja": "コバルトスピネル",
+   "ko": "코발트 스피넬",
+   "de": "Kobaltspinell",
+   "fr": "Spinelle au cobalt",
+   "es": "Espinela de cobalto",
+   "ru": "Кобальтовая шпинель",
+   "pt-BR": "Espinélio de Cobalto"
+  }
+ },
+ {
+  "order": 65,
+  "zh": "翠榴石",
+  "nameEn": "Demantoid",
+  "est": 9781.19,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Demantoid",
+   "zh-Hant": "翠榴石",
+   "ja": "デマントイドガーネット",
+   "ko": "데만토이드",
+   "de": "Demantoid",
+   "fr": "Démantoïde",
+   "es": "Demantoide",
+   "ru": "Демантоид",
+   "pt-BR": "Demantoide"
+  }
+ },
+ {
+  "order": 66,
+  "zh": "跛行者舍利",
+  "nameEn": "LimperRelic",
+  "est": 9781.19,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Limper's Sarira",
+   "zh-Hant": "跛行者舍利",
+   "ja": "跛行者の舎利",
+   "ko": "절름발이의 사리",
+   "de": "Sarira der Hinkenden",
+   "fr": "Relique des Boiteux",
+   "es": "Reliquia del cojo",
+   "ru": "Шэли хромоногого",
+   "pt-BR": "Sarira do Manco"
+  }
+ },
+ {
+  "order": 67,
+  "zh": "蓝方石",
+  "nameEn": "Hauyne",
+  "est": 10505.72,
+  "tierDiff": 724.53,
+  "ratio": 1.074,
+  "names": {
+   "en": "Hauyne",
+   "zh-Hant": "藍方石",
+   "ja": "アウイン",
+   "ko": "하우인",
+   "de": "Hauyn",
+   "fr": "Haüyne",
+   "es": "Haüyna",
+   "ru": "Гаюин",
+   "pt-BR": "Hauína"
+  }
+ },
+ {
+  "order": 68,
+  "zh": "铍镁晶石",
+  "nameEn": "Musgravite",
+  "est": 12679.31,
+  "tierDiff": 2173.6,
+  "ratio": 1.207,
+  "names": {
+   "en": "Musgravite",
+   "zh-Hant": "鈹鎂晶石",
+   "ja": "マスグラバイト",
+   "ko": "베릴로나이트",
+   "de": "Musgravit",
+   "fr": "Musgravite",
+   "es": "Musgravita",
+   "ru": "Мусгравит",
+   "pt-BR": "Musgravita"
+  }
+ },
+ {
+  "order": 69,
+  "zh": "绿钻石",
+  "nameEn": "GreenDiamond",
+  "est": 13041.58,
+  "tierDiff": 362.27,
+  "ratio": 1.029,
+  "names": {
+   "en": "Green Diamond",
+   "zh-Hant": "綠鑽石",
+   "ja": "グリーンダイヤモンド",
+   "ko": "그린 다이아몬드",
+   "de": "Grüner Diamant",
+   "fr": "Diamant vert",
+   "es": "Diamante verde",
+   "ru": "Зелёный алмаз",
+   "pt-BR": "Diamante Verde"
+  }
+ },
+ {
+  "order": 70,
+  "zh": "硅硼镁铝矿",
+  "nameEn": "Grandidierite",
+  "est": 14490.65,
+  "tierDiff": 1449.06,
+  "ratio": 1.111,
+  "names": {
+   "en": "Grandidierite",
+   "zh-Hant": "矽硼鎂鋁礦",
+   "ja": "グランディディエライト",
+   "ko": "그란디디어라이트",
+   "de": "Grandidierit",
+   "fr": "Grandidiérite",
+   "es": "Kornerupina",
+   "ru": "Грандидьерит",
+   "pt-BR": "Grandidierita"
+  }
+ },
+ {
+  "order": 71,
+  "zh": "塔菲石",
+  "nameEn": "Taaffeite",
+  "est": 14852.91,
+  "tierDiff": 362.27,
+  "ratio": 1.025,
+  "names": {
+   "en": "Taaffeite",
+   "zh-Hant": "塔菲石",
+   "ja": "ターフェアイト",
+   "ko": "태퍼이트",
+   "de": "Taaffeit",
+   "fr": "Taafféite",
+   "es": "Taaffeíta",
+   "ru": "Тааффеит",
+   "pt-BR": "Taaffeíta"
+  }
+ },
+ {
+  "order": 72,
+  "zh": "眩光晶",
+  "nameEn": "Glarespar",
+  "est": 17388.77,
+  "tierDiff": 2535.86,
+  "ratio": 1.171,
+  "names": {
+   "en": "Dazzlite",
+   "zh-Hant": "眩光晶",
+   "ja": "閃光晶",
+   "ko": "눈부심 수정",
+   "de": "Blendkristall",
+   "fr": "Cristal d’éblouissement",
+   "es": "Cristal deslumbrante",
+   "ru": "Ослепляющий кристалл",
+   "pt-BR": "Cristal Ofuscante"
+  }
+ },
+ {
+  "order": 73,
+  "zh": "矢车菊蓝宝石",
+  "nameEn": "CornflowerSapphire",
+  "est": 18837.84,
+  "tierDiff": 1449.06,
+  "ratio": 1.083,
+  "names": {
+   "en": "Cornflower Sapphire",
+   "zh-Hant": "矢車菊藍寶石",
+   "ja": "コーンフラワーブルーサファイア",
+   "ko": "콘플라워 블루 사파이어",
+   "de": "Kornblumenblauer Saphir",
+   "fr": "Saphir bleu bleuet",
+   "es": "Zafiro azul aciano",
+   "ru": "Васильковый сапфир",
+   "pt-BR": "Safira Azul-Centáurea"
+  }
+ },
+ {
+  "order": 74,
+  "zh": "橙钻石",
+  "nameEn": "OrangeDiamond",
+  "est": 19200.11,
+  "tierDiff": 362.27,
+  "ratio": 1.019,
+  "names": {
+   "en": "Orange Diamond",
+   "zh-Hant": "橙鑽石",
+   "ja": "オレンジダイヤモンド",
+   "ko": "오렌지 다이아몬드",
+   "de": "Orangefarbener Diamant",
+   "fr": "Diamant orange",
+   "es": "Diamante naranja",
+   "ru": "Оранжевый алмаз",
+   "pt-BR": "Diamante Laranja"
+  }
+ },
+ {
+  "order": 75,
+  "zh": "硼铝石",
+  "nameEn": "Jeremejevite",
+  "est": 21011.44,
+  "tierDiff": 1811.33,
+  "ratio": 1.094,
+  "names": {
+   "en": "Jeremejevite",
+   "zh-Hant": "硼鋁石",
+   "ja": "エレメージェバイト",
+   "ko": "제레메예바이트",
+   "de": "Jeremejewit",
+   "fr": "Jéréméjevite",
+   "es": "Jeremejevita",
+   "ru": "Еремеевит",
+   "pt-BR": "Jeremejevita"
+  }
+ },
+ {
+  "order": 76,
+  "zh": "帕帕拉恰",
+  "nameEn": "Padparadscha",
+  "est": 21011.44,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Padparadscha",
+   "zh-Hant": "帕帕拉恰",
+   "ja": "パパラチア",
+   "ko": "파파라차",
+   "de": "Padparadscha",
+   "fr": "Padparadscha",
+   "es": "Padparadscha",
+   "ru": "Падпараджа",
+   "pt-BR": "Padparadscha"
+  }
+ },
+ {
+  "order": 77,
+  "zh": "鸽血红宝石",
+  "nameEn": "PigeonBloodRuby",
+  "est": 22098.23,
+  "tierDiff": 1086.8,
+  "ratio": 1.052,
+  "names": {
+   "en": "Pigeon’s Blood Ruby",
+   "zh-Hant": "鴿血紅寶石",
+   "ja": "ピジョンブラッドルビー",
+   "ko": "피전 블러드 루비",
+   "de": "Taubenblutrubin",
+   "fr": "Rubis sang de pigeon",
+   "es": "Rubí sangre de pichón",
+   "ru": "Рубин цвета голубиной крови",
+   "pt-BR": "Rubi Sangue de Pombo"
+  }
+ },
+ {
+  "order": 78,
+  "zh": "回归景",
+  "nameEn": "Returnscape",
+  "est": 22098.23,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Nostalgite",
+   "zh-Hant": "回歸景",
+   "ja": "回帰の景",
+   "ko": "귀환의 풍경",
+   "de": "Nostalgit",
+   "fr": "Nostalgite",
+   "es": "Nostalgita",
+   "ru": "Ностальгит",
+   "pt-BR": "Nostalgita"
+  }
+ },
+ {
+  "order": 79,
+  "zh": "点金石",
+  "nameEn": "Touchstone",
+  "est": 22098.23,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Transmuting Stone",
+   "zh-Hant": "點金石",
+   "ja": "錬金石",
+   "ko": "연금석",
+   "de": "Transmutationsstein",
+   "fr": "Pierre de transmutation",
+   "es": "Piedra transmutadora",
+   "ru": "Трансмутационный камень",
+   "pt-BR": "Pedra Transmutadora"
+  }
+ },
+ {
+  "order": 80,
+  "zh": "一滴朱红",
+  "nameEn": "DropOfVermilion",
+  "est": 26445.43,
+  "tierDiff": 4347.19,
+  "ratio": 1.197,
+  "names": {
+   "en": "Vermilion Drop",
+   "zh-Hant": "一滴朱紅",
+   "ja": "朱のひとしずく",
+   "ko": "주홍 한 방울",
+   "de": "Ein Tropfen Zinnoberrot",
+   "fr": "Goutte de vermillon",
+   "es": "Gota de bermellón",
+   "ru": "Капля алого",
+   "pt-BR": "Gota de Vermelhão"
+  }
+ },
+ {
+  "order": 81,
+  "zh": "铅王泪",
+  "nameEn": "LeadenKingsTear",
+  "est": 29705.82,
+  "tierDiff": 3260.4,
+  "ratio": 1.123,
+  "names": {
+   "en": "Lead King's Tear",
+   "zh-Hant": "鉛王淚",
+   "ja": "鉛王の涙",
+   "ko": "납왕의 눈물",
+   "de": "Träne des Bleikönigs",
+   "fr": "Larme du roi de plomb",
+   "es": "Lágrima del Rey de Plomo",
+   "ru": "Слеза Свинцового короля",
+   "pt-BR": "Lágrima do Rei de Chumbo"
+  }
+ },
+ {
+  "order": 82,
+  "zh": "水硅钾锂石",
+  "nameEn": "Poudretteite",
+  "est": 30430.36,
+  "tierDiff": 724.53,
+  "ratio": 1.024,
+  "names": {
+   "en": "Poudretteite",
+   "zh-Hant": "水矽鉀鋰石",
+   "ja": "プードレッタイト",
+   "ko": "푸드레타이트",
+   "de": "Poudretteit",
+   "fr": "Poudrettéite",
+   "es": "Poudretteíta",
+   "ru": "Сугилит",
+   "pt-BR": "Poudretteíta"
+  }
+ },
+ {
+  "order": 83,
+  "zh": "红钻石",
+  "nameEn": "RedDiamond",
+  "est": 30430.36,
+  "tierDiff": 0.0,
+  "ratio": 1.0,
+  "names": {
+   "en": "Red Diamond",
+   "zh-Hant": "紅鑽石",
+   "ja": "レッドダイヤモンド",
+   "ko": "레드 다이아몬드",
+   "de": "Roter Diamant",
+   "fr": "Diamant rouge",
+   "es": "Diamante rojo",
+   "ru": "Красный алмаз",
+   "pt-BR": "Diamante Vermelho"
+  }
+ },
+ {
+  "order": 84,
+  "zh": "蓝回归景",
+  "nameEn": "BlueReturnscape",
+  "est": 30792.62,
+  "tierDiff": 362.27,
+  "ratio": 1.012,
+  "names": {
+   "en": "Blue Nostalgite",
+   "zh-Hant": "藍回歸景",
+   "ja": "青い回帰の景",
+   "ko": "푸른 귀환의 풍경",
+   "de": "Blauer Nostalgit",
+   "fr": "Nostalgite bleue",
+   "es": "Nostalgita azul",
+   "ru": "Синий ностальгит",
+   "pt-BR": "Nostalgita Azul"
+  }
+ },
+ {
+  "order": 85,
+  "zh": "粉回归景",
+  "nameEn": "PinkReturnscape",
+  "est": 31879.42,
+  "tierDiff": 1086.8,
+  "ratio": 1.035,
+  "names": {
+   "en": "Pink Nostalgite",
+   "zh-Hant": "粉回歸景",
+   "ja": "桃色の回帰の景",
+   "ko": "분홍 귀환의 풍경",
+   "de": "Rosa Nostalgit",
+   "fr": "Nostalgite rose",
+   "es": "Nostalgita rosa",
+   "ru": "Розовый ностальгит",
+   "pt-BR": "Nostalgita Rosa"
+  }
+ },
+ {
+  "order": 86,
+  "zh": "红回归景",
+  "nameEn": "RedReturnscape",
+  "est": 35139.82,
+  "tierDiff": 3260.4,
+  "ratio": 1.102,
+  "names": {
+   "en": "Red Nostalgite",
+   "zh-Hant": "紅回歸景",
+   "ja": "赤い回帰の景",
+   "ko": "붉은 귀환의 풍경",
+   "de": "Roter Nostalgit",
+   "fr": "Nostalgite rouge",
+   "es": "Nostalgita roja",
+   "ru": "Красный ностальгит",
+   "pt-BR": "Nostalgita Vermelha"
+  }
+ },
+ {
+  "order": 87,
+  "zh": "硼铝钙锆石",
+  "nameEn": "Painite",
+  "est": 35502.08,
+  "tierDiff": 362.27,
+  "ratio": 1.01,
+  "names": {
+   "en": "Painite",
+   "zh-Hant": "硼鋁鈣鋯石",
+   "ja": "ペイナイト",
+   "ko": "페이나이트",
+   "de": "Painit",
+   "fr": "Painite",
+   "es": "Painita",
+   "ru": "Пейнит",
+   "pt-BR": "Painita"
+  }
+ },
+ {
+  "order": 88,
+  "zh": "蓝硼铝镁钙石",
+  "nameEn": "Serendibite",
+  "est": 38762.48,
+  "tierDiff": 3260.4,
+  "ratio": 1.092,
+  "names": {
+   "en": "Serendibite",
+   "zh-Hant": "藍硼鋁鎂鈣石",
+   "ja": "セレンディバイト",
+   "ko": "블루 그란디디어라이트",
+   "de": "Serendibit",
+   "fr": "Sérendibite",
+   "es": "Serendibita",
+   "ru": "Серендибит",
+   "pt-BR": "Serendibita"
+  }
+ }
+]
