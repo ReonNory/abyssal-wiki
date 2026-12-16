@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import FloatingCalc from './FloatingCalc.astro';
 import f from '../data/faceting-deep.json';
 import fc from '../data/faceting-cuts.json';
 import licColors from '../data/license-colors.json';
@@ -466,6 +467,7 @@ const TIER_COL: Record<string, string> = {
 
 	<p class="source-note">{ui.note}</p>
 </div>
+	<FloatingCalc locale={locale} />
 </StarlightPage>
 
 <style is:global>

@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import FloatingCalc from './FloatingCalc.astro';
 import { JEWELRY_TITLE, JEWELRY_DESC, JEWELRY_GROUPS, JEWELRY_UNLOCKS, JEWELRY_SETTINGS, type LocaleKey } from '../i18n/jewelry';
 import { STELE_TABLE, STELE_MATERIALS } from '../i18n/stele';
 import jewelryData from '../data/jewelry-upgrades.json';
@@ -140,6 +141,7 @@ function matText(lv: any): string {
 			</div>
 		</section>
 	</div>
+	<FloatingCalc locale={locale} />
 </StarlightPage>
 
 <style is:global>

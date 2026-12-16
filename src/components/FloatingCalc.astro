@@ -1,0 +1,104 @@
+---
+// 矿物 / 刻面加工页右侧的悬浮窗（2026-12-17 用户要求）：
+// 只在包含这个组件的 5 个页面组件（矿物总览 + 11 分类、矿石仓储、破碎机、宝石刻面台、饰品制作台）里出现。
+// 整张卡片都是链接，点击去 /calc/（当前语言）。
+import { calcUI, calcWidgetTitle } from '../i18n/calc';
+
+interface Props {
+	locale: string;
+}
+const { locale } = Astro.props;
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const LP = locale === 'zh-CN' ? '' : `/${locale}`;
+const title = calcWidgetTitle(locale);
+const desc = calcUI(locale).lead;
+---
+
+<div class="calc-float not-content">
+	<a class="calc-float-card" href={`${BASE}${LP}/calc/`} title={title}>
+		<span class="calc-float-title">{title}</span>
+		<span class="calc-float-desc">{desc}</span>
+	</a>
+</div>
+
+<style>
+	.calc-float {
+		position: fixed;
+		z-index: 4;
+		inset-inline-end: clamp(0.75rem, 1.5vw, 1.25rem);
+		top: 50%;
+		transform: translateY(-50%);
+		width: min(15.5rem, calc(100vw - 1.5rem));
+		pointer-events: none;
+		font-size: var(--sl-text-xs);
+	}
+	.calc-float-card {
+		display: flex;
+		flex-direction: column;
+		gap: 0.3rem;
+		pointer-events: auto;
+		padding: 0.65rem 0.8rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.6rem;
+		background: var(--sl-color-bg-nav);
+		background: color-mix(in srgb, var(--sl-color-bg-nav) 92%, transparent);
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+		box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+		backdrop-filter: blur(6px);
+		transition:
+			transform 0.15s ease,
+			border-color 0.15s ease,
+			box-shadow 0.15s ease;
+	}
+	.calc-float-card:hover {
+		transform: translateY(-2px);
+		border-color: var(--sl-color-text-accent);
+		color: var(--sl-color-white);
+		box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+	}
+	.calc-float-card:focus-visible {
+		outline: 2px solid var(--sl-color-text-accent);
+		outline-offset: 2px;
+	}
+	.calc-float-title {
+		font-size: var(--sl-text-sm);
+		font-weight: 600;
+		line-height: 1.4;
+		color: var(--sl-color-white);
+	}
+	.calc-float-desc {
+		line-height: 1.65;
+		color: var(--sl-color-gray-3);
+	}
+	.calc-float-card:hover .calc-float-desc {
+		color: var(--sl-color-gray-2);
+	}
+	@media (max-width: 64rem) {
+		.calc-float {
+			top: auto;
+			bottom: 1rem;
+			transform: none;
+			width: min(15rem, calc(100vw - 1.5rem));
+		}
+		.calc-float-card:hover {
+			transform: translateY(-1px);
+		}
+	}
+	@media (max-width: 34rem) {
+		.calc-float {
+			width: min(13.5rem, calc(100vw - 1.5rem));
+		}
+		.calc-float-card {
+			padding: 0.55rem 0.7rem;
+		}
+		.calc-float-desc {
+			line-height: 1.55;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.calc-float-card {
+			transition: none;
+		}
+	}
+</style>

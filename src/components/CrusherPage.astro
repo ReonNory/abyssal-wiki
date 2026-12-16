@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import FloatingCalc from './FloatingCalc.astro';
 import type { LocaleKey } from '../i18n/storage';
 import { STELE_TABLE } from '../i18n/stele';
 import crusherData from '../data/crusher-upgrades.json';
@@ -97,6 +98,7 @@ const viewGroups = (data.groups as any[]).map((g: any) => {
 			</section>
 		))}
 	</div>
+	<FloatingCalc locale={locale} />
 </StarlightPage>
 
 <style is:global>

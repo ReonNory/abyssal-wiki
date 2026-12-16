@@ -483,6 +483,24 @@ export function calcUI(locale: string): CalcUI {
 	return CALC_UI[locale as LocaleKey] ?? CALC_UI['zh-CN'];
 }
 
+/** 矿物 / 刻面加工页右侧悬浮窗的短标题（2026-12-17 用户要求） */
+export const CALC_WIDGET_TITLE: Record<LocaleKey, string> = {
+	'zh-CN': '刻面计算器',
+	en: 'Faceting Calculator',
+	'zh-Hant': '刻面計算器',
+	ja: 'カット計算機',
+	ko: '패싯 계산기',
+	de: 'Schliffrechner',
+	fr: 'Calculateur de taille',
+	es: 'Calculadora de talla',
+	ru: 'Калькулятор огранки',
+	'pt-BR': 'Calculadora de Lapidação',
+};
+
+export function calcWidgetTitle(locale: string): string {
+	return CALC_WIDGET_TITLE[locale as LocaleKey] ?? CALC_WIDGET_TITLE['zh-CN'];
+}
+
 /** 计算器底部的作者署名（2026-12-17 用户要求） */
 export const CALC_CREDIT: Record<LocaleKey, string> = {
 	'zh-CN': '工具作者 - Gatito',

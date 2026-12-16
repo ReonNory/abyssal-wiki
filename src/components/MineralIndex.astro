@@ -7,6 +7,7 @@ import { mineralsUI, type LocaleKey } from '../i18n/minerals';
 import { MINERAL_CATEGORIES } from '../data/mineral-categories.js';
 import { spritePos } from '../utils/sprite.js';
 import mineralDescriptions from '../data/mineral-descriptions.json';
+import FloatingCalc from './FloatingCalc.astro';
 
 interface Props {
 	locale: LocaleKey;
@@ -257,6 +258,7 @@ const gradeValues = [
 	<p class="source-note">{ui.note}</p>
 	<p class="source-note polish-note">{POLISH_NOTE[locale] ?? POLISH_NOTE['zh-CN']}</p>
 	</div>
+	<FloatingCalc locale={locale} />
 </StarlightPage>
 
 <style is:global>

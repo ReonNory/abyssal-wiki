@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import FloatingCalc from './FloatingCalc.astro';
 import { STORAGE_TITLE, STORAGE_GROUPS, STORAGE_OPEN, type LocaleKey } from '../i18n/storage';
 import { STELE_TABLE, STELE_MATERIALS } from '../i18n/stele';
 import storageData from '../data/storage-upgrades.json';
@@ -111,6 +112,7 @@ function matText(lv: any): string {
 			</section>
 		))}
 	</div>
+	<FloatingCalc locale={locale} />
 </StarlightPage>
 
 <style is:global>
