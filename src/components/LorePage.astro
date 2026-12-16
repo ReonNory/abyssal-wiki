@@ -34,7 +34,7 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		<div class="diff-grid">
 			{difficulties.map((d: any) => (
 				<figure class="diff-card">
-					<img src={`${BASE}/tarots/${d.image}.jpg`} alt="" width="220" height="440" loading="lazy" />
+					<img src={`${BASE}/tarots/${d.image}.webp`} alt="" width="220" height="440" loading="lazy" />
 					<figcaption>
 						<h3>
 							{names?.[d.key] ?? d.key}

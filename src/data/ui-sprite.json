@@ -1,5 +1,5 @@
 {
- "cols": 6,
+ "cols": 7,
  "rows": 3,
  "cell": 96,
  "icons": {
@@ -28,46 +28,54 @@
    "row": 0
   },
   "minerals/organic": {
-   "col": 0,
-   "row": 1
+   "col": 6,
+   "row": 0
   },
   "minerals/precious-gems": {
-   "col": 1,
+   "col": 0,
    "row": 1
   },
   "minerals/quartz": {
-   "col": 2,
+   "col": 1,
    "row": 1
   },
   "minerals/rock": {
-   "col": 3,
+   "col": 2,
    "row": 1
   },
   "minerals/waste": {
-   "col": 4,
+   "col": 3,
    "row": 1
   },
   "microscope": {
-   "col": 5,
+   "col": 4,
    "row": 1
   },
   "oddities": {
+   "col": 5,
+   "row": 1
+  },
+  "relic": {
+   "col": 6,
+   "row": 1
+  },
+  "document": {
    "col": 0,
    "row": 2
   },
-  "relic": {
+  "world": {
    "col": 1,
    "row": 2
   },
-  "document": {
+  "awareness": {
    "col": 2,
    "row": 2
   },
-  "world": {
+  "license": {
    "col": 3,
    "row": 2
   },
-  "awareness": {
+  "abacus": {
    "col": 4,
    "row": 2
   }

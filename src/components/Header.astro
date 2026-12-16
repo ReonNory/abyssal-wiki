@@ -21,7 +21,7 @@ const calcLabel = calcTitle(locale);
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 const calcHref = `${BASE}${LP}/calc/`;
-const calcIcon = `url('${BASE}/icons/abacus.png')`;
+const calcIcon = 'var(--mask-abacus)';
 ---
 
 <div class="header">
@@ -105,8 +105,8 @@ const calcIcon = `url('${BASE}/icons/abacus.png')`;
 			width: 1.4rem;
 			height: 1.4rem;
 			background-color: currentColor;
-			-webkit-mask: var(--calc-icon) center / contain no-repeat;
-			mask: var(--calc-icon) center / contain no-repeat;
+			-webkit-mask: var(--calc-icon);
+			mask: var(--calc-icon);
 		}
 
 		@media (min-width: 50rem) {

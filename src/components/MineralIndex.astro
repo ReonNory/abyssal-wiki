@@ -27,7 +27,7 @@ function hv(s: string): string {
 }
 
 // 分类图标：从游戏纹理里提取的白色剪影，见 scripts/extract-mineral-icons.py。
-// 2026-12-15：这些图标已并入 ui-sprite.png（所有页共用一张），这里只返回图标名，
+// 2026-12-15：这些图标已并入 ui-sprite.webp（所有页共用一张），这里只返回图标名，
 // 模板里用 mask + spritePos() 定位（11 个分类图标不再各自发一个 img 请求）。
 const slugByZh = new Map<string, string>(MINERAL_CATEGORIES.map((c) => [c.zh, c.slug]));
 const iconOf = (zh: string) => (slugByZh.has(zh) ? `minerals/${slugByZh.get(zh)}` : null);

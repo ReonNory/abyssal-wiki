@@ -1,0 +1,63 @@
+{
+ "cols": 4,
+ "rows": 4,
+ "cell": 160,
+ "icons": {
+  "icon-blowtorch": {
+   "col": 0,
+   "row": 0
+  },
+  "icon-brush": {
+   "col": 1,
+   "row": 0
+  },
+  "icon-chisel": {
+   "col": 2,
+   "row": 0
+  },
+  "icon-debrisrecycler_nozzle_20260920": {
+   "col": 3,
+   "row": 0
+  },
+  "icon-drill": {
+   "col": 0,
+   "row": 1
+  },
+  "icon-flashlight": {
+   "col": 1,
+   "row": 1
+  },
+  "icon-hammer": {
+   "col": 2,
+   "row": 1
+  },
+  "icon-plier": {
+   "col": 3,
+   "row": 1
+  },
+  "icon-probeinspector_v2": {
+   "col": 0,
+   "row": 2
+  },
+  "icon-radarsweep": {
+   "col": 1,
+   "row": 2
+  },
+  "icon-spade": {
+   "col": 2,
+   "row": 2
+  },
+  "icon-spray": {
+   "col": 3,
+   "row": 2
+  },
+  "icon-syringe": {
+   "col": 0,
+   "row": 3
+  },
+  "icon-whetstone": {
+   "col": 1,
+   "row": 3
+  }
+ }
+}

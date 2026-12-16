@@ -5,19 +5,24 @@
 // 注意：Starlight 自动生成的 h1 和组件内容不在同一个容器里，没法靠 CSS 并排，
 // 所以这里自绘 h1，并在 MineralIndex.astro 的全局样式块里把自动 h1 藏掉
 // （规则是 body:has(.cat-header)，对所有用这个头的页面生效）。
+// 2026-12-17：图标改走主雪碧图（oddities / microscope / relic 都在里面），不再单独请求 PNG。
+import { spritePos } from '../utils/sprite';
 interface Props {
 	title: string;
-	/** public/icons 下的文件名，不带扩展名（oddities / relic …） */
+	/** 主雪碧图里的图标名（oddities / microscope / relic …） */
 	icon: string;
 }
 
 const { title, icon } = Astro.props;
-const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <header class="cat-header">
 	<h1 class="cat-title">{title}</h1>
-	<img class="cat-icon" src={`${BASE}/icons/${icon}.png`} alt="" width="52" height="52" />
+	<span
+		class="cat-icon"
+		style={`--icon-pos:${spritePos(icon)}`}
+		aria-hidden="true"
+	></span>
 </header>
 
 <style>
@@ -42,9 +47,19 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 		color: var(--sl-color-white);
 	}
 	.cat-icon {
+		display: inline-block;
+		flex: none;
 		width: 52px;
 		height: 52px;
-		object-fit: contain;
+		background-color: var(--sl-color-white);
+		-webkit-mask-image: var(--mask-sprite);
+		-webkit-mask-size: var(--sprite-size);
+		-webkit-mask-position: var(--icon-pos);
+		-webkit-mask-repeat: no-repeat;
+		mask-image: var(--mask-sprite);
+		mask-size: var(--sprite-size);
+		mask-position: var(--icon-pos);
+		mask-repeat: no-repeat;
 		opacity: 0.92;
 	}
 </style>

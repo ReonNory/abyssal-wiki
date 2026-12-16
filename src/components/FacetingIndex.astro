@@ -164,7 +164,7 @@ const TIER_COL: Record<string, string> = {
 		<h1 class="cat-title">{ui.title}</h1>
 		<span
 			class="page-icon"
-			style={`--icon:url('${BASE}/icons/facet-table.png')`}
+			style={`--icon:url('${BASE}/icons/facet-table.webp')`}
 			aria-hidden="true"></span>
 	</header>
 	<p class="intro">{ui.intro}</p>
@@ -224,7 +224,7 @@ const TIER_COL: Record<string, string> = {
 				{forge.title}
 				<span
 					class="forge-icon"
-					style={`--icon:url('${BASE}/icons/facet-table.png')`}
+					style={`--icon:url('${BASE}/icons/facet-table.webp')`}
 					aria-hidden="true"></span>
 			</h2>
 			<p class="dim small">{forge.desc}</p>
@@ -250,7 +250,7 @@ const TIER_COL: Record<string, string> = {
 								{licOf(b.licence) ? (
 									<span
 										class="lic"
-										style={`--lic:${licOf(b.licence)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+										style={`--lic:${licOf(b.licence)!.hex}`}
 									>
 										{licLabel(b.licence)}
 										<i class="lic-icon" aria-hidden="true" />
@@ -341,7 +341,7 @@ const TIER_COL: Record<string, string> = {
 								{licOf(e.licence) ? (
 									<span
 										class="lic"
-										style={`--lic:${licOf(e.licence)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+										style={`--lic:${licOf(e.licence)!.hex}`}
 									>
 										{licLabel(e.licence)}
 										<i class="lic-icon" aria-hidden="true" />
@@ -397,8 +397,8 @@ const TIER_COL: Record<string, string> = {
 		aria-label={pager.label}
 		data-prev={pager.prev}
 		data-next={pager.next}
-		data-arrow-left={`${BASE}/icons/arrow-left.png`}
-		data-arrow-right={`${BASE}/icons/arrow-right.png`}
+		data-arrow-left={`${BASE}/icons/arrow-left.webp`}
+		data-arrow-right={`${BASE}/icons/arrow-right.webp`}
 	></nav>
 
 	{SHOW_DEV_HIDDEN && (
@@ -718,8 +718,8 @@ const TIER_COL: Record<string, string> = {
 		width: 1.15em;
 		height: 1.15em;
 		background-color: var(--lic, currentColor);
-		-webkit-mask: var(--lic-icon) center / contain no-repeat;
-		mask: var(--lic-icon) center / contain no-repeat;
+		-webkit-mask: var(--mask-license);
+		mask: var(--mask-license);
 	}
 	/* 切法表分页的样式写在下面的全局样式块里——按钮是 JS 动态建的，
 	   Astro 的 scoped 样式（靠 data-astro-cid 属性匹配）碰不到它们 */

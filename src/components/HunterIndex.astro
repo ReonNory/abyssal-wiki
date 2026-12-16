@@ -40,7 +40,7 @@ function licName(n: number) {
 	if (locale === 'zh-CN') return zh;
 	return (hi18n.licenses as any)[zh]?.[locale] || zh;
 }
-// 执照色（和原矿货单表 / 协会会费表的 .lic 一套）+ icons/license.png 的 mask 图标
+// 执照色（和原矿货单表 / 协会会费表的 .lic 一套）+ 主雪碧图里的 license mask 图标
 const LIC_BY_CN: Record<string, string> = {};
 for (const v of Object.values(licColors as any)) LIC_BY_CN[(v as any).cn] = (v as any).hex;
 function licHex(n: number): string | undefined {
@@ -105,7 +105,7 @@ const canonical = hunter.minerals as any[];
 								{licHex(s.license) ? (
 									<span
 										class="lic"
-										style={`--lic:${licHex(s.license)};--lic-icon:url('${BASE}/icons/license.png')`}
+										style={`--lic:${licHex(s.license)}`}
 									>
 										{licName(s.license)}
 										<i class="lic-icon" aria-hidden="true"></i>
@@ -164,7 +164,7 @@ const canonical = hunter.minerals as any[];
 								{licHex(m.license) ? (
 									<span
 										class="lic"
-										style={`--lic:${licHex(m.license)};--lic-icon:url('${BASE}/icons/license.png')`}
+										style={`--lic:${licHex(m.license)}`}
 									>
 										{licName(m.license)}
 										<i class="lic-icon" aria-hidden="true"></i>
@@ -190,8 +190,8 @@ const canonical = hunter.minerals as any[];
 			aria-label={pager.label}
 			data-prev={pager.prev}
 			data-next={pager.next}
-			data-arrow-left={`${BASE}/icons/arrow-left.png`}
-			data-arrow-right={`${BASE}/icons/arrow-right.png`}
+			data-arrow-left={`${BASE}/icons/arrow-left.webp`}
+			data-arrow-right={`${BASE}/icons/arrow-right.webp`}
 		></nav>
 
 		<p class="source-note">{ui.note}</p>
@@ -449,8 +449,8 @@ const canonical = hunter.minerals as any[];
 		width: 1.15em;
 		height: 1.15em;
 		background-color: var(--lic, currentColor);
-		-webkit-mask: var(--lic-icon) center / contain no-repeat;
-		mask: var(--lic-icon) center / contain no-repeat;
+		-webkit-mask: var(--mask-license);
+		mask: var(--mask-license);
 	}
 	.source-note {
 		margin-top: 2rem;

@@ -86,10 +86,10 @@ const FONT_CSS = FONT_SHARDS.flatMap((s) =>
 
 // 侧边栏的图标：Starlight 的侧边栏项不支持插图，只能按 href 后缀匹配加 ::after。
 // 2026-12-15：这些单色剪影图标（11 个矿物分类 + microscope/oddities/relic/document/world/awareness）
-// 合成一张雪碧图 public/icons/ui-sprite.png（scripts/build-icon-sprite.py 生成），
+// 合成一张雪碧图 public/icons/ui-sprite.webp（scripts/build-icon-sprite.py 生成；2026-12-17 加 license / abacus、改无损 webp），
 // 用百分比定位（mask-size = 列数×100% 行数×100%，mask-position = 列/(列数-1)、行/(行数-1)），
 // 每页从 16~17 个图标请求变成 1 个。位置数据在 src/data/ui-sprite.json。
-const SPRITE_URL = `${SITE_BASE || ''}/icons/ui-sprite.png`;
+const SPRITE_URL = `${SITE_BASE || ''}/icons/ui-sprite.webp`;
 const spriteMask = (name) => `url("${SPRITE_URL}") ${spritePos(name)} / ${SPRITE_SIZE} no-repeat`;
 
 const SIDEBAR_ICONS = [
@@ -129,13 +129,16 @@ const ICON_VARS_CSS = `:root{--mask-sprite:url("${SPRITE_URL}");` +
 	`--sprite-pos-document:${spritePos('document')};` +
 	`--sprite-pos-world:${spritePos('world')};` +
 	`--sprite-pos-awareness:${spritePos('awareness')};` +
+	// 完整 mask 简写（含雪碧图位置），各组件直接 `mask: var(--mask-xxx)` 用
+	`--mask-license:${spriteMask('license')};` +
+	`--mask-abacus:${spriteMask('abacus')};` +
 	`--icon-codex:url("${SITE_BASE || ''}/icons/codex.png");}`;
 
 // 首页书架的背景图。CSS 里手写 url('/xxx') 不会自动带 base 前缀（线上会 404），
 // 所以在这里统一拼好，组件通过 var(--bg-*) 引用。
 const BG_VARS_CSS =
 	`:root{--bg-wallpaper:url("${SITE_BASE || ''}/bg/wallpaper.webp");` +
-	`--bg-shelfwood:url("${SITE_BASE || ''}/books/shelf-wood.jpg");` +
+	`--bg-shelfwood:url("${SITE_BASE || ''}/books/shelf-wood.webp");` +
 	// 全站背景魔法阵（除首页）：从石碑界面提取的 T_Rune_01（12-15 转 webp 384，158→57 KB）
 	`--bg-rune:url("${SITE_BASE || ''}/icons/steles/rune-circle.webp");}`;
 

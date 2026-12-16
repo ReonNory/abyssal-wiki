@@ -491,7 +491,7 @@ const loanUi = LOAN_UI[locale] ?? LOAN_UI['zh-CN'];
 // ⚠️ BASE_URL 线上是 '/abyssal-wiki'（结尾没有斜杠），直接后面接 'currency/...' 会拼成
 // '/abyssal-wikicurrency/...' 全 404 → mask 变空，图标不显示（2026-12-15 用户发现）
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
-const COIN = `${BASE}/currency/millennial-note.png`;
+const COIN = `${BASE}/currency/millennial-note.webp`;
 
 const entry = Object.entries(pages as any).find(([, v]: any) => v.slug === slug);
 const zhName = entry?.[0];
@@ -619,7 +619,7 @@ const supplyTotal = isBookMerchant
 											<div
 												class="tag lic-tag"
 												style={licOf(it.license)
-													? `--lic:${licOf(it.license)!.hex};--lic-icon:url('${BASE}/icons/license.png')`
+													? `--lic:${licOf(it.license)!.hex}`
 													: undefined}
 											>
 												{licOf(it.license) ? <i class="lic-icon" aria-hidden="true" /> : null}
@@ -677,7 +677,7 @@ const supplyTotal = isBookMerchant
 												<div
 													class="tag lic-tag"
 													style={licOf(it.license)
-														? `--lic:${licOf(it.license)!.hex};--lic-icon:url('${BASE}/icons/license.png')`
+														? `--lic:${licOf(it.license)!.hex}`
 														: undefined}
 												>
 													{licOf(it.license) ? <i class="lic-icon" aria-hidden="true" /> : null}
@@ -717,7 +717,7 @@ const supplyTotal = isBookMerchant
 										{licOf(l.lic) ? (
 											<span
 												class="lic"
-												style={`--lic:${licOf(l.lic)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+												style={`--lic:${licOf(l.lic)!.hex}`}
 											>
 												{licLabel(l.lic)}
 												<i class="lic-icon" aria-hidden="true" />
@@ -753,7 +753,7 @@ const supplyTotal = isBookMerchant
 										{licOf(t.tier) ? (
 											<span
 												class="lic"
-												style={`--lic:${licOf(t.tier)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+												style={`--lic:${licOf(t.tier)!.hex}`}
 											>
 												{licLabel(t.tier)}
 												<i class="lic-icon" aria-hidden="true" />
@@ -796,7 +796,7 @@ const supplyTotal = isBookMerchant
 										{licOf(f.lic) ? (
 											<span
 												class="lic"
-												style={`--lic:${licOf(f.lic)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+												style={`--lic:${licOf(f.lic)!.hex}`}
 											>
 												{licLabel(f.lic)}
 												<i class="lic-icon" aria-hidden="true" />
@@ -827,7 +827,7 @@ const supplyTotal = isBookMerchant
 										{licOf(f.lic) ? (
 											<span
 												class="lic"
-												style={`--lic:${licOf(f.lic)!.hex};--lic-icon:url('${BASE}/icons/license.png')`}
+												style={`--lic:${licOf(f.lic)!.hex}`}
 											>
 												{licLabel(f.lic)}
 												<i class="lic-icon" aria-hidden="true" />
@@ -1080,8 +1080,8 @@ const supplyTotal = isBookMerchant
 		width: 1.1em;
 		height: 1.1em;
 		background-color: var(--lic, currentColor);
-		-webkit-mask: var(--lic-icon) center / contain no-repeat;
-		mask: var(--lic-icon) center / contain no-repeat;
+		-webkit-mask: var(--mask-license);
+		mask: var(--mask-license);
 	}
 	.ore { white-space: nowrap; }
 	.sep { color: var(--sl-color-gray-3); }
