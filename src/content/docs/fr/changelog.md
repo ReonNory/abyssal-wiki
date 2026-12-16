@@ -24,7 +24,7 @@ Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à j
 - La localisation et les données de la table de facettage ont été mises à jour pour la 1.0.6 (textes, cinq minerais renommés, tailles et améliorations).
 - La table de facettage ajoute une ligne d'amélioration « Taille concave » en trois niveaux : 4 tailles par niveau, 12 au total ; le tableau passe de 42 à 54 tailles.
 - Cinq minerais ont reçu de nouveaux noms chinois.
-- Les autres changements de valeurs et nouveaux objets (effet et valeur de certains minerais, cotisations plus élevées, coûts des outils de corruption, meule concave, serti, nouveaux plans, etc.) seront ajoutés après vérification.
+- Les autres valeurs (cotisations plus élevées, certains outils de corruption, etc.) seront ajoutées après vérification.
 
 ### 1.0.5
 
@@ -36,6 +36,14 @@ Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à j
 ## Changements du site
 
 Ajouts et suppressions de pages, changements structurels et corrections de données sont notés. Les ajustements de style et de mise en page ne le sont pas.
+
+### 2026-12-17
+
+- Nouvelle page « Histoire et textes » : 15 livres en 10 langues, repliés par défaut (contient des spoilers ; le texte s'affiche au clic).
+- Nouveau « Calculateur de gain de taille » : compare le revenu estimé en vendant la même pierre brute telle quelle ou après la taille ; 54 tailles et 10 langues. Estimation basée sur un modèle communautaire ; la fabrication de bijoux n'est pas incluse. Auteur de l'outil : Gatito. Accès : l'icône de boulier à droite du champ de recherche dans la barre supérieure, et la carte flottante à droite des pages Minéraux et Facettage.
+- Descriptions complétées pour les 156 minéraux (10 langues) ; numéros de dossier ajoutés pour 18 marchands.
+- Page Outils avec 18 outils améliorables ; la page Reliques ajoute une colonne « Sources d'obtention ».
+- Données 1.0.6 complétées : Rêve d'or 90, Glouton 133, l'effet de Haüyne, et 7 blocs de verre marqués « Aucun effet de polissage ».
 
 ### 2026-12-13
 

@@ -24,7 +24,7 @@ Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war,
 - Lokalisierung und Daten des Facettiertisches wurden auf 1.0.6 aktualisiert (Texte, fünf umbenannte Minerale, Schnitte und Verbesserungen).
 - Der Facettiertisch erhält eine dreistufige Verbesserungslinie „Konkavschliff": 4 Schnitte pro Stufe, insgesamt 12; die Schnitttabelle wächst von 42 auf 54.
 - Fünf Minerale erhielten neue chinesische Namen.
-- Weitere Zahlenänderungen und neue Gegenstände (Wirkung und Wert einiger Minerale, höhere Lizenzgebühren, Kosten korruptionsbezogener Werkzeuge, Konkav-Schleifscheibe, Fassungen, neue Baupläne usw.) werden nach Prüfung ergänzt.
+- Weitere Werte (höhere Lizenzgebühren, einige Korruptionswerkzeuge usw.) werden nach Prüfung ergänzt.
 
 ### 1.0.5
 
@@ -36,6 +36,14 @@ Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war,
 ## Änderungen an der Seite
 
 Erfasst werden Seiten hinzufügen/entfernen, strukturelle Änderungen und Datenkorrekturen. Stil- und Layout-Anpassungen nicht.
+
+### 2026-12-17
+
+- Neue Seite »Geschichte & Texte«: 15 Bücher in 10 Sprachen, standardmäßig eingeklappt (enthält Spoiler; der Text wird erst beim Klick angezeigt).
+- Neuer »Schliffgewinn-Rechner«: vergleicht die erwarteten Einnahmen, wenn man denselben Rohstein direkt verkauft oder vorher facettiert; 54 Schliffarten und 10 Sprachen. Schätzung auf Basis eines Community-Modells; Schmuckherstellung ist nicht enthalten. Tool-Autor: Gatito. Zugänge: das Abakus-Symbol rechts neben dem Suchfeld in der Kopfleiste und die schwebende Karte rechts auf den Mineral- und Facettier-Seiten.
+- Beschreibungen für alle 156 Minerale ergänzt (10 Sprachen); Aktennummern für 18 Händler ergänzt.
+- Seite »Werkzeuge« mit 18 aufwertbaren Werkzeugen; die Relikte-Seite erhält eine Spalte »Bezugsquellen«.
+- Daten für 1.0.6 ergänzt: Goldtraum 90, Nimmersatt 133, Hauyns Wirkung; 7 Glasblöcke mit »Kein Poliereffekt« versehen.
 
 ### 2026-12-13
 

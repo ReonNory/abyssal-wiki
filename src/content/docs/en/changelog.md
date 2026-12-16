@@ -24,7 +24,7 @@ What do you mean the game data I hadn't finished got hot-updated while I was asl
 - Localization and faceting-table data were updated for 1.0.6 (text, five mineral renames, cuts and upgrades).
 - The faceting table adds a three-level "Concave Cutting" upgrade line: each level unlocks 4 cuts, 12 in total; the cut table grows from 42 to 54.
 - The Chinese names of five minerals were revised.
-- Other number changes and new items (Hauyne's effect, some mineral values, higher licence fees, corruption-tool costs; the concave wheel, settings, new blueprints and so on) await checking before being added.
+- Other values (higher licence fees, some corruption tools, etc.) await checking before being added.
 
 ### 1.0.5
 
@@ -36,6 +36,14 @@ What do you mean the game data I hadn't finished got hot-updated while I was asl
 ## Site changes
 
 Page additions and removals, structural changes and data corrections are recorded. Style and layout tweaks are not.
+
+### 2026-12-17
+
+- New "Story & Texts" page: 15 books in 10 languages, collapsed by default (contains spoilers; click to reveal the text).
+- New "Faceting Profit Calculator": compares the expected income from selling the same rough stone directly or after faceting, with 54 cuts and 10 languages. Estimate based on a community model; jewelry crafting is not included. Tool author: Gatito. Entry points: the abacus icon to the right of the search box in the top bar, and the floating card on the right of the Minerals and Faceting pages.
+- Mineral descriptions completed for all 156 minerals (10 languages); archive numbers added for 18 merchants.
+- Tools page launched with 18 upgradable tools; Relics page adds a "Sources" column.
+- 1.0.6 data additions: Gold's Dream 90, Glutton 133, Hauyne's effect, and seven glass blocks marked "No polish effect".
 
 ### 2026-12-13
 

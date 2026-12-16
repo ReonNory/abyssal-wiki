@@ -24,7 +24,7 @@ Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualiza�
 - A localização e os dados da mesa de facetamento foram atualizados para a 1.0.6 (textos, cinco minerais renomeados, cortes e melhorias).
 - A mesa de facetamento ganhou uma linha de melhoria "Corte Côncavo" em três níveis: 4 cortes por nível, 12 no total; a tabela de cortes passa de 42 para 54.
 - Cinco minerais receberam novos nomes em chinês.
-- Outras mudanças de valores e novos itens (efeito e valor de alguns minerais, anuidades mais altas, custos de ferramentas de corrupção, rebolo côncavo, engastes, novos projetos etc.) serão adicionados após verificação.
+- Outros valores (anuidades mais altas, algumas ferramentas de corrupção etc.) serão adicionados após verificação.
 
 ### 1.0.5
 
@@ -36,6 +36,14 @@ Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualiza�
 ## Mudanças no site
 
 São registradas inclusões e remoções de páginas, mudanças estruturais e correções de dados. Ajustes de estilo e layout não entram.
+
+### 2026-12-17
+
+- Nova página «História e Textos»: 15 livros em 10 idiomas, recolhidos por padrão (contém spoilers; clique para ver o texto).
+- Nova «Calculadora de Lucro de Lapidação»: compara a receita estimada ao vender a mesma pedra bruta diretamente ou após a lapidação; 54 cortes e 10 idiomas. Estimativa baseada em um modelo da comunidade; não inclui criação de joias. Autor da ferramenta: Gatito. Entradas: o ícone de ábaco à direita da busca na barra superior e o cartão flutuante à direita das páginas de Minerais e Lapidação.
+- Descrições complementadas para os 156 minerais (10 idiomas); números de arquivo adicionados para 18 mercadores.
+- Página Ferramentas com 18 ferramentas aprimoráveis; a página de relíquias ganha a coluna «Fontes de obtenção».
+- Dados da 1.0.6 complementados: Sonho do Ouro 90, Glutão 133, efeito da Hauína e 7 blocos de vidro marcados como «Sem efeito de polimento».
 
 ### 2026-12-13
 
