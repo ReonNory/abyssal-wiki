@@ -1,0 +1,1321 @@
+{
+ "langs": [
+  "zh",
+  "en",
+  "zh-Hant",
+  "ja",
+  "ko",
+  "de",
+  "fr",
+  "es",
+  "ru",
+  "pt-BR"
+ ],
+ "books": [
+  {
+   "id": "Document_书本_三步成王",
+   "name": {
+    "zh": "《三步成王》",
+    "en": "Three Steps to the Throne",
+    "zh-Hant": "三步成王",
+    "ja": "『王になるための三つの手順』",
+    "ko": "왕이 되는 세 단계",
+    "de": "In drei Schritten zum König",
+    "fr": "Trois étapes pour devenir roi",
+    "es": "Tres pasos hacia el trono",
+    "ru": "«Три шага к трону»",
+    "pt-BR": "Três Passos para o Trono"
+   },
+   "desc": {
+    "zh": "狂人布莱克留下的手稿，声称人类成为永恒只需三个步骤。",
+    "en": "A manuscript left by Blake the Madman, claiming that humans need only three steps to become eternal.",
+    "zh-Hant": "狂人布萊克留下的手稿，聲稱人類成為永恆只需三個步驟。",
+    "ja": "狂人ブレイクが残した手稿。人が永遠の存在となるには、わずか三つの手順を踏めばよいと説く。",
+    "ko": "광인 블레이크가 남긴 원고. 인간이 영원한 존재가 되는 데는 단 세 단계면 충분하다고 주장한다.",
+    "de": "Ein Manuskript des Irren Blake, der behauptet, der Mensch könne in nur drei Schritten ewig werden.",
+    "fr": "Manuscrit laissé par Blake le Fou, selon lequel il suffirait de trois étapes pour que l'humanité devienne éternelle.",
+    "es": "Manuscrito que dejó Blake el Loco. Afirma que a la humanidad le bastan tres pasos para volverse eterna.",
+    "ru": "Рукопись безумца Блэка, утверждающего, что человеку достаточно трёх шагов, чтобы стать вечным.",
+    "pt-BR": "Um manuscrito deixado por Blake, o Louco, que afirma serem necessários apenas três passos para que a humanidade se torne eterna."
+   },
+   "body": {
+    "zh": [
+     "手稿没有写明这三个步骤，只有一些互不连贯的寓言、删去大半的批注，以及布莱克本人对“王”的几种不同解释。",
+     "有人认为其中记录了某种灵魂修行，也有人认为布莱克只是把自己的疯话分成了三份。大图书馆不曾将这份手稿编入任一目录。",
+     "寰茵是王的反面，我们已经踏出了第一步。"
+    ],
+    "en": [
+     "The manuscript does not set out these three steps. It contains only disconnected fables, annotations with most of their text crossed out, and several different interpretations of ‘king’ by Blake himself.",
+     "Some believe it records a form of spiritual practice; others think Blake merely divided his mad ramblings into three parts. The Great Library has never entered this manuscript in any catalogue.",
+     "Vasternity is the opposite of the King. We have already taken the first step."
+    ],
+    "zh-Hant": [
+     "手稿沒有寫明這三個步驟，只有一些互不連貫的寓言、刪去大半的批註，以及布萊克本人對「王」的幾種不同解釋。",
+     "有人認為其中記錄了某種靈魂修行，也有人認為布萊克只是把自己的瘋話分成了三份。大圖書館不曾將這份手稿編入任一目錄。",
+     "寰茵是王的反面，我們已經踏出了第一步。"
+    ],
+    "ja": [
+     "手稿には、その三つの手順は明記されていない。あるのは、互いにつながりのない寓話、大半が消された書き込み、それに「王」をめぐるブレイク自身のいくつかの解釈だけだ。",
+     "何らかの魂の修行を記したものだという人もいれば、ブレイクが自分のたわごとを三つに分けただけだという人もいる。大図書館は、この手稿をどの目録にも載せていない。",
+     "カンユインは王の対極にある。我々はすでに、最初の一歩を踏み出した。"
+    ],
+    "ko": [
+     "원고에는 그 세 단계가 명시되어 있지 않다. 서로 이어지지 않는 우화와 대부분 지워진 주석, 그리고 블레이크 자신이 내린 ‘왕’에 대한 몇 가지 해석만 있을 뿐이다.",
+     "어떤 이들은 영혼을 수련하는 법이 담겨 있다고 하고, 어떤 이들은 블레이크가 제 헛소리를 셋으로 나누었을 뿐이라고 한다. 대도서관은 이 원고를 어느 목록에도 등재하지 않았다.",
+     "환인은 왕의 반대다. 우리는 이미 첫걸음을 내디뎠다."
+    ],
+    "de": [
+     "Das Manuskript nennt diese drei Schritte nicht. Es enthält nur lose zusammenhängende Fabeln, größtenteils gestrichene Anmerkungen und Blakes eigene, unterschiedliche Deutungen des Begriffs „König“.",
+     "Manche halten die Aufzeichnungen für eine Art seelische Übung. Andere meinen, Blake habe bloß sein irres Gerede in drei Teile aufgeteilt. Die Große Bibliothek hat das Manuskript in keinen ihrer Kataloge aufgenommen.",
+     "Vasternity ist die Kehrseite des Königs. Wir haben den ersten Schritt bereits getan."
+    ],
+    "fr": [
+     "Le manuscrit ne détaille pas ces trois étapes. Il ne contient que des fables décousues, des annotations largement effacées et plusieurs interprétations du « roi » par Blake lui-même.",
+     "Certains y voient le récit d’une forme de pratique spirituelle. D’autres pensent que Blake a simplement divisé ses divagations en trois parties. La Grande Bibliothèque n’a inscrit ce manuscrit dans aucun de ses catalogues.",
+     "Vasternité est l’envers du Roi. Nous avons déjà fait le premier pas."
+    ],
+    "es": [
+     "El manuscrito no explica cuáles son esos tres pasos. Solo contiene fábulas inconexas, anotaciones tachadas en su mayoría y varias interpretaciones del propio Blake sobre el «rey».",
+     "Hay quien cree que describe una disciplina espiritual, y quien piensa que Blake se limitó a repartir sus desvaríos en tres partes. La Gran Biblioteca nunca lo incluyó en ninguno de sus catálogos.",
+     "Vasternidad es el reverso del Rey. Ya hemos dado el primer paso."
+    ],
+    "ru": [
+     "В рукописи не названы эти три шага: лишь разрозненные притчи, почти полностью вычеркнутые примечания и несколько толкований слова «король» самим Блэком.",
+     "Одни считают, что здесь описана некая духовная практика, другие — что Блэк просто разделил свой бред на три части. Великая библиотека не включила эту рукопись ни в один каталог.",
+     "Хуаньинь — противоположность Короля. Мы уже сделали первый шаг."
+    ],
+    "pt-BR": [
+     "O manuscrito não explica esses três passos. Há apenas fábulas desconexas, anotações quase inteiramente riscadas e várias interpretações de \"rei\" pelo próprio Blake.",
+     "Alguns acreditam que registre uma prática espiritual. Outros acham que Blake apenas dividiu seus delírios em três partes. A Grande Biblioteca nunca incluiu o manuscrito em nenhum catálogo.",
+     "Vasternity é o oposto do Rei. Já demos o primeiro passo."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_信鼠训练手册",
+   "name": {
+    "zh": "《信鼠训练手册》",
+    "en": "Courier Rat Training Manual",
+    "zh-Hant": "信鼠訓練手冊",
+    "ja": "『信鼠の訓練手引き』",
+    "ko": "전서쥐 훈련 안내서",
+    "de": "Handbuch zur Ausbildung von Briefratten",
+    "fr": "Manuel de dressage des rats messagers",
+    "es": "Manual de entrenamiento de ratas mensajeras",
+    "ru": "«Руководство по дрессировке почтовых крыс»",
+    "pt-BR": "Manual de Treinamento de Ratos-Correio"
+   },
+   "desc": {
+    "zh": "《信鼠训练手册》著于信鼠通信仍未式微的1768年。",
+    "en": "The \"Courier Rat Training Manual\" was written in 1768, before courier rat communication had fallen into decline.",
+    "zh-Hant": "《信鼠訓練手冊》著於信鼠通訊仍未式微的1768年。",
+    "ja": "『信鼠訓練マニュアル』は、信鼠による通信がまだ廃れていなかった1768年に書かれた。",
+    "ko": "『전서쥐 훈련 안내서』는 전서쥐 통신이 아직 쇠퇴하지 않았던 1768년에 쓰였다.",
+    "de": "Das „Handbuch zur Ausbildung von Briefratten“ wurde 1768 verfasst, bevor die Kommunikation per Briefratte an Bedeutung verlor.",
+    "fr": "Le « Manuel de dressage des rats messagers » a été écrit en 1768, avant le déclin de ce moyen de communication.",
+    "es": "El «Manual de entrenamiento de ratas mensajeras» se escribió en 1768, cuando las comunicaciones mediante estas ratas aún no habían decaído.",
+    "ru": "«Руководство по дрессировке почтовых крыс» написано в 1768 году, когда крысиная почта ещё не пришла в упадок.",
+    "pt-BR": "O \"Manual de Treinamento de Ratos-Correio\" foi escrito em 1768, antes do declínio desse meio de comunicação."
+   },
+   "body": {
+    "zh": [
+     "《信鼠训练手册》成书于1768年，那时信鼠通信仍未式微。在法顿霍姆这座高低落差明显、管道密布、建筑彼此相连的城市里，信鼠常被用来往返传递短笺。",
+     "书中列举了信鼠用作通信动物的优势：体型小、敏捷、适应黑暗，也不像猫那样聪明到能听懂人的言语。",
+     "野猫是训练中最麻烦的一环。它们会在信鼠经过的地方耐心守候。作者提醒驯养者，需要重点训练信鼠在送信中随时变更路线，以提防记住送信路线的野猫。"
+    ],
+    "en": [
+     "The \"Message Rat Training Manual\" was written in 1768, when message rat communication had not yet fallen into decline. In Fathomholm, a city with dramatic elevation changes, dense pipes, and interconnected buildings, message rats were often used to deliver short notes back and forth.",
+     "The book lists the advantages of message rats as messenger animals: small, agile, adapted to the dark, and unlike cats, not clever enough to understand human speech.",
+     "Stray cats are the greatest difficulty in training. They wait patiently along the routes taken by message rats. The author advises trainers to focus on teaching the rats to change routes at any point during a delivery, to guard against cats that have memorised their routes."
+    ],
+    "zh-Hant": [
+     "《信鼠訓練手冊》成書於1768年，那時信鼠通信仍未式微。在法頓霍姆這座高低落差明顯、管道密布、建築彼此相連的城市裡，信鼠常被用來往返傳遞短箋。",
+     "書中列舉了信鼠用作通信動物的優勢：體型小、敏捷、適應黑暗，也不像貓那樣聰明到能聽懂人的言語。",
+     "野貓是訓練中最麻煩的一環。牠們會在信鼠經過的地方耐心守候。作者提醒馴養者，需要重點訓練信鼠在送信中隨時變更路線，以提防記住送信路線的野貓。"
+    ],
+    "ja": [
+     "『信鼠の訓練手引き』が書かれた1768年、信鼠による通信はまだ盛んだった。高低差が大きく、配管が張り巡らされ、建物が互いにつながるファゾムホルムでは、信鼠がよく短い手紙を運んで行き来した。",
+     "本書には、信鼠が通信に向く理由が挙げられている。体が小さく、すばしこく、暗闇に慣れている。猫のように人間の言葉が分かるほど賢くもない。",
+     "訓練でいちばん厄介なのは野良猫だ。信鼠の通り道で辛抱強く待ち伏せする。猫に道を覚えられないよう、配達の途中でいつでも経路を変えられるよう重点的に訓練せよ、と著者は説く。"
+    ],
+    "ko": [
+     "『전서쥐 훈련 안내서』가 완성된 1768년에는 전서쥐 통신이 아직 쇠퇴하지 않았다. 고저 차가 크고 배관이 빽빽하며 건물이 서로 이어진 패덤홀름에서는 전서쥐가 짧은 편지를 나르는 데 자주 쓰였다.",
+     "책은 전서쥐를 통신에 쓰는 이점을 열거한다. 작고 민첩하며 어둠에 잘 적응한다. 고양이처럼 사람 말을 알아들을 만큼 영리하지도 않다.",
+     "훈련에서 가장 까다로운 것은 길고양이다. 전서쥐가 지나는 길목에서 끈기 있게 기다리기 때문이다. 저자는 길고양이가 외운 경로를 피하려면 배달 중 언제든 길을 바꾸도록 전서쥐를 훈련하라고 당부한다."
+    ],
+    "de": [
+     "Das „Handbuch zur Ausbildung von Briefratten“ entstand 1768, bevor die Kommunikation per Briefratte an Bedeutung verlor. In Fathomholm, einer Stadt mit großen Höhenunterschieden, dichtem Rohrnetz und verbundenen Gebäuden, brachten die Tiere kurze Nachrichten hin und her.",
+     "Das Buch nennt die Vorteile von Briefratten als Nachrichtentieren: Sie sind klein, flink, an Dunkelheit gewöhnt und anders als Katzen nicht klug genug, um die menschliche Sprache zu verstehen.",
+     "Streunende Katzen sind die größte Schwierigkeit bei der Ausbildung. Sie warten geduldig dort, wo Briefratten vorbeikommen. Der Autor rät, den Ratten vor allem beizubringen, ihre Route unterwegs jederzeit zu ändern – sonst lauern ihnen Katzen auf, die sich die Wege gemerkt haben."
+    ],
+    "fr": [
+     "Le « Manuel de dressage des rats messagers » fut achevé en 1768, alors que ce mode de communication restait courant. À Fathomholm, ville aux forts dénivelés, sillonnée de conduites et faite de bâtiments reliés entre eux, ces rats servaient souvent à transmettre de courts billets d’un point à l’autre.",
+     "Le livre énumère les atouts des rats messagers : ils sont petits, agiles et adaptés à l’obscurité. Et, contrairement aux chats, ils ne sont pas assez intelligents pour comprendre ce que disent les humains.",
+     "Les chats errants sont le plus grand obstacle au dressage. Ils attendent patiemment sur le passage des rats messagers. L’auteur recommande de leur apprendre tout particulièrement à changer de trajet à tout moment pendant une livraison, pour déjouer les chats qui mémorisent leurs itinéraires."
+    ],
+    "es": [
+     "El «Manual de entrenamiento de ratas mensajeras» se escribió en 1768, cuando el correo por rata aún no había caído en desuso. En Fathomholm, una ciudad de fuertes desniveles, tuberías por todas partes y edificios conectados entre sí, era habitual usarlas para llevar y traer notas.",
+     "El libro enumera las ventajas de las ratas mensajeras: son pequeñas, ágiles y se desenvuelven bien en la oscuridad. A diferencia de los gatos, no son tan listas como para entender el habla humana.",
+     "Los gatos callejeros son el mayor quebradero de cabeza del adiestramiento: aguardan pacientes allí por donde pasan las ratas. El autor recomienda enseñarles a cambiar de ruta en plena entrega para burlar a los gatos que se aprenden sus recorridos."
+    ],
+    "ru": [
+     "«Руководство по дрессировке почтовых крыс» было написано в 1768 году, когда почтовая связь с помощью крыс ещё не утратила своего значения. В Фатомхольме — городе с заметными перепадами высот, густой сетью труб и соединёнными между собой зданиями — почтовых крыс часто использовали для доставки коротких записок туда и обратно.",
+     "В книге перечислены преимущества почтовых крыс: они малы, проворны, приспособлены к темноте и, в отличие от кошек, недостаточно умны, чтобы понимать человеческую речь.",
+     "Бродячие кошки — главная трудность при дрессировке. Они терпеливо ждут там, где проходят почтовые крысы. Автор советует особенно тщательно учить крыс менять маршрут во время доставки, чтобы обходить кошек, запомнивших их пути."
+    ],
+    "pt-BR": [
+     "O \"Manual de Treinamento de Ratos-Correio\" foi escrito em 1768, quando esse meio de comunicação ainda não havia entrado em declínio. Em Fathomholm, uma cidade de grandes desníveis, tubulações densas e edifícios interligados, eles levavam bilhetes de um lado a outro.",
+     "O livro enumera as vantagens dos ratos-correio: pequenos, ágeis, adaptados à escuridão e, ao contrário dos gatos, não tão inteligentes a ponto de entender a fala humana.",
+     "Os gatos de rua são a maior dificuldade do treinamento. Esperam pacientemente pelos caminhos dos ratos-correio. O autor recomenda ensinar os ratos a mudar de rota a qualquer momento da entrega, para evitar gatos que já decoraram seus trajetos."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_引擎闪电观测",
+   "name": {
+    "zh": "《引擎闪电观测》",
+    "en": "Observations of Engine Lightning",
+    "zh-Hant": "引擎閃電觀測",
+    "ja": "『エンジンの稲妻観測』",
+    "ko": "엔진 번개 관측",
+    "de": "Beobachtungen der Motorblitze",
+    "fr": "Observation des éclairs du moteur",
+    "es": "Observaciones de los relámpagos del motor",
+    "ru": "«Наблюдения за молниями двигателя»",
+    "pt-BR": "Observações dos Relâmpagos do Motor"
+   },
+   "desc": {
+    "zh": "流传于闪电狂热爱好者之间的小册子，作者身份不详。",
+    "en": "A booklet passed around among lightning enthusiasts. Its author is unknown.",
+    "zh-Hant": "流傳於閃電狂熱愛好者之間的小冊子，作者身分不詳。",
+    "ja": "稲妻に魅せられた人々の間で出回る小冊子。著者は不明。",
+    "ko": "번개에 열광하는 사람들 사이에서 도는 소책자. 저자가 누구인지는 알려져 있지 않다.",
+    "de": "Eine Broschüre, die unter Blitzbegeisterten kursiert. Verfasser unbekannt.",
+    "fr": "Petite brochure d’auteur inconnu, qui circule parmi les passionnés d’éclairs.",
+    "es": "Folleto que circula entre los entusiastas de los rayos. Se desconoce su autor.",
+    "ru": "Брошюра неизвестного автора, распространённая среди страстных любителей молний.",
+    "pt-BR": "Um livreto que circula entre entusiastas dos relâmpagos. Seu autor é desconhecido."
+   },
+   "body": {
+    "zh": [
+     "作者毫不掩饰自己对城市引擎下方蓝色电弧的迷恋。书中收录了数种尽可能接近闪电的办法；它们无一安全，其中一些显然违法。",
+     "然而，册中对引擎强放电周期与辐射波动的记录却异常准确，甚至涉及从未公开的工程局机密。猜测作者的身份，也成了读者的乐趣之一。"
+    ],
+    "en": [
+     "The author makes no secret of a fascination with the blue arcs beneath the City Engine. The book lists several ways to get as close to the lightning as possible; none are safe, and some are plainly illegal.",
+     "Yet the booklet's records of the engine's high-discharge cycles and radiation fluctuations are unusually accurate, even touching on Engineering Bureau secrets that have never been made public. Guessing the author's identity has become part of the pleasure of reading it."
+    ],
+    "zh-Hant": [
+     "作者毫不掩飾自己對城市引擎下方藍色電弧的迷戀。書中收錄了數種盡可能接近閃電的辦法；它們無一安全，其中一些顯然違法。",
+     "然而，冊中對引擎強放電週期與輻射波動的記錄卻異常準確，甚至涉及從未公開的工程局機密。猜測作者的身分，也成了讀者的樂趣之一。"
+    ],
+    "ja": [
+     "著者は、都市エンジンの下で走る青いアーク放電への偏愛を隠そうともしない。稲妻にできる限り近づくための方法をいくつも挙げているが、安全なものは一つもなく、中には明らかに違法なものもある。",
+     "ところが、エンジンの強い放電が起きる周期や放射の変動についての記録は異様に正確で、工務局が一度も公表していない機密にまで触れている。著者の素性を推理するのも、読者の楽しみの一つだ。"
+    ],
+    "ko": [
+     "저자는 도시 엔진 아래 푸른 전기 아크에 대한 매혹을 숨기지 않는다. 책에는 번개에 최대한 가까이 다가가는 방법이 여럿 실려 있다. 안전한 방법은 하나도 없으며, 명백히 불법인 것도 있다.",
+     "그런데 책에 실린 엔진의 강한 방전 주기와 방사선 변동 기록은 이상할 만큼 정확하다. 공개된 적 없는 공학국 기밀까지 다룬다. 저자가 누구인지 추측하는 일도 독자들의 즐거움이 됐다."
+    ],
+    "de": [
+     "Der Autor macht keinen Hehl aus seiner Faszination für die blauen Lichtbögen unter dem Stadtmotor. Das Buch beschreibt mehrere Möglichkeiten, den Blitzen so nahe wie möglich zu kommen. Keine davon ist sicher, einige sind offensichtlich illegal.",
+     "Die Angaben zu den starken Entladungszyklen des Motors und zu den Strahlungsschwankungen sind erstaunlich genau. Sie berühren sogar nie veröffentlichte Geheimnisse des Ingenieurbüros. Über die Identität des Verfassers zu rätseln, gehört für die Leser zum Vergnügen."
+    ],
+    "fr": [
+     "L’auteur ne cache pas sa fascination pour les arcs électriques bleus sous le moteur de la ville. Le livre présente plusieurs façons de s’approcher au plus près de la foudre. Aucune n’est sans danger, et certaines sont manifestement illégales.",
+     "Pourtant, les relevés de ses cycles de fortes décharges et de fluctuations du rayonnement sont d’une précision troublante. Ils touchent même à des secrets du Bureau d’ingénierie jamais rendus publics. Deviner l’identité de l’auteur est aussi devenu un plaisir pour les lecteurs."
+    ],
+    "es": [
+     "El autor no oculta su fascinación por los arcos eléctricos azules que surgen bajo el motor de la ciudad. El libro reúne varias formas de acercarse lo más posible a los rayos: ninguna es segura y algunas son a todas luces ilegales.",
+     "Aun así, sus registros de los ciclos de descarga intensa del motor y de las fluctuaciones de radiación son de una precisión asombrosa, e incluso revelan secretos de la Oficina de Ingeniería nunca hechos públicos. Adivinar quién lo escribió se ha convertido en uno de los pasatiempos de sus lectores."
+    ],
+    "ru": [
+     "Автор нисколько не скрывает своей одержимости синими электрическими дугами под городским двигателем. В книге собраны способы подобраться к молниям как можно ближе. Ни один из них не безопасен, а некоторые явно противозаконны.",
+     "Однако записи о циклах мощных разрядов двигателя и колебаниях радиации в книге необычайно точны. Они даже затрагивают тайны Инженерного бюро, которые никогда не разглашались. Гадать, кто же автор, стало ещё одним развлечением читателей."
+    ],
+    "pt-BR": [
+     "O autor não disfarça seu fascínio pelos arcos azuis sob o Motor da Cidade. O livreto enumera maneiras de chegar o mais perto possível dos relâmpagos. Nenhuma é segura, e algumas são claramente ilegais.",
+     "Ainda assim, os registros dos ciclos de descarga intensa e das oscilações de radiação do motor são extraordinariamente precisos. Chegam a tocar em segredos do Departamento de Engenharia nunca divulgados. Tentar adivinhar a identidade do autor virou parte do prazer da leitura."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_归乡",
+   "name": {
+    "zh": "《归乡》",
+    "en": "Homecoming",
+    "zh-Hant": "歸鄉",
+    "ja": "『帰郷』",
+    "ko": "귀향",
+    "de": "Heimkehr",
+    "fr": "Retour au pays",
+    "es": "Regreso a casa",
+    "ru": "«Возвращение домой»",
+    "pt-BR": "Regresso"
+   },
+   "desc": {
+    "zh": "大图书馆学者莱尔写下的诗歌《归乡》，此后百余年，始终伴随城市引擎的轰鸣被人诵读。",
+    "en": "\"Homecoming\", a poem written by Lyle, a scholar of the Great Library. For over a hundred years, people have recited it to the rumble of the City Engine.",
+    "zh-Hant": "大圖書館學者萊爾寫下的詩歌《歸鄉》，此後百餘年，始終伴隨城市引擎的轟鳴被人誦讀。",
+    "ja": "大図書館の学者ライルが著した詩『帰郷』。以来百年以上にわたり、都市エンジンが轟くなかで朗読されてきた。",
+    "ko": "대도서관 학자 라일이 지은 시 「귀향」. 이후 백여 년 동안 도시 엔진의 굉음과 함께 줄곧 낭송되어 왔다.",
+    "de": "„Heimkehr“, ein Gedicht des Gelehrten Lyell von der Großen Bibliothek. Seit über hundert Jahren wird es zum Dröhnen des Stadtmotors vorgetragen.",
+    "fr": "« Le Retour au pays », poème de Lyle, chercheur à la Grande Bibliothèque, est récité depuis plus d'un siècle au rythme du grondement du moteur de la ville.",
+    "es": "«Regreso a casa», poema escrito por Lyle, estudioso de la Gran Biblioteca. Desde hace más de un siglo se recita al compás del estruendo del motor de la ciudad.",
+    "ru": "«Возвращение домой» — поэма Лайла, учёного Великой библиотеки. Уже более ста лет её читают под грохот городского двигателя.",
+    "pt-BR": "\"Regresso\", um poema escrito por Lyle, estudioso da Grande Biblioteca. Há mais de cem anos, seus versos são recitados ao som do rugido do Motor da Cidade."
+   },
+   "body": {
+    "zh": [
+     "年幼的群峦在深渊下成长，古老的诸城在穹顶上高悬。",
+     "若太阳并非先民临终的譬喻，它仍在天穹照着来路。",
+     "让引擎长鸣吧——我们将沿那道坠痕归还。"
+    ],
+    "en": [
+     "Young mountain ranges grow beneath the abyss; ancient cities hang high above the dome.",
+     "If the sun was more than a dying metaphor of our ancestors, it still shines in the sky upon the path they came by.",
+     "Let the Engine sound long and loud—we shall return along that scar of the fall."
+    ],
+    "zh-Hant": [
+     "年幼的群巒在深淵下成長，古老的諸城在穹頂上高懸。",
+     "若太陽並非先民臨終的譬喻，它仍在天穹照著來路。",
+     "讓引擎長鳴吧——我們將沿那道墜痕歸還。"
+    ],
+    "ja": [
+     "深淵の下に若き峰々は育ち、ドームの上に古き都市は高く懸かる。",
+     "太陽が先人たちの今わの際に残した比喩でないのなら、今も天穹で、われらがたどってきた道を照らしているだろう。",
+     "エンジンよ、鳴り響け――われらは墜ちた跡をたどり、帰るのだ。"
+    ],
+    "ko": [
+     "어린 산맥은 심연 아래에서 자라고, 오래된 도시들은 돔 위에 높이 매달려 있다.",
+     "태양이 선조들이 임종에 남긴 비유가 아니라면, 지금도 창공에서 그들이 온 길을 비추고 있을 것이다.",
+     "엔진이 길게 울리게 하라. 우리는 그 추락의 흔적을 따라 돌아가리라."
+    ],
+    "de": [
+     "Junge Gebirge wachsen unter dem Abgrund, uralte Städte hängen hoch über der Kuppel.",
+     "Ist die Sonne kein letztes Gleichnis sterbender Ahnen, steht sie noch am Himmelsgewölbe und leuchtet auf den Weg zurück.",
+     "Lasst den Motor weiterdröhnen – entlang jener Fallspur kehren wir heim."
+    ],
+    "fr": [
+     "Les jeunes massifs grandissent sous l’abîme ; les cités anciennes sont suspendues au-dessus de la voûte.",
+     "Si le soleil n’est pas une métaphore des derniers instants de nos ancêtres, il éclaire encore dans le ciel le chemin d’où ils vinrent.",
+     "Que le Moteur résonne sans fin : nous retournerons par cette trace de chute."
+    ],
+    "es": [
+     "Bajo el abismo crecen montañas jóvenes, mientras sobre la cúpula penden ciudades antiguas.",
+     "Si el sol no fue la metáfora de unos antepasados moribundos, aún alumbra en el firmamento el camino por el que llegamos.",
+     "Que el motor brame sin descanso. Volveremos por la cicatriz de la caída."
+    ],
+    "ru": [
+     "Юные горные хребты растут под бездной, древние города висят высоко над куполом.",
+     "Если солнце — не предсмертная метафора предков, оно по-прежнему освещает на небосводе пройденный путь.",
+     "Пусть гудит двигатель — мы вернёмся по следу падения."
+    ],
+    "pt-BR": [
+     "Cordilheiras jovens crescem sob o abismo; cidades antigas pairam acima da cúpula.",
+     "Se o sol não era apenas uma metáfora dos últimos instantes de nossos ancestrais, ainda ilumina no céu o caminho por onde vieram.",
+     "Que os motores ressoem sem cessar: voltaremos pela cicatriz da queda."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_我们并不孤单I",
+   "name": {
+    "zh": "《我们并不孤单·I》",
+    "en": "We Are Not Alone · I",
+    "zh-Hant": "我們並不孤單·I",
+    "ja": "『私たちは孤独ではない・I』",
+    "ko": "우리는 혼자가 아니다·I",
+    "de": "Wir sind nicht allein · I",
+    "fr": "Nous ne sommes pas seuls · I",
+    "es": "No estamos solos · I",
+    "ru": "«Мы не одни · I»",
+    "pt-BR": "Não Estamos Sós I"
+   },
+   "desc": {
+    "zh": "曾面向法顿霍姆市民发行的通俗小册子。封面印有穹顶与高大乔木的剪影。",
+    "en": "A popular pamphlet once distributed to the citizens of Fathomholm. Its cover bears the silhouette of a dome and tall trees.",
+    "zh-Hant": "曾面向法頓霍姆市民發行的通俗小冊子。封面印有穹頂與高大喬木的剪影。",
+    "ja": "かつてファゾムホルムの市民向けに刊行された、平易な小冊子。表紙にはドームとそびえ立つ木々のシルエットが刷られている。",
+    "ko": "한때 패덤홀름 시민들을 대상으로 발행된 대중 소책자. 표지에는 돔과 키 큰 교목의 실루엣이 인쇄되어 있다.",
+    "de": "Eine Broschüre für ein breites Publikum, die einst für die Bürger von Fathomholm herausgegeben wurde. Auf dem Umschlag sind die Silhouetten einer Kuppel und hoher Bäume zu sehen.",
+    "fr": "Une brochure de vulgarisation autrefois distribuée aux citoyens de Fathomholm. Sa couverture arbore la silhouette d'un dôme et de grands arbres.",
+    "es": "Un folleto divulgativo que se distribuyó en su día entre los ciudadanos de Fathomholm. En su portada figura la silueta de una cúpula y de altos árboles.",
+    "ru": "Популярная брошюра, некогда издававшаяся для жителей Фатомхольма. На обложке изображены силуэты купола и высоких деревьев.",
+    "pt-BR": "Um folheto popular que já foi distribuído aos cidadãos de Fathomholm. A capa traz a silhueta de uma cúpula e de árvores altas."
+   },
+   "body": {
+    "zh": [
+     "新千年历1649年，地震波专家在距法顿霍姆约七公里的地层中，探测到另一座缓慢上升的城市。它如今通称第二城，也被叫作千木城或琥珀城。",
+     "第二城与法顿霍姆极其相似。两者都位于直径14.9公里的球形空腔内，由巨大的金属穹顶庇护。",
+     "不同的是，第二城几乎被高大的乔木森林所覆盖，穹顶中央还悬着一轮巨大的白色球状光源。"
+    ],
+    "en": [
+     "In the year 1649 of the New Millennium Calendar, seismic wave experts detected another slowly rising city in the strata about seven kilometres from Fathomholm. It is now commonly known as the Second City and is also called the City of a Thousand Trees or the Amber City.",
+     "The Second City is extremely similar to Fathomholm. Both are located within a spherical cavity 14.9 kilometres in diameter, sheltered by a massive metal dome.",
+     "The difference is that the Second City is almost entirely covered by a forest of tall trees, with an enormous white, spherical light source suspended at the centre of its dome."
+    ],
+    "zh-Hant": [
+     "新千年曆1649年，地震波專家在距法頓霍姆約七公里的地層中，探測到另一座緩慢上升的城市。它如今通稱第二城，也被叫作千木城或琥珀城。",
+     "第二城與法頓霍姆極其相似。兩者都位於直徑14.9公里的球形空腔內，由巨大的金屬穹頂庇護。",
+     "不同的是，第二城幾乎被高大的喬木森林覆蓋，穹頂中央還懸著一輪巨大的白色球狀光源。"
+    ],
+    "ja": [
+     "新千年暦1649年、地震波の専門家がファゾムホルムから約7キロ離れた地層で、ゆっくりと上昇する別の都市を探知した。現在は第二都市の通称で知られ、千木城や琥珀城とも呼ばれる。",
+     "第二都市はファゾムホルムと極めてよく似ている。どちらも直径14.9キロメートルの球形の空洞にあり、巨大な金属のドームに守られている。",
+     "違うのは、第二都市のほとんどが高木の森に覆われていることだ。さらにドームの中央には、巨大な白い球状の光源が懸かっている。"
+    ],
+    "ko": [
+     "신천년력 1649년, 지진파 전문가들은 패덤홀름에서 약 7킬로미터 떨어진 지층에서 천천히 상승하는 또 다른 도시를 탐지했다. 오늘날에는 통칭 제2도시라 불리며, 천목도시 또는 호박도시라고도 한다.",
+     "제2도시는 패덤홀름과 극히 닮아 있다. 두 도시 모두 지름 14.9킬로미터의 구형 공동 안에 자리하고 있으며, 거대한 금속 돔의 비호를 받고 있다.",
+     "다만 제2도시는 키 큰 교목 숲으로 거의 뒤덮여 있다. 돔 중앙에는 거대한 흰색 구형 광원 하나가 매달려 있다."
+    ],
+    "de": [
+     "Im Jahr 1649 des Neujahrtausendkalenders entdeckten Seismologen etwa sieben Kilometer von Fathomholm entfernt eine weitere langsam aufsteigende Stadt im Gestein. Heute ist sie als Zweite Stadt bekannt und wird auch Tausendholzstadt oder Bernsteinstadt genannt.",
+     "Die Zweite Stadt ist Fathomholm äußerst ähnlich. Beide befinden sich in einem kugelförmigen Hohlraum mit einem Durchmesser von 14,9 Kilometern und werden von einer riesigen Metallkuppel geschützt.",
+     "Anders als Fathomholm ist die Zweite Stadt fast ganz von Wäldern aus hohen Bäumen bedeckt. In der Mitte der Kuppel hängt eine riesige weiße, kugelförmige Lichtquelle."
+    ],
+    "fr": [
+     "En l’an 1649 du calendrier du Nouveau Millénaire, des spécialistes des ondes sismiques ont détecté, dans une strate à environ sept kilomètres de Fathomholm, une autre cité en lente ascension. Elle est aujourd’hui communément appelée Deuxième Cité, mais on la connaît aussi sous les noms de cité des Mille Arbres et de cité d’Ambre.",
+     "La Deuxième Cité ressemble énormément à Fathomholm. Chacune des deux cités occupe une cavité sphérique de 14,9 kilomètres de diamètre, sous la protection d’un gigantesque dôme métallique.",
+     "La différence, c’est que la Deuxième Cité est presque entièrement couverte d’une forêt de grands arbres. Au centre de sa voûte est suspendue une immense source lumineuse sphérique blanche."
+    ],
+    "es": [
+     "En el año 1649 del nuevo calendario milenario, los expertos en ondas sísmicas detectaron en los estratos, a unos siete kilómetros de Fathomholm, otra ciudad que ascendía lentamente. Hoy se la conoce como la Segunda Ciudad, aunque también se la llama Ciudad de los Mil Árboles o Ciudad de Ámbar.",
+     "La Segunda Ciudad es extremadamente similar a Fathomholm. Ambas se encuentran dentro de una cavidad esférica de 14,9 kilómetros de diámetro, protegidas por una gigantesca cúpula metálica.",
+     "La Segunda Ciudad, en cambio, estaba cubierta casi por completo por un bosque de árboles altos. Del centro de la cúpula pendía una enorme fuente de luz blanca y esférica."
+    ],
+    "ru": [
+     "В 1649 году Нового Тысячелетнего Календаря сейсмологи обнаружили в толще пород примерно в семи километрах от Фатомхольма ещё один медленно поднимающийся город. Ныне он известен как Второй город, его также называют Городом Тысячи Деревьев или Янтарным городом.",
+     "Второй город чрезвычайно похож на Фатомхольм. Оба расположены в сферической полости диаметром 14,9 километра и укрыты огромным металлическим куполом.",
+     "Однако Второй город почти целиком покрыт лесом высоких деревьев, а в центре свода висит огромный белый шарообразный источник света."
+    ],
+    "pt-BR": [
+     "Em 1649 do Calendário do Novo Milênio, especialistas em ondas sísmicas detectaram outra cidade subindo lentamente pelas camadas rochosas, a cerca de sete quilômetros de Fathomholm. Hoje, ela é conhecida como Segunda Cidade, Cidade das Mil Árvores ou Cidade do Âmbar.",
+     "A Segunda Cidade é muito semelhante a Fathomholm. Ambas ocupam cavidades esféricas de 14,9 quilômetros de diâmetro, protegidas por enormes cúpulas de metal.",
+     "A diferença é que a Segunda Cidade está quase toda coberta por uma floresta de árvores altas, com uma enorme fonte esférica de luz branca suspensa no centro da cúpula."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_我们并不孤单II",
+   "name": {
+    "zh": "《我们并不孤单·II》",
+    "en": "We Are Not Alone · II",
+    "zh-Hant": "我們並不孤單·II",
+    "ja": "『私たちは孤独ではない・II』",
+    "ko": "우리는 혼자가 아니다·II",
+    "de": "Wir sind nicht allein · II",
+    "fr": "Nous ne sommes pas seuls · II",
+    "es": "No estamos solos · II",
+    "ru": "«Мы не одни · II»",
+    "pt-BR": "Não Estamos Sós II"
+   },
+   "desc": {
+    "zh": "《我们并不孤单》的第二册，记录了对第二城的实地探索，以及随后公开的研究结果。",
+    "en": "The second volume of \"We Are Not Alone\" records a field expedition to the Second City and the research findings published afterwards.",
+    "zh-Hant": "《我們並不孤單》的第二冊，記錄了對第二城的實地探索，以及隨後公開的研究結果。",
+    "ja": "『私たちは孤独ではない』の第二巻。第二都市の現地探査と、その後公開された研究結果を収めている。",
+    "ko": "『우리는 혼자가 아니다』의 제2권. 제2도시 현장 탐사와 그 뒤 공개된 연구 결과를 기록했다.",
+    "de": "Der zweite Band von „Wir sind nicht allein“ dokumentiert die Erkundung der Zweiten Stadt und die anschließend veröffentlichten Forschungsergebnisse.",
+    "fr": "Deuxième volume de « Nous ne sommes pas seuls », consacré à l’exploration de la Deuxième Cité et aux résultats de recherche publiés ensuite.",
+    "es": "Segundo volumen de «No estamos solos». Recoge la exploración sobre el terreno de la Segunda Ciudad y los resultados de investigación que se publicaron después.",
+    "ru": "Второй том «Мы не одни» описывает полевую экспедицию во Второй город и результаты исследований, опубликованные после неё.",
+    "pt-BR": "O segundo volume de \"Não Estamos Sós\" relata uma expedição à Segunda Cidade e os resultados de pesquisa divulgados depois dela."
+   },
+   "body": {
+    "zh": [
+     "一条偶然贯通两城的地层通道，使跛行者与随行学者得以进入第二城。他们从城中带回了树种、琥珀与文字资料。随着第二城继续上升，岩层发生错动，这条通道于1690年坍塌。",
+     "第二城没有居民前来迎接探索队。探险队只在乔木与建筑的阴影下，发现了大量整齐排列的人类骨骼。遗留的文字表明，第二城居民使用的语言与法顿霍姆极为接近，文明发展程度也大致相当。",
+     "但他们对城市引擎的理解远在法顿霍姆之上。穹顶中央的白色光球便是一例：引擎产生的辐光经穹顶内表面汇聚，为全城提供源源不断的光与热。",
+     "第二城以每年200米的恒速在寰茵中缓慢攀升。法顿霍姆的上升计划启动得更晚，速度却更快，如今远远超过了它。学者认为第二城已在高热的深渊中彻底毁灭。"
+    ],
+    "en": [
+     "A passage through the strata that happened to connect the two cities allowed Limpers and the scholars accompanying them to enter the Second City. They brought back tree seeds, amber, and written records. As the Second City continued to rise, the rock layers shifted, and the passage collapsed in 1690.",
+     "No residents came to greet the exploration team at the Second City. Beneath the shadows of the trees and buildings, the expedition found only a large number of neatly arranged human skeletons. The surviving texts indicate that the language used by the residents of the Second City was extremely close to that of Fathomholm, and their level of civilization was roughly comparable.",
+     "But their understanding of the City Engine far surpassed that of Fathomholm. The white orb of light at the centre of the dome is one example: the radiance produced by the Engine is concentrated by the dome's inner surface, providing the entire city with an endless supply of light and heat.",
+     "The Second City slowly ascends through the Vasternity at a constant rate of 200 metres per year. Fathomholm's Ascension Plan started later but at a faster rate, and it has now far surpassed it. Scholars believe the Second City has been completely destroyed in the searing depths."
+    ],
+    "zh-Hant": [
+     "一條偶然貫通兩城的地層通道，使跛行者與隨行學者得以進入第二城。他們從城中帶回了樹種、琥珀與文字資料。隨著第二城繼續上升，岩層發生錯動，這條通道於1690年坍塌。",
+     "第二城沒有居民前來迎接探索隊。探險隊只在喬木與建築的陰影下，發現了大量整齊排列的人類骨骼。遺留的文字表明，第二城居民使用的語言與法頓霍姆極為接近，文明發展程度也大致相當。",
+     "但他們對城市引擎的理解遠在法頓霍姆之上。穹頂中央的白色光球便是一例：引擎產生的輻光經穹頂內表面匯聚，為全城提供源源不斷的光與熱。",
+     "第二城以每年200米的恆速在寰茵中緩慢攀升。法頓霍姆的上升計劃啟動得更晚，速度卻更快，如今遠遠超過了它。學者認為第二城已在高熱的深淵中徹底毀滅。"
+    ],
+    "ja": [
+     "両都市を結ぶ通路が地層に偶然開き、跛行者と同行の学者たちは第二都市に入ることができた。彼らが持ち帰ったのは、樹木の種、琥珀、そして文字資料だった。第二都市がさらに上昇するにつれ地層がずれ、この通路は1690年に崩落した。",
+     "探査隊を迎える第二都市の住民は、一人もいなかった。高木や建物の陰で見つかったのは、整然と並べられた多くの人骨だけだった。残された文字資料から、住民はファゾムホルムに極めて近い言語を使い、文明もおおむね同じ段階にあったことが分かる。",
+     "しかし、都市エンジンに関する理解では、第二都市はファゾムホルムのはるか先を行っていた。ドーム中央の白い光球がその一例だ。エンジンが放つ輻光はドームの内面で集められ、都市全体に絶えず光と熱を供給している。",
+     "第二都市はカンユインの中を、年に200メートルの一定の速度でゆっくりと上昇していた。ファゾムホルムの上昇計画は後から始まったが、速さでは勝り、今では第二都市をはるかに追い越している。学者たちは、第二都市は高熱の深淵で完全に滅びたと考えている。"
+    ],
+    "ko": [
+     "우연히 두 도시를 잇게 된 지층 통로 덕분에 절름발이와 동행한 학자들이 제2도시에 들어갈 수 있었다. 그들은 도시에서 나무 씨앗과 호박, 문자 자료를 가지고 돌아왔다. 제2도시가 계속 상승하면서 암층이 어긋났고, 이 통로는 1690년에 붕괴했다.",
+     "제2도시에는 탐사대를 맞이하는 주민이 없었다. 탐사대는 교목과 건물의 그림자 아래에서 가지런히 놓인 수많은 인간 유골만 발견했다. 남겨진 글로 보아, 주민들이 쓴 언어는 패덤홀름의 언어와 매우 가까웠고 문명 발전 수준도 대략 비슷했다.",
+     "그러나 제2도시 주민들은 도시 엔진을 패덤홀름 사람들보다 훨씬 깊이 이해했다. 돔 중앙의 흰 광구가 그 예다. 엔진의 복사광이 돔 안쪽 표면에서 모여 도시 전역에 빛과 열을 끊임없이 공급했다.",
+     "제2도시는 환인 속을 해마다 200미터씩 일정한 속도로 천천히 상승했다. 패덤홀름의 상승 계획은 더 늦게 시작됐지만 속도가 빨라 이제 제2도시를 훨씬 앞질렀다. 학자들은 제2도시가 뜨거운 심연에서 완전히 파괴되었을 것으로 본다."
+    ],
+    "de": [
+     "Ein geologischer Durchgang, der zufällig beide Städte verband, ermöglichte Hinkenden und begleitenden Gelehrten den Zugang zur Zweiten Stadt. Sie brachten Baumsamen, Bernstein und Schriftstücke mit zurück. Als die Zweite Stadt weiter aufstieg, verschoben sich die Gesteinsschichten. 1690 stürzte der Durchgang ein.",
+     "Kein Bewohner empfing das Erkundungsteam. Im Schatten von Bäumen und Gebäuden fand es nur zahlreiche, ordentlich aufgereihte menschliche Skelette. Hinterlassene Schriften deuten darauf hin, dass die Sprache der Zweiten Stadt der von Fathomholm sehr ähnlich war und ihre Zivilisation ungefähr denselben Entwicklungsstand erreicht hatte.",
+     "Doch ihr Verständnis des Stadtmotors übertraf das Fathomholms bei Weitem. Ein Beispiel ist die weiße Lichtkugel in der Kuppelmitte: Das Strahlungslicht des Motors wird an der Innenseite der Kuppel gebündelt und spendet der ganzen Stadt unablässig Licht und Wärme.",
+     "Die Zweite Stadt steigt mit konstant 200 Metern pro Jahr langsam durch Vasternity empor. Fathomholms Aufstiegsprojekt begann später, doch die Stadt steigt schneller und hat die Zweite längst weit hinter sich gelassen. Gelehrte vermuten, dass die Zweite Stadt in der glühend heißen Tiefe vollständig zerstört wurde."
+    ],
+    "fr": [
+     "Un passage apparu par hasard dans les strates entre les deux cités permit aux boiteux et aux chercheurs qui les accompagnaient d’entrer dans la Deuxième Cité. Ils en rapportèrent des semences d’arbres, de l’ambre et des documents écrits. La Deuxième Cité poursuivant son ascension, les couches rocheuses se déplacèrent et le passage s’effondra en 1690.",
+     "Aucun habitant de la Deuxième Cité n’est venu accueillir l’équipe d’exploration. À l’ombre des grands arbres et des bâtiments, les explorateurs n’ont trouvé que de nombreux ossements humains, soigneusement alignés. Les textes laissés sur place indiquent que la langue des habitants était extrêmement proche de celle de Fathomholm et que leurs civilisations avaient atteint un stade comparable.",
+     "Mais leur compréhension du moteur de la cité dépassait de loin celle de Fathomholm. La sphère lumineuse blanche au centre du dôme en est un exemple : la radiance produite par le moteur se concentre sur la face interne du dôme, fournissant à toute la cité une source inépuisable de lumière et de chaleur.",
+     "La Deuxième Cité s’élève lentement dans Vasternité, à une vitesse constante de 200 mètres par an. Le programme d’ascension de Fathomholm a été lancé plus tard, mais à un rythme plus rapide. Fathomholm l’a aujourd’hui largement dépassée. Les érudits estiment que la Deuxième Cité a été entièrement détruite dans les abysses brûlants."
+    ],
+    "es": [
+     "Un paso entre los estratos unió ambas ciudades por azar y permitió a los Cojos y a los eruditos que los acompañaban entrar en la Segunda Ciudad. De allí trajeron semillas de árboles, ámbar y documentos escritos. Al seguir ascendiendo la Segunda Ciudad, los estratos se desplazaron y el paso se derrumbó en 1690.",
+     "Ningún habitante de la Segunda Ciudad salió al encuentro de los exploradores. A la sombra de los árboles y los edificios solo encontraron numerosos esqueletos humanos ordenados en hileras. Los textos conservados indican que su lengua era muy parecida a la de Fathomholm y que ambas ciudades tenían un nivel de desarrollo similar.",
+     "Pero su comprensión del motor de la ciudad superaba con creces la de Fathomholm. La esfera de luz blanca del centro de la cúpula es un ejemplo: la radiancia generada por el motor se concentraba en la superficie interior de la cúpula y proporcionaba a toda la ciudad un flujo inagotable de luz y calor.",
+     "La Segunda Ciudad asciende despacio a través de Vasternidad, a un ritmo constante de 200 metros al año. Fathomholm puso en marcha el Proyecto Ascensión más tarde, pero ascendió más deprisa y hoy supera con creces a la Segunda Ciudad. Los eruditos creen que la Segunda Ciudad quedó completamente destruida en el calor del abismo."
+    ],
+    "ru": [
+     "Проход в толще пород, случайно соединивший два города, позволил хромоногим и сопровождавшим их учёным проникнуть во Второй город. Оттуда они принесли семена деревьев, янтарь и письменные сведения. Второй город продолжал подниматься, пласты сместились, и в 1690 году проход обрушился.",
+     "Ни один житель Второго города не вышел навстречу экспедиции. В тени деревьев и зданий исследователи обнаружили лишь множество аккуратно уложенных человеческих скелетов. Сохранившиеся тексты свидетельствуют, что язык жителей Второго города был чрезвычайно близок к языку Фатомхольма, а уровень развития цивилизации — примерно таким же.",
+     "Но их понимание городского двигателя было куда глубже, чем в Фатомхольме. Пример тому — белая сфера в центре купола: излучаемый двигателем свет собирается на внутренней поверхности купола и даёт всему городу нескончаемый свет и тепло.",
+     "Второй город медленно поднимается сквозь Хуаньинь с постоянной скоростью 200 метров в год. Фатомхольм начал подниматься позже, зато двигался быстрее и теперь далеко обогнал Второй город. Учёные полагают, что Второй город полностью погиб в раскалённой бездне."
+    ],
+    "pt-BR": [
+     "Uma passagem que ligou por acaso as duas cidades permitiu a entrada dos Mancos e dos estudiosos que os acompanhavam. Trouxeram sementes de árvores, âmbar e documentos. Com a ascensão da Segunda Cidade, as camadas rochosas se deslocaram, e a passagem desabou em 1690.",
+     "Nenhum morador recebeu a expedição na Segunda Cidade. Sob a sombra das árvores e dos edifícios, encontraram apenas muitos esqueletos humanos dispostos em fileiras regulares. Os textos deixados indicam uma língua muito próxima da de Fathomholm e um nível de civilização semelhante.",
+     "Mas seu conhecimento do Motor da Cidade ia muito além do de Fathomholm. A esfera branca no centro da cúpula é um exemplo: a radiância do motor converge pela superfície interna da cúpula, fornecendo luz e calor contínuos a toda a cidade.",
+     "A Segunda Cidade sobe lentamente por Vasternity a uma velocidade constante de duzentos metros por ano. O plano de ascensão de Fathomholm começou depois, mas é mais rápido e já a deixou muito para trás. Os estudiosos acreditam que ela foi completamente destruída no calor das profundezas."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_无头圣徒",
+   "name": {
+    "zh": "《无头圣徒》",
+    "en": "The Headless Saint",
+    "zh-Hant": "無頭聖徒",
+    "ja": "『首なき聖徒』",
+    "ko": "머리 없는 성인",
+    "de": "Der kopflose Heilige",
+    "fr": "Le Saint sans tête",
+    "es": "El santo acéfalo",
+    "ru": "«Безглавый святой»",
+    "pt-BR": "O Santo sem Cabeça"
+   },
+   "desc": {
+    "zh": "此书以寓言形式记述了识宫教圣徒埃尔德里克的生平。",
+    "en": "This book recounts the life of Eldrick, a saint of the Sensorium, through fables.",
+    "zh-Hant": "此書以寓言形式記述了識宮教聖徒埃爾德里克的生平。",
+    "ja": "識宮教の聖徒エルドリックの生涯を、寓話に仕立てた一冊。",
+    "ko": "식궁교 성인 엘드리크의 생애를 우화로 기록한 책.",
+    "de": "Dieses Buch erzählt in Form von Fabeln vom Leben Eldriks, eines Heiligen des Organizismus.",
+    "fr": "Ce livre raconte sous forme de parabole la vie d’Eldric, saint du Culte de la Connaissance des Organes.",
+    "es": "Este libro relata en forma de parábola la vida de Eldric, santo del Culto del Órgano Consciente.",
+    "ru": "В этой книге в форме притч изложена жизнь Эльдрика, святого Культа Органознания.",
+    "pt-BR": "Este livro narra, em forma de fábulas, a vida de Eldrick, um santo do Sensório."
+   },
+   "body": {
+    "zh": [
+     "此书以寓言形式记述了识宫教圣徒埃尔德里克的生平。失去头颅后，他被识宫教信众尊称为“无首的圣埃尔德里克”。",
+     "埃尔德里克以聪慧闻名，他能议论最晦涩的教义；埃尔德里克也以灵巧闻名，他能攀登最险峻的岩壁。",
+     "埃尔德里克在闪电的照耀下攀上法顿霍姆的高峰，他将头颅伸入两块黑色的磐岩之间。岩层合拢，埃尔德里克的头颅被留在裂缝的另一侧。但他的身体没有倒下。他的双手包扎伤口，双足沿着走过多次的朝圣道路继续前行。",
+     "埃尔德里克在正午返回寺院，诸信徒向他请教是什么将他引导。无法言语的埃尔德里克向诸信徒伸出了双手，左手手心生出耳鼻，右手手心生出口舌，向诸信徒布道。",
+     "此后七日，信徒为埃尔德里克雕刻了一颗新的头颅，安放在他颈上。埃尔德里克将它取下，摆在讲坛中央。掌中之舌说：“既然你们只肯听从头颅，就让它继续讲道。”石头颅不曾开口。"
+    ],
+    "en": [
+     "This book recounts the life of the Sensorium saint Eldrick through allegory. After he lost his head, Sensorium followers honoured him as “Saint Eldrick the Headless”.",
+     "Eldrick was known for his intelligence: he could discuss the most obscure doctrines. Eldrick was also known for his dexterity: he could climb the most treacherous rock faces.",
+     "Eldrick climbed the high peaks of Fathomholm under the flash of lightning and thrust his head between two black boulders. The rock layers closed, and Eldrick's head was left on the other side of the fissure. But his body did not fall. His hands bandaged his wounds, and his feet continued along the pilgrimage path he had walked many times.",
+     "Eldrick returned to the monastery at noon. The believers asked him what had guided him. Unable to speak, Eldrick held out both hands. Ears and a nose grew from his left palm, a mouth and tongue from his right, and he preached to the believers.",
+     "Over the next seven days, the believers carved a new head for Eldrick and placed it on his neck. Eldrick removed it and set it in the centre of the pulpit. The tongue in his palm said, “Since you will only heed a head, let it carry on preaching.” The stone head never spoke."
+    ],
+    "zh-Hant": [
+     "此書以寓言形式記述了識宮教聖徒埃爾德里克的生平。失去頭顱後，他被識宮教信眾尊稱為「無首的聖埃爾德里克」。",
+     "埃爾德里克以聰慧聞名，他能議論最晦澀的教義；埃爾德里克也以靈巧聞名，他能攀登最險峻的岩壁。",
+     "埃爾德里克在閃電的照耀下攀上法頓霍姆的高峰，他將頭顱伸入兩塊黑色的磐岩之間。岩層合攏，埃爾德里克的頭顱被留在裂縫的另一側。但他的身體沒有倒下。他的雙手包紮傷口，雙足沿著走過多次的朝聖道路繼續前行。",
+     "埃爾德里克在正午返回寺院，眾信徒向他請教是什麼引導了他。無法言語的埃爾德里克向眾信徒伸出雙手，左手掌心生出耳鼻，右手掌心生出口舌，向眾信徒布道。",
+     "此後七日，信徒為埃爾德里克雕刻了一顆新的頭顱，安放在他頸上。埃爾德里克將它取下，擺在講壇中央。掌中之舌說：「既然你們只肯聽從頭顱，就讓它繼續講道。」石頭顱不曾開口。"
+    ],
+    "ja": [
+     "識宮教の聖徒エルドリックの生涯を、寓話に仕立てた一冊。頭を失ってのち、信徒たちは彼を「首なき聖エルドリック」と呼び敬った。",
+     "エルドリックは聡明さで知られ、どれほど難解な教義でも論じた。身のこなしでも知られ、どれほど険しい岩壁でも登った。",
+     "稲妻に照らされながら、エルドリックはファゾムホルムの高峰に登り、二つの黒い巨岩の間に頭を差し入れた。岩層が閉じ、頭は裂け目の向こうに残された。それでも体は倒れなかった。両の手は傷を包み、両の足は幾度もたどった巡礼の道を歩み続けた。",
+     "正午、エルドリックは寺院に戻った。何に導かれたのかと信徒たちが尋ねると、ものを言えない彼は両手を差し出した。左の手のひらには耳と鼻が、右の手のひらには口と舌が生えた。そして彼は、信徒たちに教えを説いた。",
+     "その後の七日間で、信徒たちは新たな頭を彫り、エルドリックの首に据えた。彼はそれを外し、説教壇の中央に置いた。手のひらの舌が言った。「頭にしか従わぬというのなら、これに続きを説かせよ。」石の頭が口を開くことはなかった。"
+    ],
+    "ko": [
+     "식궁교 성인 엘드리크의 생애를 우화로 기록한 책. 머리를 잃은 뒤 신도들은 그를 ‘머리 없는 성 엘드리크’라 높여 불렀다.",
+     "엘드리크는 영리하기로 이름났다. 그는 가장 난해한 교리도 논할 수 있었다. 엘드리크는 날래기로도 이름났다. 그는 가장 험한 암벽도 오를 수 있었다.",
+     "엘드리크는 번개가 비추는 가운데 패덤홀름의 높은 봉우리에 올라 검은 반석 둘 사이로 머리를 밀어 넣었다. 암층이 닫히자 그의 머리는 균열 너머에 남겨졌다. 그러나 몸은 쓰러지지 않았다. 두 손은 상처를 싸매고, 두 발은 여러 번 걸어온 순례길을 따라 계속 나아갔다.",
+     "엘드리크는 정오에 사원으로 돌아왔다. 신도들은 무엇이 그를 이끌었는지 물었다. 말을 할 수 없던 엘드리크가 두 손을 내밀자 왼쪽 손바닥에는 귀와 코가, 오른쪽 손바닥에는 입과 혀가 돋아나 신도들에게 설법했다.",
+     "그 뒤 이레 동안 신도들은 새 머리를 조각해 엘드리크의 목에 얹어 주었다. 그는 그것을 떼어 강단 한가운데 놓았다. 손바닥의 혀가 말했다. “너희가 머리의 말만 따르겠다면 저것이 계속 설법하게 두어라.” 돌로 된 머리는 끝내 입을 열지 않았다."
+    ],
+    "de": [
+     "Dieses Buch erzählt in Gleichnissen vom Leben Eldriks, eines Heiligen des Organizismus. Nachdem er seinen Kopf verloren hatte, verehrten ihn die Gläubigen als „den heiligen Eldrik ohne Haupt“.",
+     "Eldrik war für seinen scharfen Verstand bekannt: Er konnte die schwer verständlichsten Glaubenslehren erörtern. Eldrik war auch für seine Gewandtheit bekannt: Er konnte die steilsten Felswände erklimmen.",
+     "Im Schein der Blitze erklomm Eldrik die hohen Gipfel von Fathomholm und streckte seinen Kopf zwischen zwei schwarze Felsblöcke. Die Gesteinsschichten schlossen sich, und Eldriks Kopf blieb auf der anderen Seite der Spalte zurück. Doch sein Körper fiel nicht. Seine Hände verbanden die Wunden, seine Füße folgten weiter dem oft begangenen Pilgerweg.",
+     "Eldrik kehrte mittags ins Kloster zurück. Die Gläubigen fragten ihn, was ihn geleitet hatte. Da er nicht sprechen konnte, streckte Eldrik ihnen beide Hände entgegen. Aus seiner linken Handfläche wuchsen Ohren und eine Nase, aus der rechten ein Mund und eine Zunge. So predigte er zu den Gläubigen.",
+     "In den folgenden sieben Tagen meißelten die Gläubigen Eldrik einen neuen Kopf und setzten ihn auf seinen Hals. Eldrik nahm ihn ab und stellte ihn mitten auf die Kanzel. Die Zunge in seiner Hand sprach: „Da ihr nur einem Kopf gehorchen wollt, soll er weiterpredigen.“ Der steinerne Kopf schwieg."
+    ],
+    "fr": [
+     "Ce livre raconte sous forme de parabole la vie d’Eldric, saint du Culte de la Connaissance des Organes. Après qu’il eut perdu sa tête, les fidèles lui donnèrent le titre de « saint Eldric sans tête ».",
+     "Eldric était réputé pour son intelligence : il pouvait débattre des doctrines les plus obscures. Il était aussi réputé pour son agilité : il pouvait escalader les parois les plus escarpées.",
+     "Eldric gravit les hauteurs de Fathomholm à la lumière des éclairs et engagea sa tête entre deux rochers noirs. Les strates se refermèrent. La tête d’Eldric resta de l’autre côté de la fissure, mais son corps ne tomba pas. Ses mains pansèrent la plaie et ses pieds reprirent le chemin de pèlerinage tant de fois parcouru.",
+     "Eldric revint au temple à midi. Les fidèles lui demandèrent ce qui l’avait guidé. Incapable de parler, Eldric tendit les deux mains : une oreille et un nez poussèrent dans sa paume gauche, une bouche et une langue dans la droite. Ainsi prêcha-t-il aux fidèles.",
+     "Durant les sept jours suivants, les fidèles sculptèrent une nouvelle tête pour Eldric et la posèrent sur son cou. Eldric l’enleva et la plaça au centre de la chaire. La langue de sa paume dit : « Puisque vous n’écoutez que les têtes, laissez-la donc poursuivre le sermon. » La tête de pierre ne dit mot."
+    ],
+    "es": [
+     "Este libro relata en forma de parábola la vida de Eldric, santo del Culto del Órgano Consciente. Tras perder la cabeza, sus fieles empezaron a venerarlo como «San Eldric el Acéfalo».",
+     "Eldric era famoso por su inteligencia: podía debatir las doctrinas más difíciles de comprender. También era famoso por su agilidad: podía escalar las paredes más escarpadas.",
+     "A la luz de los relámpagos, Eldric subió a las cumbres de Fathomholm y metió la cabeza entre dos peñas negras. La roca se cerró y su cabeza quedó al otro lado de la grieta. Pero su cuerpo no se desplomó: sus manos vendaron la herida y sus pies siguieron el camino de peregrinación que tantas veces había recorrido.",
+     "Eldric volvió al templo a mediodía. Los fieles le preguntaron qué lo había guiado. Como no podía hablar, les tendió ambas manos. En la palma izquierda le brotaron orejas y nariz. En la derecha, boca y lengua. Y así les predicó.",
+     "En los siete días siguientes, los fieles le tallaron a Eldric una cabeza nueva y se la colocaron sobre el cuello. Eldric se la quitó y la dejó en el centro del púlpito. La lengua de su palma dijo: «Si solo queréis escuchar a una cabeza, que sea ella quien predique». La cabeza de piedra jamás abrió la boca."
+    ],
+    "ru": [
+     "В форме притч книга рассказывает о жизни Эльдрика, святого Культа Органознания. После утраты головы последователи культа стали почтительно именовать его «Безглавый святой Эльдрик».",
+     "Эльдрик славился умом: он мог рассуждать о самых тёмных догматах. Эльдрик славился и ловкостью: он мог взобраться на самые отвесные скалы.",
+     "Эльдрик при вспышках молний взобрался на вершину Фатомхольма и просунул голову между двумя чёрными скалами. Каменные пласты сомкнулись, и его голова осталась по другую сторону расщелины. Но тело не упало. Руки перевязали рану, а ноги понесли его дальше по знакомой дороге паломников.",
+     "Эльдрик вернулся в монастырь в полдень. Верующие спросили, что указало ему путь. Неспособный говорить, Эльдрик протянул к ним руки. На левой ладони выросли уши и нос, на правой — рот и язык, и он стал проповедовать.",
+     "В следующие семь дней верующие вырезали для Эльдрика новую голову и водрузили её ему на шею. Эльдрик снял её и поставил посреди кафедры. Язык на ладони сказал: «Раз вы готовы слушать только голову, пусть она и дальше проповедует». Каменная голова не произнесла ни слова."
+    ],
+    "pt-BR": [
+     "O livro narra em forma de fábulas a vida de Eldrick, santo do Sensório. Depois de perder a cabeça, foi reverenciado pelos fiéis como \"Santo Eldrick sem Cabeça\".",
+     "Eldrick era conhecido pela inteligência: discutia as doutrinas mais obscuras. Também era conhecido pela destreza: escalava as paredes de rocha mais traiçoeiras.",
+     "À luz dos relâmpagos, Eldrick escalou os altos picos de Fathomholm e enfiou a cabeça entre dois rochedos negros. As camadas se fecharam, e sua cabeça ficou do outro lado da fenda. Mas seu corpo não caiu. As mãos enfaixaram o ferimento, e os pés seguiram pela rota de peregrinação tantas vezes percorrida.",
+     "Eldrick voltou ao mosteiro ao meio-dia. Os fiéis perguntaram o que o guiara. Incapaz de falar, estendeu as mãos. Orelhas e um nariz brotaram da palma esquerda; uma boca e uma língua, da direita. E assim pregou aos fiéis.",
+     "Nos sete dias seguintes, os fiéis esculpiram uma nova cabeça para Eldrick e a puseram sobre seu pescoço. Ele a retirou e a colocou no centro do púlpito. A língua da palma disse: \"Já que vocês só escutam uma cabeça, deixem que ela continue a pregação.\" A cabeça de pedra nunca falou."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_最后的跛行者",
+   "name": {
+    "zh": "《最后的跛行者·I》",
+    "en": "The Last Limper I",
+    "zh-Hant": "最後的跛行者·I",
+    "ja": "『最後の跛行者・I』",
+    "ko": "마지막 절름발이·I",
+    "de": "Der letzte Hinkende · I",
+    "fr": "Le Dernier Boiteux · I",
+    "es": "El último cojo · I",
+    "ru": "«Последний хромоногий · I»",
+    "pt-BR": "O Último Manco I"
+   },
+   "desc": {
+    "zh": "跛行者，是一种信仰，一种职业，还是一种生活方式？这本半纪实读物试图解答这一问题。",
+    "en": "The Limper: a faith, a profession, or a way of life? This semi-documentary attempts to answer that question.",
+    "zh-Hant": "跛行者，是一種信仰，一種職業，還是一種生活方式？這本半紀實讀物試圖解答這一問題。",
+    "ja": "跛行者とは、信仰か、職業か、それとも生き方か。実録を織り交ぜたこの本は、その問いに答えようとする。",
+    "ko": "절름발이란 신앙인가, 직업인가, 아니면 삶의 방식인가? 일부는 실화에 바탕을 둔 이 책은 그 물음에 답하고자 한다.",
+    "de": "Die Hinkenden – ein Glaube, ein Beruf oder eine Lebensweise? Dieses halbdokumentarische Buch geht dieser Frage nach.",
+    "fr": "Être un Boiteux, est-ce une foi, une profession ou un mode de vie ? Cet ouvrage à mi-chemin du récit et du documentaire tente de répondre à cette question.",
+    "es": "Ser un Cojo, ¿es cuestión de fe, un oficio o una forma de vida? Este libro, a medio camino entre el relato y el documental, intenta responder a esa pregunta.",
+    "ru": "Кто такие хромоногие — приверженцы веры, представители профессии или те, кто избрал особый образ жизни? Эта полудокументальная книга пытается ответить на этот вопрос.",
+    "pt-BR": "Mancos: uma fé, uma profissão ou um modo de vida? Este livro semidocumental tenta responder a esta pergunta."
+   },
+   "body": {
+    "zh": [
+     "《最后的跛行者》是关于一类城外探索者群体的半纪实读物，这是其第一部分。",
+     "跛行者长期活动于法顿霍姆下方的裂谷、废弃桁架与寰茵边缘，为学士、矿商和教团带回岩石样本、古旧遗物，以及难以验证的深层见闻。",
+     "这一群体大多出身贫寒，身体常因高热、毒气和坠落而残缺。少数人在深渊边缘长期生存后，皮下会析出被称为“舍利”的晶体，使他们能够裸手接触高热或有毒的矿石。",
+     "也正因如此，识宫教长期将跛行者视为接近寰茵的特殊人群。大多数跛行者接受过教团的义肢、药物与仪式援助。",
+     "随着城市上升计划启动，法顿霍姆外部环境急剧恶化，几乎不可能进行传统的深层探索，跛行者群体也随之迅速衰落。",
+     "书中反复追问：跛行者究竟是一种信仰，一种职业，还是一种生存方式？"
+    ],
+    "en": [
+     "\"The Last Limper\" is a semi-documentary account of a group of explorers who venture beyond the city. This is the first part.",
+     "Limpers have long operated in the chasms beneath Fathomholm, abandoned trusses, and the edges of Vasternity, bringing back rock samples, ancient relics, and unverifiable deep-region accounts for fellows, ore merchants, and the Church.",
+     "Most of this group come from impoverished backgrounds, and their bodies are often maimed by high heat, toxic gases, and falls. After prolonged survival at the edge of the abyss, a few individuals develop crystals under their skin known as \"Sarira\", allowing them to handle high-temperature or toxic ores with bare hands.",
+     "For this reason, the Sensorium has long regarded Limpers as a special group close to Vasternity. Most Limpers have received prosthetic limbs, medicine, and ritual assistance from the Church.",
+     "With the launch of the City Ascension Plan, the external environment of Fathomholm deteriorated sharply, making traditional deep exploration nearly impossible, and the Limper group rapidly declined.",
+     "The book repeatedly asks: is being a Limper a faith, a profession, or a way of surviving?"
+    ],
+    "zh-Hant": [
+     "《最後的跛行者》是關於一類城外探索者群體的半紀實讀物，這是其第一部分。",
+     "跛行者長期活動於法頓霍姆下方的裂谷、廢棄桁架與寰茵邊緣，為學士、礦商和教團帶回岩石樣本、古舊遺物，以及難以驗證的深層見聞。",
+     "這一群體大多出身貧寒，身體常因高熱、毒氣和墜落而殘缺。少數人在深淵邊緣長期生存後，皮下會析出被稱為「舍利」的晶體，使他們能夠裸手接觸高熱或有毒的礦石。",
+     "也正因如此，識宮教長期將跛行者視為接近寰茵的特殊人群。大多數跛行者接受過教團的義肢、藥物與儀式援助。",
+     "隨著城市上升計劃啟動，法頓霍姆外部環境急劇惡化，幾乎不可能進行傳統的深層探索，跛行者群體也隨之迅速衰落。",
+     "書中反覆追問：跛行者究竟是一種信仰，一種職業，還是一種生存方式？"
+    ],
+    "ja": [
+     "『最後の跛行者』は、街の外を探るある集団を題材に、実録を織り交ぜて書かれた本だ。これはその第一部。",
+     "跛行者は長らく、ファゾムホルムの下に広がる地溝や放棄されたトラス、カンユインの縁で活動してきた。フェローや鉱石商、教団に岩石の標本や古い遺物を持ち帰り、真偽の確かめにくい深層での見聞を伝えた。",
+     "多くは貧しい家の出で、高熱や毒ガス、転落で体の一部を失う者も珍しくなかった。深淵の縁で長く生き延びた者の中には、皮膚の下に「舎利」と呼ばれる結晶が析出し、高温の鉱石や有毒な鉱石に素手で触れられる者もいた。",
+     "そうした事情から、識宮教は長らく跛行者をカンユインに近い特別な人々とみなしてきた。跛行者のほとんどは、教団から義肢や薬の支給を受け、儀式でも助けられていた。",
+     "都市上昇計画が始まると、ファゾムホルムの外の環境は急速に悪化した。従来のやり方では深層をほとんど探れなくなり、跛行者も急速に衰退した。",
+     "本書は問い続ける。跛行者とは信仰なのか、職業なのか、それとも生き方なのか。"
+    ],
+    "ko": [
+     "『마지막 절름발이』는 도시 밖 탐사자 집단을 다룬 반기록물이다. 이 책은 그 제1부에 해당한다.",
+     "절름발이들은 오랫동안 패덤홀름 아래의 협곡과 버려진 트러스 구조물, 환인 가장자리에서 활동했다. 학자와 광석 상인, 교단에 암석 표본과 오래된 유물, 검증하기 어려운 심층의 이야기를 가져왔다.",
+     "이들 대부분은 가난한 집안 출신이며, 고열과 독가스, 추락으로 몸이 온전치 않은 경우가 많았다. 소수는 심연 가장자리에서 오래 살아남은 뒤 피부 밑에 ‘사리’라는 결정이 생겼다. 그 결정 덕분에 고열이나 독성이 있는 광석도 맨손으로 만질 수 있었다.",
+     "그래서 식궁교는 오랫동안 절름발이들을 환인에 가까운 특별한 집단으로 여겼다. 그들 대부분은 교단에서 의수·의족, 약물과 의식의 도움을 받았다.",
+     "도시 상승 계획이 시작되면서 패덤홀름 외부 환경이 급격히 악화되어 전통적인 심층 탐사가 거의 불가능해졌고, 절름발이 집단도 급속히 쇠퇴했다.",
+     "이 책은 거듭 묻는다. 절름발이란 신앙인가, 직업인가, 아니면 살아가는 방식인가?"
+    ],
+    "de": [
+     "„Der letzte Hinkende“ ist ein halbdokumentarisches Werk über eine Gruppe von Erkundern außerhalb der Stadt. Dies ist der erste Teil.",
+     "Die Hinkenden waren lange in den Klüften unter Fathomholm, auf verlassenen Fachwerkträgern und am Rand von Vasternity unterwegs. Sie brachten Gelehrten, Erzhändlern und religiösen Orden Gesteinsproben, alte Relikte und kaum überprüfbare Berichte aus der Tiefe.",
+     "Diese Gruppe stammt meist aus armen Verhältnissen, und ihre Körper sind oft durch Hitze, giftige Gase und Stürze gezeichnet. Einige wenige, die lange am Rande des Abgrunds überlebt haben, scheiden Kristalle namens „Sarira“ unter der Haut aus, die es ihnen ermöglichen, heiße oder giftige Erze mit bloßen Händen zu berühren.",
+     "Darum betrachtet der Organizismus die Hinkenden seit Langem als eine besondere Gruppe, die Vasternity nahesteht. Die meisten Hinkenden haben von der Glaubensgemeinschaft Prothesen, Arzneien und rituellen Beistand erhalten.",
+     "Seit dem Start des Stadtaufstiegsprojekts haben sich die Bedingungen außerhalb Fathomholms drastisch verschlechtert. Die traditionelle Erkundung der Tiefe ist kaum noch möglich, und die Gemeinschaft der Hinkenden ist rasch geschrumpft.",
+     "Das Buch fragt immer wieder: Stehen die Hinkenden für einen Glauben, einen Beruf oder eine Art zu überleben?"
+    ],
+    "fr": [
+     "« Le Dernier Boiteux » est un récit semi-documentaire consacré à un groupe d’explorateurs des terres hors de la ville. En voici la première partie.",
+     "Les Boiteux explorent depuis longtemps les crevasses sous Fathomholm, les structures en treillis abandonnées et les abords de Vasternité. Ils rapportent aux érudits, aux marchands de minerais et aux ordres religieux des échantillons de roche, des reliques anciennes et des récits des profondeurs difficiles à vérifier.",
+     "La plupart des Boiteux sont issus de milieux pauvres et leur corps porte souvent les séquelles de la chaleur intense, des gaz toxiques et des chutes. Chez certains, après un long séjour en bordure de l'abîme, des cristaux appelés « reliques » se forment sous la peau, leur permettant de toucher à mains nues des minerais brûlants ou toxiques.",
+     "C'est précisément pour cette raison que le Culte de la Connaissance des Organes considère depuis longtemps les Boiteux comme un groupe spécial proche de Vasternité. La plupart des Boiteux ont reçu des prothèses, des médicaments et une aide rituelle de la part du culte.",
+     "Avec le lancement du Plan d'Ascension de la Ville, l'environnement extérieur de Fathomholm s'est considérablement détérioré, rendant presque impossible l'exploration traditionnelle des profondeurs, et le groupe des Boiteux a rapidement décliné.",
+     "Le livre pose sans cesse la même question : être Boiteux, est-ce une foi, un métier ou une manière de survivre ?"
+    ],
+    "es": [
+     "Primera parte de «El último cojo», obra semidocumental sobre un colectivo de exploradores que se aventuraban fuera de la ciudad.",
+     "Los Cojos llevan mucho tiempo recorriendo los barrancos bajo Fathomholm, las cerchas abandonadas y los límites de Vasternidad. Traen muestras de roca, reliquias antiguas y relatos difíciles de verificar sobre las profundidades a eruditos, comerciantes de minerales y al culto.",
+     "La mayoría de los Cojos procede de familias pobres. El calor extremo, los gases tóxicos y las caídas suelen dejarles secuelas físicas. A unos pocos, tras sobrevivir mucho tiempo al borde del abismo, les afloran bajo la piel unos cristales llamados «reliquias corporales», que les permiten tocar con las manos desnudas minerales muy calientes o tóxicos.",
+     "Por eso mismo, el Culto del Órgano Consciente lleva mucho tiempo considerando a los Cojos un grupo singular, cercano a Vasternidad. La mayoría ha recibido prótesis, medicinas y asistencia ritual del culto.",
+     "Cuando se puso en marcha el Proyecto Ascensión, el entorno exterior de Fathomholm se deterioró drásticamente. La exploración tradicional de las profundidades se volvió casi imposible y el colectivo de los Cojos entró en rápido declive.",
+     "El libro vuelve una y otra vez a la misma pregunta: ¿ser Cojo es una fe, un oficio o una manera de sobrevivir?"
+    ],
+    "ru": [
+     "«Последний хромоногий» — полудокументальная книга о сообществе исследователей, которые выходят за пределы города. Это её первая часть.",
+     "Хромоногие издавна ходят в расселины под Фатомхольмом, на заброшенные ферменные конструкции и к краям Хуаньиня. Они приносят сотрудникам библиотеки, торговцам рудой и культу образцы пород, древние реликвии и рассказы о глубинах, которые трудно проверить.",
+     "Большинство из этой группы происходили из бедных семей, их тела часто были изуродованы высокой температурой, ядовитыми газами и падениями. У некоторых после долгого выживания на краю бездны под кожей выделялись кристаллы, называемые «шэли», позволявшие им голыми руками касаться горячей или ядовитой руды.",
+     "Именно поэтому Культ Органознания долгое время считал хромоногих особой группой, близкой к Хуаньиню. Большинство хромоногих получали от культа протезы, лекарства и ритуальную помощь.",
+     "С запуском Плана Подъёма Города внешняя среда Фатомхольма резко ухудшилась, традиционные глубокие исследования стали почти невозможны, и группа хромоногих быстро пришла в упадок.",
+     "В книге вновь и вновь задаётся вопрос: кто такие хромоногие — приверженцы веры, представители профессии или те, кто избрал особый образ жизни?"
+    ],
+    "pt-BR": [
+     "\"O Último Manco\" é um relato semidocumental sobre exploradores que se aventuram além da cidade. Esta é a primeira parte.",
+     "Os Mancos percorrem há muito tempo os abismos abaixo de Fathomholm, treliças abandonadas e as margens de Vasternity. Trazem amostras de rocha, relíquias antigas e relatos difíceis de comprovar sobre as profundezas para os membros da Biblioteca, comerciantes de minério e o culto.",
+     "A maioria vem da pobreza e carrega mutilações causadas por calor extremo, gases tóxicos e quedas. Após muito tempo sobrevivendo à beira do abismo, alguns desenvolvem sob a pele cristais chamados \"Sarira\", que permitem tocar minérios quentes ou tóxicos com as mãos nuas.",
+     "Por isso, o Sensório há muito considera os Mancos um grupo especial, próximo de Vasternity. A maioria já recebeu próteses, remédios e auxílio ritual do culto.",
+     "Com o início do Plano de Ascensão da Cidade, o ambiente externo de Fathomholm piorou rapidamente, tornando a exploração tradicional das profundezas quase impossível. Os Mancos entraram em rápido declínio.",
+     "O livro pergunta repetidamente: ser um Manco é uma fé, uma profissão ou uma forma de sobreviver?"
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_最后的跛行者II",
+   "name": {
+    "zh": "《最后的跛行者·II》",
+    "en": "The Last Limper II",
+    "zh-Hant": "最後的跛行者·II",
+    "ja": "『最後の跛行者・II』",
+    "ko": "마지막 절름발이·II",
+    "de": "Der letzte Hinkende · II",
+    "fr": "Le Dernier Boiteux · II",
+    "es": "El último cojo · II",
+    "ru": "«Последний хромоногий · II»",
+    "pt-BR": "O Último Manco II"
+   },
+   "desc": {
+    "zh": "《最后的跛行者·II》讲述一名跛行者在寰茵灾害中的遭遇。",
+    "en": "\"The Last Limper II\" tells of a Limper's encounter during a Vasternity disaster.",
+    "zh-Hant": "《最後的跛行者·II》講述一名跛行者在寰茵災害中的遭遇。",
+    "ja": "『最後の跛行者・II』は、カンユインの災害に遭った一人の跛行者の体験を描く。",
+    "ko": "『마지막 절름발이·II』는 환인 재해를 겪은 한 절름발이의 이야기를 다룬다.",
+    "de": "„Der letzte Hinkende · II“ erzählt von den Erlebnissen eines Hinkenden während einer Katastrophe von Vasternity.",
+    "fr": "« Le Dernier Boiteux · II » raconte les épreuves d’un boiteux pris dans une catastrophe de Vasternité.",
+    "es": "«El último cojo · II» narra lo que vivió un Cojo durante una catástrofe de Vasternidad.",
+    "ru": "«Последний хромоногий · II» повествует о том, что пережил один хромоногий во время катастрофы Хуаньиня.",
+    "pt-BR": "\"O Último Manco II\" acompanha as experiências de um Manco durante a catástrofe de Vasternity."
+   },
+   "body": {
+    "zh": [
+     "《最后的跛行者·II》讲述一名跛行者在寰茵灾害中的遭遇。数十人的跛行者队伍中，仅有一人活着返回法顿霍姆。",
+     "幸存者将灾害归因于深处的压力变化，以及由此引发的岩层破裂。他详细描绘了涌出裂缝的滚烫石油，是如何拖住同伴的脚步，并灼烧他们的皮肤。",
+     "识宫教的某一教派分支，后来将这起事件称为一场殊胜的消融，书中并未说明，那名幸存者是否同意这种说法。"
+    ],
+    "en": [
+     "\"The Last Limper II\" tells of a Limper's encounter during a Vasternity disaster. Of a Limper party of dozens, only one returned alive to Fathomholm.",
+     "The survivor attributes the disaster to pressure changes deep below and the resulting fractures in the rock. He describes in detail how the scalding oil pouring from the cracks slowed his companions and burnt their skin.",
+     "One branch of the Sensorium later called the incident a Supreme Dissolution. The book does not say whether the survivor agreed."
+    ],
+    "zh-Hant": [
+     "《最後的跛行者·II》講述一名跛行者在寰茵災害中的遭遇。數十人的跛行者隊伍中，僅有一人活著返回法頓霍姆。",
+     "倖存者將災害歸因於深處的壓力變化，以及由此引發的岩層破裂。他詳細描繪了湧出裂縫的滾燙石油，是如何拖住同伴的腳步，並灼燒他們的皮膚。",
+     "識宮教的某一教派分支，後來將這起事件稱為一場殊勝的消融，書中並未說明，那名倖存者是否同意這種說法。"
+    ],
+    "ja": [
+     "『最後の跛行者・II』は、ある跛行者がカンユイン災害で遭遇した出来事を描く。数十人いた跛行者の一行で、生きてファゾムホルムに戻ったのは一人だけだった。",
+     "生還者は、深部で圧力が変わり、地層が裂けたことが災害の原因だと考えた。裂け目から噴き出した煮えたぎる石油に仲間が足を取られ、皮膚を焼かれた様子を、つぶさに語っている。",
+     "後に、識宮教の一派はこの出来事を殊勝消融と呼んだ。生還者本人がその解釈に同意したかどうか、本書には記されていない。"
+    ],
+    "ko": [
+     "《마지막 절름발이·II》는 한 절름발이가 환인 재해 속에서 겪은 일을 이야기한다. 수십 명의 절름발이 무리 중 오직 한 명만이 살아서 패덤홀름으로 돌아왔다.",
+     "생존자는 심층의 압력 변화와 그에 따른 암층 파열이 재해를 일으켰다고 보았다. 균열에서 뿜어져 나온 뜨거운 석유가 동료들의 발걸음을 막고 피부를 데게 한 모습을 자세히 묘사했다.",
+     "식궁교의 한 분파는 훗날 이 사건을 특승소융이라 불렀다. 생존자가 그 해석에 동의했는지는 책에 적혀 있지 않다."
+    ],
+    "de": [
+     "„Der letzte Hinkende · II“ erzählt von den Erlebnissen eines Hinkenden während einer Katastrophe von Vasternity. Von der mehrere Dutzend Personen umfassenden Gruppe kehrte nur einer lebend nach Fathomholm zurück.",
+     "Der Überlebende führt die Katastrophe auf Druckveränderungen in der Tiefe und auf die dadurch entstandenen Gesteinsrisse zurück. Er schildert, wie siedend heißes Erdöl aus den Spalten quoll, seine Gefährten beim Weitergehen behinderte und ihnen die Haut verbrannte.",
+     "Ein Zweig des Organizismus bezeichnete dieses Ereignis später als eine erhabene Auflösung. Das Buch verrät nicht, ob der Überlebende dieser Deutung zustimmte."
+    ],
+    "fr": [
+     "« Le Dernier Boiteux · II » raconte ce qu’un Boiteux a vécu lors d’une catastrophe de Vasternité. D’un groupe de plusieurs dizaines de personnes, une seule est revenue vivante à Fathomholm.",
+     "Le survivant attribue le désastre à une variation de pression dans les profondeurs et à la rupture des couches rocheuses qui en a résulté. Il décrit en détail comment le pétrole brûlant jailli des fissures a entravé ses compagnons et leur a brûlé la peau.",
+     "Une branche du Culte de la Connaissance des Organes a plus tard qualifié cet événement de dissolution sublime. Le livre ne précise pas si le survivant partageait cet avis."
+    ],
+    "es": [
+     "«El último cojo · II» narra lo que le ocurrió a un Cojo durante una catástrofe de Vasternidad. De una partida de decenas de Cojos, solo uno regresó vivo a Fathomholm.",
+     "El superviviente atribuye la catástrofe a cambios de presión en las profundidades y a la fractura de los estratos que provocaron. Describe con detalle cómo el petróleo abrasador que brotaba de las grietas frenaba a sus compañeros y les quemaba la piel.",
+     "Más tarde, una rama del Culto del Órgano Consciente llamó a este suceso una Disolución Suprema. El libro no aclara si el superviviente compartía esa opinión."
+    ],
+    "ru": [
+     "«Последний хромоногий · II» рассказывает о том, что пережил один хромоногий во время катастрофы Хуаньиня. Из отряда в несколько десятков человек только один вернулся в Фатомхольм живым.",
+     "Выживший объясняет катастрофу изменениями давления в глубине и вызванными ими разломами породы. Он подробно описывает, как хлынувшая из трещин обжигающая нефть сковывала шаги его спутников и жгла им кожу.",
+     "Одна из ветвей Культа Органознания впоследствии назвала этот случай благодатным растворением. В книге не сказано, согласен ли с такой трактовкой единственный выживший."
+    ],
+    "pt-BR": [
+     "\"O Último Manco II\" narra o que um Manco viveu durante uma catástrofe de Vasternity. De um grupo de dezenas, apenas um voltou vivo a Fathomholm.",
+     "O sobrevivente atribui a catástrofe às mudanças de pressão nas profundezas e às fraturas resultantes na rocha. Descreve detalhadamente como o petróleo escaldante que jorrava das fendas prendia os passos dos companheiros e queimava sua pele.",
+     "Mais tarde, uma ramificação do Sensório chamou o ocorrido de Dissolução Sublime. O livro não diz se o sobrevivente concordava."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_最后的跛行者III",
+   "name": {
+    "zh": "《最后的跛行者·III》",
+    "en": "The Last Limper III",
+    "zh-Hant": "最後的跛行者·III",
+    "ja": "『最後の跛行者・III』",
+    "ko": "마지막 절름발이·III",
+    "de": "Der letzte Hinkende · III",
+    "fr": "Le Dernier Boiteux · III",
+    "es": "El último cojo · III",
+    "ru": "«Последний хромоногий · III»",
+    "pt-BR": "O Último Manco III"
+   },
+   "desc": {
+    "zh": "《最后的跛行者·III》反常地改用第一人称，否定了前文的石油涌出灾害成因，而是用先知般的语气，极力渲染了寰茵的饥饿感与成长的愿望。",
+    "en": "\"The Last Limper III\" makes an unusual shift to the first person, rejecting the earlier explanation of the oil eruption disaster. Instead, it adopts a prophetic tone, dwelling on Vasternity’s hunger and its desire to grow.",
+    "zh-Hant": "《最後的跛行者·III》反常地改用第一人稱，否定了前文將災害歸因於石油湧出的說法，轉而用先知般的語氣，極力渲染寰茵的飢餓感與成長的願望。",
+    "ja": "『最後の跛行者・III』では、語りが一転して一人称になる。それまでに示した石油噴出災害の原因を否定し、予言者めいた口ぶりで、カンユインがいかに飢え、成長を渇望しているかを語る。",
+    "ko": "『마지막 절름발이·III』는 이례적으로 1인칭으로 바뀌어 앞권에서 제시한 석유 분출 재해의 원인을 부정한다. 대신 예언자 같은 어조로 환인의 굶주림과 성장에 대한 갈망을 강렬하게 드러낸다.",
+    "de": "„Der letzte Hinkende · III“ wechselt ungewöhnlicherweise zur Ich-Erzählung. Das Buch verwirft die frühere Erklärung für die Ölflutkatastrophe und beschwört in prophetischem Ton Vasternitys Hunger und seinen Wunsch zu wachsen.",
+    "fr": "« Le Dernier Boiteux · III » adopte, contre toute attente, la première personne. Il rejette l’explication précédente du désastre par un jaillissement de pétrole et décrit avec insistance, sur un ton prophétique, la faim de Vasternité et son désir de grandir.",
+    "es": "«El último cojo · III» cambia, de forma insólita, a la primera persona. Rechaza la explicación anterior, que atribuía la catástrofe a una irrupción de petróleo. Con tono profético, insiste en el hambre de Vasternidad y en su ansia de crecer.",
+    "ru": "В «Последнем хромоногом · III» повествование неожиданно ведётся от первого лица. Автор отвергает прежнее объяснение катастрофы с выбросом нефти и пророческим тоном настойчиво описывает голод Хуаньиня и его стремление расти.",
+    "pt-BR": "\"O Último Manco III\" muda inesperadamente para a primeira pessoa, rejeitando a explicação anterior para a catástrofe da erupção de petróleo. Em tom profético, enfatiza a fome de Vasternity e seu desejo de crescer."
+   },
+   "body": {
+    "zh": [
+     "《最后的跛行者·III》反常地改用第一人称，否定了前文的石油涌出灾害成因，而是用先知般的语气，极力渲染了寰茵的饥饿感与成长的愿望。",
+     "这部分内容一度引起法顿霍姆市民与神秘学团体的讨论。大图书馆对此不予公开评论，个别学者称书中所述不过是缺氧状态下的谵妄与幻想，或撰写者博人眼球的把戏。",
+     "书本的撰写者从未向公众说明取材过程，也没有解释自己为何突然改用第一人称。"
+    ],
+    "en": [
+     "\"The Last Limper III\" makes an unusual shift to the first person, rejecting the earlier explanation of the oil eruption disaster. Instead, it adopts a prophetic tone, dwelling on Vasternity’s hunger and its desire to grow.",
+     "This part of the content once sparked discussion among Fathomholm citizens and occult groups. The Great Library made no public comment on it, and a few scholars claimed that what was described in the book was nothing more than delirium and fantasy under oxygen deprivation, or a ploy by the author to attract attention.",
+     "The book's author never told the public how the material was gathered, nor explained the sudden shift to the first person."
+    ],
+    "zh-Hant": [
+     "《最後的跛行者·III》反常地改用第一人稱，否定了前文將災害歸因於石油湧出的說法，轉而用先知般的語氣，極力渲染寰茵的飢餓感與成長的願望。",
+     "這部分內容一度引起法頓霍姆市民與神秘學團體的討論。大圖書館對此不予公開評論，個別學者稱書中所述不過是缺氧狀態下的譫妄與幻想，或撰寫者博人眼球的把戲。",
+     "書本的撰寫者從未向公眾說明取材過程，也沒有解釋自己為何突然改用第一人稱。"
+    ],
+    "ja": [
+     "『最後の跛行者・III』では、語りが一転して一人称になる。それまでに示した石油噴出災害の原因を否定し、予言者めいた口ぶりで、カンユインがいかに飢え、成長を渇望しているかを語る。",
+     "このくだりは一時、ファゾムホルムの市民や神秘学の団体で議論を呼んだ。大図書館は公には何も述べていない。一部の学者は、酸欠によるせん妄と幻覚か、さもなくば著者が注目を集めるための仕掛けだと評した。",
+     "著者は、どのように取材したかを公にしたことも、なぜ突然一人称に切り替えたかを説明したこともない。"
+    ],
+    "ko": [
+     "『마지막 절름발이·III』는 이례적으로 1인칭으로 바뀌어 앞권에서 제시한 석유 분출 재해의 원인을 부정한다. 대신 예언자 같은 어조로 환인의 굶주림과 성장에 대한 갈망을 강렬하게 드러낸다.",
+     "이 대목은 한때 패덤홀름 시민과 신비학 단체 사이에 논의를 불러일으켰다. 대도서관은 공개 논평을 내놓지 않았다. 일부 학자는 산소 부족이 불러온 섬망과 환상이거나 저자가 이목을 끌기 위해 꾸민 일이라고 평했다.",
+     "저자는 자료를 모은 과정을 대중에게 밝힌 적이 없으며, 갑자기 1인칭으로 서술하기 시작한 이유도 설명하지 않았다."
+    ],
+    "de": [
+     "„Der letzte Hinkende · III“ wechselt ungewöhnlicherweise zur Ich-Erzählung. Das Buch verwirft die frühere Erklärung für die Ölflutkatastrophe und beschwört in prophetischem Ton Vasternitys Hunger und seinen Wunsch zu wachsen.",
+     "Dieser Teil sorgte einst für Diskussionen unter Fathomholms Bürgern und okkulten Gruppen. Die Große Bibliothek äußert sich dazu nicht öffentlich. Einzelne Gelehrte halten das Beschriebene für einen durch Sauerstoffmangel verursachten Wahn oder für einen Trick des Verfassers, um Aufmerksamkeit zu erregen.",
+     "Der Verfasser des Buches hat der Öffentlichkeit nie erklärt, wie er seine Quellen zusammengetragen hat oder warum er plötzlich zur Ich-Erzählung wechselte."
+    ],
+    "fr": [
+     "« Le Dernier Boiteux · III » adopte, contre toute attente, la première personne. Il rejette l’explication précédente du désastre par un jaillissement de pétrole et décrit avec insistance, sur un ton prophétique, la faim de Vasternité et son désir de grandir.",
+     "Ce passage a un temps suscité des discussions parmi les citoyens de Fathomholm et les cercles occultistes. La Grande Bibliothèque refuse tout commentaire public à ce sujet ; certains érudits affirment que ce qui est décrit dans le livre n'est que délire et fantasme dus au manque d'oxygène, ou un procédé de l'auteur pour attirer l'attention.",
+     "L’auteur du livre n’a jamais révélé au public comment il avait recueilli ses sources, ni pourquoi il était soudain passé à la première personne."
+    ],
+    "es": [
+     "«El último cojo · III» cambia, de forma insólita, a la primera persona. Rechaza la explicación anterior, que atribuía la catástrofe a una irrupción de petróleo. Con tono profético, insiste en el hambre de Vasternidad y en su ansia de crecer.",
+     "Este pasaje llegó a dar mucho que hablar entre los ciudadanos de Fathomholm y los círculos ocultistas. La Gran Biblioteca no se pronunció en público. Algunos eruditos atribuyeron lo narrado a delirios y fantasías por falta de oxígeno, o a un truco del autor para llamar la atención.",
+     "El autor nunca explicó al público cómo obtuvo sus fuentes ni por qué de pronto empezó a escribir en primera persona."
+    ],
+    "ru": [
+     "В «Последнем хромоногом · III» повествование неожиданно ведётся от первого лица. Автор отвергает прежнее объяснение катастрофы с выбросом нефти и пророческим тоном настойчиво описывает голод Хуаньиня и его стремление расти.",
+     "Этот фрагмент некогда вызвал обсуждение среди жителей Фатомхольма и оккультных групп. Великая библиотека отказалась от публичных комментариев; отдельные учёные утверждали, что описанное в книге — не более чем бред и галлюцинации в состоянии кислородного голодания или трюк автора, рассчитанный на привлечение внимания.",
+     "Автор книги так и не рассказал публике, как собирал материал, и не объяснил, почему внезапно перешёл к первому лицу."
+    ],
+    "pt-BR": [
+     "\"O Último Manco III\" muda inesperadamente para a primeira pessoa, rejeitando a explicação anterior para a catástrofe da erupção de petróleo. Em tom profético, enfatiza a fome de Vasternity e seu desejo de crescer.",
+     "Essa parte provocou debates entre os cidadãos de Fathomholm e os grupos de ocultismo. A Grande Biblioteca não comentou publicamente. Alguns estudiosos disseram que o relato era fruto de delírios e fantasias provocados pela falta de oxigênio, ou uma artimanha do autor para chamar atenção.",
+     "O autor nunca explicou ao público como reuniu o material nem por que passou repentinamente a escrever na primeira pessoa."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_深层奇物志",
+   "name": {
+    "zh": "《深层奇物志》",
+    "en": "A Survey of Deep Curiosities",
+    "zh-Hant": "深層奇物誌",
+    "ja": "『深層奇物誌』",
+    "ko": "심층 기물지",
+    "de": "Kuriositäten der Tiefe",
+    "fr": "Les Curiosités des profondeurs",
+    "es": "Curiosidades de las profundidades",
+    "ru": "«Диковины глубин»",
+    "pt-BR": "Curiosidades das Profundezas"
+   },
+   "desc": {
+    "zh": "《深层奇物志》是长年面向大众发行的娱乐期刊。",
+    "en": "\"A Survey of Deep Curiosities\" is a long-running entertainment periodical for the general public.",
+    "zh-Hant": "《深層奇物誌》是長年面向大眾發行的娛樂期刊。",
+    "ja": "『深層奇物誌』は、長年にわたり一般向けに刊行されている娯楽雑誌。",
+    "ko": "『심층 기물지』는 오랫동안 대중을 대상으로 발행해 온 오락 정기 간행물이다.",
+    "de": "„Kuriositäten der Tiefe“ ist eine seit Jahren erscheinende Unterhaltungszeitschrift für ein breites Publikum.",
+    "fr": "« Les Curiosités des profondeurs » est une revue de divertissement destinée au grand public depuis de nombreuses années.",
+    "es": "«Curiosidades de las profundidades» es una revista de entretenimiento que lleva muchos años publicándose para el gran público.",
+    "ru": "«Диковины глубин» — развлекательный журнал, много лет выходящий для широкой публики.",
+    "pt-BR": "\"Curiosidades das Profundezas\" é um periódico de entretenimento publicado há muitos anos para o público em geral."
+   },
+   "body": {
+    "zh": [
+     "《深层奇物志》是长年面向大众发行的娱乐期刊。",
+     "《深层奇物志》记载近期从城市外发掘的新奇遗物，并提供拍卖与收藏指南。这一期着重介绍了某种人偶造型的遗物。",
+     "这种人偶在四十年前曾大量出土，是少数进入普通家庭的遗物。许多市民为它们取名、缝制衣物，由此引发的收藏热持续了数年。",
+     "人偶大多面目模糊，四肢无法活动，却有收藏者声称它们会自行改变坐姿，并渐渐长出家中某人的五官。数起整户失踪案后，空屋里只留下了与失踪人数相同的人偶。",
+     "期刊没有证实二者存在关联，只提醒读者：面容完整的人偶通常更受欢迎，并指出“出处明确的失踪者藏品”近年涨幅可观。"
+    ],
+    "en": [
+     "\"A Survey of Deep Curiosities\" is a long-running entertainment periodical for the general public.",
+     "\"A Survey of Deep Curiosities\" records unusual relics recently excavated outside the City and offers guidance on auctions and collecting. This issue focuses on a type of relic shaped like a figurine.",
+     "Large numbers of these dolls were unearthed forty years ago. They are among the few relics to have found their way into ordinary homes. Many citizens named them and sewed clothes for them, starting a collecting craze that lasted several years.",
+     "Most of the dolls have indistinct faces and immovable limbs, yet some collectors claim they change their seated positions on their own and gradually develop the features of someone in the household. In several cases where entire households vanished, the empty homes contained only as many dolls as there were missing people.",
+     "The journal does not confirm any connection between the two. It merely reminds readers that dolls with intact faces are usually more popular, and notes that “missing-person collectibles of known provenance” have risen considerably in value in recent years."
+    ],
+    "zh-Hant": [
+     "《深層奇物誌》是長年面向大眾發行的娛樂期刊。",
+     "《深層奇物誌》記載近期從城市外發掘的新奇遺物，並提供拍賣與收藏指南。這一期著重介紹了某種人偶造型的遺物。",
+     "這種人偶在四十年前曾大量出土，是少數進入普通家庭的遺物。許多市民為它們取名、縫製衣物，由此引發的收藏熱持續了數年。",
+     "人偶大多面目模糊，四肢無法活動，卻有收藏者聲稱它們會自行改變坐姿，並漸漸長出家中某人的五官。數起整戶失蹤案後，空屋裡只留下了與失蹤人數相同的人偶。",
+     "期刊沒有證實二者存在關聯，只提醒讀者：面容完整的人偶通常更受歡迎，並指出「出處明確的失蹤者藏品」近年漲幅可觀。"
+    ],
+    "ja": [
+     "『深層奇物誌』は、長年にわたり一般向けに刊行されている娯楽雑誌。",
+     "『深層奇物誌』は、近ごろ街の外で掘り出された珍しい遺物を紹介し、オークションや収集の手引きも載せている。今号の特集は、人形をかたどった、ある種の遺物だ。",
+     "この人形は四十年前に大量に出土し、一般家庭にまで広まった数少ない遺物の一つだった。名前をつけ、服まで縫ってやる市民は多く、収集熱は数年にわたって続いた。",
+     "人形はたいてい顔立ちがぼやけており、手足も動かない。それでも、ひとりでに座り直し、しだいに家族の誰かの目鼻立ちが現れると語る収集家がいた。一家全員が姿を消す事件が何件か起きた後、空き家に残っていたのは、消えた人と同じ数の人形だけだった。",
+     "誌面では二つの出来事の関連は確認されていない。ただ、顔が欠けずに残った人形ほど人気があり、「来歴の明らかな失踪者の所蔵品」は近年、大きく値上がりしていると読者に伝えている。"
+    ],
+    "ko": [
+     "『심층 기물지』는 오랫동안 대중을 대상으로 발행해 온 오락 정기 간행물이다.",
+     "『심층 기물지』는 최근 도시 밖에서 발굴된 신기한 유물을 기록하고 경매 및 수집 안내를 제공한다. 이번 호는 어떤 인형 형태의 유물을 집중적으로 소개한다.",
+     "이런 인형은 40년 전 대량으로 출토되어 일반 가정에도 들어간 몇 안 되는 유물이다. 많은 시민이 이름을 붙이고 옷을 지어 주었으며, 이로 인한 수집 열풍은 몇 년간 이어졌다.",
+     "인형들은 대개 이목구비가 흐릿하고 팔다리도 움직이지 않는다. 그런데 일부 수집가는 저절로 앉은 자세를 바꾸고, 차츰 집안 누군가의 이목구비가 생긴다고 주장했다. 일가족 실종 사건이 몇 차례 일어난 뒤, 빈집에는 실종자 수와 정확히 같은 수의 인형만 남았다.",
+     "잡지는 두 사건의 연관성을 확인하지 않았다. 다만 얼굴이 온전한 인형이 대체로 더 인기 있고, ‘출처가 확실한 실종자의 소장품’ 값이 최근 몇 년 사이 크게 올랐다고 덧붙였다."
+    ],
+    "de": [
+     "„Kuriositäten der Tiefe“ ist eine seit Jahren erscheinende Unterhaltungszeitschrift für ein breites Publikum.",
+     "„Kuriositäten der Tiefe“ stellt ungewöhnliche Relikte vor, die kürzlich außerhalb der Stadt ausgegraben wurden, und bietet Hinweise zu Auktionen und Sammlungen. Diese Ausgabe widmet sich insbesondere einem Relikt in Gestalt einer Puppe.",
+     "Solche Puppen wurden vor vierzig Jahren in großen Mengen ausgegraben. Sie gehören zu den wenigen Relikten, die in gewöhnliche Haushalte gelangten. Viele Bürger gaben ihnen Namen und nähten ihnen Kleidung. Der daraus entstandene Sammelrausch hielt mehrere Jahre an.",
+     "Die meisten Puppen haben undeutliche Gesichter und unbewegliche Glieder. Doch Sammler behaupten, sie würden von selbst ihre Sitzhaltung ändern und allmählich die Gesichtszüge eines Hausbewohners annehmen. Nach mehreren Fällen, in denen ganze Haushalte verschwanden, blieben in den leeren Häusern nur Puppen zurück – genauso viele wie vermisste Menschen.",
+     "Die Zeitschrift bestätigt keinen Zusammenhang. Sie merkt lediglich an, dass Puppen mit unversehrtem Gesicht meist begehrter sind, und weist darauf hin, dass „Sammlerstücke Vermisster mit eindeutiger Herkunft“ in den letzten Jahren deutlich im Wert gestiegen seien."
+    ],
+    "fr": [
+     "« Les Curiosités des profondeurs » est une revue de divertissement destinée au grand public depuis de nombreuses années.",
+     "« Les Curiosités des profondeurs » présente les reliques insolites récemment exhumées hors de la ville et propose des conseils pour les enchères et les collections. Ce numéro s’intéresse particulièrement à une sorte de relique en forme de poupée.",
+     "Ces poupées ont été exhumées en grand nombre il y a quarante ans et comptent parmi les rares reliques entrées dans les foyers ordinaires. Beaucoup leur donnaient un nom et leur cousaient des vêtements. Cet engouement a duré plusieurs années.",
+     "La plupart des poupées ont des visages indistincts et des membres immobiles. Certains collectionneurs affirment pourtant qu’elles changent seules de posture et prennent peu à peu les traits d’un membre du foyer. Après plusieurs disparitions de familles entières, on ne retrouva dans les maisons vides qu’autant de poupées que de disparus.",
+     "La revue ne confirme aucun lien entre les deux. Elle rappelle seulement que les poupées au visage intact sont généralement plus recherchées. Elle relève aussi que les « objets de collection ayant appartenu à des disparus et dont la provenance est établie » ont fortement pris de la valeur ces dernières années."
+    ],
+    "es": [
+     "«Curiosidades de las profundidades» es una revista de entretenimiento que lleva muchos años publicándose para el gran público.",
+     "«Curiosidades de las profundidades» recoge las reliquias curiosas halladas últimamente fuera de la ciudad y ofrece una guía de subastas y coleccionismo. Este número se centra en un tipo de reliquia con forma de muñeca.",
+     "Hace cuarenta años se desenterraron muñecas de este tipo en grandes cantidades, y fueron de las pocas reliquias que llegaron a los hogares corrientes. Mucha gente les ponía nombre y les cosía ropa, y la fiebre coleccionista duró varios años.",
+     "La mayoría de las muñecas tiene el rostro desdibujado y las extremidades inmóviles. Algunos coleccionistas aseguran, sin embargo, que cambian solas de postura al estar sentadas y que poco a poco adquieren los rasgos de alguien de la casa. Tras varias desapariciones de hogares enteros, en las casas vacías solo quedaron tantas muñecas como personas desaparecidas.",
+     "La revista no confirma que haya relación alguna. Solo recuerda que las muñecas de rostro completo suelen ser más populares y señala que las «piezas de procedencia acreditada de la colección de una persona desaparecida» se han revalorizado mucho en los últimos años."
+    ],
+    "ru": [
+     "«Диковины глубин» — развлекательный журнал, много лет выходящий для широкой публики.",
+     "«Диковины глубин» описывают необычные реликвии, недавно найденные за городом, и дают советы по их покупке на аукционе и коллекционированию. Этот выпуск посвящён реликвии в форме куклы.",
+     "Сорок лет назад подобные куклы были найдены при раскопках в большом количестве — они стали одними из немногих реликвий, попавших в дома простых горожан. Многие горожане давали им имена и шили одежду; порождённое этим повальное увлечение коллекционированием длилось несколько лет.",
+     "Лица у большинства этих кукол расплывчаты, а руки и ноги не гнутся, но иные владельцы заверяют, будто те сами по себе меняют позу, в которой сидят, и мало-помалу на их лицах проступают черты кого-то из жильцов дома. После серии бесследных исчезновений целых семей в пустых домах находили только кукол — столько же, сколько пропало жильцов.",
+     "Журнал не подтверждает связи между этими явлениями. Он лишь напоминает, что куклы с целыми лицами обычно пользуются большим спросом, и отмечает, что «предметы из коллекций пропавших людей с подтверждённым происхождением» за последние годы заметно выросли в цене."
+    ],
+    "pt-BR": [
+     "\"Curiosidades das Profundezas\" é um periódico de entretenimento publicado há muitos anos para o público em geral.",
+     "\"Curiosidades das Profundezas\" registra relíquias curiosas recém-escavadas fora da cidade e oferece orientações sobre leilões e coleções. Esta edição se concentra em relíquias com forma de boneca.",
+     "Muitas dessas bonecas foram desenterradas há quarenta anos. Estão entre as poucas relíquias que chegaram aos lares comuns. Muitos cidadãos lhes deram nomes e costuraram roupas, iniciando uma febre de colecionismo que durou vários anos.",
+     "A maioria tem rostos indefinidos e membros imóveis. Ainda assim, alguns colecionadores afirmam que elas mudam de posição sozinhas e adquirem aos poucos as feições de alguém da casa. Após vários desaparecimentos de famílias inteiras, só restaram nas casas vazias tantas bonecas quanto pessoas desaparecidas.",
+     "O periódico não confirma qualquer ligação entre os fatos. Apenas lembra que bonecas com rostos completos costumam ser mais procuradas e observa que \"peças de coleções de desaparecidos com procedência comprovada\" se valorizaram bastante nos últimos anos."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_童谣集",
+   "name": {
+    "zh": "无名歌谣考",
+    "en": "A Study of Nameless Ballads",
+    "zh-Hant": "無名歌謠考",
+    "ja": "無名歌謡考",
+    "ko": "무명가요고",
+    "de": "Untersuchung namenloser Lieder",
+    "fr": "Étude de chants anonymes",
+    "es": "Estudio de canciones populares anónimas",
+    "ru": "Исследование безымянных песен",
+    "pt-BR": "Um Estudo das Baladas sem Nome"
+   },
+   "desc": {
+    "zh": "《无名歌谣考》收录了多首曾在法顿霍姆流传的童谣、街巷歌与睡前短诗，并对它们的起源作出考证，其中一首有关“取代者”，神秘色彩浓厚的童谣，在失忆热流行的当下重新流行起来。",
+    "en": "\"A Study of Nameless Ballads\" collects many nursery rhymes, street songs, and bedtime poems that once circulated in Fathomholm, and examines their origins. Among them, a mysterious nursery rhyme about \"the Replacements\" has regained popularity amid the current outbreak of Lethe Fever.",
+    "zh-Hant": "《無名歌謠考》收錄了多首曾在法頓霍姆流傳的童謠、街巷歌與睡前短詩，並對它們的起源作出考證，其中一首有關「取代者」，神秘色彩濃厚的童謠，在失憶熱流行的當下重新流行起來。",
+    "ja": "『無名歌謡考』は、かつてファゾムホルムで親しまれた童謡や街角の歌、寝る前の短い詩を集め、その由来を考証した一冊。「取って代わる者」を題材にした謎めいた童謡は、記憶喪失熱が広がる今、再び口ずさまれるようになった。",
+    "ko": "『무명가요고』는 패덤홀름에서 한때 전해지던 동요, 거리 노래, 잠자리 시를 모아 그 기원을 고증한 책이다. 그중 ‘대체자’에 관한 신비로운 동요 한 수가 실열병이 유행하는 요즘 다시금 널리 불리고 있다.",
+    "de": "„Untersuchung namenloser Lieder“ versammelt Kinderreime, Gassenlieder und Gutenachtverse, die einst in Fathomholm verbreitet waren, und geht ihrer Herkunft nach. Ein geheimnisvoller Kinderreim über die „Ersetzer“ ist in Zeiten des Amnesiefiebers wieder in aller Munde.",
+    "fr": "« Étude de chants anonymes » rassemble des comptines, des chansons de rue et de courts poèmes du soir autrefois connus à Fathomholm, et en examine les origines. L’une des comptines, qui évoque le mystérieux Remplaceur, connaît un regain de popularité alors que la fièvre amnésique se répand.",
+    "es": "«Estudio sobre canciones populares anónimas» recoge canciones infantiles, coplas callejeras y poemas breves para antes de dormir que circularon en Fathomholm, e investiga sus orígenes. Entre ellos figura una inquietante canción infantil sobre «el Suplantador», que ha vuelto a popularizarse durante la epidemia de fiebre amnésica.",
+    "ru": "«Исследование безымянных песен» содержит несколько детских стишков, уличных песен и коротких стихотворений перед сном, которые когда-то были популярны в Фатомхольме, а также исследует их происхождение. Один из них, мистический стишок о «Заместителе», снова стал популярным на фоне эпидемии амнезической лихорадки.",
+    "pt-BR": "\"Um Estudo das Baladas sem Nome\" reúne cantigas infantis, canções de rua e poemas de ninar que já circularam em Fathomholm, investigando suas origens. Uma cantiga misteriosa sobre \"os Substitutos\" voltou a se tornar popular em meio à atual epidemia da Febre do Esquecimento."
+   },
+   "body": {
+    "zh": [
+     "《无名歌谣考》收录了多首曾在法顿霍姆流传的童谣、街巷歌与睡前短诗，并对它们的起源作出考证。",
+     "书中指出，许多童谣原本并非专为孩童创作，而是由矿工号子、避难口令、葬礼短句或家庭训诫逐渐改写而成。",
+     "其中篇幅最长的一章，讨论的是一首没有确切题名的旧童谣。",
+     "有个影子没有脸，住在夜色最深边。",
+     "忘了你的名字，它在暗处替你念。\r\n忘了你曾爱过谁，它把旧梦藏心间。",
+     "屋里灯还亮，碗里汤还温。\r\n门前鞋还在，归来不是你。",
+     "作者没有为这首童谣的起源给出确定解释；但在失忆热流行期间，它在市民间被反复抄录和解读，引发了针对“被取代”的广泛恐惧，并最终被有关部门视为一项社会问题。"
+    ],
+    "en": [
+     "\"A Study of Nameless Ballads\" collects many nursery rhymes, street songs, and bedtime poems that once circulated in Fathomholm, and examines their origins.",
+     "The book points out that many nursery rhymes were not originally created for children, but were gradually adapted from miners' chants, shelter passwords, funeral phrases, or family admonitions.",
+     "The longest chapter discusses an old nursery rhyme with no exact title.",
+     "A shadow with no face, lives at the deepest edge of night.",
+     "Forget your name, it recites it for you in the dark.\r\nForget who you once loved, it hides old dreams in its heart.",
+     "The lamp in the room is still lit, the soup in the bowl is still warm.\r\nThe shoes at the door are still there, but the one who returns is not you.",
+     "The author did not provide a definitive explanation for the origin of this nursery rhyme; however, during the Lethe Fever epidemic, it was repeatedly copied and interpreted among the citizens, sparking widespread fear of \"being replaced,\" and was ultimately regarded as a social problem by the relevant authorities."
+    ],
+    "zh-Hant": [
+     "《無名歌謠考》收錄了多首曾在法頓霍姆流傳的童謠、街巷歌與睡前短詩，並對它們的起源作出考證。",
+     "書中指出，許多童謠原本並非專為孩童創作，而是由礦工號子、避難口令、葬禮短句或家庭訓誡逐漸改寫而成。",
+     "其中篇幅最長的一章，討論的是一首沒有確切題名的舊童謠。",
+     "有個影子沒有臉，住在夜色最深邊。",
+     "忘了你的名字，它在暗處替你念。\r\n忘了你曾愛過誰，它把舊夢藏心間。",
+     "屋裡燈還亮，碗裡湯還溫。\r\n門前鞋還在，歸來不是你。",
+     "作者沒有為這首童謠的起源給出確定解釋；但在失憶熱流行期間，它在市民間被反覆抄錄和解讀，引發了針對「被取代」的廣泛恐懼，並最終被有關部門視為一項社會問題。"
+    ],
+    "ja": [
+     "『無名歌謡考』は、かつてファゾムホルムで親しまれた童謡や街角の歌、寝る前の短い詩を集め、その由来を考証した一冊。",
+     "本書によれば、童謡の多くはもともと子どものために作られたものではない。鉱夫の作業唄や避難の合図、弔いの文句、親から子への言いつけが、少しずつ形を変えて生まれたのだという。",
+     "最も長い章では、題名の定かでない古い童謡を取り上げている。",
+     "顔のない影がいる　夜のいちばん深いとこ",
+     "名前を忘れりゃ　影が闇で代わりに唱える\r\n愛した人を忘れりゃ　昔の夢を胸にしまう",
+     "部屋にはまだ灯り　椀にはぬくいスープ\r\n戸口に靴はあるのに　帰ったのはきみじゃない",
+     "著者は、この童謡の由来について結論を出していない。だが記憶喪失熱が流行すると、市民は繰り返し書き写し、その意味を読み解こうとした。「誰かに取って代わられる」という恐怖が広く浸透し、ついには当局が社会問題として扱うようになった。"
+    ],
+    "ko": [
+     "『무명가요고』는 한때 패덤홀름에 전해지던 동요와 거리 노래, 잠자리 시 여러 편을 모아 그 기원을 고증한 책이다.",
+     "책에서는 많은 동요가 본래 어린이를 위해 지어진 것이 아니라, 광부들의 노동요나 피난 구령, 장례의 짧은 구절, 혹은 가훈이 점차 개작되어 만들어진 것이라고 지적한다.",
+     "그중 분량이 가장 긴 장에서는 정확한 제목이 없는 옛 동요 한 편을 다루고 있다.",
+     "얼굴 없는 그림자 하나, 가장 깊은 밤빛 속에 사네.",
+     "네 이름을 잊으면, 어둠 속에서 대신 읊조리네.\r\n네가 사랑했던 이를 잊으면, 옛 꿈을 마음속에 감춰 두네.",
+     "방 안엔 등불이 아직 켜져 있고, 그릇엔 국물이 아직 따뜻하네.\r\n문 앞엔 신발이 그대로 놓여 있는데, 돌아온 이는 네가 아니네.",
+     "저자는 이 동요의 기원을 확실히 밝히지 않았다. 그러나 실열병 유행기 시민들 사이에서 노래가 거듭 필사되고 해석되면서, ‘누군가에게 대체될 수 있다’는 두려움이 널리 퍼졌다. 결국 관계 당국은 이를 사회 문제로 보았다."
+    ],
+    "de": [
+     "„Untersuchung namenloser Lieder“ versammelt Kinderreime, Gassenlieder und Gutenachtverse, die einst in Fathomholm verbreitet waren, und geht ihrer Herkunft nach.",
+     "Das Buch zeigt, dass viele Kinderreime ursprünglich gar nicht für Kinder gedacht waren, sondern nach und nach aus Bergmannsrufen, Fluchtparolen, Trauerformeln oder Familienermahnungen entstanden.",
+     "Das längste Kapitel befasst sich mit einem alten Kinderreim ohne genauen Titel.",
+     "Ein Schatten ohne Gesicht wohnt am tiefsten Rand der Nacht.",
+     "Vergiss deinen Namen, es spricht ihn für dich im Dunkeln.\r\nVergiss, wen du geliebt hast, es birgt alte Träume im Herzen.",
+     "Im Haus brennt noch Licht, die Suppe in der Schale ist noch warm.\r\nVor der Tür stehen noch die Schuhe – doch wer heimkehrt, bist nicht du.",
+     "Der Autor erklärt den Ursprung des Reims nicht eindeutig. Während der Amnesiefieber-Epidemie aber wurde er immer wieder abgeschrieben und gedeutet, schürte eine weit verbreitete Angst vor dem „Ersetztwerden“ und galt den Behörden schließlich als gesellschaftliches Problem."
+    ],
+    "fr": [
+     "« Étude des chansons anonymes » rassemble des comptines, des chansons de rue et de courts poèmes du soir autrefois répandus à Fathomholm. L’ouvrage en examine les origines.",
+     "Le livre indique que de nombreuses comptines n'étaient pas à l'origine destinées aux enfants, mais ont été progressivement adaptées à partir de chants de mineurs, de mots de passe de refuge, de courtes phrases funéraires ou de préceptes familiaux.",
+     "Le chapitre le plus long traite d'une vieille comptine sans titre précis.",
+     "Une ombre sans visage vit aux confins de la nuit profonde.",
+     "Si ton nom s’efface, elle le murmure pour toi dans le noir.\r\nSi tu oublies qui tu aimais, elle garde tes anciens rêves en mémoire.",
+     "La lampe brille encore, la soupe est tiède dans le bol.\r\nTes souliers sont toujours devant la porte, mais ce n’est pas toi qui rentres.",
+     "L'auteur ne donne pas d'explication définitive sur l'origine de cette comptine ; mais pendant l'épidémie de fièvre amnésique, elle a été copiée et interprétée à plusieurs reprises parmi les citoyens, suscitant une peur généralisée du « remplacement », et a finalement été considérée comme un problème social par les autorités compétentes."
+    ],
+    "es": [
+     "«Estudio de canciones populares anónimas» reúne canciones infantiles, coplas callejeras y breves poemas para antes de dormir que circularon por Fathomholm. También investiga sus orígenes.",
+     "Según el libro, muchas canciones infantiles no se compusieron para niños. Se fueron adaptando a partir de cantos de trabajo de los mineros, consignas de refugio, fórmulas funerarias o preceptos familiares.",
+     "El capítulo más extenso analiza una vieja canción infantil sin título conocido.",
+     "Hay una sombra sin rostro que vive donde la noche es más honda.",
+     "Si olvidas tu nombre, en la oscuridad lo susurra por ti.\r\nSi olvidas a quién amaste, guarda tus viejos sueños en su corazón.",
+     "La luz de casa aún brilla y la sopa sigue tibia en el cuenco.\r\nLos zapatos siguen junto a la puerta, pero quien vuelve no eres tú.",
+     "El autor no explica con certeza de dónde salió la canción. Durante la epidemia de fiebre amnésica, los ciudadanos la copiaron e interpretaron una y otra vez. Se extendió el miedo a que alguien los «reemplazara», y las autoridades acabaron considerándolo un problema social."
+    ],
+    "ru": [
+     "В «Исследовании безымянных песен» собраны детские песенки, уличные песни и короткие стихи на ночь, некогда известные в Фатомхольме. Автор прослеживает их происхождение.",
+     "В исследовании говорится, что многие детские песенки поначалу предназначались вовсе не детям, а постепенно сложились из шахтёрских рабочих напевов, кодовых фраз для укрытий, погребальных присловий и семейных наказов.",
+     "В самой длинной главе книги разбирается старинная детская песенка без устоявшегося названия.",
+     "Тень безликая живёт там, где ночь темней всего.",
+     "Позабудешь своё имя — она за тебя его шепчет во тьме.\r\nПозабудешь, кого ты любил, — она спрячет былые сны в сердце.",
+     "В доме лампа ещё горит, в миске суп не остыл.\r\nУ порога туфли ждут — только в дверь вошёл не ты.",
+     "Автор не установил, откуда взялась эта песенка. Во время эпидемии амнезической лихорадки горожане снова и снова переписывали и толковали её. Страх, что тебя могут «заменить», распространился так широко, что власти сочли это общественной проблемой."
+    ],
+    "pt-BR": [
+     "\"Um Estudo das Baladas sem Nome\" reúne cantigas infantis, canções de rua e poemas de ninar que já circularam em Fathomholm, investigando suas origens.",
+     "O livro observa que muitas cantigas não foram criadas para crianças. Surgiram de cantos de mineiros, senhas de abrigo, frases de funeral ou conselhos de família, transformados aos poucos.",
+     "O capítulo mais longo discute uma cantiga antiga sem título definido.",
+     "Há uma sombra sem rosto, no canto mais escuro da noite.",
+     "Esqueça seu nome: ela o diz por você no escuro.\nEsqueça quem amou: ela guarda os velhos sonhos no peito.",
+     "A luz de casa ainda acesa, a sopa na tigela ainda quente.\nOs sapatos continuam à porta, mas quem volta não é você.",
+     "O autor não oferece uma explicação definitiva para a origem da cantiga. Durante a epidemia da Febre do Esquecimento, porém, os cidadãos a copiaram e interpretaram repetidamente. Ela espalhou o medo de \"ser substituído\" e acabou sendo considerada um problema social pelas autoridades competentes."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_红血之兽",
+   "name": {
+    "zh": "《红血之兽》",
+    "en": "The Red-Blooded Beast",
+    "zh-Hant": "紅血之獸",
+    "ja": "『紅血の獣』",
+    "ko": "붉은 피의 짐승",
+    "de": "Das rotblütige Tier",
+    "fr": "La Bête au sang rouge",
+    "es": "La bestia de sangre roja",
+    "ru": "«Зверь алой крови»",
+    "pt-BR": "A Fera de Sangue Vermelho"
+   },
+   "desc": {
+    "zh": "《红血之兽》是关于法顿霍姆内唯一的红血动物——猫——的诗歌集。",
+    "en": "\"The Red-Blooded Beast\" is a poetry collection about the only red-blooded animal in Fathomholm—cats.",
+    "zh-Hant": "《紅血之獸》是關於法頓霍姆內唯一的紅血動物——貓——的詩歌集。",
+    "ja": "『紅血の獣』は、ファゾムホルムで唯一赤い血を持つ動物、猫を題材にした詩集。",
+    "ko": "《붉은 피의 짐승》은 패덤홀름 안에서 유일하게 붉은 피를 지닌 동물인 고양이에 관한 시집이다.",
+    "de": "„Das rotblütige Tier“ ist eine Gedichtsammlung über das einzige rotblütige Tier in Fathomholm – die Katze.",
+    "fr": "« La Bête au sang rouge » est un recueil de poèmes consacré au seul animal au sang rouge de Fathomholm : le chat.",
+    "es": "«La bestia de sangre roja» es una colección de poemas sobre el único animal de sangre roja de Fathomholm: el gato.",
+    "ru": "«Зверь с красной кровью» — сборник стихов о кошке, единственном животном Фатомхольма с красной кровью.",
+    "pt-BR": "\"A Fera de Sangue Vermelho\" é uma coletânea de poemas sobre os gatos, os únicos animais de sangue vermelho em Fathomholm."
+   },
+   "body": {
+    "zh": [
+     "这首诗歌并不单纯，它将红色血液视为未曾劣化的旧质，并暗指如今绝大多数人类流淌的透明血液是一种残缺。",
+     "法顿霍姆偶尔也会出生红血者；他们的皮肤不同于常人的灰白，显得格外红润。",
+     "围绕红血形成的秘密结社人数不多，却相当激进。他们崇拜与铁有关的古老神祇，强迫红血者彼此婚配，处死虐猫者，并将放血后的尸体挂在高处。安全局长期追查这一组织，红血者也因此在体检时被重点关注，被长期监测。",
+     "红色的母亲生下红色的孩子，灰人的伤口流淌谎言。"
+    ],
+    "en": [
+     "There is more to this poem than it seems. It treats red blood as old matter that has never degraded, and implies that the clear blood flowing through most humans today is a deficiency.",
+     "Fathomholm occasionally also gives birth to red-blooded ones; their skin, unlike the ashen pallor of ordinary people, appears especially ruddy.",
+     "The secret society that formed around red blood is small but highly radical. Its members worship ancient gods associated with iron, force the red-blooded ones to marry one another, execute those who abuse cats, and hang the drained bodies high above the ground. The Security Bureau has pursued this organisation for years. As a result, the red-blooded ones receive particular attention during medical examinations and remain under long-term monitoring.",
+     "The red mother gives birth to a red child; lies flow from the wounds of the grey ones."
+    ],
+    "zh-Hant": [
+     "這首詩歌並不單純，它將紅色血液視為未曾劣化的舊質，並暗指如今絕大多數人類流淌的透明血液是一種殘缺。",
+     "法頓霍姆偶爾也會出生紅血者；他們的皮膚不同於常人的灰白，顯得格外紅潤。",
+     "圍繞紅血形成的秘密結社人數不多，卻相當激進。他們崇拜與鐵有關的古老神祇，強迫紅血者彼此婚配，處死虐貓者，並將放血後的屍體掛在高處。安全局長期追查這一組織，紅血者也因此在體檢時受到特別關注，並遭到長期監測。",
+     "紅色的母親生下紅色的孩子，灰人的傷口流淌謊言。"
+    ],
+    "ja": [
+     "この詩には別の含みがある。赤い血を、劣化を免れた昔のままのものとして扱い、今やほとんどの人間に流れている透明な血を、どこか欠けたものだとほのめかしている。",
+     "ファゾムホルムでは、まれに紅血者が生まれる。その肌は一般的な灰白色とは違い、ひときわ赤みを帯びている。",
+     "紅血を中心に結成された秘密結社は少人数だが、かなり過激だ。鉄にまつわる古い神を崇め、紅血者同士の婚姻を強い、猫を虐げた者を処刑し、血を抜いた遺体を高所に吊るす。保安局は長年この組織を追っており、そのため紅血者は健康診断で重点的に調べられ、長期にわたる監視を受けている。",
+     "赤き母は赤き子を産み、灰の人の傷からは嘘が流れる。"
+    ],
+    "ko": [
+     "이 시는 단순한 시가 아니다. 붉은 피를 아직 열화하지 않은 옛 물질로 여기며, 오늘날 대다수 인간에게 흐르는 투명한 피가 일종의 결함임을 암시한다.",
+     "패덤홀름에서도 가끔 붉은 피를 지닌 사람이 태어난다. 보통 사람의 회백색 피부와 달리, 이들은 유난히 붉은 혈색을 띤다.",
+     "붉은 피를 중심으로 결성된 비밀 결사는 규모는 작지만 상당히 과격하다. 이들은 철과 관련된 고대 신을 숭배하며, 붉은 피를 지닌 이들끼리 강제로 혼인시킨다. 고양이를 학대한 자를 처형하고 피를 뺀 시신을 높은 곳에 매단다. 안전국은 오랫동안 이 조직을 추적해 왔다. 그 탓에 붉은 피를 지닌 이들은 건강 검진에서 집중적인 주의를 받으며 장기간 감시 대상이 된다.",
+     "붉은 어머니가 붉은 아이를 낳고, 잿빛 사람의 상처에는 거짓이 흐른다."
+    ],
+    "de": [
+     "Dieses Gedicht ist nicht so harmlos, wie es scheint. Es betrachtet rotes Blut als unverdorbene alte Substanz und deutet an, dass das durchsichtige Blut, das heute durch die Adern fast aller Menschen fließt, ein Mangel sei.",
+     "In Fathomholm werden gelegentlich auch Rotblüter geboren; ihre Haut unterscheidet sich vom grauweißen Teint gewöhnlicher Menschen und wirkt auffallend rosig.",
+     "Die Geheimgesellschaft rund um das rote Blut hat nur wenige Mitglieder, ist aber äußerst radikal. Ihre Anhänger verehren alte Gottheiten, die mit dem Eisen verbunden sind, zwingen Rotblüter zur Heirat untereinander, richten Katzenquäler hin und hängen ausgeblutete Leichen an erhöhten Stellen auf. Das Sicherheitsbüro verfolgt die Organisation seit Langem. Deshalb werden Rotblüter bei ärztlichen Untersuchungen besonders genau geprüft und dauerhaft überwacht.",
+     "Die rote Mutter gebiert ein rotes Kind, aus den Wunden der Grauen fließen Lügen."
+    ],
+    "fr": [
+     "Ce poème n’est pas anodin. Il considère le sang rouge comme une matière ancienne qui n’a pas dégénéré et suggère que le sang transparent qui coule aujourd’hui chez la grande majorité des humains est une forme d’imperfection.",
+     "Il arrive parfois que des Porteurs de sang rouge naissent à Fathomholm ; leur peau, contrairement au gris blafard des gens ordinaires, paraît particulièrement rougeâtre.",
+     "La société secrète formée autour du sang rouge est peu nombreuse, mais très radicale. Ses membres vénèrent une ancienne divinité liée au fer, imposent des mariages entre Porteurs de sang rouge, exécutent ceux qui maltraitent les chats et suspendent les cadavres vidés de leur sang en hauteur. Le Bureau de la Sécurité traque cette organisation depuis longtemps. Les Porteurs de sang rouge font donc l’objet d’une attention particulière lors des examens médicaux et d’une surveillance prolongée.",
+     "La mère rouge enfante un enfant rouge ; les plaies des gens gris laissent couler des mensonges."
+    ],
+    "es": [
+     "El poema tiene una segunda lectura. Presenta la sangre roja como una sustancia antigua que aún conserva su integridad. Insinúa que la sangre transparente que hoy corre por las venas de casi todos los humanos es una carencia.",
+     "En Fathomholm nacen a veces personas de sangre roja. En lugar del gris pálido habitual, su piel tiene un tono marcadamente rojizo.",
+     "La sociedad secreta surgida en torno a la sangre roja es pequeña, pero muy radical. Sus miembros veneran a una antigua deidad vinculada al hierro, obligan a las personas de sangre roja a casarse entre sí, matan a quienes maltratan gatos y cuelgan en lo alto sus cadáveres desangrados. La Oficina de Seguridad lleva mucho tiempo investigándolos. Por eso, las personas de sangre roja reciben especial atención en los exámenes médicos y son objeto de vigilancia prolongada.",
+     "La madre roja pare a su criatura roja. De las heridas de los grises manan mentiras."
+    ],
+    "ru": [
+     "Это стихотворение не так просто: красная кровь в нём представлена как древняя, ещё не испорченная материя, а прозрачная кровь, текущая теперь в жилах большинства людей, — как признак неполноценности.",
+     "В Фатомхольме иногда рождаются краснокровные; их кожа, в отличие от серовато-бледной кожи обычных людей, выглядит особенно румяной.",
+     "Тайное общество, сложившееся вокруг красной крови, малочисленно, но крайне радикально. Его члены поклоняются древним божествам железа, принуждают краснокровных вступать в брак друг с другом, казнят мучителей кошек и вывешивают обескровленные тела на высоте. Бюро безопасности давно преследует эту организацию. Из-за неё краснокровным уделяют особое внимание на медосмотрах и держат их под постоянным наблюдением.",
+     "Красная мать рождает красное дитя, из ран серых людей течёт ложь."
+    ],
+    "pt-BR": [
+     "O poema não é tão simples quanto parece. Trata o sangue vermelho como matéria antiga que nunca se degradou e insinua que o sangue transparente da maioria dos humanos atuais é uma deficiência.",
+     "Às vezes também nascem pessoas de sangue vermelho em Fathomholm. Sua pele é muito mais corada do que a palidez acinzentada habitual.",
+     "A sociedade secreta formada em torno do sangue vermelho tem poucos membros, mas é radical. Venera divindades antigas ligadas ao ferro, força pessoas de sangue vermelho a se casar entre si, executa quem maltrata gatos e pendura os corpos drenados em locais altos. O Departamento de Segurança a investiga há anos. Por isso, pessoas de sangue vermelho recebem atenção especial nos exames e são monitoradas por longos períodos.",
+     "A mãe vermelha dá à luz a uma criança vermelha; das feridas dos cinzentos escorrem mentiras."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_通气管计划纪实",
+   "name": {
+    "zh": "《通气管计划纪实》",
+    "en": "A Record of the Snorkel Project",
+    "zh-Hant": "通氣管計畫紀實",
+    "ja": "『通気管計画の記録』",
+    "ko": "통기관 계획 기록",
+    "de": "Bericht über das Schnorchelprojekt",
+    "fr": "Chronique du projet Tuba",
+    "es": "Crónica del Proyecto Esnórquel",
+    "ru": "Хроника проекта «Шноркель»",
+    "pt-BR": "Relato do Projeto do Tubo de Respiração"
+   },
+   "desc": {
+    "zh": "这是由开尔文父子公司资助出版的纪念读物，记录了1830至1848年间那场声势浩大的探索工程：十七艘载人穿梭机被陆续送入城市上方的岩层，寻找通往地表的道路。",
+    "en": "This commemorative volume, published with funding from Kelvin & Son, records the ambitious exploration project of 1830 to 1848: seventeen crewed shuttles were sent, one after another, into the rock above the city in search of a route to the surface.",
+    "zh-Hant": "這是由開爾文父子公司資助出版的紀念讀物，記錄了1830至1848年間那場聲勢浩大的探索工程：十七艘載人穿梭機被陸續送入城市上方的岩層，尋找通往地表的道路。",
+    "ja": "ケルビン父子社の出資で刊行された記念誌。1830年から1848年にかけての大規模な探査事業を記録している。地表への道を求め、17隻の有人シャトルが都市上方の岩層へ次々と送り込まれた。",
+    "ko": "켈빈 앤 선의 후원으로 출간된 기념 도서. 1830년부터 1848년까지 진행된 대규모 탐사 사업을 기록했다. 지표로 통하는 길을 찾기 위해 도시 위쪽 암층으로 유인 셔틀 열일곱 대를 차례로 보냈다.",
+    "de": "Diese von Kelvin & Sohn finanzierte Gedenkschrift dokumentiert das groß angelegte Erkundungsprojekt von 1830 bis 1848: Siebzehn bemannte Shuttles wurden nacheinander in die Gesteinsschichten über der Stadt geschickt, um einen Weg zur Oberfläche zu finden.",
+    "fr": "Cet ouvrage commémoratif, financé par la société Kelvin & Fils, retrace la vaste expédition menée entre 1830 et 1848 : dix-sept navettes habitées furent successivement envoyées dans les couches rocheuses surplombant la ville, à la recherche d’un passage vers la surface.",
+    "es": "Obra conmemorativa financiada por Kelvin & Sons. Narra la ambiciosa expedición de 1830 a 1848, cuando se enviaron una tras otra diecisiete lanzaderas tripuladas a los estratos rocosos sobre la ciudad en busca de una ruta hacia la superficie.",
+    "ru": "Памятное издание, выпущенное при поддержке компании «Кельвин и сын», рассказывает о масштабном исследовательском проекте 1830–1848 годов: семнадцать пилотируемых шаттлов один за другим отправились в толщу пород над городом на поиски пути к поверхности.",
+    "pt-BR": "Este volume comemorativo, financiado pela Kelvin & Filho, registra o ambicioso projeto de exploração de 1830 a 1848: dezessete naves tripuladas foram enviadas, uma após outra, às camadas rochosas acima da cidade, em busca de um caminho até a superfície."
+   },
+   "body": {
+    "zh": [
+     "十七艘载人穿梭机里最终只有十三艘被成功回收，其中一艘曾抵达法顿霍姆上方三十七公里处，却仍没有任何接近地表的迹象。",
+     "在通气管计划前后，开尔文父子公司曾流出许多来历不明的“地表样本”，其中最出名的是一块据称被阳光炙烤的矿石，以及一管采自“天穹”的空气。",
+     "这些“地表样本”让不少市民相信地表已经近在咫尺，纷纷拿出积蓄购买公司发行的通气管债券，以优先获得地表的居住资格。真相大白后，公司改用矿业股份偿付，反而进一步扩大了影响力。"
+    ],
+    "en": [
+     "Of the seventeen crewed shuttles, only thirteen were ultimately recovered; one of them reached a point thirty-seven kilometres above Fathomholm, yet still showed no sign of approaching the surface.",
+     "Around the time of the Snorkel Project, many “surface samples” of unknown origin emerged from Kelvin & Son. The most famous were a piece of ore said to have been scorched by sunlight, and a tube of air collected from the “sky”.",
+     "These “surface samples” convinced many citizens that the surface was within reach. They spent their savings on the company’s Snorkel Bonds to secure priority for residency on the surface. Once the truth came out, the company repaid them in mining shares, further expanding its influence."
+    ],
+    "zh-Hant": [
+     "十七艘載人穿梭機裡最終只有十三艘被成功回收，其中一艘曾抵達法頓霍姆上方三十七公里處，卻仍沒有任何接近地表的跡象。",
+     "在通氣管計畫前後，開爾文父子公司曾流出許多來歷不明的「地表樣本」，其中最出名的是一塊據稱被陽光炙烤的礦石，以及一管採自「天穹」的空氣。",
+     "這些「地表樣本」讓不少市民相信地表已近在咫尺，紛紛拿出積蓄購買公司發行的通氣管債券，以優先獲得地表的居住資格。真相大白後，公司改用礦業股份償付，反而進一步擴大了影響力。"
+    ],
+    "ja": [
+     "十七機の有人シャトルのうち、回収できたのは結局十三機だった。一機はファゾムホルムの上方三十七キロメートルまで到達したが、地表に近づいた兆しはまるでなかった。",
+     "通気管計画の前後に、ケルビン父子社から出所不明の「地表の試料」がいくつも流出した。最も有名なのは、日光に焼かれたという鉱石と、「天穹」で採ったという空気を封じた管だった。",
+     "これらの「地表の試料」を見て、地表はもうすぐそこだと信じた市民は多かった。地表での居住権を優先して得ようと、人々は貯金をはたいて同社の通気管債券を買った。真相が明るみに出ると、同社は鉱業株で償還し、かえって影響力を広げた。"
+    ],
+    "ko": [
+     "17척의 유인 왕복선 가운데 최종적으로 13척만이 무사히 회수되었으며, 그중 한 척은 패덤홀름 상공 37킬로미터 지점까지 도달했으나 여전히 지표에 가까워졌다는 징후는 전혀 보이지 않았다.",
+     "통기관 계획 전후로 켈빈 앤 선에서 출처 불명의 ‘지표 표본’이 여럿 흘러나왔다. 가장 유명한 것은 햇빛에 그을렸다는 광석 한 덩이와 ‘창공’에서 채취했다는 공기 한 관이었다.",
+     "이 “지표 표본” 때문에 많은 시민이 지표가 코앞에 있다고 믿었다. 이들은 지표 거주 자격을 우선 얻으려고 저축을 털어 회사가 발행한 통기관 채권을 샀다. 진상이 밝혀진 뒤 회사는 광업 주식으로 상환했고, 오히려 영향력을 더 넓혔다."
+    ],
+    "de": [
+     "Von den siebzehn bemannten Shuttles konnten letztlich nur dreizehn erfolgreich geborgen werden; eines davon erreichte eine Höhe von siebenunddreißig Kilometern über Fathomholm, doch gab es nach wie vor keinerlei Anzeichen einer Annäherung an die Oberfläche.",
+     "Um die Zeit des Schnorchelprojekts gelangten zahlreiche „Oberflächenproben“ unbekannter Herkunft von Kelvin & Sohn in Umlauf. Am bekanntesten waren ein angeblich von der Sonne versengtes Erz und ein Röhrchen Luft aus dem „Himmelsgewölbe“.",
+     "Diese „Oberflächenproben“ ließen viele Bürger glauben, die Oberfläche sei bereits zum Greifen nah. Sie investierten ihre Ersparnisse in die Schnorchelanleihen des Unternehmens, um bevorzugt ein Wohnrecht an der Oberfläche zu erhalten. Als die Wahrheit ans Licht kam, zahlte das Unternehmen sie mit Bergbauaktien aus und weitete damit seinen Einfluss noch aus."
+    ],
+    "fr": [
+     "Sur les dix-sept navettes habitées, seules treize furent finalement récupérées ; l'une d'elles atteignit un point situé à trente-sept kilomètres au-dessus de Fathomholm, sans pour autant montrer le moindre signe d'approche de la surface.",
+     "Avant et après le projet Tuba, des « échantillons de la surface » d’origine inconnue ont filtré de la société Kelvin & Fils. Les plus célèbres étaient un minerai que le soleil aurait brûlé et un tube d’air soi-disant prélevé dans la « voûte céleste ».",
+     "Ces « échantillons de la surface » ont convaincu de nombreux habitants que la surface était toute proche. Pour obtenir en priorité le droit d’y résider, ils ont dépensé leurs économies en obligations du projet Tuba émises par la société. Lorsque la vérité a éclaté, celle-ci a remboursé les détenteurs d’obligations en actions minières, ce qui a encore renforcé son influence."
+    ],
+    "es": [
+     "De las diecisiete lanzaderas tripuladas solo se pudieron recuperar trece. Una de ellas llegó a treinta y siete kilómetros por encima de Fathomholm sin hallar el menor indicio de que la superficie estuviera cerca.",
+     "En torno a la época del Proyecto Esnórquel, salieron de Kelvin & Sons muchas «muestras de la superficie» de origen incierto. Las más famosas fueron un mineral supuestamente abrasado por el sol y un tubo de aire recogido del «firmamento».",
+     "Estas «muestras de la superficie» convencieron a muchos ciudadanos de que la superficie estaba al alcance de la mano. Invirtieron sus ahorros en los bonos del Proyecto Esnórquel para tener prioridad al solicitar el derecho a residir allí. Cuando salió a la luz la verdad, la empresa saldó la deuda con acciones mineras y acabó ampliando aún más su influencia."
+    ],
+    "ru": [
+     "Из семнадцати пилотируемых шаттлов в итоге удалось вернуть только тринадцать; один из них достиг отметки в тридцать семь километров выше Фатомхольма, однако признаков приближения к поверхности по-прежнему не наблюдалось.",
+     "До и после проекта «Шноркель» из компании «Кельвин и сын» выходило немало «образцов с поверхности» неизвестного происхождения. Самыми знаменитыми были камень, якобы опалённый солнцем, и пробирка воздуха, взятого с «небосвода».",
+     "Эти «образцы с поверхности» убедили многих горожан, что поверхность уже близко. Они отдали сбережения за выпущенные компанией облигации проекта «Шноркель», рассчитывая получить первоочередное право поселиться на поверхности. Когда правда раскрылась, компания расплатилась акциями горнодобывающих предприятий и лишь усилила своё влияние."
+    ],
+    "pt-BR": [
+     "Das dezessete naves tripuladas, só treze foram recuperadas. Uma chegou a trinta e sete quilômetros acima de Fathomholm, ainda sem qualquer sinal de estar perto da superfície.",
+     "Antes e depois do Projeto do Tubo de Respiração, muitas \"amostras da superfície\" de origem desconhecida saíram da Kelvin & Filho. As mais famosas eram um minério supostamente queimado pela luz do sol e um tubo de ar coletado da \"abóbada celeste\".",
+     "Essas \"amostras da superfície\" convenceram muitos cidadãos de que a superfície estava ao alcance. Gastaram suas economias em Títulos do Tubo de Respiração da companhia para ter prioridade de moradia. Quando a verdade veio à tona, a companhia pagou com ações de mineração e ampliou ainda mais sua influência."
+    ]
+   }
+  },
+  {
+   "id": "Document_书本_黑金战争",
+   "name": {
+    "zh": "《黑金战争》",
+    "en": "The Black Gold War",
+    "zh-Hant": "黑金戰爭",
+    "ja": "『黒金戦争』",
+    "ko": "흑금 전쟁",
+    "de": "Der Schwarzgoldkrieg",
+    "fr": "La Guerre de l’or noir",
+    "es": "La guerra del oro negro",
+    "ru": "«Война чёрного золота»",
+    "pt-BR": "A Guerra do Ouro Negro"
+   },
+   "desc": {
+    "zh": "从石板上拓印的传说，记述了一场发生于地表，被后世称为黑金战争的古老战争。",
+    "en": "A legend copied by rubbing from a stone tablet, recounting an ancient war fought on the surface, later known as the Black Gold War.",
+    "zh-Hant": "從石板上拓印的傳說，記述了一場發生於地表，被後世稱為黑金戰爭的古老戰爭。",
+    "ja": "石板から取った拓本に残る伝承。はるか昔、地表で起きた戦いのことを伝えている。後世、この戦いは黒金戦争と呼ばれた。",
+    "ko": "석판에서 탁본을 뜬 전설. 지표에서 벌어져 후대에 흑금 전쟁이라 불리게 된 고대 전쟁을 기록한다.",
+    "de": "Eine von einer Steintafel abgepauste Legende. Sie berichtet von einem uralten Krieg an der Oberfläche, den spätere Generationen den Schwarzgoldkrieg nannten.",
+    "fr": "Légende reproduite par estampage sur une tablette de pierre, relatant une guerre ancienne survenue à la surface et appelée depuis la guerre de l’or noir.",
+    "es": "Leyenda reproducida por frotado de una losa de piedra. Relata una antigua guerra librada en la superficie que la posteridad llamó la guerra del oro negro.",
+    "ru": "Легенда, скопированная с каменной плиты, повествует о древней войне на поверхности, которую позднее назвали Войной чёрного золота.",
+    "pt-BR": "Uma lenda copiada por decalque de uma tabuleta de pedra. Relata uma guerra antiga travada na superfície, chamada pelas gerações posteriores de Guerra do Ouro Negro."
+   },
+   "body": {
+    "zh": [
+     "太阳悄然熄灭，金属王的赤红取而代之。黑金战争以铁红之火为始，以铅白之塔为止。",
+     "人们并不严肃对待传说中涉及的国度与人物，毕竟即使内容属实，亦发生在数次断代以前。但传说中描绘的地表细节总是令人神往。",
+     "无尽的大气，高悬的星空，黑色的太阳，后来一再出现在法顿霍姆诗人的笔下。"
+    ],
+    "en": [
+     "The sun quietly went out, replaced by the crimson of the Metal King. The Black Gold War began with iron-red fire and ended with a lead-white tower.",
+     "People do not take the kingdoms and figures in these legends seriously. Even if the accounts are true, they predate several breaks in the historical record. Yet the details of the surface they describe never cease to stir the imagination.",
+     "The endless atmosphere, the starry sky hanging high, and the black sun—these would later appear again and again in the writings of Fathomholm's poets."
+    ],
+    "zh-Hant": [
+     "太陽悄然熄滅，金屬王的赤紅取而代之。黑金戰爭以鐵紅之火為始，以鉛白之塔為止。",
+     "人們並不嚴肅看待傳說中涉及的國度與人物，畢竟即使內容屬實，也發生在數次斷代以前。但傳說中描繪的地表細節總是令人神往。",
+     "無盡的大氣，高懸的星空，黑色的太陽，後來一再出現在法頓霍姆詩人的筆下。"
+    ],
+    "ja": [
+     "太陽は静かに消え、金属王の赤がそれに取って代わった。黒金戦争は鉄紅の火に始まり、鉛白の塔に終わる。",
+     "人々は、伝承に登場する国や人物を真に受けてはいない。本当だったとしても、幾度も歴史が途絶えるより前の出来事だ。それでも、伝承に描かれた地表の細部には、心を奪われる。",
+     "果てのない大気、高く懸かる星空、黒い太陽。それらは後のファゾムホルムの詩人たちの筆に、繰り返し現れた。"
+    ],
+    "ko": [
+     "태양은 소리 없이 꺼지고 금속왕의 붉은빛이 그 자리를 대신했다. 흑금 전쟁은 붉은 철의 불로 시작해 흰 납의 탑으로 끝났다.",
+     "사람들은 전설에 나오는 나라와 인물을 진지하게 받아들이지 않는다. 내용이 사실이라 해도 여러 차례의 단절 이전에 있었던 일이기 때문이다. 하지만 전설이 묘사한 지표의 세세한 모습은 늘 마음을 사로잡는다.",
+     "끝없는 대기, 높이 걸린 별하늘, 검은 태양은 이후에도 거듭 패덤홀름 시인들의 붓끝에 등장했다."
+    ],
+    "de": [
+     "Die Sonne erlosch lautlos, und das Rot der Metallkönige trat an ihre Stelle. Der Schwarzgoldkrieg begann mit eisenrotem Feuer und endete mit einem bleiweißen Turm.",
+     "Die Menschen nehmen die Reiche und Personen der Legenden nicht sonderlich ernst. Selbst wenn die Geschichten wahr sind, liegen sie schließlich mehrere Epochenbrüche zurück. Doch die Beschreibungen der Oberfläche wecken stets Sehnsucht.",
+     "Die endlose Atmosphäre, der hohe Sternenhimmel und die schwarze Sonne tauchen später immer wieder in den Werken der Dichter Fathomholms auf."
+    ],
+    "fr": [
+     "Le soleil s’éteignit sans bruit et le rouge du Roi de Métal prit sa place. La Guerre de l’or noir commença dans les flammes rouge fer et s’acheva devant la tour blanche de plomb.",
+     "On ne prend guère au sérieux les pays et les personnages de ces légendes. Même si elles sont vraies, elles remontent à plusieurs ruptures d’ère. Mais les détails qu’elles donnent de la surface continuent à faire rêver.",
+     "L'atmosphère infinie, le ciel étoilé suspendu, le soleil noir : autant d'images qui revinrent sans cesse sous la plume des poètes de Fathomholm."
+    ],
+    "es": [
+     "El sol se apagó en silencio y el rojo del Rey de Metal ocupó su lugar. La Guerra del Oro Negro empezó con el fuego rojo del hierro y acabó con la torre blanca del plomo.",
+     "La gente no se toma demasiado en serio los reinos y personajes de estas leyendas. Aun si fueran ciertas, habrían ocurrido antes de varias rupturas en el registro histórico. Pero los detalles de la superficie que describen no dejan de fascinar.",
+     "La atmósfera infinita, el cielo estrellado en lo alto y el sol negro reaparecerían una y otra vez en los versos de los poetas de Fathomholm."
+    ],
+    "ru": [
+     "Солнце тихо погасло, и ему на смену пришла багряная краснота Металлических царей. Война чёрного золота началась железно-красным пламенем и закончилась свинцово-белой башней.",
+     "Люди не принимают всерьёз царства и героев из преданий. Даже если предания правдивы, эти события отделяют от нас несколько смен эпох. И всё же описания поверхности неизменно притягивают воображение.",
+     "Бескрайняя атмосфера, высокое звёздное небо и чёрное солнце позднее раз за разом появляются в стихах поэтов Фатомхольма."
+    ],
+    "pt-BR": [
+     "O sol se apagou em silêncio, substituído pelo vermelho do Rei dos Metais. A Guerra do Ouro Negro começou com fogo vermelho de ferro e terminou numa torre branca de chumbo.",
+     "Ninguém leva muito a sério os reinos e personagens dessas lendas. Mesmo que fossem reais, esses relatos remontariam a várias rupturas históricas atrás. Ainda assim, os detalhes da superfície continuam despertando fascínio.",
+     "A atmosfera sem fim, o céu estrelado suspenso no alto, o sol negro: tudo isso voltaria muitas vezes aos versos dos poetas de Fathomholm."
+    ]
+   }
+  }
+ ]
+}

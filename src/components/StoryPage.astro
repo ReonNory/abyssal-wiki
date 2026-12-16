@@ -1,0 +1,221 @@
+---
+// 「剧情与文本」页（2026-12-16）：先收录游戏内 15 本书的标题 / 简介 / 正文（10 语言）。
+// 数据由 scripts/build-story-books.py 从 books.json + localization.json 生成（story-books.json）。
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import story from '../data/story-books.json';
+
+interface Props {
+	locale: string;
+}
+const { locale } = Astro.props;
+
+const TITLES: Record<string, string> = {
+	'zh-CN': '剧情与文本',
+	en: 'Story & Texts',
+	'zh-Hant': '劇情與文本',
+	ja: 'ストーリーとテキスト',
+	ko: '스토리와 텍스트',
+	de: 'Geschichte & Texte',
+	fr: 'Histoire et textes',
+	es: 'Historia y textos',
+	ru: 'Сюжет и тексты',
+	'pt-BR': 'História e Textos',
+};
+
+const UI: Record<string, { intro: string; toc: string; books: string }> = {
+	'zh-CN': {
+		intro: '游戏中可以读到的书籍文本。标题、简介与正文均取自游戏本地化文本。',
+		toc: '目录',
+		books: '书籍',
+	},
+	en: {
+		intro: 'Book texts you can read in the game. Titles, descriptions and body text come from the game’s localization.',
+		toc: 'Contents',
+		books: 'Books',
+	},
+	'zh-Hant': {
+		intro: '遊戲中可閱讀的書籍文本。標題、簡介與正文皆取自遊戲內在地化文本。',
+		toc: '目錄',
+		books: '書籍',
+	},
+	ja: {
+		intro: 'ゲーム内で読める書物のテキスト。タイトル・説明・本文はゲームのローカライズテキストに基づきます。',
+		toc: '目次',
+		books: '書物',
+	},
+	ko: {
+		intro: '게임에서 읽을 수 있는 서적 본문입니다. 제목, 설명, 본문은 모두 게임 현지화 텍스트에서 가져왔습니다.',
+		toc: '목차',
+		books: '서적',
+	},
+	de: {
+		intro: 'Die Texte der Bücher, die man im Spiel lesen kann. Titel, Beschreibungen und Texte stammen aus der Lokalisierung des Spiels.',
+		toc: 'Inhalt',
+		books: 'Bücher',
+	},
+	fr: {
+		intro: 'Les textes des livres lisibles dans le jeu. Titres, descriptions et textes proviennent de la localisation du jeu.',
+		toc: 'Sommaire',
+		books: 'Livres',
+	},
+	es: {
+		intro: 'Textos de los libros que se pueden leer en el juego. Títulos, descripciones y cuerpos provienen de la localización del juego.',
+		toc: 'Índice',
+		books: 'Libros',
+	},
+	ru: {
+		intro: 'Тексты книг, которые можно прочитать в игре. Названия, описания и основной текст взяты из локализации игры.',
+		toc: 'Содержание',
+		books: 'Книги',
+	},
+	'pt-BR': {
+		intro: 'Textos dos livros que podem ser lidos no jogo. Títulos, descrições e corpo do texto vêm da localização do jogo.',
+		toc: 'Sumário',
+		books: 'Livros',
+	},
+};
+
+const lk = locale === 'zh-CN' ? 'zh' : locale;
+const ui = UI[locale] ?? UI['zh-CN'];
+const title = TITLES[locale] ?? TITLES['zh-CN'];
+
+function pick(obj: Record<string, string> | undefined): string {
+	if (!obj) return '';
+	return obj[lk] || obj.zh || '';
+}
+function pickBody(obj: Record<string, string[]> | undefined): string[] {
+	if (!obj) return [];
+	return obj[lk] ?? obj.zh ?? [];
+}
+
+const books = (story as any).books as any[];
+---
+
+<StarlightPage frontmatter={{ title, description: ui.intro }}>
+	<div class="story-page">
+		<p class="lede">{ui.intro}</p>
+
+		<nav class="story-toc" aria-label={ui.toc}>
+			<h2>{ui.toc}</h2>
+			<ol>
+				{books.map((b, i) => (
+					<li>
+						<a href={`#book-${i + 1}`}>{pick(b.name)}</a>
+					</li>
+				))}
+			</ol>
+		</nav>
+
+		{books.map((b, i) => (
+			<article class="story-book" id={`book-${i + 1}`}>
+				<h2>
+					<span class="book-no">{String(i + 1).padStart(2, '0')}</span>
+					<span class="book-title">{pick(b.name)}</span>
+				</h2>
+				{pick(b.desc) ? <p class="book-desc">{pick(b.desc)}</p> : null}
+				<div class="book-body">
+					{pickBody(b.body).map((p) => <p>{p}</p>)}
+				</div>
+			</article>
+		))}
+	</div>
+</StarlightPage>
+
+<style>
+	.story-page {
+		margin-top: 0.5rem;
+	}
+	.lede {
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		line-height: 1.75;
+		max-width: 54rem;
+		margin-block: 0 1.5rem;
+	}
+	.story-toc {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.5rem;
+		background: var(--sl-color-bg-nav);
+		padding: 0.9rem 1.1rem;
+		margin-block: 0 2.5rem;
+		max-width: 46rem;
+	}
+	.story-toc h2 {
+		margin: 0 0 0.6rem;
+		font-size: var(--sl-text-sm);
+		font-weight: 600;
+		color: var(--sl-color-white);
+	}
+	.story-toc ol {
+		margin: 0;
+		padding-inline-start: 1.3rem;
+		columns: 2;
+		column-gap: 2rem;
+		font-size: var(--sl-text-sm);
+		line-height: 1.9;
+	}
+	.story-toc li {
+		break-inside: avoid;
+	}
+	.story-toc a {
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+	}
+	.story-toc a:hover {
+		color: var(--sl-color-text-accent);
+	}
+	.story-book {
+		max-width: 46rem;
+		margin-block: 0 2.75rem;
+		padding-block-end: 1.75rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		scroll-margin-top: 5.5rem;
+	}
+	.story-book:last-child {
+		border-bottom: 0;
+	}
+	.story-book h2 {
+		display: flex;
+		align-items: baseline;
+		gap: 0.6rem;
+		margin: 0 0 0.45rem;
+		font-size: 1.35rem;
+		line-height: 1.3;
+		color: var(--sl-color-white);
+	}
+	.book-no {
+		font-size: 0.72rem;
+		font-weight: 600;
+		font-variant-numeric: tabular-nums;
+		color: var(--sl-color-text-accent);
+		letter-spacing: 0.08em;
+	}
+	.book-desc {
+		margin: 0 0 1rem;
+		font-size: var(--sl-text-sm);
+		line-height: 1.75;
+		color: var(--sl-color-gray-3);
+	}
+	.book-body p {
+		margin: 0 0 0.85rem;
+		font-size: var(--sl-text-base);
+		line-height: 1.95;
+		color: var(--sl-color-gray-1);
+		text-align: justify;
+		text-justify: inter-character;
+	}
+	.book-body p:last-child {
+		margin-bottom: 0;
+	}
+	@media (max-width: 48rem) {
+		.story-toc ol {
+			columns: 1;
+		}
+	}
+</style>
+
+<style is:global>
+	body:has(.story-page) {
+		--sl-content-width: 58rem;
+	}
+</style>

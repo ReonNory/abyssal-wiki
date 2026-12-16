@@ -85,6 +85,7 @@ STEPS = [
     step("build-minerals-i18n", "矿物名 / 分类名 9 语言", [], []),
     step("build-minerals-values", "矿物页散装文本 9 语言", [], []),
     step("build-mineral-descriptions", "矿物描述 10 语言（locres，键来自 scripts/mineral-description-keys.json）", [], []),
+    step("build-story-books", "书籍 → 剧情与文本页数据 10 语言", [], []),
     step("build-items-i18n", "物品名称 / 描述 9 语言", [], []),
     step("build-attrs-i18n", "效果属性名 9 语言", [], []),
     step("build-merchants-values", "商人散装文本 9 语言", [], []),
