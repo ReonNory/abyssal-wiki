@@ -12,7 +12,6 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-
 # environment variables
 .env
 .env.production
@@ -20,7 +19,7 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
-# �����빤���������ط����ã�
+# 反编译工具与产物（本地分析用）
 .tools/
 
 # 临时分析目录
@@ -28,3 +27,10 @@ pnpm-debug.log*
 
 # script reports (regenerated on every run)
 _*.txt
+
+# 本地工作文档（只留在工作区，不进公开仓库）
+交接文档.md
+项目记忆.md
+数据源索引.md
+竞品对照-bwiki.md
+AGENTS.md
