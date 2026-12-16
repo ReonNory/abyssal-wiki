@@ -9,7 +9,7 @@ description: The game version the data matches, how game updates affect the data
 | --- | --- |
 | Game version | 1.0.6 |
 | Steam buildid | 27375866 |
-| Last calibrated | 2026-12-14 |
+| Last calibrated | 2026-12-17 |
 
 The data comes from three sources: a friend's *Release Gem Quick Reference* spreadsheet, decompiled results from a community lookup tool, and unpacking the game itself (localization text and assets). Faceting cuts and faceting-table upgrades were parsed directly from game assets.
 

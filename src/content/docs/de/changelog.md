@@ -9,7 +9,7 @@ description: Die Spielversion, zu der die Daten passen, wie Spiel-Updates die Da
 | --- | --- |
 | Spielversion | 1.0.6 |
 | Steam buildid | 27375866 |
-| Zuletzt abgeglichen | 2026-12-14 |
+| Zuletzt abgeglichen | 2026-12-17 |
 
 Die Daten stammen aus drei Quellen: einer von einem Freund zusammengestellten Tabelle »Edelstein-Kurzreferenz (Release)«, den dekompilierten Ergebnissen eines Community-Nachschlagewerkzeugs und dem Auspacken des Spiels selbst (Lokalisierungstexte und Assets). Facettenschliffe und Upgrades des Facettiertisches wurden direkt aus den Spiel-Assets ausgelesen.
 

@@ -9,7 +9,7 @@ description: A versão do jogo a que os dados correspondem, como as atualizaçõ
 | --- | --- |
 | Versão do jogo | 1.0.6 |
 | Steam buildid | 27375866 |
-| Última calibração | 2026-12-14 |
+| Última calibração | 2026-12-17 |
 
 Os dados vêm de três fontes: uma planilha «Referência rápida de gemas (versão final)» preparada por um amigo, os resultados descompilados de uma ferramenta de consulta da comunidade, e a desempacotamento do próprio jogo (textos de localização e recursos). Os cortes de facetas e as melhorias da bancada de facetamento foram lidos diretamente dos recursos do jogo.
 

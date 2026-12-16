@@ -9,7 +9,7 @@ description: La version du jeu à laquelle correspondent les données, l'effet d
 | --- | --- |
 | Version du jeu | 1.0.6 |
 | Steam buildid | 27375866 |
-| Dernier calage | 2026-12-14 |
+| Dernier calage | 2026-12-17 |
 
 Les données proviennent de trois sources : un tableur « Référence rapide des gemmes (version finale) » préparé par un ami, les résultats décompilés d'un outil de consultation communautaire, et le dépaquetage du jeu lui-même (textes de localisation et ressources). Les tailles de facettes et les améliorations de l'établi de facettage ont été lues directement dans les ressources du jeu.
 
