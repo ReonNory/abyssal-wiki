@@ -23,7 +23,7 @@ const uiJson = JSON.stringify(ui).replace(/</g, '\\u003c');
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lead }}>
-	<div class="calc-page" id="calc-page" data-locale={locale}>
+	<div class="calc-page not-content" id="calc-page" data-locale={locale}>
 		<p class="calc-lead">{ui.lead}</p>
 
 		<form class="calc-layout" id="calc-form" novalidate>
