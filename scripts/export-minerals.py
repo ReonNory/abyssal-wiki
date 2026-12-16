@@ -65,14 +65,16 @@ def alias(s):
     return s
 
 
-def split_special_and_commission(special: list, commission: list):
-    """表格把「【委托】香水大师」这类混在特殊来源里，它其实是 NPC 需要这种矿，
-    不是获取途径。这类条目归到 commission。"""
+def split_special_and_commission(special: list, hunter: list):
+    """[17] 拍卖行/特殊 与 [18] 矿物猎人|特殊委托 都是获取途径。
+    [17] 里混着「【委托】香水大师」这类是 NPC 需要这种矿（NPC 委托玩家交付），
+    不是获取途径，归到 commission。
+    矿物猎人是玩家委托 NPC 获取，属于获取途径，留在 special。"""
     moved = [s for s in special if s.startswith("【委托】")]
     if moved:
         special = [s for s in special if not s.startswith("【委托】")]
-        commission = moved + commission
-    return special, commission
+    special = special + hunter
+    return special, moved
 
 
 for ws in wb.worksheets:
