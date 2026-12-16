@@ -47,6 +47,8 @@ SINGLE_WEBP = [
     ("icons/title-deco-right.png", "icons/title-deco-right.webp", "lossless"),
     ("currency/millennial-note.png", "currency/millennial-note.webp", "lossless"),
     ("bg/lamp.png", "bg/lamp.webp", "lossy"),
+    ("icons/qq.png", "icons/qq.webp", "lossless"),
+    ("icons/discord.png", "icons/discord.webp", "lossless"),
 ]
 
 

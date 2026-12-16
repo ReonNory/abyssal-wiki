@@ -1,11 +1,11 @@
 ---
-// 「待整理」占位页：工具 / 剧情与文本 / 常见问题先挂在侧栏（或首页书架）上，
-// 正文还没写，先显示一句占位文字（2026-12-15 用户要求；常见问题 2026-12-17 加）。
+// 「待整理」占位页：工具 / 剧情与文本两本新书先挂在侧栏和首页书架上，
+// 正文还没写，先显示一句占位文字（2026-12-15 用户要求）。
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 
 interface Props {
 	locale: string;
-	kind: 'tools' | 'story' | 'faq';
+	kind: 'tools' | 'story';
 }
 const { locale, kind } = Astro.props;
 
@@ -33,18 +33,6 @@ const TITLES: Record<string, Record<string, string>> = {
 		es: 'Historia y textos',
 		ru: 'Сюжет и тексты',
 		'pt-BR': 'História e Textos',
-	},
-	faq: {
-		'zh-CN': '常见问题',
-		en: 'FAQ',
-		'zh-Hant': '常見問題',
-		ja: 'よくある質問',
-		ko: '자주 묻는 질문',
-		de: 'Häufige Fragen',
-		fr: 'Questions fréquentes',
-		es: 'Preguntas frecuentes',
-		ru: 'Частые вопросы',
-		'pt-BR': 'Perguntas frequentes',
 	},
 };
 

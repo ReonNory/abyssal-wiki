@@ -1,12 +1,13 @@
 ---
-import PlaceholderPage from '../../../components/PlaceholderPage.astro';
+import FaqPage from '../../../components/FaqPage.astro';
+import type { LocaleKey } from '../../../i18n/faq';
 
 export function getStaticPaths() {
 	const langs = ['en', 'zh-Hant', 'ja', 'ko', 'de', 'fr', 'es', 'ru', 'pt-BR'];
 	return langs.map((lang) => ({ params: { lang } }));
 }
 
-const lang = Astro.params.lang as string;
+const lang = Astro.params.lang as LocaleKey;
 ---
 
-<PlaceholderPage locale={lang} kind="faq" />
+<FaqPage locale={lang} />

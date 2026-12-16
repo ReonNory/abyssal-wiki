@@ -1,0 +1,84 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { FAQ_UI, type LocaleKey } from '../i18n/faq';
+
+interface Props {
+	locale: LocaleKey;
+}
+const { locale } = Astro.props;
+const ui = FAQ_UI[locale] ?? FAQ_UI['zh-CN'];
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// 游戏首页给出的官方群 / 官方频道（非 wiki 作者）
+const QQ_GROUP = '190049976';
+const DISCORD_URL = 'https://discord.com/invite/N7xeKNHkr9';
+---
+
+<StarlightPage frontmatter={{ title: ui.title }}>
+	<div class="faq-page">
+		<div class="faq-official">
+			<span class="faq-link">
+				<span
+					class="faq-icon"
+					style={`--icon:url('${BASE}/icons/qq.webp')`}
+					aria-hidden="true"
+				></span>
+				<span class="faq-label">QQ : {QQ_GROUP}</span>
+			</span>
+			<a class="faq-link" href={DISCORD_URL} target="_blank" rel="noopener noreferrer">
+				<span
+					class="faq-icon"
+					style={`--icon:url('${BASE}/icons/discord.webp')`}
+					aria-hidden="true"
+				></span>
+				<span class="faq-label">Discord</span>
+			</a>
+		</div>
+		<p class="faq-note">{ui.officialNote}</p>
+	</div>
+</StarlightPage>
+
+<style>
+	.faq-page {
+		margin-top: 1rem;
+	}
+	.faq-official {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.9rem 2.6rem;
+	}
+	.faq-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.55rem;
+		color: var(--sl-color-accent-high);
+		font-size: 1.25rem;
+		line-height: 1.4;
+		text-decoration: none;
+	}
+	a.faq-link:hover .faq-label,
+	a.faq-link:focus-visible .faq-label {
+		text-decoration: underline;
+	}
+	.faq-icon {
+		display: inline-block;
+		flex: none;
+		width: 2.2rem;
+		height: 2.2rem;
+		background-color: currentColor;
+		-webkit-mask-image: var(--icon);
+		-webkit-mask-size: contain;
+		-webkit-mask-repeat: no-repeat;
+		-webkit-mask-position: center;
+		mask-image: var(--icon);
+		mask-size: contain;
+		mask-repeat: no-repeat;
+		mask-position: center;
+	}
+	.faq-note {
+		margin-top: 0.85rem;
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+	}
+</style>
