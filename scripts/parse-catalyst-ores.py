@@ -3,6 +3,10 @@
 
 数据来源：用户提供的实装数据（2026-12-14），88 种催化石碑可输出矿种。
 矿种名先从 locres 按中文名反查；查不到的走 minerals-i18n.json 的别名；再不行就留空。
+
+2026-12-17：官方 1.0.6 公告提高金之梦 / 饕餮的基础价值（朋友 1.0.6 数据：90 / 133），
+玩家提供的 txt 还是 1.0.2 旧价（1.7 / 14）。这里按统一口径重算估值（基础价值 × 362.266136），
+并按估值升序重排、重算档位差 / 倍数。
 """
 import io
 import json
@@ -19,6 +23,10 @@ LANGS = ["en", "zh-Hant", "ja", "ko", "de", "fr", "es", "ru", "pt-BR"]
 loc = json.load(io.open(os.path.join(root, "src", "data", "localization.json"), encoding="utf-8"))
 mi = json.load(io.open(os.path.join(root, "src", "data", "minerals-i18n.json"), encoding="utf-8"))
 RENAMES = json.load(io.open(os.path.join(root, "scripts", "mineral-renames.json"), encoding="utf-8"))
+
+# 1.0.6 基础价值调整（金之梦 / 饕餮）；其余矿用 txt 的估值反推出基础价值。
+VALUE_106 = {"金之梦": 90, "饕餮": 133}
+EST_FACTOR = 362.266136
 
 # 中文名 -> locres 行
 zh_index = {}
@@ -53,6 +61,25 @@ for line in raw:
     rows.append({"order": idx, "zh": zh, "nameEn": en, "est": est, "tierDiff": diff, "ratio": ratio})
 
 print("解析出 %d 条" % len(rows))
+
+# 重算精确估值、按估值升序重排、重算序号 / 档位差 / 倍数
+for r in rows:
+    unit = VALUE_106.get(r["zh"], round(r["est"] / EST_FACTOR, 3))
+    r["_exact"] = unit * EST_FACTOR
+    r["est"] = round(r["_exact"], 2)
+rows.sort(key=lambda r: r["_exact"])
+exacts = [r["_exact"] for r in rows]
+for i, r in enumerate(rows):
+    r["order"] = i + 1
+    if i == 0:
+        r["tierDiff"] = None
+        r["ratio"] = None
+    else:
+        prev = exacts[i - 1]
+        r["tierDiff"] = round(r["_exact"] - prev, 2)
+        r["ratio"] = round(r["_exact"] / prev, 3)
+for r in rows:
+    del r["_exact"]
 
 missing = []
 for r in rows:

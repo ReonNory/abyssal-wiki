@@ -400,30 +400,11 @@
  },
  {
   "order": 22,
-  "zh": "金之梦",
-  "nameEn": "DreamOfGold",
-  "est": 615.85,
-  "tierDiff": 36.23,
-  "ratio": 1.063,
-  "names": {
-   "en": "Gold's Dream",
-   "zh-Hant": "金之夢",
-   "ja": "金の夢",
-   "ko": "금의 꿈",
-   "de": "Goldtraum",
-   "fr": "Rêve d'or",
-   "es": "Sueño del oro",
-   "ru": "Сон золота",
-   "pt-BR": "Sonho do Ouro"
-  }
- },
- {
-  "order": 23,
   "zh": "模仿者",
   "nameEn": "MimicStone",
   "est": 615.85,
-  "tierDiff": 0.0,
-  "ratio": 1.0,
+  "tierDiff": 36.23,
+  "ratio": 1.062,
   "names": {
    "en": "Mimic",
    "zh-Hant": "模仿者",
@@ -437,7 +418,7 @@
   }
  },
  {
-  "order": 24,
+  "order": 23,
   "zh": "第三城鎏晶",
   "nameEn": "ThirdCityGilt",
   "est": 652.08,
@@ -456,7 +437,7 @@
   }
  },
  {
-  "order": 25,
+  "order": 24,
   "zh": "星腔水晶",
   "nameEn": "Starhollow",
   "est": 688.31,
@@ -475,7 +456,7 @@
   }
  },
  {
-  "order": 26,
+  "order": 25,
   "zh": "弥石",
   "nameEn": "MendingStone",
   "est": 724.53,
@@ -494,7 +475,7 @@
   }
  },
  {
-  "order": 27,
+  "order": 26,
   "zh": "石榴石",
   "nameEn": "RedGarnet",
   "est": 724.53,
@@ -513,7 +494,7 @@
   }
  },
  {
-  "order": 28,
+  "order": 27,
   "zh": "磷灰石",
   "nameEn": "Apatite",
   "est": 760.76,
@@ -532,7 +513,7 @@
   }
  },
  {
-  "order": 29,
+  "order": 28,
   "zh": "黄玉",
   "nameEn": "Topaz",
   "est": 760.76,
@@ -551,7 +532,7 @@
   }
  },
  {
-  "order": 30,
+  "order": 29,
   "zh": "静默石",
   "nameEn": "HushStone",
   "est": 796.99,
@@ -570,7 +551,7 @@
   }
  },
  {
-  "order": 31,
+  "order": 30,
   "zh": "玫红碧玺",
   "nameEn": "PinkTourmaline",
   "est": 833.21,
@@ -589,7 +570,7 @@
   }
  },
  {
-  "order": 32,
+  "order": 31,
   "zh": "铬透辉石",
   "nameEn": "ChromeDiopside",
   "est": 869.44,
@@ -608,7 +589,7 @@
   }
  },
  {
-  "order": 33,
+  "order": 32,
   "zh": "海蓝宝石",
   "nameEn": "Aquamarine",
   "est": 905.67,
@@ -627,7 +608,7 @@
   }
  },
  {
-  "order": 34,
+  "order": 33,
   "zh": "断代刚玉",
   "nameEn": "EpochCorundum",
   "est": 905.67,
@@ -646,7 +627,7 @@
   }
  },
  {
-  "order": 35,
+  "order": 34,
   "zh": "摩根石",
   "nameEn": "Morganite",
   "est": 905.67,
@@ -665,7 +646,7 @@
   }
  },
  {
-  "order": 36,
+  "order": 35,
   "zh": "方柱石",
   "nameEn": "Scapolite",
   "est": 905.67,
@@ -684,7 +665,7 @@
   }
  },
  {
-  "order": 37,
+  "order": 36,
   "zh": "紫牙乌",
   "nameEn": "Rhodolite",
   "est": 941.89,
@@ -703,7 +684,7 @@
   }
  },
  {
-  "order": 38,
+  "order": 37,
   "zh": "锰铝榴石",
   "nameEn": "Spessartine",
   "est": 941.89,
@@ -722,7 +703,7 @@
   }
  },
  {
-  "order": 39,
+  "order": 38,
   "zh": "暮蓝石",
   "nameEn": "Tanzanite",
   "est": 1050.57,
@@ -741,7 +722,7 @@
   }
  },
  {
-  "order": 40,
+  "order": 39,
   "zh": "祖母绿",
   "nameEn": "Emerald",
   "est": 1557.74,
@@ -760,7 +741,7 @@
   }
  },
  {
-  "order": 41,
+  "order": 40,
   "zh": "绿食色者",
   "nameEn": "GreenChromavore",
   "est": 1666.42,
@@ -779,7 +760,7 @@
   }
  },
  {
-  "order": 42,
+  "order": 41,
   "zh": "金绿宝石",
   "nameEn": "Chrysoberyl",
   "est": 1702.65,
@@ -798,7 +779,7 @@
   }
  },
  {
-  "order": 43,
+  "order": 42,
   "zh": "蓝食色者",
   "nameEn": "BlueChromavore",
   "est": 1738.88,
@@ -817,7 +798,7 @@
   }
  },
  {
-  "order": 44,
+  "order": 43,
   "zh": "蓝宝石",
   "nameEn": "Sapphire",
   "est": 1847.56,
@@ -836,7 +817,7 @@
   }
  },
  {
-  "order": 45,
+  "order": 44,
   "zh": "红食色者",
   "nameEn": "RedChromavore",
   "est": 2064.92,
@@ -855,7 +836,7 @@
   }
  },
  {
-  "order": 46,
+  "order": 45,
   "zh": "红宝石",
   "nameEn": "Ruby",
   "est": 2064.92,
@@ -874,7 +855,7 @@
   }
  },
  {
-  "order": 47,
+  "order": 46,
   "zh": "钻石",
   "nameEn": "Diamond",
   "est": 3187.94,
@@ -893,7 +874,7 @@
   }
  },
  {
-  "order": 48,
+  "order": 47,
   "zh": "贵族黄玉",
   "nameEn": "ImperialTopaz",
   "est": 3622.66,
@@ -912,7 +893,7 @@
   }
  },
  {
-  "order": 49,
+  "order": 48,
   "zh": "盲者烛",
   "nameEn": "BlindMansCandle",
   "est": 3984.93,
@@ -931,7 +912,7 @@
   }
  },
  {
-  "order": 50,
+  "order": 49,
   "zh": "蓝锥石",
   "nameEn": "BlueBenitoite",
   "est": 3984.93,
@@ -950,7 +931,7 @@
   }
  },
  {
-  "order": 51,
+  "order": 50,
   "zh": "析晶石",
   "nameEn": "CrystallizationStone",
   "est": 3984.93,
@@ -969,7 +950,7 @@
   }
  },
  {
-  "order": 52,
+  "order": 51,
   "zh": "硅铍石",
   "nameEn": "Phenakite",
   "est": 3984.93,
@@ -988,7 +969,7 @@
   }
  },
  {
-  "order": 53,
+  "order": 52,
   "zh": "腐化之母",
   "nameEn": "MotherOfCorruption",
   "est": 4347.19,
@@ -1007,7 +988,7 @@
   }
  },
  {
-  "order": 54,
+  "order": 53,
   "zh": "红色绿柱石",
   "nameEn": "RedBeryl",
   "est": 4347.19,
@@ -1026,7 +1007,7 @@
   }
  },
  {
-  "order": 55,
+  "order": 54,
   "zh": "磷叶石",
   "nameEn": "Phosphophyllite",
   "est": 4709.46,
@@ -1045,7 +1026,7 @@
   }
  },
  {
-  "order": 56,
+  "order": 55,
   "zh": "褪金石",
   "nameEn": "FadingGoldStone",
   "est": 5071.73,
@@ -1064,7 +1045,7 @@
   }
  },
  {
-  "order": 57,
+  "order": 56,
   "zh": "开尔文石",
   "nameEn": "Kelvinite",
   "est": 5071.73,
@@ -1083,26 +1064,7 @@
   }
  },
  {
-  "order": 58,
-  "zh": "饕餮",
-  "nameEn": "Taotie",
-  "est": 5071.73,
-  "tierDiff": 0.0,
-  "ratio": 1.0,
-  "names": {
-   "en": "Glutton",
-   "zh-Hant": "饕餮",
-   "ja": "饕餮（とうてつ）",
-   "ko": "대식가",
-   "de": "Nimmersatt",
-   "fr": "Glouton",
-   "es": "Glotón",
-   "ru": "Обжора",
-   "pt-BR": "Glutão"
-  }
- },
- {
-  "order": 59,
+  "order": 57,
   "zh": "蓝钻石",
   "nameEn": "BlueDiamond",
   "est": 7245.32,
@@ -1121,7 +1083,7 @@
   }
  },
  {
-  "order": 60,
+  "order": 58,
   "zh": "俯首石",
   "nameEn": "Thrallstone",
   "est": 7607.59,
@@ -1140,7 +1102,7 @@
   }
  },
  {
-  "order": 61,
+  "order": 59,
   "zh": "粉色钻石",
   "nameEn": "PinkDiamond",
   "est": 7969.85,
@@ -1159,7 +1121,7 @@
   }
  },
  {
-  "order": 62,
+  "order": 60,
   "zh": "识宫青",
   "nameEn": "Shrineteal",
   "est": 7969.85,
@@ -1178,7 +1140,7 @@
   }
  },
  {
-  "order": 63,
+  "order": 61,
   "zh": "告解石",
   "nameEn": "Shrivestone",
   "est": 9418.92,
@@ -1197,7 +1159,7 @@
   }
  },
  {
-  "order": 64,
+  "order": 62,
   "zh": "钴尖晶石",
   "nameEn": "CobaltSpinel",
   "est": 9781.19,
@@ -1216,7 +1178,7 @@
   }
  },
  {
-  "order": 65,
+  "order": 63,
   "zh": "翠榴石",
   "nameEn": "Demantoid",
   "est": 9781.19,
@@ -1235,7 +1197,7 @@
   }
  },
  {
-  "order": 66,
+  "order": 64,
   "zh": "跛行者舍利",
   "nameEn": "LimperRelic",
   "est": 9781.19,
@@ -1254,7 +1216,7 @@
   }
  },
  {
-  "order": 67,
+  "order": 65,
   "zh": "蓝方石",
   "nameEn": "Hauyne",
   "est": 10505.72,
@@ -1273,7 +1235,7 @@
   }
  },
  {
-  "order": 68,
+  "order": 66,
   "zh": "铍铝镁锌石",
   "nameEn": "Musgravite",
   "est": 12679.31,
@@ -1292,7 +1254,7 @@
   }
  },
  {
-  "order": 69,
+  "order": 67,
   "zh": "绿钻石",
   "nameEn": "GreenDiamond",
   "est": 13041.58,
@@ -1311,7 +1273,7 @@
   }
  },
  {
-  "order": 70,
+  "order": 68,
   "zh": "硅硼镁铝石",
   "nameEn": "Grandidierite",
   "est": 14490.65,
@@ -1330,7 +1292,7 @@
   }
  },
  {
-  "order": 71,
+  "order": 69,
   "zh": "塔菲石",
   "nameEn": "Taaffeite",
   "est": 14852.91,
@@ -1349,7 +1311,7 @@
   }
  },
  {
-  "order": 72,
+  "order": 70,
   "zh": "眩光晶",
   "nameEn": "Glarespar",
   "est": 17388.77,
@@ -1368,7 +1330,7 @@
   }
  },
  {
-  "order": 73,
+  "order": 71,
   "zh": "矢车菊蓝宝石",
   "nameEn": "CornflowerSapphire",
   "est": 18837.84,
@@ -1387,7 +1349,7 @@
   }
  },
  {
-  "order": 74,
+  "order": 72,
   "zh": "橙钻石",
   "nameEn": "OrangeDiamond",
   "est": 19200.11,
@@ -1406,7 +1368,7 @@
   }
  },
  {
-  "order": 75,
+  "order": 73,
   "zh": "硼铝石",
   "nameEn": "Jeremejevite",
   "est": 21011.44,
@@ -1425,7 +1387,7 @@
   }
  },
  {
-  "order": 76,
+  "order": 74,
   "zh": "帕帕拉恰",
   "nameEn": "Padparadscha",
   "est": 21011.44,
@@ -1444,7 +1406,7 @@
   }
  },
  {
-  "order": 77,
+  "order": 75,
   "zh": "鸽血红宝石",
   "nameEn": "PigeonBloodRuby",
   "est": 22098.23,
@@ -1463,7 +1425,7 @@
   }
  },
  {
-  "order": 78,
+  "order": 76,
   "zh": "回归景",
   "nameEn": "Returnscape",
   "est": 22098.23,
@@ -1482,7 +1444,7 @@
   }
  },
  {
-  "order": 79,
+  "order": 77,
   "zh": "点金石",
   "nameEn": "Touchstone",
   "est": 22098.23,
@@ -1501,7 +1463,7 @@
   }
  },
  {
-  "order": 80,
+  "order": 78,
   "zh": "一滴朱红",
   "nameEn": "DropOfVermilion",
   "est": 26445.43,
@@ -1520,7 +1482,7 @@
   }
  },
  {
-  "order": 81,
+  "order": 79,
   "zh": "铅王泪",
   "nameEn": "LeadenKingsTear",
   "est": 29705.82,
@@ -1539,7 +1501,7 @@
   }
  },
  {
-  "order": 82,
+  "order": 80,
   "zh": "硅硼钾钠石",
   "nameEn": "Poudretteite",
   "est": 30430.36,
@@ -1558,7 +1520,7 @@
   }
  },
  {
-  "order": 83,
+  "order": 81,
   "zh": "红钻石",
   "nameEn": "RedDiamond",
   "est": 30430.36,
@@ -1577,7 +1539,7 @@
   }
  },
  {
-  "order": 84,
+  "order": 82,
   "zh": "蓝回归景",
   "nameEn": "BlueReturnscape",
   "est": 30792.62,
@@ -1596,7 +1558,7 @@
   }
  },
  {
-  "order": 85,
+  "order": 83,
   "zh": "粉回归景",
   "nameEn": "PinkReturnscape",
   "est": 31879.42,
@@ -1615,12 +1577,31 @@
   }
  },
  {
-  "order": 86,
+  "order": 84,
+  "zh": "金之梦",
+  "nameEn": "DreamOfGold",
+  "est": 32603.95,
+  "tierDiff": 724.53,
+  "ratio": 1.023,
+  "names": {
+   "en": "Gold's Dream",
+   "zh-Hant": "金之夢",
+   "ja": "金の夢",
+   "ko": "금의 꿈",
+   "de": "Goldtraum",
+   "fr": "Rêve d'or",
+   "es": "Sueño del oro",
+   "ru": "Сон золота",
+   "pt-BR": "Sonho do Ouro"
+  }
+ },
+ {
+  "order": 85,
   "zh": "红回归景",
   "nameEn": "RedReturnscape",
   "est": 35139.82,
-  "tierDiff": 3260.4,
-  "ratio": 1.102,
+  "tierDiff": 2535.86,
+  "ratio": 1.078,
   "names": {
    "en": "Red Nostalgite",
    "zh-Hant": "紅回歸景",
@@ -1634,7 +1615,7 @@
   }
  },
  {
-  "order": 87,
+  "order": 86,
   "zh": "铝硼锆钙石",
   "nameEn": "Painite",
   "est": 35502.08,
@@ -1653,7 +1634,7 @@
   }
  },
  {
-  "order": 88,
+  "order": 87,
   "zh": "蓝硅硼钙石",
   "nameEn": "Serendibite",
   "est": 38762.48,
@@ -1669,6 +1650,25 @@
    "es": "Serendibita",
    "ru": "Серендибит",
    "pt-BR": "Serendibita"
+  }
+ },
+ {
+  "order": 88,
+  "zh": "饕餮",
+  "nameEn": "Taotie",
+  "est": 48181.4,
+  "tierDiff": 9418.92,
+  "ratio": 1.243,
+  "names": {
+   "en": "Glutton",
+   "zh-Hant": "饕餮",
+   "ja": "饕餮（とうてつ）",
+   "ko": "대식가",
+   "de": "Nimmersatt",
+   "fr": "Glouton",
+   "es": "Glotón",
+   "ru": "Обжора",
+   "pt-BR": "Glutão"
   }
  }
 ]
