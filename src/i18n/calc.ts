@@ -483,6 +483,24 @@ export function calcUI(locale: string): CalcUI {
 	return CALC_UI[locale as LocaleKey] ?? CALC_UI['zh-CN'];
 }
 
+/** 计算器底部的作者署名（2026-12-17 用户要求） */
+export const CALC_CREDIT: Record<LocaleKey, string> = {
+	'zh-CN': '工具作者 - Gatito',
+	en: 'Tool author - Gatito',
+	'zh-Hant': '工具作者 - Gatito',
+	ja: 'ツール作者 - Gatito',
+	ko: '도구 제작자 - Gatito',
+	de: 'Tool-Autor - Gatito',
+	fr: 'Auteur de l’outil - Gatito',
+	es: 'Autor de la herramienta - Gatito',
+	ru: 'Автор инструмента - Gatito',
+	'pt-BR': 'Autor da ferramenta - Gatito',
+};
+
+export function calcCredit(locale: string): string {
+	return CALC_CREDIT[locale as LocaleKey] ?? CALC_CREDIT['zh-CN'];
+}
+
 export function calcTitle(locale: string): string {
 	return calcUI(locale).title;
 }
