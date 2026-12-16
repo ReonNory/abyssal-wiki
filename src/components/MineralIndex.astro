@@ -134,6 +134,33 @@ const gradeValues = [
 			.filter((n) => n > 0),
 	),
 ].sort((a, b) => a - b);
+
+// 刻面效果筛选：只给有「刻面宝石效果」的页面（总览 + 贵晶/水晶/金刚石/刚玉）。
+// 「无法打磨」「无打磨效果」不是刻面效果；类玉宝石、废料以及没有效果的分类不加这个筛选。
+const NON_FACET_EFFECTS = new Set(['无法打磨', '无打磨效果']);
+function facetEffectsOf(effect: string): string[] {
+	if (!effect) return [];
+	return effect.split('；').filter((e) => e && !NON_FACET_EFFECTS.has(e));
+}
+const shownMinerals = category ? grouped.get(category)! : minerals;
+const effectCounts = new Map<string, number>();
+const effectLabels = new Map<string, string>();
+for (const m of shownMinerals) {
+	const parts = facetEffectsOf(m.effect);
+	if (!parts.length) continue;
+	const zhAll = m.effect.split('；');
+	const locAll = localEffect(m.effect).split('；');
+	for (const p of parts) {
+		effectCounts.set(p, (effectCounts.get(p) ?? 0) + 1);
+		const idx = zhAll.indexOf(p);
+		effectLabels.set(p, (idx >= 0 ? locAll[idx] : undefined) ?? localEffect(p));
+	}
+}
+// 常见的排在前面；并列时按中文名排，保证顺序稳定
+const effectOptions = [...effectCounts.keys()].sort(
+	(a, b) => effectCounts.get(b)! - effectCounts.get(a)! || a.localeCompare(b, 'zh-CN'),
+);
+const hasFacetEffects = effectOptions.length > 0;
 ---
 
 <StarlightPage frontmatter={{ title: pageTitle, description: ui.lead }}>
@@ -178,6 +205,14 @@ const gradeValues = [
 				<option value={c[0]}>{hv(c)}</option>
 			))}
 		</select>
+		{hasFacetEffects && (
+			<select id="mineral-effect" aria-label={ui.cols.effect}>
+				<option value="">{ui.effectAny}</option>
+				{effectOptions.map((e) => (
+					<option value={e}>{effectLabels.get(e) ?? e}</option>
+				))}
+			</select>
+		)}
 		<span id="mineral-count" class="mineral-count"></span>
 	</div>
 
@@ -216,7 +251,12 @@ const gradeValues = [
 						</tr>
 					)}
 					{grouped.get(cat)!.map((m) => (
-						<tr data-category={cat} data-grade={(m.grade.match(/\d+/) ?? [''])[0]} data-color={m.color}>
+						<tr
+							data-category={cat}
+							data-grade={(m.grade.match(/\d+/) ?? [''])[0]}
+							data-color={m.color}
+							data-effect={facetEffectsOf(m.effect).join('|')}
+						>
 							<td class="sticky-col name-cell">
 								<span class="name-main">{localName(m.name)}</span>
 								{localDesc(m.nameEn) ? (
@@ -354,6 +394,7 @@ const gradeValues = [
 		margin-block: 0;
 	}
 	.mineral-toolbar select {
+		max-width: 100%;
 		padding: 0.45rem 0.7rem;
 		border: 1px solid var(--sl-color-gray-5);
 		border-radius: 0.4rem;
@@ -516,6 +557,7 @@ const gradeValues = [
 <script>
 	const gradeSelect = document.getElementById('mineral-grade') as HTMLSelectElement | null;
 	const colorSelect = document.getElementById('mineral-color') as HTMLSelectElement | null;
+	const effectSelect = document.getElementById('mineral-effect') as HTMLSelectElement | null;
 	const select = document.getElementById('mineral-category') as HTMLSelectElement | null;
 	const countEl = document.getElementById('mineral-count');
 	const emptyEl = document.getElementById('mineral-empty');
@@ -526,13 +568,15 @@ const gradeValues = [
 		const cat = select?.value ?? '';
 		const minGrade = Number(gradeSelect?.value ?? 0);
 		const color = colorSelect?.value ?? '';
+		const effect = effectSelect?.value ?? '';
 		let visible = 0;
 		for (const row of rows) {
 			const grade = Number(row.dataset.grade ?? 0);
 			const match =
 				(!cat || row.dataset.category === cat) &&
 				(!minGrade || grade >= minGrade) &&
-				(!color || (row.dataset.color ?? '').includes(color));
+				(!color || (row.dataset.color ?? '').includes(color)) &&
+				(!effect || (row.dataset.effect ?? '').split('|').includes(effect));
 			row.hidden = !match;
 			if (match) visible++;
 		}
@@ -545,6 +589,7 @@ const gradeValues = [
 	}
 	gradeSelect?.addEventListener('change', apply);
 	colorSelect?.addEventListener('change', apply);
+	effectSelect?.addEventListener('change', apply);
 	select?.addEventListener('change', apply);
 	apply();
 </script>

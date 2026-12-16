@@ -22,6 +22,7 @@ export interface MineralsUI {
 	gradeAny: string;
 	gradeAtLeast: (n: number) => string;
 	colorAny: string;
+	effectAny: string;
 	allCategories: string;
 	shown: (n: number, total: number) => string;
 	empty: string;
@@ -66,6 +67,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: '等级：不限',
 		gradeAtLeast: (n) => `${n} 级及以上`,
 		colorAny: '颜色：全部',
+		effectAny: '刻面宝石效果：全部',
 		allCategories: '全部类别',
 		shown: (n, total) => `显示 ${n} / ${total} 种`,
 		empty: '没有匹配的矿物。',
@@ -85,6 +87,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: 'Grade: any',
 		gradeAtLeast: (n) => `Grade ${n}+`,
 		colorAny: 'Color: all',
+		effectAny: 'Facet effect: all',
 		allCategories: 'All categories',
 		shown: (n, total) => `Showing ${n} / ${total}`,
 		empty: 'No matching minerals.',
@@ -116,6 +119,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: '等級：不限',
 		gradeAtLeast: (n) => `${n} 級以上`,
 		colorAny: '顏色：全部',
+		effectAny: '刻面寶石效果：全部',
 		allCategories: '全部類別',
 		shown: (n, total) => `顯示 ${n} / ${total} 筆`,
 		empty: '沒有符合的礦物。',
@@ -147,6 +151,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: '等級：指定なし',
 		gradeAtLeast: (n) => `等級 ${n} 以上`,
 		colorAny: '色：すべて',
+		effectAny: 'ファセット効果：すべて',
 		allCategories: 'すべてのカテゴリ',
 		shown: (n, total) => `${n} / ${total} 件を表示`,
 		empty: '該当する鉱物がありません。',
@@ -178,6 +183,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: '등급: 제한 없음',
 		gradeAtLeast: (n) => `등급 ${n} 이상`,
 		colorAny: '색: 전체',
+		effectAny: '면 효과: 전체',
 		allCategories: '모든 분류',
 		shown: (n, total) => `${n} / ${total}개 표시`,
 		empty: '일치하는 광물이 없습니다.',
@@ -209,6 +215,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: 'Stufe: beliebig',
 		gradeAtLeast: (n) => `Ab Stufe ${n}`,
 		colorAny: 'Farbe: alle',
+		effectAny: 'Schliffeffekt: alle',
 		allCategories: 'Alle Kategorien',
 		shown: (n, total) => `${n} / ${total} angezeigt`,
 		empty: 'Keine passenden Minerale.',
@@ -240,6 +247,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: 'Niveau : indifférent',
 		gradeAtLeast: (n) => `Niveau ${n}+`,
 		colorAny: 'Couleur : toutes',
+		effectAny: 'Effet de taille : tous',
 		allCategories: 'Toutes les catégories',
 		shown: (n, total) => `${n} / ${total} affichés`,
 		empty: 'Aucun minéral correspondant.',
@@ -271,6 +279,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: 'Nivel: cualquiera',
 		gradeAtLeast: (n) => `Nivel ${n}+`,
 		colorAny: 'Color: todos',
+		effectAny: 'Efecto de facetado: todos',
 		allCategories: 'Todas las categorías',
 		shown: (n, total) => `Mostrando ${n} / ${total}`,
 		empty: 'Ningún mineral coincide.',
@@ -302,6 +311,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: 'Уровень: любой',
 		gradeAtLeast: (n) => `Уровень ${n}+`,
 		colorAny: 'Цвет: все',
+		effectAny: 'Эффект огранки: все',
 		allCategories: 'Все категории',
 		shown: (n, total) => `Показано ${n} / ${total}`,
 		empty: 'Подходящих минералов нет.',
@@ -333,6 +343,7 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		gradeAny: 'Nível: qualquer',
 		gradeAtLeast: (n) => `Nível ${n}+`,
 		colorAny: 'Cor: todas',
+		effectAny: 'Efeito de lapidação: todos',
 		allCategories: 'Todas as categorias',
 		shown: (n, total) => `Mostrando ${n} / ${total}`,
 		empty: 'Nenhum mineral correspondente.',
