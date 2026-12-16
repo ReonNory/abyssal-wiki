@@ -73,6 +73,21 @@ const FEE_UI: Record<string, { title: string; licCol: string; feeCol: string; re
 };
 // 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）；取值用 FEE_UI[locale]，见下方 feeUi
 
+// 档案编号（2026-12-16）：来自 OreMerchant_<商人> / ItemMerchant 主资产里的编号串，
+// 已与 BWiki 对照逐项核对（18 位商人）。
+const ARCHIVE_LABEL: Record<string, string> = {
+	'zh-CN': '档案编号',
+	en: 'Archive No.',
+	'zh-Hant': '檔案編號',
+	ja: 'ファイル番号',
+	ko: '기록 번호',
+	de: 'Aktennummer',
+	fr: 'N° de dossier',
+	es: 'N.º de archivo',
+	ru: '№ дела',
+	'pt-BR': 'Nº do arquivo',
+};
+
 // 放贷人页面的贷款表文案（2026-12-15 新增：用户提供铜 / 银 / 金执照借款档位截图）
 const LOAN_UI: Record<string, { title: string; licCol: string; amountCol: string; rateCol: string; termCol: string; days: (n: number) => string; note: string }> = {
 	'zh-CN': { title: '贷款', licCol: '执照', amountCol: '可借金额', rateCol: '利率', termCol: '结清期限', days: (n) => `${n} 天`, note: '目前记录了铜、银、金执照档位；其余待补。' },
@@ -556,6 +571,11 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 				{info.group ? <span class="group">{ui.groups[info.group] ?? info.group}</span> : null}
 				{oreInfo ? <span class="stat">{ui.summary(totalOres, tiers.length)}</span> : null}
 				{supplyTotal ? <span class="stat">{supplyTitle} {supplyTotal}</span> : null}
+				{info.no ? (
+					<span class="stat archive-no">
+						{ARCHIVE_LABEL[locale] ?? ARCHIVE_LABEL['zh-CN']} <code>{info.no}</code>
+					</span>
+				) : null}
 			</p>
 
 			{info.descZh ? (
@@ -825,6 +845,13 @@ const supplyTotal = supplyGroups.reduce((n, g) => n + g.items.length, 0);
 		color: var(--sl-color-accent-high);
 	}
 	.stat { color: var(--sl-color-gray-2); }
+	.archive-no code {
+		background: transparent;
+		padding: 0;
+		margin-inline-start: 0.15rem;
+		font-size: 0.95em;
+		color: var(--sl-color-gray-2);
+	}
 	.desc {
 		margin-block: 0 1.5rem;
 		font-size: var(--sl-text-sm);

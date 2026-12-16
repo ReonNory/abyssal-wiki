@@ -6,6 +6,7 @@ import valueMap from '../data/minerals-values.json';
 import { mineralsUI, type LocaleKey } from '../i18n/minerals';
 import { MINERAL_CATEGORIES } from '../data/mineral-categories.js';
 import { spritePos } from '../utils/sprite.js';
+import mineralDescriptions from '../data/mineral-descriptions.json';
 
 interface Props {
 	locale: LocaleKey;
@@ -58,6 +59,15 @@ for (const r of i18n.minerals as any[]) nameByZh.set(r.zh, r.names);
 function localName(zh: string): string {
 	if (locale === 'zh-CN') return zh;
 	return nameByZh.get(zh)?.[locale] ?? zh;
+}
+
+// 矿物描述（2026-12-16）：来自 DT_MineralMaterial 的 FText（scripts/build-mineral-descriptions.py 生成）
+const descByEn = mineralDescriptions as Record<string, Record<string, string>>;
+function localDesc(en: string): string {
+	const d = descByEn[en];
+	if (!d) return '';
+	if (locale === 'zh-CN') return d.zh ?? '';
+	return d[locale] || d.zh || '';
 }
 
 function localEffect(zh: string): string {
@@ -206,7 +216,12 @@ const gradeValues = [
 					)}
 					{grouped.get(cat)!.map((m) => (
 						<tr data-category={cat} data-grade={(m.grade.match(/\d+/) ?? [''])[0]} data-color={m.color}>
-							<td class="sticky-col name-cell">{localName(m.name)}</td>
+							<td class="sticky-col name-cell">
+								<span class="name-main">{localName(m.name)}</span>
+								{localDesc(m.nameEn) ? (
+									<span class="mineral-desc">{localDesc(m.nameEn)}</span>
+								) : null}
+							</td>
 							<td class="center">{m.grade.replace(/\s*级$/, '')}</td>
 							<td class="center num">{m.hardness}</td>
 							<td class="center num">{m.toughness}</td>
@@ -417,6 +432,25 @@ const gradeValues = [
 	.name-cell {
 		font-weight: 600;
 		white-space: nowrap;
+	}
+	/* 2026-12-16：矿名下面加描述（来自游戏 FText，10 语言）。
+	   描述比名字长，给限宽自动换行；名字保持不折行。 */
+	.name-cell {
+		white-space: normal;
+		max-width: 15rem;
+		min-width: 10rem;
+	}
+	.name-main {
+		white-space: nowrap;
+	}
+	.mineral-desc {
+		display: block;
+		margin-top: 0.2rem;
+		font-size: 0.72rem;
+		font-weight: 400;
+		line-height: 1.5;
+		color: var(--sl-color-gray-3);
+		white-space: normal;
 	}
 	.center { text-align: center; width: 1%; }
 	.num { font-variant-numeric: tabular-nums; white-space: nowrap; width: 1%; }

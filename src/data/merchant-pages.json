@@ -4,21 +4,24 @@
   "group": "原矿商人",
   "ore": true,
   "descZh": "在众多宝石级矿物中，水晶的价格相对亲民，不过珍稀的巨型晶洞依然能够售出不菲的价格。",
-  "descs": {}
+  "descs": {},
+  "no": "M3-15-071-3"
  },
  "矿工代表": {
   "slug": "miners-delegate",
   "group": "原矿商人",
   "ore": true,
   "descZh": "下城区的居民普遍贫困，而矿工则是其中最为困苦的一类。正因如此，那些稍具行动力的人往往会设法绕过层层中间商，寻求直接交易。",
-  "descs": {}
+  "descs": {},
+  "no": "L4-33-201-1"
  },
  "集市商人": {
   "slug": "terracotta-trader",
   "group": "原矿商人",
   "ore": true,
   "descZh": "这名商人常在红陶集市出没，偶尔也会把那里的滞销矿物带到这里。",
-  "descs": {}
+  "descs": {},
+  "no": "L2-09-083-3"
  },
  "内贼": {
   "slug": "inside-man",
@@ -35,7 +38,8 @@
    "es": "Empleado de Kelvin & Sons Petroquímica. Compra estas menas a bajo precio a los mineros que trabajan bajo el control de la empresa y luego te las revende. El negocio más natural del mundo.\nEstas menas no se han identificado. Podrían no valer nada, aunque también podrían esconder gemas raras.",
    "ru": "Сотрудник компании «Кельвин и сын — Петрохимия» дёшево скупает эту руду у шахтёров компании и перепродаёт её вам. Самая обычная сделка.\nРуду ещё не проверяли. Она может ничего не стоить, а может скрывать редкие самоцветы.",
    "pt-BR": "Um funcionário da Petroquímica Kelvin & Filho compra minério barato dos mineiros da companhia e o revende a você. Um negócio perfeitamente natural.\nOs minérios não foram avaliados e podem não valer nada. Mas também podem esconder gemas raras."
-  }
+  },
+  "no": "D2-17-148-5"
  },
  "考古学者": {
   "slug": "archaeologist",
@@ -52,70 +56,80 @@
    "es": "Con la licencia de cuarzo puedes comprarle al arqueólogo mineral con cristales pequeños. Si encuentras mineral extraído de una antigua concesión, también vale la pena examinarlo.",
    "ru": "С кварцевой лицензией вы можете покупать у археолога руду с мелкими кристаллами. Если попадётся руда со старого горного отвода, её тоже стоит осмотреть.",
    "pt-BR": "Com a Licença de Cristal, você pode comprar do arqueólogo minério com pequenos cristais. Se encontrar minério extraído de uma antiga concessão de mineração, também vale a pena dar uma olhada."
-  }
+  },
+  "no": "M5-21-105-2"
  },
  "玉石商人": {
   "slug": "jademonger",
   "group": "原矿商人",
   "ore": true,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "M3-15-072-4"
  },
  "通气管样本中间人": {
   "slug": "snorkel-sample-broker",
   "group": "原矿商人",
   "ore": true,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "U2-14-063-4"
  },
  "宝石饲育者": {
   "slug": "gem-breeder",
   "group": "原矿商人",
   "ore": true,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "L4-29-187-2"
  },
  "矿权继承人": {
   "slug": "mining-rights-heiress",
   "group": "原矿商人",
   "ore": true,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "U1-06-028-1"
  },
  "信鼠训练师": {
   "slug": "courier-rat-trainer",
   "group": "原矿商人",
   "ore": true,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "U2-19-095-2"
  },
  "清垢工": {
   "slug": "pipe-descaler",
   "group": "原矿商人",
   "ore": true,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "L3-27-164-3"
  },
  "特许供货代表": {
   "slug": "licensed-supply-agent",
   "group": "原矿商人",
   "ore": true,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "M1-03-040-0"
  },
  "侵入体清除工头": {
   "slug": "intrusion-removal-foreman",
   "group": "原矿商人",
   "ore": true,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "L1-16-112-5"
  },
  "俱乐部供货人": {
   "slug": "club-supplier",
   "group": "原矿商人",
   "ore": true,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "M1-12-054-6"
  },
  "梅森，工具商": {
   "slug": "mason-ironmonger",
@@ -132,14 +146,16 @@
    "es": "Un comerciante de herramientas que vive cerca de las dos comunidades",
    "ru": "Торговец инструментами, живущий рядом с двумя общинами",
    "pt-BR": "Um comerciante de ferramentas que mora perto dos dois bairros"
-  }
+  },
+  "no": "M2-11-031-1"
  },
  "“茶商”卡玛拉·萨赫尼": {
   "slug": "tea-merchant",
   "group": "杂货商",
   "ore": false,
   "descZh": "",
-  "descs": {}
+  "descs": {},
+  "no": "M3-05-026-2"
  },
  "卖书的放贷人": {
   "slug": "book-selling-moneylender",
@@ -156,7 +172,8 @@
    "es": "Prestamista cada vez más activo durante la epidemia de fiebre amnésica. Suele presentarse como librero.",
    "ru": "Ростовщик, ставший особенно активным во время эпидемии амнезической лихорадки, обычно появляется под видом продавца книг.",
    "pt-BR": "Um credor cujos negócios cresceram durante a epidemia da Febre do Esquecimento. No dia a dia, costuma aparecer como livreiro."
-  }
+  },
+  "no": "M1-07-088-8"
  },
  "收藏家": {
   "slug": "collector",
@@ -318,7 +335,8 @@
    "es": "Comerciante de minerales. Se desconoce su procedencia.",
    "ru": "Торговец рудой, о происхождении которого ничего не известно.",
    "pt-BR": "Um comerciante de minério de origem desconhecida."
-  }
+  },
+  "no": "D4-00-307-0"
  },
  "珠宝协会外勤员": {
   "slug": "association-officer",
