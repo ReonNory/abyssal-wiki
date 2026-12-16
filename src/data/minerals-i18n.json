@@ -244,16 +244,16 @@
    "ru": "Деньги за выполнение поручения",
    "pt-BR": "Dinheiro por Concluir Encomendas"
   },
-  "宝石切割出界或失误时的分数": {
-   "en": "",
-   "zh-Hant": "",
-   "ja": "",
-   "ko": "",
-   "de": "",
-   "fr": "",
-   "es": "",
-   "ru": "",
-   "pt-BR": ""
+  "完美区间占比；刻面完成加分": {
+   "en": "Perfect Zone Share；Facet Completion Score Bonus",
+   "zh-Hant": "完美區間占比；刻面完成加分",
+   "ja": "パーフェクト判定範囲の割合；カット完了ボーナス",
+   "ko": "완벽 구간 비율；패싯 완성 보너스 점수",
+   "de": "Anteil des perfekten Bereichs；Bonus für abgeschlossene Facettierung",
+   "fr": "Proportion de la zone parfaite；Bonus de fin de facettage",
+   "es": "Proporción de la zona perfecta；Bonificación por completar el facetado",
+   "ru": "Доля зоны идеального попадания；Бонус за завершение огранки",
+   "pt-BR": "Proporção da Zona Perfeita；Bônus de Pontuação por Faceta Concluída"
   },
   "工具类购买价格": {
    "en": "Tool Purchase Price",
@@ -331,6 +331,17 @@
    "es": "Cantidad de material obtenido al recoger fragmentos de metal precioso",
    "ru": "Количество получаемых материалов при сборе фрагментов драгоценных металлов",
    "pt-BR": "Materiais obtidos ao coletar fragmentos de metais preciosos"
+  },
+  "无打磨效果": {
+   "en": "No polish effect",
+   "zh-Hant": "無打磨效果",
+   "ja": "研磨効果なし",
+   "ko": "연마 효과 없음",
+   "de": "Kein Poliereffekt",
+   "fr": "Aucun effet de polissage",
+   "es": "Sin efecto de pulido",
+   "ru": "Без эффекта полировки",
+   "pt-BR": "Sem efeito de polimento"
   },
   "无法打磨": {
    "en": "Cannot be polished",

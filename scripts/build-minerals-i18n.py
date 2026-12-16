@@ -62,6 +62,18 @@ MANUAL = {
         "ru": "Не полируется",
         "pt-BR": "Não pode ser polido",
     },
+    # 2026-12-16：7 种玻璃块的刻面效果（朋友工具里的写法；locres 里没有这个词，自译）
+    "无打磨效果": {
+        "en": "No polish effect",
+        "zh-Hant": "無打磨效果",
+        "ja": "研磨効果なし",
+        "ko": "연마 효과 없음",
+        "de": "Kein Poliereffekt",
+        "fr": "Aucun effet de polissage",
+        "es": "Sin efecto de pulido",
+        "ru": "Без эффекта полировки",
+        "pt-BR": "Sem efeito de polimento",
+    },
 }
 
 

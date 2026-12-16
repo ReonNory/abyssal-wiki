@@ -926,7 +926,7 @@
   "toughness": "1",
   "unitPrice": "29",
   "color": "蓝色",
-  "effect": "宝石切割出界或失误时的分数",
+  "effect": "完美区间占比；刻面完成加分",
   "sources": {
    "祖母绿执照": [
     "神秘商人|祖母绿执照"
@@ -1788,7 +1788,7 @@
   "grade": "7 级",
   "hardness": "5",
   "toughness": "1",
-  "unitPrice": "1.7",
+  "unitPrice": "90",
   "color": "黄色",
   "effect": "",
   "sources": {},
@@ -1892,7 +1892,7 @@
   "grade": "9 级",
   "hardness": "5",
   "toughness": "1",
-  "unitPrice": "14",
+  "unitPrice": "133",
   "color": "红色",
   "effect": "",
   "sources": {},
@@ -4834,7 +4834,7 @@
   "toughness": "1",
   "unitPrice": "",
   "color": "绿色",
-  "effect": "",
+  "effect": "无打磨效果",
   "sources": {
    "银执照": [
     "玉石商人|银执照"
@@ -4882,7 +4882,7 @@
   "toughness": "1",
   "unitPrice": "",
   "color": "浅橙色",
-  "effect": "",
+  "effect": "无打磨效果",
   "sources": {
    "金执照": [
     "玉石商人|金执照"
@@ -4911,7 +4911,7 @@
   "toughness": "1",
   "unitPrice": "",
   "color": "淡紫色",
-  "effect": "",
+  "effect": "无打磨效果",
   "sources": {
    "金执照": [
     "玉石商人|金执照",
@@ -4935,7 +4935,7 @@
   "toughness": "1",
   "unitPrice": "",
   "color": "红色",
-  "effect": "",
+  "effect": "无打磨效果",
   "sources": {
    "金执照": [
     "内贼|金执照"
@@ -4975,7 +4975,7 @@
   "toughness": "1",
   "unitPrice": "",
   "color": "蓝色",
-  "effect": "",
+  "effect": "无打磨效果",
   "sources": {
    "银执照": [
     "玉石商人|银执照"
@@ -5017,7 +5017,7 @@
   "toughness": "1",
   "unitPrice": "",
   "color": "浅橙黄色",
-  "effect": "",
+  "effect": "无打磨效果",
   "sources": {
    "金执照": [
     "内贼|金执照"
@@ -5049,7 +5049,7 @@
   "toughness": "1",
   "unitPrice": "",
   "color": "白色",
-  "effect": "",
+  "effect": "无打磨效果",
   "sources": {
    "祖母绿执照": [
     "玉石商人|祖母绿执照",
