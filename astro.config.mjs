@@ -176,6 +176,8 @@ export default defineConfig({
 			// Starlight 的 social 配置只认内置图标名、没有 steam，所以那套配置不用了。
 			// 覆盖页脚：加一行「数据对应游戏版本」标注（见 src/components/Footer.astro）
 			components: {
+				// 覆盖 Header：搜索框右边加算盘入口 → /calc/（2026-12-17）
+				Header: './src/components/Header.astro',
 				// 覆盖 Head：按当前路由注入「按页字体分片」的 @font-face（2026-12-15）
 				Head: './src/components/Head.astro',
 				Footer: './src/components/Footer.astro',
