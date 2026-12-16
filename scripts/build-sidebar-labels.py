@@ -72,6 +72,8 @@ UI_LABELS = {
              'fr': 'Outils', 'es': 'Herramientas', 'ru': 'Инструменты', 'pt-BR': 'Ferramentas'},
     '剧情与文本': {'en': 'Story & Texts', 'ja': 'ストーリーとテキスト', 'ko': '스토리와 텍스트', 'de': 'Geschichte & Texte',
                    'fr': 'Histoire et textes', 'es': 'Historia y textos', 'ru': 'Сюжет и тексты', 'pt-BR': 'História e Textos'},
+    '常见问题': {'en': 'FAQ', 'ja': 'よくある質問', 'ko': '자주 묻는 질문', 'de': 'Häufige Fragen',
+                 'fr': 'Questions fréquentes', 'es': 'Preguntas frecuentes', 'ru': 'Частые вопросы', 'pt-BR': 'Perguntas frequentes'},
 }
 
 # 从 astro.config.mjs 里抓所有字面量 label

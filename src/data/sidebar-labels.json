@@ -259,6 +259,17 @@
   "ru": "Инструменты",
   "zh-Hant": "工具"
  },
+ "常见问题": {
+  "de": "Häufige Fragen",
+  "en": "FAQ",
+  "es": "Preguntas frecuentes",
+  "fr": "Questions fréquentes",
+  "ja": "よくある質問",
+  "ko": "자주 묻는 질문",
+  "pt-BR": "Perguntas frequentes",
+  "ru": "Частые вопросы",
+  "zh-Hant": "常見問題"
+ },
  "废料": {
   "de": "Altmaterial",
   "en": "Scrap",

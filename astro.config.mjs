@@ -297,6 +297,11 @@ export default defineConfig({
 							translations: { en: 'Miscellany' },
 							link: '/lapidary/lore',
 						},
+						{
+							label: '常见问题',
+							translations: { en: 'FAQ' },
+							link: '/lapidary/faq',
+						},
 					],
 				},
 				{ label: '工具', link: '/tools' },
