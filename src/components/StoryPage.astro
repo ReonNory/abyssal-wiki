@@ -107,16 +107,18 @@ const books = (story as any).books as any[];
 		</nav>
 
 		{books.map((b, i) => (
-			<article class="story-book" id={`book-${i + 1}`}>
-				<h2>
-					<span class="book-no">{String(i + 1).padStart(2, '0')}</span>
-					<span class="book-title">{pick(b.name)}</span>
-				</h2>
-				{pick(b.desc) ? <p class="book-desc">{pick(b.desc)}</p> : null}
+			<details class="story-book" id={`book-${i + 1}`}>
+				<summary class="book-summary">
+					<span class="book-heading">
+						<span class="book-no">{String(i + 1).padStart(2, '0')}</span>
+						<span class="book-title">{pick(b.name)}</span>
+					</span>
+					{pick(b.desc) ? <span class="book-desc">{pick(b.desc)}</span> : null}
+				</summary>
 				<div class="book-body">
 					{pickBody(b.body).map((p) => <p>{p}</p>)}
 				</div>
-			</article>
+			</details>
 		))}
 	</div>
 </StarlightPage>
@@ -174,14 +176,55 @@ const books = (story as any).books as any[];
 	.story-book:last-child {
 		border-bottom: 0;
 	}
-	.story-book h2 {
+	.book-summary {
+		position: relative;
+		display: block;
+		margin-inline-start: 0;
+		padding-inline-start: 0;
+		padding-inline-end: 1.75rem;
+		cursor: pointer;
+		list-style: none;
+	}
+	.book-summary::-webkit-details-marker {
+		display: none;
+	}
+	.book-summary::marker {
+		content: '';
+	}
+	/* Starlight 的 .sl-markdown-content details > summary 自带一个 ::before 箭头，藏掉，只留右侧的 */
+	.book-summary::before {
+		display: none !important;
+		content: none !important;
+	}
+	.story-book[open] > .book-summary {
+		margin-bottom: 0;
+	}
+	.book-heading {
 		display: flex;
 		align-items: baseline;
 		gap: 0.6rem;
-		margin: 0 0 0.45rem;
 		font-size: 1.35rem;
+		font-weight: 600;
 		line-height: 1.3;
 		color: var(--sl-color-white);
+	}
+	.book-summary:hover .book-heading {
+		color: var(--sl-color-text-accent);
+	}
+	.book-summary::after {
+		content: '';
+		position: absolute;
+		inset-inline-end: 0.35rem;
+		top: 0.55rem;
+		width: 0.5rem;
+		height: 0.5rem;
+		border-inline-end: 2px solid var(--sl-color-gray-3);
+		border-block-end: 2px solid var(--sl-color-gray-3);
+		transform: rotate(45deg);
+		transition: transform 0.2s ease;
+	}
+	.story-book[open] .book-summary::after {
+		transform: rotate(225deg);
 	}
 	.book-no {
 		font-size: 0.72rem;
@@ -191,10 +234,14 @@ const books = (story as any).books as any[];
 		letter-spacing: 0.08em;
 	}
 	.book-desc {
-		margin: 0 0 1rem;
+		display: block;
+		margin-top: 0.35rem;
 		font-size: var(--sl-text-sm);
 		line-height: 1.75;
 		color: var(--sl-color-gray-3);
+	}
+	.book-body {
+		margin-top: 1rem;
 	}
 	.book-body p {
 		margin: 0 0 0.85rem;
@@ -219,3 +266,26 @@ const books = (story as any).books as any[];
 		--sl-content-width: 58rem;
 	}
 </style>
+
+<script>
+	// 从书商页的「详细内容」链接或目录跳到 #book-N 时，自动展开那本书
+	const openStoryTarget = () => {
+		const id = decodeURIComponent(location.hash.slice(1));
+		if (!id) return;
+		const el = document.getElementById(id);
+		if (el instanceof HTMLDetailsElement) el.open = true;
+	};
+	openStoryTarget();
+	window.addEventListener('hashchange', openStoryTarget);
+
+	// 目录里点已经处于当前 hash 的书（比如收起后再点同一本）时 hashchange 不会触发
+	document.addEventListener('click', (e) => {
+		if (!(e.target instanceof Element)) return;
+		const a = e.target.closest('.story-toc a');
+		if (!a) return;
+		const href = a.getAttribute('href') || '';
+		if (!href.startsWith('#')) return;
+		const el = document.getElementById(href.slice(1));
+		if (el instanceof HTMLDetailsElement) el.open = true;
+	});
+</script>
