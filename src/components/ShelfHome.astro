@@ -258,6 +258,16 @@ const books = SHAPES.map((s) => {
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 
+// 画作 srcset：有 400w / 800w 变体就加进去，原图作为最大档
+function paintingSrcset(stem: string, width: number): string {
+	const entries: string[] = [];
+	for (const w of [400, 800]) {
+		if (width > w) entries.push(`${BASE}/paintings/${stem}-${w}.webp ${w}w`);
+	}
+	entries.push(`${BASE}/paintings/${stem}.webp ${width}w`);
+	return entries.join(', ');
+}
+
 // ── 觉知条（2026-12-13 深夜，用户要求）──
 // 左下角的「眼睛 + 分段条」，点一下切换到高觉知状态：条变红（满一格）、
 // 墙上四幅画换成游戏里的扭曲版（_HighAwareness）。
@@ -283,11 +293,13 @@ const awarenessLabel = AWARENESS[locale] ?? AWARENESS['zh-CN'];
 // 四张的资产、提取脚本、坐标、压暗参数全部保留，改回 true 就恢复原样。
 const SHOW_WALL_PAINTINGS = true;
 
+// 2026-12-17：画作加了 400w / 800w 响应式变体（scripts/make-painting-variants.py），
+// 页面用 srcset + sizes 挑图；w/h 是正常版固有尺寸，tw 是扭曲版宽度（两版长宽比不一定一样）。
 const PAINTINGS = [
-	{ slug: 'cats', title: '猫', cls: 'wp-cats' },
-	{ slug: 'stars', title: '赤道带星空的想象', cls: 'wp-stars' },
-	{ slug: 'train', title: '中城区环线', cls: 'wp-train' },
-	{ slug: 'citymap', title: '法顿霍姆', cls: 'wp-citymap' },
+	{ slug: 'cats', title: '猫', cls: 'wp-cats', w: 781, h: 1400, tw: 781, sizes: '13vw' },
+	{ slug: 'stars', title: '赤道带星空的想象', cls: 'wp-stars', w: 488, h: 370, tw: 1400, sizes: '12.7vw' },
+	{ slug: 'train', title: '中城区环线', cls: 'wp-train', w: 1328, h: 800, tw: 1328, sizes: '12.45vw' },
+	{ slug: 'citymap', title: '法顿霍姆', cls: 'wp-citymap', w: 1400, h: 788, tw: 1400, sizes: '26vw' },
 ];
 ---
 
@@ -299,12 +311,18 @@ const PAINTINGS = [
 					<img
 						class="painting painting-normal"
 						src={`${BASE}/paintings/${p.slug}.webp`}
+						srcset={paintingSrcset(p.slug, p.w)}
+						sizes={p.sizes}
+						width={p.w}
+						height={p.h}
 						alt=""
 						loading="lazy"
 						decoding="async" />
 					<img
 						class="painting painting-twisted"
 						data-src={`${BASE}/paintings/${p.slug}-twisted.webp`}
+						data-srcset={paintingSrcset(`${p.slug}-twisted`, p.tw)}
+						sizes={p.sizes}
 						alt=""
 						decoding="async" />
 				</figure>
@@ -815,7 +833,9 @@ const PAINTINGS = [
 				shelfRoot
 					.querySelectorAll<HTMLImageElement>('img.painting-twisted[data-src]')
 					.forEach((img) => {
+						img.srcset = img.dataset.srcset ?? '';
 						img.src = img.dataset.src ?? '';
+						img.removeAttribute('data-srcset');
 						img.removeAttribute('data-src');
 					});
 			}

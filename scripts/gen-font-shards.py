@@ -16,7 +16,12 @@
    - 字符来源：该页 HTML 原文里出现的汉字/假名（含属性、内联脚本）
      + dist 下所有 JS 里的 CJK 字符（搜索弹窗等 JS 动态生成的文字）
      - 减去 nav 的 11 个字（它们由 Nav 分片负责）
-   - 页面路由 -> 字体 id / unicode-range 写到 src/data/page-fonts.json，
+   - 2026-12-17 起 Bold 单独收字：collect-bold-chars.py 用 Playwright 打开每页，
+     收集 computed font-weight >= 600 的文本节点汉字（再并上 JS 汉字 - nav），
+     写 .tools/fonts/pages-bold/<id>.txt；本脚本读到后把 boldRange 单独写进
+     page-fonts.json（没有该文件时 Bold 退回整页 range）。build-fonts.ps1 的顺序是
+     gen → collect-bold-chars → gen → 子集化（Bold 用 pages-bold/<id>.txt）。
+   - 页面路由 -> 字体 id / unicode-range / boldRange 写到 src/data/page-fonts.json，
      Head 组件（src/components/Head.astro）按当前页面注入对应的 @font-face。
 
 保留 .tools/fonts/chars-han.txt（全站并集）：构建分片作为 dev / 未命中页面时的兜底。
@@ -34,6 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 OUT = ROOT / ".tools" / "fonts"
 PAGES_OUT = OUT / "pages"
+BOLD_OUT = OUT / "pages-bold"
 MAP_OUT = ROOT / "src" / "data" / "page-fonts.json"
 MANIFEST_OUT = OUT / "pages-manifest.json"
 LANG_DIRS = ["en", "zh-Hant", "ja", "ko", "de", "fr", "es", "ru", "pt-BR"]
@@ -197,15 +203,31 @@ def main():
             print(f"警告：页面字体 id 冲突 {pg['id']}（{pg['route']}）")
         seen_ids.add(pg["id"])
         (PAGES_OUT / f"{pg['id']}.txt").write_text(pg["chars"], encoding="utf-8")
-        page_map[pg["route"]] = {"id": pg["id"], "range": pg["range"]}
-        manifest.append({
+        entry = {"id": pg["id"], "range": pg["range"]}
+        bold_count = None
+        bold_file = BOLD_OUT / f"{pg['id']}.txt"
+        if bold_file.exists():
+            bold_chars = bold_file.read_text(encoding="utf-8").strip()
+            # 必须是非空且是整页字符集的子集；否则退回整页 range（宁可不省，不缺字）
+            if bold_chars and set(bold_chars) <= set(pg["chars"]):
+                entry["boldRange"] = unicode_range(set(bold_chars))
+                bold_count = len(bold_chars)
+        page_map[pg["route"]] = entry
+        row = {
             "id": pg["id"],
             "route": pg["route"],
             "lang": pg["lang"],
             "chars_count": len(pg["chars"]),
-        })
+        }
+        if bold_count is not None:
+            row["bold_chars_count"] = bold_count
+        manifest.append(row)
     MAP_OUT.write_text(json.dumps(page_map, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     MANIFEST_OUT.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # 注：Bold 的按页字符集由 collect-bold-chars.py 写在 pages-bold/<id>.txt。
+    # 本脚本第二次跑（build-fonts.ps1 里 gen → collect → gen）时，会把每页的 Bold 字符集
+    # 写进 page-fonts.json 的 boldRange；Bold 字符集不存在或不是整页字符集子集时，
+    # Head.astro 退回和 Regular 相同的整页 range（只是不省体积，不会缺字）。
     print(f"\n按页分片：{len(pages)} 页 -> {PAGES_OUT}")
     print(f"页面路由映射 -> {MAP_OUT}")
     if pages:

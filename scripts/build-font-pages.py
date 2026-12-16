@@ -6,6 +6,9 @@
     public/fonts/pages/<id>-Regular.woff2
     public/fonts/pages/<id>-Bold.woff2
 
+2026-12-17 起：Bold 优先用 .tools/fonts/pages-bold/<id>.txt（collect-bold-chars.py
+收集的“实际粗体字符集”），没有或不是整页字符集子集时退回 pages/<id>.txt。
+
 子集化参数与 build-fonts.ps1 的固定分片保持一致：
 --layout-features=* --name-IDs=* --no-hinting --flavor=woff2
 并行跑 fontTools.subset（每个任务一个子进程），约 1~2 分钟（12 核）。
@@ -24,6 +27,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / ".tools" / "fonts"
 PAGE_CHARS = FONT_DIR / "pages"
+BOLD_CHARS = FONT_DIR / "pages-bold"
 OUT_DIR = ROOT / "public" / "fonts" / "pages"
 MANIFEST = FONT_DIR / "pages-manifest.json"
 CACHE = FONT_DIR / "pages-build-cache.json"
@@ -72,15 +76,24 @@ def main():
     src_stamp = {k: f"{src.stat().st_mtime_ns}" for k, src in SOURCES.items()}
     for pg in manifest:
         fid = pg["id"]
-        txt = PAGE_CHARS / f"{fid}.txt"
-        if not txt.exists():
-            print(f"缺少字符集 {txt}")
+        reg_txt = PAGE_CHARS / f"{fid}.txt"
+        if not reg_txt.exists():
+            print(f"缺少字符集 {reg_txt}")
             return 1
-        txt_chars = txt.read_text(encoding="utf-8")
-        txt_hash = hashlib.sha256(txt_chars.encode("utf-8")).hexdigest()
+        reg_chars = reg_txt.read_text(encoding="utf-8")
+        bold_txt = BOLD_CHARS / f"{fid}.txt"
+        bold_chars = None
+        if bold_txt.exists():
+            b = bold_txt.read_text(encoding="utf-8").strip()
+            if b and set(b) <= set(reg_chars):
+                bold_chars = b
         for weight, src in SOURCES.items():
+            use_bold = weight == "Bold" and bold_chars is not None
+            txt = bold_txt if use_bold else reg_txt
+            txt_chars = bold_chars if use_bold else reg_chars
             dst = OUT_DIR / f"{fid}-{weight}.woff2"
             key = f"{fid}-{weight}"
+            txt_hash = hashlib.sha256(txt_chars.encode("utf-8")).hexdigest()
             stamp = f"{txt_hash}:{src_stamp[weight]}"
             if dst.exists() and cache.get(key) == stamp:
                 skipped += 1

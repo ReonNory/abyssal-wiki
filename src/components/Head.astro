@@ -19,7 +19,7 @@ let route = noBase || '/';
 if (!route.startsWith('/')) route = '/' + route;
 if (!route.endsWith('/') && !route.endsWith('.html')) route += '/';
 
-const entry = (pageFonts as Record<string, { id: string; range: string }>)[route];
+const entry = (pageFonts as Record<string, { id: string; range: string; boldRange?: string }>)[route];
 
 // ── 语言自动跳转（2026-12-15）─────────────────────────────────────────────
 // 根路径 `/`（线上 `/abyssal-wiki/`）的 index.html 里才注入跳转脚本（isRoot）；
@@ -121,7 +121,8 @@ let fontPreload = '';
 if (entry) {
 	fontCss = [
 		face(`pages/${entry.id}-Regular.woff2`, 400, entry.range),
-		face(`pages/${entry.id}-Bold.woff2`, 700, entry.range),
+		// 2026-12-17：Bold 单独收字（collect-bold-chars.py）；没有 boldRange 时退回整页字符集
+		face(`pages/${entry.id}-Bold.woff2`, 700, entry.boldRange ?? entry.range),
 	].join('\n');
 	fontPreload = `${BASE}/fonts/pages/${entry.id}-Regular.woff2`;
 } else if (HAN_LOCALES.has(locale)) {

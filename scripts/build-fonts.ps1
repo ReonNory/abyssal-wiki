@@ -5,7 +5,8 @@
 #
 # 流程（字符集从 dist 的真实页面文字收集）：
 #   1. 先构建一次（dist 是字符来源）
-#   2. 跑本脚本：python scripts/gen-font-shards.py 生成 5 份字符集 → fontTools 子集化
+#   2. 跑本脚本：gen-font-shards → collect-bold-chars（Playwright 扫每页粗体用字）→ gen-font-shards →
+#      fontTools 子集化（Bold 用 pages-bold/<id>.txt，Regular 用 pages/<id>.txt）
 #   3. 再构建一次使新字体生效
 #
 # 用法：
@@ -29,6 +30,12 @@ if ($LASTEXITCODE -ne 0) { throw '缺少依赖，请先执行: python -m pip ins
 # 1) 从 dist 生成分片字符集
 & $py (Join-Path $root 'scripts\gen-font-shards.py')
 if ($LASTEXITCODE -ne 0) { throw '生成分片字符集失败（dist 是否存在？）' }
+
+# 1b) 2026-12-17：按页收集 Bold 实际用字（Playwright + 本机 Chrome），再生成一次分片表写入 boldRange
+& $py (Join-Path $root 'scripts\collect-bold-chars.py')
+if ($LASTEXITCODE -ne 0) { throw '收集 Bold 字符集失败（需要 Playwright + 本机 Chrome）' }
+& $py (Join-Path $root 'scripts\gen-font-shards.py')
+if ($LASTEXITCODE -ne 0) { throw '生成分片字符集（boldRange）失败' }
 
 New-Item -ItemType Directory -Path $outDir -Force | Out-Null
 
