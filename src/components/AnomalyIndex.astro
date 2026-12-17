@@ -10,71 +10,75 @@ const UI: Record<string, {
 	title: string;
 	lede: string;
 	note: string;
-	codexPrefix: string;
 }> = {
 	'zh-CN': {
 		title: '矿石异象',
 		lede: '矿石表面有时会长出或附着一些不属于矿物本身的东西。它们会影响矿石的品质，或需要先用工具处理掉。',
-		codexPrefix: '图鉴 #',
 		note: '图鉴「矿石异象」共 7 项，依次为：眼、心脏、放电赘生物、矿石杜鹃、矿石伞菌、地下河藤壶、封印桩。',
 	},
 	en: {
 		title: 'Ore anomalies',
 		lede: 'Ore surfaces sometimes grow or attract things that are not part of the mineral itself. They affect quality, or have to be cleared with tools first.',
-		codexPrefix: 'Codex #',
 		note: 'The in-game codex lists seven ore anomalies: Eye, Heart, Discharging Excrescence, Ore Azalea, Ore Agaric, Underriver Barnacle, Seal Stake.',
 	},
 	'zh-Hant': {
 		title: '礦石異象',
 		lede: '礦石表面有時會長出或附著一些不屬於礦物本身的東西。它們會影響礦石品質，或需要先用工具處理掉。',
-		codexPrefix: '圖鑑 #',
 		note: '圖鑑「礦石異象」共 7 項，依次為：眼、心臟、放電贅生物、礦石杜鵑、礦石傘菌、地下河藤壺、封印樁。',
 	},
 	ja: {
 		title: '鉱石の異象',
 		lede: '鉱石の表面には、鉱物そのものではないものが生えたり付着したりすることがあります。品質に影響するか、道具で先に処理する必要があります。',
-		codexPrefix: '図鑑 #',
 		note: '図鑑の「鉱石の異象」は全 7 項目で、順に 目、心臓、放電増殖物、鉱石ツツジ、鉱石キノコ、地下河フジツボ、封印の杭です。',
 	},
 	ko: {
 		title: '광석 이상',
 		lede: '광석 표면에는 광물 자체가 아닌 것들이 자라거나 붙어 있을 때가 있습니다. 품질에 영향을 주거나 도구로 먼저 처리해야 합니다.',
-		codexPrefix: '도감 #',
 		note: '도감의 「광석 이상」은 총 7개 항목이며, 순서는 눈, 심장, 방전 증식체, 광석 진달래, 광석 갓버섯, 지하 하천 따개비, 봉인 말뚝입니다.',
 	},
 	de: {
 		title: 'Erzanomalien',
 		lede: 'Auf Erzoberflächen wachsen oder haften manchmal Dinge, die nicht zum Mineral selbst gehören. Sie beeinflussen die Qualität oder müssen zuerst mit Werkzeug entfernt werden.',
-		codexPrefix: 'Kodex #',
 		note: 'Der Kodex führt genau sieben Erzanomalien: Auge, Herz, Entladende Wucherung, Erzazalee, Erzpilz, Unterirdische Seepocke, Siegelpfahl.',
 	},
 	fr: {
 		title: 'Anomalies du minerai',
 		lede: 'La surface du minerai porte parfois des choses qui ne font pas partie du minéral. Elles affectent la qualité ou doivent d’abord être retirées avec un outil.',
-		codexPrefix: 'Codex #',
 		note: 'Le codex recense exactement sept anomalies du minerai : Œil, Cœur, Excroissance électrique, Azalée du minerai, Agaric minéral, Balane de rivière souterraine, Pieu de scellement.',
 	},
 	es: {
 		title: 'Anomalías del mineral',
 		lede: 'La superficie del mineral a veces cría o atrae cosas que no forman parte del mineral. Afectan a la calidad o hay que retirarlas antes con una herramienta.',
-		codexPrefix: 'Códice #',
 		note: 'El códice recoge exactamente siete anomalías del mineral: Ojo, Corazón, Excrecencia electroactiva, Azalea mineral, Hongo de mena, Percebe de río subterráneo, Estaca de sellado.',
 	},
 	ru: {
 		title: 'Аномалии руды',
 		lede: 'На поверхности руды иногда растёт или держится то, что не относится к самому минералу. Это влияет на качество или требует предварительной обработки инструментом.',
-		codexPrefix: 'Кодекс #',
 		note: 'В кодексе ровно семь аномалий руды: Глаз, Сердце, Разрядный нарост, Рудная азалия, Рудный шляпочный гриб, Усоногий рак подземной реки, Запечатывающий штырь.',
 	},
 	'pt-BR': {
 		title: 'Anomalias do minério',
 		lede: 'A superfície do minério às vezes cria ou atrai coisas que não fazem parte do mineral. Elas afetam a qualidade ou precisam ser removidas antes com uma ferramenta.',
-		codexPrefix: 'Códice #',
 		note: 'O códice lista exatamente sete anomalias do minério: Olho, Coração, Excrescência Elétrica, Azaleia do Minério, Agárico do Minério, Craca do Rio Subterrâneo, Estaca de Selamento.',
 	},
 };
 
 const ui = UI[locale] ?? UI['zh-CN'];
+
+// 表格列头（2026-12-17：卡片改按图鉴编号排列的表格）
+const COLS: Record<string, { codex: string; name: string; group: string; desc: string }> = {
+	'zh-CN': { codex: '编号', name: '名称', group: '类别', desc: '说明' },
+	en: { codex: 'Codex', name: 'Name', group: 'Category', desc: 'Description' },
+	'zh-Hant': { codex: '編號', name: '名稱', group: '類別', desc: '說明' },
+	ja: { codex: '図鑑', name: '名称', group: '分類', desc: '説明' },
+	ko: { codex: '도감', name: '이름', group: '분류', desc: '설명' },
+	de: { codex: 'Kodex', name: 'Name', group: 'Kategorie', desc: 'Beschreibung' },
+	fr: { codex: 'Codex', name: 'Nom', group: 'Catégorie', desc: 'Description' },
+	es: { codex: 'Códice', name: 'Nombre', group: 'Categoría', desc: 'Descripción' },
+	ru: { codex: 'Кодекс', name: 'Название', group: 'Категория', desc: 'Описание' },
+	'pt-BR': { codex: 'Códice', name: 'Nome', group: 'Categoria', desc: 'Descrição' },
+};
+const cols = COLS[locale] ?? COLS['zh-CN'];
 
 // 子类标签
 const GROUP_LABEL: Record<string, Record<string, string>> = {
@@ -87,7 +91,7 @@ const GROUP_LABEL: Record<string, Record<string, string>> = {
 	fr: { '附着': 'Attaches de surface', '器官': 'Anomalies organiques', '赘生': 'Excroissances' },
 	es: { '附着': 'Adherencias superficiales', '器官': 'Anomalías orgánicas', '赘生': 'Excrecencias' },
 	ru: { '附着': 'Поверхностные наросты', '器官': 'Аномалии-органы', '赘生': 'Разрастания' },
-	'pt-BR': { '附着': 'Aderências de superfície', '器官': 'Anomalias de órgão', '赘生': 'Excrecências' },
+	'pt-BR': { '附着': 'Aderências de superfície', '器官': 'Anomalias de órgão', '赘生': 'Excrescências' },
 };
 const groupLabel = (g: string) => GROUP_LABEL[locale]?.[g] ?? GROUP_LABEL['zh-CN'][g] ?? g;
 
@@ -98,7 +102,8 @@ function loc(v: any, field: string) {
 }
 
 const items = data.items as any[];
-const groups = ['附着', '器官', '赘生'].filter((g) => items.some((it) => it.group === g));
+// 按图鉴编号升序：1 眼、2 心脏、3 放电赘生物、4 矿石杜鹃、5 矿石伞菌、6 地下河藤壶、7 封印桩
+const rows = [...items].sort((a, b) => Number(a.codex) - Number(b.codex));
 ---
 
 <StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
@@ -106,30 +111,35 @@ const groups = ['附着', '器官', '赘生'].filter((g) => items.some((it) => i
 		<CategoryHeader title={ui.title} icon="oddities" />
 		<p class="lede">{ui.lede}</p>
 
-		{groups.map((g) => (
-			<section class="group">
-				<h2>{groupLabel(g)}</h2>
-				<div class="anomaly-grid">
-					{items.filter((it) => it.group === g).map((it) => (
-						<article class="anomaly-card">
-							<div class="anomaly-head">
-								<h3>{loc(it, 'names')}</h3>
-								<span class="codex">{ui.codexPrefix}{it.codex}</span>
-							</div>
-							<p class="desc">{loc(it, 'descs')}</p>
-						</article>
+		<div class="anomaly-table-wrap">
+			<table class="anomaly-table">
+				<thead>
+					<tr>
+						<th class="col-codex">{cols.codex}</th>
+						<th class="col-name">{cols.name}</th>
+						<th class="col-group">{cols.group}</th>
+						<th class="col-desc">{cols.desc}</th>
+					</tr>
+				</thead>
+				<tbody>
+					{rows.map((it) => (
+						<tr>
+							<td class="col-codex">{it.codex}</td>
+							<td class="col-name">{loc(it, 'names')}</td>
+							<td class="col-group">{groupLabel(it.group)}</td>
+							<td class="col-desc">{loc(it, 'descs')}</td>
+						</tr>
 					))}
-				</div>
-			</section>
-		))}
+				</tbody>
+			</table>
+		</div>
 
 		<p class="source-note">{ui.note}</p>
 	</div>
 </StarlightPage>
 
 <style is:global>
-	/* 矿石异象页放宽内容区：和刻面页、原矿商人页同一档。
-	   默认 45rem 时卡片只能排两列 */
+	/* 矿石异象页放宽内容区：和刻面页、原矿商人页同一档 */
 	body:has(.anomaly-page) {
 		--sl-content-width: 104rem;
 	}
@@ -142,45 +152,49 @@ const groups = ['附着', '器官', '赘生'].filter((g) => items.some((it) => i
 		margin-block: 0 1.5rem;
 		max-width: 48rem;
 	}
-	.group { margin-block: 1.25rem; }
-	.group h2 { font-size: 1.05rem; margin-block: 0 0.5rem; }
-	.anomaly-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
-		gap: 0.85rem;
-		margin-block: 1rem 1.5rem;
+	.anomaly-table-wrap {
+		overflow-x: auto;
+		margin-block: 1rem 1.25rem;
 	}
-	.anomaly-card {
-		border: 1px solid var(--sl-color-gray-6);
-		border-radius: 0.5rem;
-		padding: 0.85rem 1rem;
+	.anomaly-table {
+		display: table;
+		width: 100%;
+		min-width: 44rem;
+		table-layout: fixed;
+		border-collapse: collapse;
+		margin: 0;
+	}
+	.anomaly-table th {
 		background: var(--sl-color-bg-nav);
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		font-size: var(--sl-text-xs);
+		font-weight: 600;
+		white-space: nowrap;
 	}
-	.anomaly-head {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: baseline;
-		gap: 0.5rem;
-		margin-bottom: 0.4rem;
+	.anomaly-table th,
+	.anomaly-table td {
+		padding: 0.45rem 1rem;
+		text-align: left;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		vertical-align: top;
 	}
-	.anomaly-head h3 {
-		margin: 0;
-		font-size: var(--sl-text-base);
-		font-weight: 700;
-	}
-	.codex {
-		font-size: 0.66rem;
-		padding: 0.05em 0.45em;
-		border-radius: 0.25em;
+	.anomaly-table tbody tr:hover {
 		background: var(--sl-color-gray-6);
-		color: var(--sl-color-gray-2);
-		letter-spacing: 0.02em;
 	}
-	.desc {
-		margin: 0;
+	.col-codex {
+		width: 6rem;
+	}
+	.col-name {
+		width: 14rem;
+		font-weight: 600;
+	}
+	.col-group {
+		width: 12rem;
+	}
+	.anomaly-table td.col-desc {
 		font-size: var(--sl-text-sm);
+		line-height: 1.65;
 		color: var(--sl-color-gray-2);
-		line-height: 1.6;
 	}
 	.source-note {
 		margin-top: 2rem;
