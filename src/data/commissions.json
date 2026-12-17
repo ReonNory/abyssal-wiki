@@ -1,0 +1,563 @@
+{
+ "items": [
+  {
+   "slug": "master-perfumer",
+   "merchant": "香水大师",
+   "asset": "RequestPreset_失嗅项链",
+   "minerals": [
+    "斋戒石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "自备一颗斋戒石作为主石，为香水大师订制一条项链。",
+    "en": "Supply a Lenten Stone and set it as the main stone in a necklace for the Master Perfumer.",
+    "zh-Hant": "自備一顆齋戒石作為主石，替香水大師訂製一條項鍊。",
+    "ja": "斎戒の石を自分で用意し、それを主石にして調香の名匠のためにネックレスを仕立てる。",
+    "ko": "금식석을 직접 구해 중심석으로 쓰고, 조향의 대가를 위한 목걸이를 제작한다.",
+    "de": "Besorge einen Fastenstein und fasse ihn als Hauptstein in eine Halskette für den Meisterparfümeur.",
+    "fr": "Fournissez une pierre de jeûne et sertissez-la comme pierre principale d’un collier pour le maître parfumeur.",
+    "es": "Consigue una piedra del ayuno y engástala como piedra principal en un collar para el maestro perfumista.",
+    "ru": "Раздобудьте Постный камень и вставьте его в центр ожерелья для мастера-парфюмера.",
+    "pt-BR": "Consiga uma Pedra do Jejum e use-a como pedra principal de um colar sob medida para o Mestre Perfumista."
+   }
+  },
+  {
+   "slug": "collector",
+   "merchant": "收藏家",
+   "asset": "RequestPreset_收藏家_错时岩",
+   "minerals": [
+    "错时岩"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "替一位不具名学者寻一块以错时岩为主的原矿，交由收藏家转递查验。",
+    "en": "Find a piece of rough ore made up mostly of Anachronite. Give it to the Collector to pass on to an unnamed scholar for examination.",
+    "zh-Hant": "替一位匿名學者找一塊以錯時岩為主的原礦，交給收藏家轉交查驗。",
+    "ja": "名を伏せた学者のため、時ずれ岩を主成分とする原鉱をひとつ探す。調査用に収集家を通じて学者に届ける。",
+    "ko": "익명의 학자를 위해 시간이 어긋난 암석이 주성분인 원광 한 덩이를 찾자. 수집가에게 건네 학자가 조사할 수 있게 하자.",
+    "de": "Besorge einem Gelehrten, der ungenannt bleiben möchte, ein Stück Roherz, das vorwiegend aus Zeitversatzgestein besteht. Der Sammler leitet es zur Untersuchung an ihn weiter.",
+    "fr": "Trouvez pour un savant resté anonyme un morceau de minerai brut composé surtout de roche anachronique. Remettez-le au collectionneur, qui le transmettra au savant pour examen.",
+    "es": "Consigue una pieza de mineral en bruto compuesta sobre todo de roca anacrónica para un erudito que desea permanecer en el anonimato. El coleccionista se la hará llegar para que la examine.",
+    "ru": "Найдите для учёного, пожелавшего остаться неизвестным, кусок руды, в котором преобладает камень несовпадения времён. Коллекционер передаст его учёному для изучения.",
+    "pt-BR": "Encontre para um estudioso anônimo um minério bruto composto principalmente de anacronita. O Colecionador o entregará ao estudioso para exame."
+   }
+  },
+  {
+   "slug": "collector",
+   "merchant": "收藏家",
+   "asset": "RequestPreset_收藏家_腐化之母",
+   "minerals": [
+    "腐化之母"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "腐化之母原矿一块。原矿仍带有可传染的腐化。",
+    "en": "One piece of Mother of Corruption ore. The corruption in it must still be able to spread.",
+    "zh-Hant": "腐化之母原礦一塊，礦石上的腐化仍能傳染。",
+    "ja": "腐敗の母の原鉱をひとつ。ほかにうつるだけの腐敗が残っているもの。",
+    "ko": "부패의 어머니 원광 한 덩이. 아직 다른 곳으로 퍼질 수 있는 부패가 남아 있다.",
+    "de": "Ein Stück Roherz der Mutter der Verderbnis. Die Verderbnis darin muss noch übertragbar sein.",
+    "fr": "Un morceau de minerai brut de Mère de la corruption. La corruption qui l’habite doit encore pouvoir se propager.",
+    "es": "Un trozo de mineral en bruto de Madre de la corrupción que todavía pueda propagar la corrupción.",
+    "ru": "Кусок необработанной руды с Матерью порчи. Порча в нём ещё должна быть заразной.",
+    "pt-BR": "Um pedaço de minério bruto de Mãe da Corrupção. A corrupção nele ainda precisa ser capaz de se espalhar."
+   }
+  },
+  {
+   "slug": "satin-white-lady",
+   "merchant": "缎白夫人",
+   "asset": "RequestPreset_缎白夫人_静默石饰品",
+   "minerals": [
+    "静默石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "缎白夫人代一位不愿留名的上城区客人订制的饰品。须以铁为主体金属，主石选用普通及以上品质的静默石，饰品种类与切法不限。",
+    "en": "A piece commissioned by the Satin-White Lady for an anonymous client in the Upper District. Use iron as the main metal and Hushstone of Ordinary quality or better as the main stone. Any jewellery type or cut is acceptable.",
+    "zh-Hant": "緞白夫人代一位不願留名的上城區客人訂製的飾品。須以鐵為主體金屬，主石選用品質普通以上的靜默石，飾品種類與切法不限。",
+    "ja": "緞白夫人が、名を伏せたい上層区の客に代わって注文した宝飾品。主な金属は鉄、メインストーンは品質が普通以上のサイレンスストーンを使う。宝飾品の種類とカットは自由。",
+    "ko": "단백 부인이 이름을 밝히고 싶지 않은 상성구 손님 대신 주문한 장신구. 주 금속은 철로 하고, 메인 보석은 보통 품질 이상의 침묵석을 사용한다. 장신구 종류와 커팅 방식은 자유다.",
+    "de": "Madame Seidenweiß bestellt dieses Schmuckstück für einen Kunden aus der Oberstadt, der ungenannt bleiben möchte. Das Hauptmetall muss Eisen sein, der Hauptstein ein Stiller Stein von mindestens gewöhnlicher Qualität. Schmuckart und Schliff sind frei wählbar.",
+    "fr": "Madame Satin Blanc commande ce bijou pour un client du quartier supérieur qui souhaite rester anonyme. Le métal principal doit être le fer et la pierre principale, une pierre du silence de qualité ordinaire ou supérieure. Le type de bijou et la taille sont libres.",
+    "es": "La Señora Satén Blanco encarga esta joya para un cliente del distrito alto que desea permanecer en el anonimato. El metal principal debe ser hierro y la gema principal, una piedra del silencio de calidad común o superior. Tanto el tipo de joya como la talla son de libre elección.",
+    "ru": "Госпожа Атласная Белизна заказала украшение для клиента из Верхнего города, который не желает называть своё имя. Основной металл — железо, главный камень — камень безмолвия обычного качества или выше. Вид украшения и огранку можно выбрать свободно.",
+    "pt-BR": "A Dama Branca de Cetim encomendou uma joia para um cliente do Distrito Superior que prefere manter o anonimato. O metal principal deve ser ferro, e a pedra principal, uma Pedra do Silêncio de qualidade comum ou superior. O tipo de joia e a lapidação ficam a seu critério."
+   }
+  },
+  {
+   "slug": "satin-white-lady",
+   "merchant": "缎白夫人",
+   "asset": "RequestPreset_缎白夫人_盲者烛饰品",
+   "minerals": [
+    "盲者烛"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "同一位匿名客人的追加订单。须以铜为主体金属，主石选用普通及以上品质的盲者烛，饰品种类与切法不限。",
+    "en": "A second order from the same anonymous client. Use copper as the main metal and Blindman's Candle of Ordinary quality or better as the main stone. Any jewellery type or cut is acceptable.",
+    "zh-Hant": "同一位匿名客人的追加訂單。須以銅為主體金屬，主石選用品質普通以上的盲者燭，飾品種類與切法不限。",
+    "ja": "同じ匿名の客からの追加注文。主な金属は銅、メインストーンは品質が普通以上の盲人のろうそくを使う。宝飾品の種類とカットは自由。",
+    "ko": "앞서 익명으로 주문한 손님의 추가 의뢰. 주 금속은 구리로 하고, 메인 보석은 보통 품질 이상의 맹인의 촛불을 사용한다. 장신구 종류와 커팅 방식은 자유다.",
+    "de": "Ein weiterer Auftrag desselben anonymen Kunden. Das Hauptmetall muss Kupfer sein, der Hauptstein eine Kerze des Blinden von mindestens gewöhnlicher Qualität. Schmuckart und Schliff sind frei wählbar.",
+    "fr": "Une commande supplémentaire du même client anonyme. Le métal principal doit être le cuivre et la pierre principale, une bougie de l’aveugle de qualité ordinaire ou supérieure. Le type de bijou et la taille sont libres.",
+    "es": "Otro encargo del mismo cliente anónimo. El metal principal debe ser cobre y la gema principal, una vela del ciego de calidad común o superior. Tanto el tipo de joya como la talla son de libre elección.",
+    "ru": "Ещё один заказ от того же анонимного клиента. Основной металл — медь, главный камень — свеча слепца обычного качества или выше. Вид украшения и огранку можно выбрать свободно.",
+    "pt-BR": "Uma nova encomenda do mesmo cliente anônimo. O metal principal deve ser cobre, e a pedra principal, uma Vela do Cego de qualidade comum ou superior. O tipo de joia e a lapidação ficam a seu critério."
+   }
+  },
+  {
+   "slug": "great-library-pigment-master",
+   "merchant": "大图书馆颜料师",
+   "asset": "CustomerRequestPreset_大图书馆颜料师_孔雀石",
+   "minerals": [
+    "孔雀石"
+   ],
+   "kind": "title",
+   "text": {
+    "zh-CN": "孔雀石 矿石委托",
+    "en": "Malachite Ore Commission",
+    "zh-Hant": "孔雀石 礦石委託",
+    "ja": "孔雀石の鉱石依頼",
+    "ko": "공작석 광석 의뢰",
+    "de": "Auftrag: Malachit Erz",
+    "fr": "Commande Minerai : Malachite",
+    "es": "Encargo de Malaquita Minerales",
+    "ru": "Поручение · Руда: Малахит",
+    "pt-BR": "Encomenda de Minério: Malaquita"
+   }
+  },
+  {
+   "slug": "great-library-pigment-master",
+   "merchant": "大图书馆颜料师",
+   "asset": "CustomerRequestPreset_大图书馆颜料师_朱砂",
+   "minerals": [
+    "朱砂"
+   ],
+   "kind": "title",
+   "text": {
+    "zh-CN": "朱砂 矿石委托",
+    "en": "Cinnabar Ore Commission",
+    "zh-Hant": "硃砂 礦石委託",
+    "ja": "辰砂の鉱石依頼",
+    "ko": "주사 광석 의뢰",
+    "de": "Auftrag: Zinnober Erz",
+    "fr": "Commande Minerai : Cinabre",
+    "es": "Encargo de Cinabrio Minerales",
+    "ru": "Поручение · Руда: Киноварь",
+    "pt-BR": "Encomenda de Minério: Cinábrio"
+   }
+  },
+  {
+   "slug": "great-library-pigment-master",
+   "merchant": "大图书馆颜料师",
+   "asset": "CustomerRequestPreset_大图书馆颜料师_留存一切之色",
+   "minerals": [
+    "识宫青"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "送交一枚品质卓越或更好的识宫青宝石，协助颜料师完成不褪色颜料实验。",
+    "en": "Deliver a Shrine Teal gem of Superb quality or better to help the Pigment Master complete the unfading pigment experiment.",
+    "zh-Hant": "送交一枚品質卓越或更好的識宮青寶石，協助顏料師完成不褪色顏料實驗。",
+    "ja": "卓越以上の「識宮の青」の宝石をひとつ届け、顔料師の色あせない顔料の実験に協力する。",
+    "ko": "탁월 등급 이상의 식궁청 보석 한 알을 전해 안료 장인의 빛바래지 않는 안료 실험을 돕는다.",
+    "de": "Liefere dem Farbstoffhersteller einen Edelstein in Organizismus-Blau von hervorragender oder besserer Qualität, um seinen Versuch mit der lichtechten Farbe zu unterstützen.",
+    "fr": "Remettre au teinturier une gemme de bleu du Culte de qualité remarquable ou supérieure pour l’aider à achever son expérience sur le pigment inaltérable.",
+    "es": "Entrega al pigmentador una gema de azul del Órgano Consciente de calidad excepcional o superior para ayudarlo a completar el experimento del pigmento indeleble.",
+    "ru": "Передайте самоцвет «Бирюзовый Органознания» превосходного качества или лучше и помогите изготовителю пигментов завершить опыт с невыцветающей краской.",
+    "pt-BR": "Entregue uma gema de azul do Sensório de qualidade superior ou melhor para ajudar o mestre de pigmentos a concluir o experimento com a tinta que não desbota."
+   }
+  },
+  {
+   "slug": "great-library-pigment-master",
+   "merchant": "大图书馆颜料师",
+   "asset": "CustomerRequestPreset_大图书馆颜料师_青金石",
+   "minerals": [
+    "青金石"
+   ],
+   "kind": "title",
+   "text": {
+    "zh-CN": "青金石 矿石委托",
+    "en": "Lapis Lazuli Ore Commission",
+    "zh-Hant": "青金石 礦石委託",
+    "ja": "ラピスラズリの鉱石依頼",
+    "ko": "청금석 광석 의뢰",
+    "de": "Auftrag: Lapislazuli Erz",
+    "fr": "Commande Minerai : Lapis-lazuli",
+    "es": "Encargo de Lapislázuli Minerales",
+    "ru": "Поручение · Руда: Лазурит",
+    "pt-BR": "Encomenda de Minério: Lápis-Lazúli"
+   }
+  },
+  {
+   "slug": "great-library-pigment-master",
+   "merchant": "大图书馆颜料师",
+   "asset": "CustomerRequestPreset_大图书馆颜料师_食色者",
+   "minerals": [
+    "红食色者",
+    "绿食色者",
+    "蓝食色者"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "送交一块红色、绿色或蓝色的食色者矿石，换取《侵入体利用论文》中关于辐光章节的手抄本。",
+    "en": "Deliver one piece of Red, Green or Blue Chromophage ore in exchange for a handwritten copy of the Radiant Stele section from “Using Intrusions”.",
+    "zh-Hant": "送交一塊紅色、綠色或藍色的食色者礦石，換取《侵入體利用》論文中輻光章節的手抄本。",
+    "ja": "赤、緑、青いずれかの色喰らいの鉱石をひとつ届け、『侵入体の利用』の輻光に関する章の写しを受け取る。",
+    "ko": "빨강, 초록, 파랑 중 하나의 식색자 광석을 전달하고 『침입체 활용』 논문의 광휘 장 필사본을 받는다.",
+    "de": "Liefere ein Erz mit einem roten, grünen oder blauen Farbenfresser. Dafür erhältst du eine Abschrift des Abschnitts über Strahlungslicht aus der Abhandlung über die Nutzung von Intrusionen.",
+    "fr": "Remettre un minerai contenant un dévoreur de rouge, de vert ou de bleu en échange d’une copie manuscrite du passage sur la radiance de la thèse consacrée aux usages des intrusions.",
+    "es": "Entrega mineral con un cromófago rojo, verde o azul a cambio de una copia manuscrita del capítulo sobre la radiancia de la tesis sobre el aprovechamiento de las intrusiones.",
+    "ru": "Передайте руду с красным, зелёным или синим цветоедом в обмен на рукописную копию раздела о сиянии из работы «Применение вторгшегося камня».",
+    "pt-BR": "Entregue um pedaço de minério com um cromófago vermelho, verde ou azul em troca de uma cópia manuscrita da seção sobre a Estela Radiante do artigo “Uso da Rocha Intrusa”."
+   }
+  },
+  {
+   "slug": "reinhold-former-limper",
+   "merchant": "前跛行者",
+   "asset": "RequestPreset_前跛行者_刚玉",
+   "minerals": [
+    "红宝石",
+    "蓝宝石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "头一桩，想请您寻一颗活化的刚玉，红蓝都使得。成色我不挑，只要里头那股活性还在就行。",
+    "en": "First, I'd like a piece of quickened corundum. Red or blue, either will do. I don't mind what quality it is, so long as there's still some life in it.",
+    "zh-Hant": "頭一樁，想請您尋一顆活化的剛玉，紅藍都使得。成色我不挑，只要裡頭那股活性還在就行。",
+    "ja": "まず、活性化したコランダムをひとつ探していただきたいのです。赤でも青でもかまいません。品位は問いません。中の活性さえ残っていれば。",
+    "ko": "첫 번째로 활성화된 강옥 한 알을 구해 주셨으면 합니다. 붉은 것이든 푸른 것이든 괜찮습니다. 품질은 따지지 않아요. 그 안에 활성이 남아 있기만 하면 됩니다.",
+    "de": "Als Erstes bräuchte ich einen belebten Korund. Rot oder blau ist mir gleich. Auch die Güte spielt keine Rolle, solange er seine Lebenskraft noch hat.",
+    "fr": "Pour commencer, il me faudrait un corindon activé. Rouge ou bleu, peu importe. Je ne suis pas exigeant sur la qualité, pourvu qu’il garde cette vitalité.",
+    "es": "Para empezar, quisiera un corindón activado, rojo o azul. No soy exigente con la calidad, con tal de que conserve esa vitalidad.",
+    "ru": "Для начала прошу вас найти активированный корунд. Красный или синий — без разницы. Я не придирчив к качеству, лишь бы в камне ещё сохранялась активность.",
+    "pt-BR": "Primeiro, queria que me encontrasse um coríndon desperto. Vermelho ou azul, tanto faz. Não sou exigente quanto à qualidade, desde que ainda haja nele sinal do despertar."
+   }
+  },
+  {
+   "slug": "reinhold-former-limper",
+   "merchant": "前跛行者",
+   "asset": "RequestPreset_前跛行者_眩光晶",
+   "minerals": [
+    "眩光晶"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "这是最后一次劳烦您了，我已经不再饥饿。请替我寻一颗卓越或更好的眩光晶，不必活化，在城外赶路全靠它的强光驱赶野兽。",
+    "en": "This is the last favour I'll ask of you. I'm no longer hungry. Find me a Dazzlite of Superb quality or better. It needn't be quickened. Outside the city, I'll depend on its glare to keep the beasts away.",
+    "zh-Hant": "這是最後一次勞煩您了，我已經不再飢餓。請替我尋一顆卓越或更好的眩光晶，不必活化。在城外趕路，全靠它的強光驅趕野獸。",
+    "ja": "これで最後のお願いです。もう飢えは感じません。卓越以上の眩光晶をひとつ探していただけませんか。活性化は不要です。城外を行く道中、獣を追い払えるのはあの強い光だけですから。",
+    "ko": "이제 마지막 부탁입니다. 더는 배가 고프지 않아요. 탁월 등급 이상의 눈부심 수정을 하나 구해 주십시오. 활성화되지 않아도 됩니다. 도시 밖 길에서 짐승을 쫓으려면 그 강한 빛밖에 믿을 게 없어서요.",
+    "de": "Dies ist das letzte Mal, dass ich Sie bemühe. Der Hunger ist fort. Bitte besorgen Sie mir einen hervorragenden oder besseren Blendkristall. Er muss nicht belebt sein. Außerhalb der Stadt bin ich auf sein grelles Licht angewiesen, um die wilden Tiere auf Abstand zu halten.",
+    "fr": "C’est la dernière fois que je vous sollicite. Je n’ai plus faim. Trouvez-moi un cristal d’éblouissement de qualité remarquable ou supérieure. Il n’a pas besoin d’être activé : au-dehors, son éclat seul me permettra de tenir les bêtes à distance.",
+    "es": "Es la última vez que le pido un favor. Ya no siento hambre. Consígame un cristal de deslumbramiento de calidad excepcional o superior. No hace falta que esté activado. Fuera de la ciudad solo contaré con su resplandor para ahuyentar a las fieras.",
+    "ru": "Это последняя моя просьба. Голод меня уже отпустил. Найдите мне ослепляющий кристалл превосходного качества или лучше. Активация не нужна: за городом я буду отпугивать зверей его ярким светом.",
+    "pt-BR": "É a última vez que lhe peço um favor. Já não sinto fome. Procure para mim um cristal ofuscante de qualidade superior ou melhor. Não precisa estar desperto. É com a luz forte dele que vou espantar as feras pelo caminho, fora da cidade."
+   }
+  },
+  {
+   "slug": "reinhold-former-limper",
+   "merchant": "前跛行者",
+   "asset": "RequestPreset_前跛行者_蓝钻",
+   "minerals": [
+    "蓝钻石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "我想请您找一颗卓越或更好的活化蓝钻。以前同行的伙伴总念叨那种成色，我一直记到现在。",
+    "en": "Could you find me a quickened blue diamond of Superb quality or better? The people I travelled with used to talk about stones of that quality. I've never forgotten.",
+    "zh-Hant": "我想請您找一顆卓越或更好的活化藍鑽。以前同行的夥伴總念叨那種成色，我一直記到現在。",
+    "ja": "卓越以上の、活性化したブルーダイヤモンドを探していただきたいのです。かつての道連れがいつもあの品位の石の話をしていましてね。今でも忘れられません。",
+    "ko": "탁월 등급 이상의 활성화된 블루 다이아몬드를 하나 구해 주셨으면 합니다. 예전에 함께 다니던 이가 늘 그만한 품질의 돌 이야기를 했지요. 지금도 기억합니다.",
+    "de": "Ich möchte Sie um einen belebten blauen Diamanten bitten, hervorragend oder besser. Ein alter Weggefährte schwärmte immer von einem Stein dieser Güte. Das ist mir im Gedächtnis geblieben.",
+    "fr": "Je voudrais vous demander un diamant bleu activé de qualité remarquable ou supérieure. Un ancien compagnon de route parlait sans cesse d’une pierre de cette qualité. Je ne l’ai jamais oublié.",
+    "es": "Quisiera que me consiguiera un diamante azul activado de calidad excepcional o superior. Un antiguo compañero no dejaba de hablar de esa calidad. Todavía lo recuerdo.",
+    "ru": "Прошу вас найти активированный голубой алмаз превосходного качества или лучше. Один мой давний товарищ только и говорил о камнях такого качества. Я до сих пор помню его слова.",
+    "pt-BR": "Queria que me conseguisse um diamante azul desperto, de qualidade superior ou melhor. Um antigo companheiro meu vivia falando de pedras dessa qualidade. Nunca me esqueci."
+   }
+  },
+  {
+   "slug": "reinhold-former-limper",
+   "merchant": "前跛行者",
+   "asset": "RequestPreset_前跛行者_钻石",
+   "minerals": [
+    "钻石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "旧伤熬人，刚玉慢慢顶不住了。这一回，劳烦您替我备一颗活化的普通钻石。",
+    "en": "The old injuries are wearing me down. Corundum won't sustain me much longer. This time, could you find me an ordinary diamond that's quickened?",
+    "zh-Hant": "舊傷熬人，剛玉慢慢頂不住了。這一回，勞煩您替我備一顆活化的普通鑽石。",
+    "ja": "古傷がうずいて、コランダムではだんだん持たなくなってきました。今度は活性化した普通のダイヤモンドをひとつ、お願いできますか。",
+    "ko": "묵은 상처가 쑤셔서 이젠 강옥으로도 버티기 힘들군요. 이번에는 활성화된 일반 다이아몬드 한 알을 부탁드립니다.",
+    "de": "Die alte Verletzung plagt mich, und der Korund reicht allmählich nicht mehr aus. Diesmal bräuchte ich einen belebten gewöhnlichen Diamanten.",
+    "fr": "Ma vieille blessure me tourmente, et le corindon ne suffit plus guère. Cette fois, je vous demanderai de me procurer un diamant ordinaire activé.",
+    "es": "La vieja herida me atormenta y el corindón está dejando de hacerme efecto. Esta vez le ruego que me consiga un diamante común activado.",
+    "ru": "Старая рана изводит, а корунд понемногу перестаёт помогать. На этот раз прошу вас найти для меня активированный обычный алмаз.",
+    "pt-BR": "A velha ferida me atormenta, e o coríndon já não está dando conta. Desta vez, peço que me consiga um diamante comum desperto."
+   }
+  },
+  {
+   "slug": null,
+   "merchant": "上师",
+   "asset": "CustomerRequestPreset_识宫教上师_红宝石",
+   "minerals": [
+    "红宝石"
+   ],
+   "kind": "title",
+   "text": {
+    "zh-CN": "红宝石 矿石委托",
+    "en": "Ruby Ore Commission",
+    "zh-Hant": "紅寶石 礦石委託",
+    "ja": "ルビーの鉱石依頼",
+    "ko": "루비 광석 의뢰",
+    "de": "Auftrag: Rubin Erz",
+    "fr": "Commande Minerai : Rubis",
+    "es": "Encargo de Rubí Minerales",
+    "ru": "Поручение · Руда: Рубин",
+    "pt-BR": "Encomenda de Minério: Rubi"
+   }
+  },
+  {
+   "slug": null,
+   "merchant": "上师",
+   "asset": "CustomerRequestPreset_识宫教上师_蓝宝石",
+   "minerals": [
+    "蓝宝石"
+   ],
+   "kind": "title",
+   "text": {
+    "zh-CN": "蓝宝石 矿石委托",
+    "en": "Sapphire Ore Commission",
+    "zh-Hant": "藍寶石 礦石委託",
+    "ja": "サファイアの鉱石依頼",
+    "ko": "사파이어 광석 의뢰",
+    "de": "Auftrag: Saphir Erz",
+    "fr": "Commande Minerai : Saphir",
+    "es": "Encargo de Zafiro Minerales",
+    "ru": "Поручение · Руда: Сапфир",
+    "pt-BR": "Encomenda de Minério: Safira"
+   }
+  },
+  {
+   "slug": "the-case-bearer",
+   "merchant": "抱匣人",
+   "asset": "RequestPreset_抱匣人_喂食一",
+   "minerals": [],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "帮抱匣人备一块带腐化的矿石，品质需达到优良及以上，分量不能太轻。",
+    "en": "Find the Case Bearer a substantial piece of corrupted ore of Fine quality or better.",
+    "zh-Hant": "幫抱匣人準備一塊帶有腐化的礦石，品質須達到優良以上，分量不能太輕。",
+    "ja": "小箱を抱えた人のために、腐敗を帯びた鉱石をひとつ用意する。品質は優良以上で、ある程度の重さが必要。",
+    "ko": "함을 안은 사람에게 줄 부패가 깃든 광석 한 덩이를 준비하자. 품질은 우량 이상이어야 하고 무게도 너무 가벼워선 안 된다.",
+    "de": "Besorge dem Kassettenträger ein Stück verdorbenes Erz. Es darf nicht zu leicht sein und muss mindestens von guter Qualität sein.",
+    "fr": "Préparez un morceau de minerai corrompu pour le porteur de coffret. Il doit être d’un poids suffisant et de qualité excellente ou supérieure.",
+    "es": "Consigue para el portador del estuche una pieza de mineral corrompido. No debe ser demasiado ligera, y su calidad debe ser excelente o superior.",
+    "ru": "Подготовьте для Человека с ларцом кусок руды, тронутой порчей. Он должен быть достаточно тяжёлым, а его качество — хорошим или выше.",
+    "pt-BR": "Prepare para o Homem com o Estojo um pedaço de minério corrompido de qualidade boa ou superior. O pedaço precisa ter um peso razoável."
+   }
+  },
+  {
+   "slug": "the-case-bearer",
+   "merchant": "抱匣人",
+   "asset": "RequestPreset_抱匣人_喂食二",
+   "minerals": [],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "帮抱匣人备一块重度腐化的大块矿石，宝石等级与分量都比上次更高，品质仍须优良及以上。",
+    "en": "Find the Case Bearer a large piece of heavily corrupted ore. It must be heavier and have a higher gem level than last time, and still be of Fine quality or better.",
+    "zh-Hant": "幫抱匣人準備一塊重度腐化的大塊礦石，寶石等級與重量都要比上次更高，品質仍須達到優良以上。",
+    "ja": "小箱を抱えた人のために、腐敗がひどく進んだ大きな鉱石を用意する。前回よりも宝石レベルが高く、重量のあるものが必要。品質は引き続き優良以上。",
+    "ko": "함을 안은 사람에게 줄 부패가 심한 큰 광석 덩이를 준비하자. 지난번보다 보석 레벨이 높고 무게도 더 나가야 하며, 품질은 여전히 우량 이상이어야 한다.",
+    "de": "Besorge dem Kassettenträger einen großen, stark verdorbenen Erzbrocken. Edelsteinstufe und Gewicht müssen höher sein als beim letzten Mal, die Qualität weiterhin mindestens gut.",
+    "fr": "Préparez un gros bloc de minerai fortement corrompu pour le porteur de coffret. Le niveau de gemme et le poids doivent dépasser ceux de la dernière fois. La qualité doit toujours être excellente ou supérieure.",
+    "es": "Consigue para el portador del estuche un bloque grande de mineral con un grado alto de corrupción. El nivel de la gema y el peso deben superar los de la última vez, y la calidad debe seguir siendo excelente o superior.",
+    "ru": "Подготовьте для Человека с ларцом большой кусок руды, сильно поражённый порчей. Он должен весить больше, чем в прошлый раз, а самоцвет в нём должен быть более высокого ранга. Требование к качеству прежнее: хорошее или выше.",
+    "pt-BR": "Prepare para o Homem com o Estojo um grande pedaço de minério com alto grau de corrupção. O peso do minério e o nível da gema devem ser maiores que da última vez. A qualidade continua tendo de ser boa ou superior."
+   }
+  },
+  {
+   "slug": "mason-ironmonger",
+   "merchant": "梅森",
+   "asset": "RequestPreset_Mason_FirstRing",
+   "minerals": [],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "梅森想留给孩子的朴素银戒。贵金属由委托人提供，宝石自行准备。",
+    "en": "A plain silver ring Mason wants to leave for his child. The client supplies the precious metal; provide the gem yourself.",
+    "zh-Hant": "梅森想留給孩子的樸素銀戒。貴金屬由委託人提供，寶石自行準備。",
+    "ja": "メイソンが子どもに残したいという素朴な銀の指輪。貴金属は依頼人が用意する。宝石は自分で用意しよう。",
+    "ko": "메이슨이 아이에게 남기려는 소박한 은반지. 귀금속은 의뢰인이 제공하며, 보석은 직접 준비해야 한다.",
+    "de": "Ein schlichter Silberring, den Mason seinem Kind hinterlassen möchte. Das Edelmetall stellt der Auftraggeber; den Edelstein musst du selbst besorgen.",
+    "fr": "Une simple bague en argent que Mason souhaite laisser à son enfant. Le client fournit le métal précieux ; vous devez fournir la gemme.",
+    "es": "Un sencillo anillo de plata que Mason quiere dejarle a su hijo. El cliente aporta el metal precioso; la gema corre de tu cuenta.",
+    "ru": "Простое серебряное кольцо, которое Мейсон хочет оставить ребёнку. Драгоценный металл предоставляет заказчик, камень нужно подобрать самостоятельно.",
+    "pt-BR": "Um anel simples de prata que Mason quer deixar para o filho. O cliente fornece o metal precioso; você deve providenciar a gema."
+   }
+  },
+  {
+   "slug": "mason-ironmonger",
+   "merchant": "梅森",
+   "asset": "RequestPreset_Mason_MemorialRing",
+   "minerals": [],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "梅森二世想留一枚朴素银戒，纪念仍活着、已无法经营店铺的父亲。",
+    "en": "Mason II wants a plain silver ring to remember his father, who is still alive but can no longer run the shop.",
+    "zh-Hant": "梅森二世想留一枚樸素銀戒，紀念仍活著、已無法經營店鋪的父親。",
+    "ja": "父は今も存命だが、もう店を切り盛りできない。メイソン二世は父との思い出の品として、素朴な銀の指輪を手元に置いておきたいという。",
+    "ko": "메이슨 2세는 살아 계시지만 더는 가게를 운영할 수 없는 아버지를 기억하며 소박한 은반지를 간직하고자 한다.",
+    "de": "Mason II möchte einen schlichten Silberring als Erinnerung an seinen Vater, der noch lebt, aber den Laden nicht mehr führen kann.",
+    "fr": "Mason II souhaite garder une simple bague en argent en souvenir de son père, toujours vivant mais incapable de tenir la boutique.",
+    "es": "Mason II quiere un sencillo anillo de plata para recordar a su padre, que sigue vivo pero ya no puede llevar la tienda.",
+    "ru": "Мейсон Второй хочет хранить простое серебряное кольцо в память об отце, который ещё жив, но уже не может вести дела лавки.",
+    "pt-BR": "Mason II quer guardar um anel simples de prata como lembrança do pai, que ainda vive, mas já não consegue administrar a loja."
+   }
+  },
+  {
+   "slug": "book-selling-moneylender",
+   "merchant": "放贷人",
+   "asset": "RequestPreset_放贷人的项链",
+   "minerals": [
+    "告解石",
+    "俯首石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "给放贷人的生意伙伴做一条项链。主石用告解石或俯首石，材料自备。报酬是《侵入体利用》的撤回稿。",
+    "en": "Make a necklace for the moneylender's business partner. Supply your own Shrift Stone or Kneeling Stone for the main stone. Your fee is the withdrawn manuscript of “Using Intrusions”.",
+    "zh-Hant": "給放貸人的生意夥伴做一條項鏈。主石用告解石或俯首石，材料自備。報酬是《侵入體利用》的撤回稿。",
+    "ja": "金貸しの取引相手に贈るネックレスを作る。メインストーンは告解石か跪き石。材料は自分で用意する。報酬は『侵入体の利用』の撤回稿。",
+    "ko": "대금업자의 사업 동료를 위해 목걸이를 만든다. 메인 보석은 고해석이나 고개 숙이는 돌로 하고 재료는 직접 마련한다. 보수는 『침입체 활용』의 철회 원고다.",
+    "de": "Fertige eine Halskette für den Geschäftspartner des Geldverleihers. Verwende einen Beichtstein oder Kniestein als Hauptstein und besorge das Material selbst. Als Lohn erhältst du das zurückgezogene Manuskript „Nutzung von Intrusionen“.",
+    "fr": "Fabriquer un collier pour l’associé du prêteur. Fournir les matériaux et choisir une pierre de confession ou de soumission comme pierre principale. La récompense sera le manuscrit retiré des « Usages des intrusions ».",
+    "es": "Haz un collar para el socio del prestamista con una piedra de confesión o de sumisión como gema principal. Tú aportas los materiales. La recompensa es el manuscrito retirado de «Aprovechamiento de las intrusiones».",
+    "ru": "Сделайте для делового партнёра ростовщика ожерелье с камнем исповеди или камнем преклонения в центре. Материалы ваши. Награда — отозванная рукопись «Применения вторгшегося камня».",
+    "pt-BR": "Faça um colar para o sócio do agiota, usando uma pedra da confissão ou uma pedra da submissão como pedra principal. Os materiais são por sua conta. A recompensa é o manuscrito retirado de circulação de “Uso da Rocha Intrusa”."
+   }
+  },
+  {
+   "slug": "wilhelmina-catalog-master-of-vasternity",
+   "merchant": "威廉明娜，寰茵目录长",
+   "asset": "RequestPreset_二代标识物",
+   "minerals": [
+    "钻石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "向威廉明娜交付一颗刻面钻石，切型和重量不限。",
+    "en": "Deliver a faceted diamond to Wilhelmina. Any cut or weight will do.",
+    "zh-Hant": "向威廉明娜交付一顆刻面鑽石，切型與重量不限。",
+    "ja": "カット済みのダイヤモンドをひとつウィルヘルミナに届ける。カットの形と重さは問わない。",
+    "ko": "빌헬미나에게 커팅한 다이아몬드 한 알을 전달한다. 컷의 형태와 무게는 무관하다.",
+    "de": "Wilhelmina einen facettierten Diamanten übergeben. Schliff und Gewicht sind beliebig.",
+    "fr": "Remettre à Wilhelmine un diamant facetté, sans contrainte de taille ni de poids.",
+    "es": "Entrega a Guillermina un diamante facetado de cualquier talla y peso.",
+    "ru": "Передайте Вильгельмине огранённый алмаз любого веса и огранки.",
+    "pt-BR": "Entregue a Wilhelmina um diamante lapidado de qualquer peso e corte."
+   }
+  },
+  {
+   "slug": "wilhelmina-catalog-master-of-vasternity",
+   "merchant": "威廉明娜，寰茵目录长",
+   "asset": "RequestPreset_三代标识物",
+   "minerals": [
+    "蓝钻石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "向威廉明娜交付一颗刻面蓝钻石，切型和重量不限。",
+    "en": "Deliver a faceted blue diamond to Wilhelmina. Any cut or weight will do.",
+    "zh-Hant": "向威廉明娜交付一顆刻面藍鑽石，切型與重量不限。",
+    "ja": "カット済みのブルーダイヤモンドをひとつウィルヘルミナに届ける。カットの形と重さは問わない。",
+    "ko": "빌헬미나에게 커팅한 블루 다이아몬드 한 알을 전달한다. 컷의 형태와 무게는 무관하다.",
+    "de": "Wilhelmina einen facettierten blauen Diamanten übergeben. Schliff und Gewicht sind beliebig.",
+    "fr": "Remettre à Wilhelmine un diamant bleu facetté, sans contrainte de taille ni de poids.",
+    "es": "Entrega a Guillermina un diamante azul facetado de cualquier talla y peso.",
+    "ru": "Передайте Вильгельмине огранённый голубой алмаз любого веса и огранки.",
+    "pt-BR": "Entregue a Wilhelmina um diamante azul lapidado de qualquer peso e corte."
+   }
+  },
+  {
+   "slug": "assembly-buyer",
+   "merchant": "器具经办人",
+   "asset": "RequestPreset_大会金戒",
+   "minerals": [],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "为大会制作一枚金戒指。主石须为圆形切法，宝石等级至少 4，品质至少卓越。",
+    "en": "Make a gold ring for the assembly. Use a round-cut main stone of gem level 4 or higher and Superb quality or better.",
+    "zh-Hant": "為大會製作一枚金戒指。主石須為圓形切法，寶石等級至少 4，品質至少卓越。",
+    "ja": "大典のために金の指輪を作る。メインストーンはラウンドカット、宝石レベル4以上、品質は卓越以上。",
+    "ko": "대관식에 쓸 금반지를 제작한다. 메인 보석은 라운드 컷이어야 하며, 보석 레벨은 4 이상, 품질은 탁월 이상이어야 한다.",
+    "de": "Fertige einen Goldring für die Versammlung. Der Hauptstein muss rund geschliffen sein, mindestens Edelsteinstufe 4 und mindestens hervorragende Qualität haben.",
+    "fr": "Fabriquer une bague en or pour l’assemblée. La pierre principale doit être de taille ronde, de niveau 4 ou supérieur et de qualité au moins remarquable.",
+    "es": "Fabrica un anillo de oro para la asamblea. La gema principal debe tener talla redonda, nivel 4 o superior y una calidad al menos excepcional.",
+    "ru": "Изготовьте для собрания золотое кольцо. Главный камень должен быть круглой огранки, не ниже 4-го уровня и не хуже превосходного качества.",
+    "pt-BR": "Faça um anel de ouro para a assembleia. A pedra principal deve ter corte redondo, ser de nível 4 ou maior e de qualidade superior ou melhor."
+   }
+  },
+  {
+   "slug": "assembly-buyer",
+   "merchant": "器具经办人",
+   "asset": "RequestPreset_加冕冠冕",
+   "minerals": [],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "加冕仪式用的冠冕。主石采用宝石等级至少 8、品质为绝品的宝石，金属与切法由店主决定。美学要求为繁复、平衡。",
+    "en": "A crown for the coronation. The main stone must be gem level 8 or higher and of Exquisite quality. The choice of metal and cut is yours. The design must be both Ornate and Balanced.",
+    "zh-Hant": "加冕儀式用的冠冕。主石採用寶石等級至少 8、品質為絕品的寶石，金屬與切法由店主決定。美學要求為繁複、平衡。",
+    "ja": "戴冠式の王冠。メインストーンには宝石レベル8以上、品質が逸品の宝石を使う。金属とカットは店主に一任する。美的条件は「複雑」と「平衡」。",
+    "ko": "대관식에 쓸 왕관. 메인 보석은 보석 레벨 8 이상인 최상품 보석을 쓴다. 금속과 컷은 가게 주인이 정한다. 미적 조건은 복잡과 균형이다.",
+    "de": "Eine Krone für die Krönungszeremonie. Als Hauptstein ist ein Edelstein ab Stufe 8 in meisterhafter Qualität erforderlich. Metall und Schliff wählt der Inhaber des Ladens. Die Gestaltung soll aufwendig und ausgewogen sein.",
+    "fr": "Une couronne pour le sacre. La pierre principale doit être de niveau 8 ou supérieur et de qualité exceptionnelle. Le métal et la taille sont laissés au choix de la boutique. L’ensemble doit être orné et équilibré.",
+    "es": "Una corona para la ceremonia de coronación. La gema principal debe ser de nivel 8 o superior y de calidad «Obra maestra». El metal y la talla quedan a elección de quien regenta la tienda. El diseño debe ser complejo y equilibrado.",
+    "ru": "Корона для церемонии коронации. Нужен главный камень не ниже 8-го уровня, шедеврального качества. Металл и огранку выбирает хозяин лавки. Требования к эстетике: сложность и баланс.",
+    "pt-BR": "Coroa para a cerimônia de coroação. A pedra principal deve ter qualidade excepcional e nível 8 ou maior. O metal e o corte ficam a critério de quem cuida da loja. Requisitos estéticos: ornamentado e equilibrado."
+   }
+  },
+  {
+   "slug": "assembly-buyer",
+   "merchant": "器具经办人",
+   "asset": "RequestPreset_宣读银戒",
+   "minerals": [
+    "红色绿柱石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "银戒指，主石为红色绿柱石，品质至少卓越。",
+    "en": "A silver ring with Red Beryl as its main stone, of Superb quality or better.",
+    "zh-Hant": "銀戒指，主石為紅色綠柱石，品質至少卓越。",
+    "ja": "メインストーンがレッドベリルの銀の指輪。品質は卓越以上。",
+    "ko": "레드 베릴을 메인 보석으로 쓴 은반지. 품질은 탁월 이상이어야 한다.",
+    "de": "Ein Silberring mit rotem Beryll als Hauptstein, mindestens von hervorragender Qualität.",
+    "fr": "Une bague en argent avec un béryl rouge en pierre principale, de qualité remarquable ou supérieure.",
+    "es": "Un anillo de plata con un berilo rojo como gema principal, de calidad excepcional o superior.",
+    "ru": "Серебряное кольцо. Главный камень — красный берилл превосходного качества или лучше.",
+    "pt-BR": "Anel de prata com um berilo vermelho de qualidade superior ou melhor como pedra principal."
+   }
+  },
+  {
+   "slug": "assembly-buyer",
+   "merchant": "器具经办人",
+   "asset": "RequestPreset_献礼项链",
+   "minerals": [
+    "粉色钻石"
+   ],
+   "kind": "desc",
+   "text": {
+    "zh-CN": "献给古王的金项链。请用方形切法的粉色钻石作主石，品质至少完美。",
+    "en": "A gold necklace for the ancient King. Use a square-cut Pink Diamond as its main stone, of Perfect quality or better.",
+    "zh-Hant": "獻給古王的金項鏈。請用方形切法的粉色鑽石作主石，品質至少完美。",
+    "ja": "古き王に献じる金のネックレス。メインストーンはスクエアカットのピンクダイヤモンドを用い、品質は完璧以上。",
+    "ko": "옛 왕께 바칠 금목걸이. 메인 보석은 스퀘어 컷 핑크 다이아몬드를 사용하며 품질은 완벽 이상이어야 한다.",
+    "de": "Eine Goldkette für den alten König. Bitte verwenden Sie als Hauptstein einen rosa Diamanten im quadratischen Schliff, mindestens von perfekter Qualität.",
+    "fr": "Un collier d’or pour le roi des temps anciens. Pour la pierre principale, choisissez un diamant rose de taille carrée, de qualité parfaite ou supérieure.",
+    "es": "Un collar de oro para el antiguo rey. Use como gema principal un diamante rosa de talla cuadrada y calidad al menos perfecta.",
+    "ru": "Золотое ожерелье в дар древнему королю. Главный камень — розовый алмаз квадратной огранки, идеального качества или лучше.",
+    "pt-BR": "Colar de ouro para o antigo rei. A pedra principal deve ser um diamante rosa de corte quadrado e de qualidade perfeita ou melhor."
+   }
+  }
+ ]
+}

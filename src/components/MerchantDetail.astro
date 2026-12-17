@@ -15,6 +15,7 @@ import attrsI18n from '../data/attrs-i18n.json';
 import mineralsI18n from '../data/minerals-i18n.json';
 import associationFees from '../data/association-fees.json';
 import loans from '../data/loans.json';
+import commissionsRaw from '../data/commissions.json';
 
 // 珠宝协会外勤员页面的手续费表文案（2026-12-14 新增）
 // allureCol = 店铺吸引力，官方译名取自 locres（ShopAttraction 相关条目）
@@ -496,6 +497,24 @@ const COIN = `${BASE}/currency/millennial-note.webp`;
 const entry = Object.entries(pages as any).find(([, v]: any) => v.slug === slug);
 const zhName = entry?.[0];
 const info = entry?.[1] as any;
+
+// 委托（2026-12-17）：固定委托单文本，数据来自游戏 RequestPreset 资产（scripts/build-commissions.py）
+const commissions = (commissionsRaw as any).items as any[];
+const myCommissions = commissions.filter((q: any) => q.slug === slug);
+const COMMISSION_LABEL: Record<string, string> = {
+	'zh-CN': '委托',
+	en: 'Commissions',
+	'zh-Hant': '委託',
+	ja: '依頼',
+	ko: '의뢰',
+	de: 'Aufträge',
+	fr: 'Commandes',
+	es: 'Encargos',
+	ru: 'Заказы',
+	'pt-BR': 'Encomendas',
+};
+const commissionLabel = COMMISSION_LABEL[locale] ?? COMMISSION_LABEL['zh-CN'];
+const commissionText = (q: any): string => q?.text?.[locale] ?? q?.text?.['zh-CN'] ?? '';
 const oreInfo = zhName ? (ores as any)[zhName] : null;
 const tiers = oreInfo?.tiers ?? [];
 const totalOres = new Set(tiers.flatMap((t: any) => t.minerals.map((m: any) => m.zh))).size;
@@ -598,6 +617,17 @@ const supplyTotal = isBookMerchant
 			) : oreInfo || supplyTotal || slug === 'association-officer' ? null : (
 				<p class="desc empty">{ui.empty}</p>
 			)}
+
+			{myCommissions.length ? (
+				<section class="commissions">
+					<h2>{commissionLabel}</h2>
+					<ul class="commission-list">
+						{myCommissions.map((q: any) => (
+							<li>{commissionText(q)}</li>
+						))}
+					</ul>
+				</section>
+			) : null}
 
 			{supplyGroups.length ? (
 				<section class="supply">
@@ -1141,5 +1171,23 @@ const supplyTotal = isBookMerchant
 	.book-table .na { color: var(--sl-color-gray-4); }
 	@media (max-width: 48rem) {
 		.book-table { min-width: 36rem; }
+	}
+	/* 委托（2026-12-17）：商人页的固定委托单文本 */
+	.commissions {
+		margin: 1.25rem 0 0.5rem;
+	}
+	.commissions h2 {
+		font-size: 1.05rem;
+		margin: 0 0 0.5rem;
+	}
+	.commission-list {
+		margin: 0;
+		padding-inline-start: 1.2rem;
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		line-height: 1.7;
+	}
+	.commission-list li + li {
+		margin-top: 0.35rem;
 	}
 </style>

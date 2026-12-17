@@ -77,6 +77,32 @@ def split_special_and_commission(special: list, hunter: list):
     return special, moved
 
 
+# 2026-12-17：从游戏委托资产（Narrative/InteractiveEntities/.../RequestPreset_*.uasset）
+# 反查补出的「矿物 → 委托人」关系。只统计委托单明确要求的矿物/主石。
+# Excel [17] 列里没有这些，直接合并，避免重跑 export 时回退。
+EXTRA_COMMISSIONS = {
+    "斋戒石": ["【委托】香水大师"],
+    "错时岩": ["【委托】收藏家"],
+    "腐化之母": ["【委托】收藏家"],
+    "告解石": ["【委托】放贷人"],
+    "俯首石": ["【委托】放贷人"],
+    "静默石": ["【委托】缎白夫人"],
+    "盲者烛": ["【委托】缎白夫人"],
+    "青金石": ["【委托】大图书馆颜料师"],
+    "孔雀石": ["【委托】大图书馆颜料师"],
+    "朱砂": ["【委托】大图书馆颜料师"],
+    "识宫青": ["【委托】大图书馆颜料师"],
+    "红食色者": ["【委托】大图书馆颜料师"],
+    "绿食色者": ["【委托】大图书馆颜料师"],
+    "红宝石": ["【委托】上师", "【委托】前跛行者"],
+    "蓝宝石": ["【委托】上师", "【委托】前跛行者"],
+    "眩光晶": ["【委托】前跛行者"],
+    "蓝钻石": ["【委托】前跛行者", "【委托】威廉明娜，寰茵目录长"],
+    "钻石": ["【委托】前跛行者", "【委托】威廉明娜，寰茵目录长"],
+    "红色绿柱石": ["【委托】器具经办人"],
+    "粉色钻石": ["【委托】器具经办人"],
+}
+
 for ws in wb.worksheets:
     current_category = ""
     for row in ws.iter_rows(values_only=True):
@@ -115,6 +141,12 @@ for ws in wb.worksheets:
             "commission": commission,
             "tempChanges": split_lines(cell(row, 19)),
         })
+
+# 合并游戏委托资产反查的委托关系（去重；已有条目保留在前）
+for r in records:
+    for c in EXTRA_COMMISSIONS.get(r["name"], []):
+        if c not in r["commission"]:
+            r["commission"].append(c)
 
 # 合并催化表里的英译名（只覆盖 88 种催化矿种）
 name_map_path = Path(r"C:\Users\NN\Desktop\新建文件夹\催化预测\催化预测\name_map.json")

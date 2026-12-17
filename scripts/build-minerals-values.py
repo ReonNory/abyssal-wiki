@@ -94,6 +94,9 @@ EXTRA = {
     '前跛行者': {'en': 'Limper', 'zh-Hant': '前跛行者', 'ja': '元跛行者', 'ko': '전직 절름발이',
                  'de': 'ehemaliger Hinkender', 'fr': 'ancien Boiteux', 'es': 'antiguo Cojo',
                  'ru': 'бывший хромоногий', 'pt-BR': 'Ex-Manco'},
+    # 2026-12-17：红/蓝宝石委托单上的委托人（游戏台词里的「上师」，莱因霍尔德的朋友）
+    '上师': {'en': 'the Master', 'zh-Hant': '上師', 'ja': 'お師匠', 'ko': '스승님',
+             'de': 'Meister', 'fr': 'Maître', 'es': 'Maestro', 'ru': 'Наставник', 'pt-BR': 'Mestre'},
     '催化石碑': {'en': 'Catalyst Stele', 'zh-Hant': '催化石碑', 'ja': '触媒の石碑', 'ko': '촉매 석비',
                  'de': 'Katalysator-Stele', 'fr': 'Stèle de catalyse', 'es': 'Estela de catálisis',
                  'ru': 'Стела катализа', 'pt-BR': 'Estela de Catálise'},

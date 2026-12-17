@@ -945,6 +945,39 @@
   "ru": "[Нагрев] Мерзлая почва",
   "zh-Hant": "【加熱】 凍土"
  },
+ "【委托】上师": {
+  "de": "[Auftrag] Meister",
+  "en": "[Commission] the Master",
+  "es": "[Encargo] Maestro",
+  "fr": "[Commande] Maître",
+  "ja": "【依頼】 お師匠",
+  "ko": "[의뢰] 스승님",
+  "pt-BR": "[Encomenda] Mestre",
+  "ru": "[Заказ] Наставник",
+  "zh-Hant": "【委託】 上師"
+ },
+ "【委托】前跛行者": {
+  "de": "[Auftrag] ehemaliger Hinkender",
+  "en": "[Commission] Limper",
+  "es": "[Encargo] antiguo Cojo",
+  "fr": "[Commande] ancien Boiteux",
+  "ja": "【依頼】 元跛行者",
+  "ko": "[의뢰] 전직 절름발이",
+  "pt-BR": "[Encomenda] Ex-Manco",
+  "ru": "[Заказ] бывший хромоногий",
+  "zh-Hant": "【委託】 前跛行者"
+ },
+ "【委托】器具经办人": {
+  "de": "[Auftrag] Einkäufer der Versammlung",
+  "en": "[Commission] Assembly Buyer",
+  "es": "[Encargo] Comprador de la asamblea",
+  "fr": "[Commande] Acheteur de l’assemblée",
+  "ja": "【依頼】 儀式用品の調達係",
+  "ko": "[의뢰] 의식용품 조달 담당자",
+  "pt-BR": "[Encomenda] Comprador da assembleia",
+  "ru": "[Заказ] Закупщик собрания",
+  "zh-Hant": "【委託】 器具經辦人"
+ },
  "【委托】大图书馆颜料师": {
   "de": "[Auftrag] Pigmentmacher der Großen Bibliothek",
   "en": "[Commission] Great Library Pigment Master",
@@ -955,6 +988,50 @@
   "pt-BR": "[Encomenda] Mestre de Pigmentos da Grande Biblioteca",
   "ru": "[Заказ] Изготовитель пигментов Великой библиотеки",
   "zh-Hant": "【委託】 大圖書館顏料師"
+ },
+ "【委托】威廉明娜，寰茵目录长": {
+  "de": "[Auftrag] Wilhelmina, Leiterin des Vasternity-Katalogs",
+  "en": "[Commission] Wilhelmina, Catalog Master of Vasternity",
+  "es": "[Encargo] Guillermina, directora del Catálogo de Vasternidad",
+  "fr": "[Commande] Wilhelmine, responsable du Catalogue de Vasternité",
+  "ja": "【依頼】 ウィルヘルミナ（カンユイン目録長）",
+  "ko": "[의뢰] 빌헬미나, 환인 목록 책임자",
+  "pt-BR": "[Encomenda] Wilhelmina, Chefe do Catálogo de Vasternity",
+  "ru": "[Заказ] Вильгельмина, заведующая Каталогом Хуаньиня",
+  "zh-Hant": "【委託】 威廉明娜，寰茵目錄長"
+ },
+ "【委托】收藏家": {
+  "de": "[Auftrag] Sammler",
+  "en": "[Commission] Collector",
+  "es": "[Encargo] Coleccionista",
+  "fr": "[Commande] Collectionneur",
+  "ja": "【依頼】 収集家",
+  "ko": "[의뢰] 수집가",
+  "pt-BR": "[Encomenda] Colecionador",
+  "ru": "[Заказ] Коллекционер",
+  "zh-Hant": "【委託】 收藏家"
+ },
+ "【委托】放贷人": {
+  "de": "[Auftrag] Geldverleiher",
+  "en": "[Commission] Moneylender",
+  "es": "[Encargo] Prestamista",
+  "fr": "[Commande] Prêteur",
+  "ja": "【依頼】 貸金業者",
+  "ko": "[의뢰] 대출업자",
+  "pt-BR": "[Encomenda] Agiota",
+  "ru": "[Заказ] Ростовщик",
+  "zh-Hant": "【委託】 放貸人"
+ },
+ "【委托】缎白夫人": {
+  "de": "[Auftrag] Madame Seidenweiß",
+  "en": "[Commission] Satin-White Lady",
+  "es": "[Encargo] Señora Satén Blanco",
+  "fr": "[Commande] Madame Satin Blanc",
+  "ja": "【依頼】 緞白夫人",
+  "ko": "[의뢰] 단백 부인",
+  "pt-BR": "[Encomenda] Dama Branca de Cetim",
+  "ru": "[Заказ] Госпожа Атласная Белизна",
+  "zh-Hant": "【委託】 緞白夫人"
  },
  "【委托】香水大师": {
   "de": "[Auftrag] Meisterparfümeur",

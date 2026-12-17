@@ -107,7 +107,9 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】大图书馆颜料师"
+  ],
   "tempChanges": [
    "1000°F：分解"
   ],
@@ -679,7 +681,9 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】器具经办人"
+  ],
   "tempChanges": [],
   "locName": "/5384B5C214B2430FB9EFACD258D77046"
  },
@@ -793,7 +797,9 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】放贷人"
+  ],
   "tempChanges": [
    "1050°F：韧性变为 4"
   ],
@@ -828,7 +834,9 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】放贷人"
+  ],
   "tempChanges": [
    "1050°F：韧性变为 4"
   ],
@@ -976,7 +984,9 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】大图书馆颜料师"
+  ],
   "tempChanges": [],
   "locName": "DT_MineralMaterial/Shrineteal_Name"
  },
@@ -1003,7 +1013,9 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】香水大师"
+  ],
   "tempChanges": [
    "1200°F：韧性变为 5"
   ],
@@ -1586,7 +1598,9 @@
    "拍卖行|特邀场",
    "矿物猎人|特殊委托"
   ],
-  "commission": [],
+  "commission": [
+   "【委托】收藏家"
+  ],
   "tempChanges": [],
   "locName": "DT_MineralMaterial/MotherOfCorruption_Name"
  },
@@ -1750,7 +1764,9 @@
   "special": [
    "矿物猎人|特殊委托"
   ],
-  "commission": [],
+  "commission": [
+   "【委托】前跛行者"
+  ],
   "tempChanges": [
    "1550°F：崩解"
   ],
@@ -1940,7 +1956,10 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】前跛行者",
+   "【委托】威廉明娜，寰茵目录长"
+  ],
   "tempChanges": [],
   "locName": "/665C04324B20D8E90A7428A9510AA21C"
  },
@@ -1976,7 +1995,10 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】前跛行者",
+   "【委托】威廉明娜，寰茵目录长"
+  ],
   "tempChanges": [],
   "locName": "/06B33055006D4D85BFCE121E014E2DFD"
  },
@@ -2013,7 +2035,9 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】器具经办人"
+  ],
   "tempChanges": [],
   "locName": "/CC5D1C8E3D47451AA01531BB23134C97"
  },
@@ -2229,7 +2253,9 @@
   "special": [
    "矿物猎人|特殊委托"
   ],
-  "commission": [],
+  "commission": [
+   "【委托】缎白夫人"
+  ],
   "tempChanges": [
    "1050°F：韧性变为 2",
    "1450°F：崩解"
@@ -2251,7 +2277,9 @@
   "special": [
    "矿物猎人|特殊委托"
   ],
-  "commission": [],
+  "commission": [
+   "【委托】大图书馆颜料师"
+  ],
   "tempChanges": [],
   "locName": "DT_MineralMaterial/GreenChromavore_Name"
  },
@@ -2299,7 +2327,10 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】上师",
+   "【委托】前跛行者"
+  ],
   "tempChanges": [],
   "locName": "/3C579C8B43CB76C57A6468A746B92EE7"
  },
@@ -2346,7 +2377,10 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】上师",
+   "【委托】前跛行者"
+  ],
   "tempChanges": [],
   "locName": "/81F7E3FA451D6CE933190698DE655325"
  },
@@ -2392,7 +2426,9 @@
   "special": [
    "矿物猎人|特殊委托"
   ],
-  "commission": [],
+  "commission": [
+   "【委托】缎白夫人"
+  ],
   "tempChanges": [],
   "locName": "DT_MineralMaterial/BlindMansCandle_Name"
  },
@@ -2418,7 +2454,9 @@
   "special": [
    "矿物猎人|特殊委托"
   ],
-  "commission": [],
+  "commission": [
+   "【委托】大图书馆颜料师"
+  ],
   "tempChanges": [],
   "locName": "DT_MineralMaterial/RedChromavore_Name"
  },
@@ -2621,7 +2659,9 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】大图书馆颜料师"
+  ],
   "tempChanges": [
    "1200°F：崩解"
   ],
@@ -3335,7 +3375,9 @@
    ]
   },
   "special": [],
-  "commission": [],
+  "commission": [
+   "【委托】大图书馆颜料师"
+  ],
   "tempChanges": [
    "1150°F：崩解"
   ],
@@ -3961,7 +4003,9 @@
   "special": [
    "矿物猎人|特殊委托"
   ],
-  "commission": [],
+  "commission": [
+   "【委托】收藏家"
+  ],
   "tempChanges": [],
   "locName": "DT_MineralMaterial/Waybane_Name"
  },
