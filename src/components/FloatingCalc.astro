@@ -2,7 +2,9 @@
 // 矿物 / 刻面加工页右侧的悬浮窗（2026-12-17 用户要求）：
 // 只在包含这个组件的 5 个页面组件（矿物总览 + 11 分类、矿石仓储、破碎机、宝石刻面台、饰品制作台）里出现。
 // 整张卡片都是链接，点击去 /calc/（当前语言）。
+// 2026-12-17：加第二张卡 → 催化石碑页的计算器（/stele/catalyst/）。
 import { calcUI, calcWidgetTitle } from '../i18n/calc';
+import { catalystCalcUI } from '../i18n/catalyst-calc';
 
 interface Props {
 	locale: string;
@@ -12,12 +14,17 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 const title = calcWidgetTitle(locale);
 const desc = calcUI(locale).lead;
+const catalyst = catalystCalcUI(locale);
 ---
 
 <div class="calc-float not-content">
 	<a class="calc-float-card" href={`${BASE}${LP}/calc/`} title={title}>
 		<span class="calc-float-title">{title}</span>
 		<span class="calc-float-desc">{desc}</span>
+	</a>
+	<a class="calc-float-card" href={`${BASE}${LP}/stele/catalyst/`} title={catalyst.title}>
+		<span class="calc-float-title">{catalyst.title}</span>
+		<span class="calc-float-desc">{catalyst.lead}</span>
 	</a>
 </div>
 
@@ -28,6 +35,9 @@ const desc = calcUI(locale).lead;
 		inset-inline-end: clamp(0.75rem, 1.5vw, 1.25rem);
 		top: 50%;
 		transform: translateY(-50%);
+		display: flex;
+		flex-direction: column;
+		gap: 0.6rem;
 		width: min(15.5rem, calc(100vw - 1.5rem));
 		pointer-events: none;
 		font-size: var(--sl-text-xs);
@@ -92,8 +102,9 @@ const desc = calcUI(locale).lead;
 		.calc-float-card {
 			padding: 0.55rem 0.7rem;
 		}
+		/* 窄屏上两张卡叠在底部太挡内容：只留标题 */
 		.calc-float-desc {
-			line-height: 1.55;
+			display: none;
 		}
 	}
 	@media (prefers-reduced-motion: reduce) {
