@@ -29,7 +29,7 @@ Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war,
 ### 1.0.5
 
 - Die Daten der Seite richten sich nach dieser Version. Die vollständige Mineralientabelle, die Facettenformeln, die Jägerhinweise und die Reliktboni wurden Punkt für Punkt abgeglichen.
-- Die Facettenschliffe wurden von den zuvor 16 auf **42** erweitert (direkt aus den `FacetMethod`-Gegenständen des Spiels gelesen), jeweils mit Facettenzahl.
+- Die Facettenschliffe wurden von den zuvor 16 auf **42** erweitert, jeweils mit Facettenzahl.
 - Neue Upgrade-Daten für den »Edelstein-Facettiertisch«: 7 Stufen zusätzliche Schliffe, 3 Stufen Erinnerungsvermögen, 4 Stufen Restmaterial-Rückgewinnung — mit Lizenzanforderung, Millenniumsmünzen, Zeitaufwand und Materialien.
 - Auslastungsmatrix, bester Schliff je Voxelstufe und Erzformen werden derzeit nicht veröffentlicht.
 

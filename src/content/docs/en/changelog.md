@@ -29,7 +29,7 @@ What do you mean the game data I hadn't finished got hot-updated while I was asl
 ### 1.0.5
 
 - The site's data follows this version. The full mineral table, faceting formulas, hunter clues and relic bonuses were checked item by item.
-- Faceting cuts expanded from the 16 previously listed to **42** (parsed directly from the game's `FacetMethod` items), with the face count added for each.
+- Faceting cuts expanded from the 16 previously listed to **42**, with the face count added for each.
 - Added "Gem Faceting Table" upgrade data: 7 batches of expanded cuts, 3 levels of memory, 4 levels of scrap recovery — with licence requirements, millennium coin cost, time and materials.
 - The utilization matrix, the best cut per voxel tier, and ore shapes are not published for now.
 

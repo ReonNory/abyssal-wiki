@@ -29,7 +29,7 @@ El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres 
 ### 1.0.5
 
 - Los datos del sitio siguen esta versión. Se revisaron uno a uno la tabla completa de minerales, las fórmulas de facetado, las pistas del cazador y los bonus de reliquias.
-- Las tallas de facetas pasan de las 16 anteriores a **42** (leídas directamente de los objetos `FacetMethod` del juego), con el número de facetas añadido para cada una.
+- Las tallas de facetas pasan de las 16 anteriores a **42**, con el número de facetas añadido para cada una.
 - Se añaden los datos de mejora del «Banco de facetado de gemas»: 7 niveles de tallas adicionales, 3 niveles de memoria y 4 niveles de recuperación de restos — con la licencia requerida, el coste en monedas del milenio, el tiempo y los materiales.
 - La matriz de utilización, la mejor talla por nivel de vóxel y las formas de mineral no se publican por ahora.
 

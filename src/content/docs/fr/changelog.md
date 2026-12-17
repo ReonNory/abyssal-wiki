@@ -29,7 +29,7 @@ Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à j
 ### 1.0.5
 
 - Les données du site suivent cette version. Le tableau complet des minéraux, les formules de facettage, les indices du chasseur et les bonus de reliques ont été vérifiés point par point.
-- Les tailles de facettes passent des 16 précédemment listées à **42** (lues directement dans les objets `FacetMethod` du jeu), avec le nombre de facettes ajouté pour chacune.
+- Les tailles de facettes passent des 16 précédemment listées à **42**, avec le nombre de facettes ajouté pour chacune.
 - Ajout des données d'amélioration de l'« Établi de facettage » : 7 paliers de tailles supplémentaires, 3 niveaux de mémoire, 4 niveaux de récupération de chutes — avec la licence requise, le coût en pièces millénaires, la durée et les matériaux.
 - La matrice d'utilisation, la meilleure taille par palier de voxels et les formes de minerai ne sont pas publiées pour l'instant.
 

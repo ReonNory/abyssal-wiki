@@ -29,7 +29,7 @@ Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualiza�
 ### 1.0.5
 
 - Os dados do site seguem esta versão. A tabela completa de minerais, as fórmulas de facetamento, as pistas do caçador e os bônus de relíquias foram conferidos item por item.
-- Os cortes de facetas passam dos 16 anteriores para **42** (lidos diretamente dos itens `FacetMethod` do jogo), com o número de facetas adicionado para cada um.
+- Os cortes de facetas passam dos 16 anteriores para **42**, com o número de facetas adicionado para cada um.
 - Novos dados de melhoria da «Bancada de Facetamento de Gemas»: 7 níveis de cortes adicionais, 3 níveis de memória e 4 níveis de recuperação de sobras — com licença exigida, custo em moedas do milênio, tempo e materiais.
 - A matriz de utilização, o melhor corte por nível de voxel e as formas de minério não são publicados por enquanto.
 
