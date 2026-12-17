@@ -4,6 +4,8 @@
 // 输入的最高宝石利用率 / 预计分数由用户填写，不使用开发者要求不公开的利用率矩阵。
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import cutsRaw from '../data/faceting-cuts.json';
+import mineralsRaw from '../data/minerals.json';
+import mineralsI18nRaw from '../data/minerals-i18n.json';
 import { calcUI, calcCredit } from '../i18n/calc';
 
 interface Props {
@@ -19,6 +21,28 @@ const cuts = ((cutsRaw as any).cuts as any[]).map((c) => ({
 	gain: Number(c.gain ?? 0),
 }));
 const defaultCut = cuts.find((c) => c.short === 'TableCut')?.short ?? cuts[0]?.short ?? '';
+
+// 2026-12-18：按矿物种类自动查单价（选定矿物 → 填入单价，仍可手动改）
+const mineralI18n = new Map<string, Record<string, string>>(
+	((mineralsI18nRaw as any).minerals as any[]).map((m) => [m.zh, m.names || {}]),
+);
+const mineralCats = (mineralsI18nRaw as any).categories as Record<string, Record<string, string>>;
+const mineralGroups: { label: string; items: { zh: string; name: string; price: string }[] }[] = [];
+const mineralGroupIndex = new Map<string, { label: string; items: { zh: string; name: string; price: string }[] }>();
+for (const m of mineralsRaw as any[]) {
+	const price = Number.parseFloat(String(m.unitPrice ?? ''));
+	if (!Number.isFinite(price) || price <= 0) continue;
+	const cat = m.category ?? '';
+	if (!mineralGroupIndex.has(cat)) {
+		const label = locale === 'zh-CN' ? cat : (mineralCats?.[cat]?.[lk] || cat);
+		const g = { label, items: [] as { zh: string; name: string; price: string }[] };
+		mineralGroupIndex.set(cat, g);
+		mineralGroups.push(g);
+	}
+	const name = locale === 'zh-CN' ? m.name : (mineralI18n.get(m.name)?.[lk] || m.nameEn || m.name);
+	mineralGroupIndex.get(cat)!.items.push({ zh: m.name, name, price: String(m.unitPrice) });
+}
+
 // 把文案塞进页面，客户端脚本更新结果区时用（只放动态需要的那部分）
 const uiJson = JSON.stringify(ui).replace(/</g, '\\u003c');
 ---
@@ -32,6 +56,19 @@ const uiJson = JSON.stringify(ui).replace(/</g, '\\u003c');
 				<fieldset class="calc-group">
 					<legend>{ui.groups.stone}</legend>
 					<div class="calc-fields">
+						<label class="field field-wide" for="f-mineral">
+							<span>{ui.fields.mineral}</span>
+							<select id="f-mineral" name="mineral">
+								<option value="">{ui.fields.mineralCustom}</option>
+								{mineralGroups.map((g) => (
+									<optgroup label={g.label}>
+										{g.items.map((m) => (
+											<option value={m.zh} data-price={m.price}>{m.name} · {m.price}</option>
+										))}
+									</optgroup>
+								))}
+							</select>
+						</label>
 						<label class="field" for="f-weight">
 							<span>{ui.fields.weight}</span>
 							<input id="f-weight" name="weight" type="number" inputmode="decimal" step="any" min="0" value="10" />
@@ -307,6 +344,19 @@ const uiJson = JSON.stringify(ui).replace(/</g, '\\u003c');
 			}
 		}
 
+		// 选矿物 → 自动填入单价（仍可手动改）
+		const mineralSel = $('f-mineral');
+		const priceInput = $('f-price');
+		if (mineralSel instanceof HTMLSelectElement && priceInput instanceof HTMLInputElement) {
+			mineralSel.addEventListener('change', () => {
+				const opt = mineralSel.selectedOptions[0];
+				const p = opt?.dataset.price;
+				if (mineralSel.value && p) {
+					priceInput.value = p;
+					calc();
+				}
+			});
+		}
 		form.addEventListener('submit', (e) => e.preventDefault());
 		form.addEventListener('input', calc);
 		form.addEventListener('change', calc);

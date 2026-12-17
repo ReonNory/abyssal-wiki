@@ -23,7 +23,9 @@ export interface CalcUI {
 	groups: { stone: string; faceting: string; bonuses: string };
 	fields: {
 		weight: string;
+		mineral: string;
 		unitPrice: string;
+		mineralCustom: string;
 		quality: string;
 		activated: string;
 		impurity: string;
@@ -63,7 +65,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: '矿石', faceting: '刻面', bonuses: '加成' },
 		fields: {
 			weight: '大小 (g)',
+			mineral: '矿物',
 			unitPrice: '单价',
+			mineralCustom: '不选（手动填单价）',
 			quality: '品质',
 			activated: '活化',
 			impurity: '杂质 (%)',
@@ -105,7 +109,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: 'Stone', faceting: 'Faceting', bonuses: 'Bonuses' },
 		fields: {
 			weight: 'Size (g)',
+			mineral: 'Mineral',
 			unitPrice: 'Unit price',
+			mineralCustom: 'None (enter unit price manually)',
 			quality: 'Quality',
 			activated: 'Quickened',
 			impurity: 'Impurity (%)',
@@ -147,7 +153,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: '礦石', faceting: '刻面', bonuses: '加成' },
 		fields: {
 			weight: '大小 (g)',
+			mineral: '礦物',
 			unitPrice: '單價',
+			mineralCustom: '不選（手動填單價）',
 			quality: '品質',
 			activated: '活化',
 			impurity: '雜質 (%)',
@@ -189,7 +197,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: '原石', faceting: 'カット', bonuses: 'ボーナス' },
 		fields: {
 			weight: 'サイズ (g)',
+			mineral: '鉱物',
 			unitPrice: '単価',
+			mineralCustom: '選択なし（単価を手入力）',
 			quality: '品質',
 			activated: '活性',
 			impurity: '不純物 (%)',
@@ -231,7 +241,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: '원석', faceting: '패싯', bonuses: '보너스' },
 		fields: {
 			weight: '크기 (g)',
+			mineral: '광물',
 			unitPrice: '단가',
+			mineralCustom: '선택 안 함 (단가 직접 입력)',
 			quality: '품질',
 			activated: '활성',
 			impurity: '불순물 (%)',
@@ -273,7 +285,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: 'Rohstein', faceting: 'Schliff', bonuses: 'Boni' },
 		fields: {
 			weight: 'Größe (g)',
+			mineral: 'Mineral',
 			unitPrice: 'Einzelpreis',
+			mineralCustom: 'Keine Auswahl (Stückpreis manuell)',
 			quality: 'Qualität',
 			activated: 'Belebt',
 			impurity: 'Verunreinigung (%)',
@@ -315,7 +329,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: 'Pierre brute', faceting: 'Taille', bonuses: 'Bonus' },
 		fields: {
 			weight: 'Taille (g)',
+			mineral: 'Minéral',
 			unitPrice: 'Prix unitaire',
+			mineralCustom: 'Aucune sélection (prix unitaire manuel)',
 			quality: 'Qualité',
 			activated: 'Activé',
 			impurity: 'Impuretés (%)',
@@ -357,7 +373,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: 'Piedra en bruto', faceting: 'Talla', bonuses: 'Bonificaciones' },
 		fields: {
 			weight: 'Tamaño (g)',
+			mineral: 'Mineral',
 			unitPrice: 'Precio unitario',
+			mineralCustom: 'Sin selección (precio unitario manual)',
 			quality: 'Calidad',
 			activated: 'Activado',
 			impurity: 'Impureza (%)',
@@ -399,7 +417,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: 'Камень', faceting: 'Огранка', bonuses: 'Бонусы' },
 		fields: {
 			weight: 'Размер (g)',
+			mineral: 'Минерал',
 			unitPrice: 'Цена за единицу',
+			mineralCustom: 'Не выбрано (цена за единицу вручную)',
 			quality: 'Качество',
 			activated: 'Активированный',
 			impurity: 'Примеси (%)',
@@ -441,7 +461,9 @@ export const CALC_UI: Record<LocaleKey, CalcUI> = {
 		groups: { stone: 'Pedra bruta', faceting: 'Lapidação', bonuses: 'Bônus' },
 		fields: {
 			weight: 'Tamanho (g)',
+			mineral: 'Mineral',
 			unitPrice: 'Preço unitário',
+			mineralCustom: 'Nenhuma seleção (preço unitário manual)',
 			quality: 'Qualidade',
 			activated: 'Desperto',
 			impurity: 'Impureza (%)',
