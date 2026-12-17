@@ -1,0 +1,143 @@
+---
+// 「收藏本站」按钮（2026-12-17）：桌面顶栏（Steam 图标左侧）+ 手机菜单底部各放一个。
+// 浏览器不允许网页直接写入收藏夹，点击只弹提示（桌面 Ctrl+D / 手机浏览器菜单）。
+import { favoriteUI } from '../i18n/favorite';
+
+interface Props {
+	/** 气泡靠哪边：'end' 右对齐（默认，按钮在右侧时用）；'start' 左对齐（手机菜单底部按钮在左侧时用） */
+	align?: 'start' | 'end';
+}
+const { align = 'end' } = Astro.props;
+const locale: string = Astro.locals.starlightRoute?.locale ?? 'zh-CN';
+const fav = favoriteUI(locale);
+---
+
+<div class:list={['fav-wrap', align === 'start' && 'fav-align-start']} data-fav-tip={fav.tip} data-fav-tip-mobile={fav.mobileTip}>
+	<button type="button" class="fav-btn" title={fav.label} aria-label={fav.label} aria-expanded="false">
+		<svg
+			width="1.25rem"
+			height="1.25rem"
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			stroke-width="1.8"
+			stroke-linecap="round"
+			stroke-linejoin="round"
+			aria-hidden="true"
+		>
+			<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z" />
+		</svg>
+	</button>
+	<div class="fav-tip" role="tooltip" hidden></div>
+</div>
+
+<script>
+	const allWraps = () => [...document.querySelectorAll('.fav-wrap')] as HTMLElement[];
+
+	function closeTips(except?: HTMLElement) {
+		for (const wrap of allWraps()) {
+			if (wrap === except) continue;
+			const tip = wrap.querySelector('.fav-tip');
+			const btn = wrap.querySelector('.fav-btn');
+			if (tip instanceof HTMLElement) tip.hidden = true;
+			if (btn instanceof HTMLElement) btn.setAttribute('aria-expanded', 'false');
+		}
+	}
+
+	if (!(window as any).__favBound) {
+		(window as any).__favBound = true;
+
+		for (const wrap of allWraps()) {
+			const btn = wrap.querySelector('.fav-btn');
+			const tip = wrap.querySelector('.fav-tip');
+			if (!(btn instanceof HTMLButtonElement) || !tip) continue;
+			btn.addEventListener('click', (e) => {
+				e.stopPropagation();
+				const show = tip.hidden;
+				closeTips(wrap);
+				if (show) {
+					const mobile = window.matchMedia('(max-width: 50rem)').matches;
+					tip.textContent = (mobile ? wrap.dataset.favTipMobile : wrap.dataset.favTip) || '';
+				}
+				tip.hidden = !show;
+				btn.setAttribute('aria-expanded', String(show));
+			});
+		}
+
+		document.addEventListener('click', (e) => {
+			const t = e.target;
+			if (t instanceof Element && t.closest('.fav-wrap')) return;
+			closeTips();
+		});
+		document.addEventListener('keydown', (e) => {
+			if (e.key === 'Escape') closeTips();
+		});
+	}
+</script>
+
+<style>
+	.fav-wrap {
+		position: relative;
+		display: inline-flex;
+		align-items: center;
+	}
+	.fav-btn {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 2.25rem;
+		height: 2.25rem;
+		padding: 0;
+		border: 0;
+		border-radius: 0.45rem;
+		background: transparent;
+		color: var(--sl-color-text-accent);
+		cursor: pointer;
+	}
+	.fav-btn:hover {
+		color: var(--sl-color-white);
+		background: var(--sl-color-gray-6);
+	}
+	.fav-btn:focus-visible {
+		outline: 2px solid var(--sl-color-text-accent);
+		outline-offset: 1px;
+	}
+	.fav-tip {
+		position: absolute;
+		top: calc(100% + 0.5rem);
+		right: 0;
+		z-index: 100;
+		width: max-content;
+		max-width: min(18rem, 78vw);
+		padding: 0.5rem 0.65rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.45rem;
+		background: var(--sl-color-bg);
+		box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+		font-size: var(--sl-text-xs);
+		line-height: 1.6;
+		color: var(--sl-color-gray-2);
+		white-space: normal;
+		text-align: left;
+	}
+	.fav-tip[hidden] {
+		display: none;
+	}
+	/* 按钮在左侧时（手机菜单底部），气泡改为向左对齐，避免溢出屏幕左边 */
+	.fav-align-start .fav-tip {
+		left: 0;
+		right: auto;
+	}
+	/* 手机端：提示改为固定在屏幕顶部居中，不管点的是顶栏还是菜单里的按钮都不会溢出/被裁掉 */
+	@media (max-width: 50rem) {
+		.fav-wrap .fav-tip {
+			position: fixed;
+			top: calc(var(--sl-nav-height, 3.5rem) + 0.5rem);
+			left: 50%;
+			right: auto;
+			transform: translateX(-50%);
+			max-width: calc(100vw - 2rem);
+			z-index: 1000;
+		}
+	}
+</style>

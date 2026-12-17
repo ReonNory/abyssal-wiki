@@ -187,6 +187,8 @@ export default defineConfig({
 				SocialIcons: './src/components/SocialIcons.astro',
 				// 站点固定深色主题，主题切换器没有意义，覆盖成空组件（见该文件注释）
 				ThemeSelect: './src/components/ThemeSelect.astro',
+				// 手机菜单底部也放一个「收藏本站」按钮（2026-12-17）
+				MobileMenuFooter: './src/components/MobileMenuFooter.astro',
 			},
 			// 关掉右侧「本页内容」目录栏，标题已经够明确
 			tableOfContents: false,

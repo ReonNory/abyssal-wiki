@@ -9,7 +9,7 @@ import SiteTitle from 'virtual:starlight/components/SiteTitle';
 import SocialIcons from 'virtual:starlight/components/SocialIcons';
 import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
 import { calcTitle } from '../i18n/calc';
-import { favoriteUI } from '../i18n/favorite';
+import FavoriteButton from './FavoriteButton.astro';
 
 /**
  * Render the `Search` component if Pagefind is enabled or the default search component has been overridden.
@@ -19,7 +19,6 @@ const shouldRenderSearch =
 
 const locale: string = Astro.locals.starlightRoute?.locale ?? 'zh-CN';
 const calcLabel = calcTitle(locale);
-const fav = favoriteUI(locale);
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 const calcHref = `${BASE}${LP}/calc/`;
@@ -30,6 +29,7 @@ const calcIcon = 'var(--mask-abacus)';
 	<div class="title-wrapper sl-flex"><SiteTitle /></div>
 	<div class="sl-flex print:hidden search-wrap">
 		{shouldRenderSearch && <Search />}
+		<div class="fav-mobile-only"><FavoriteButton /></div>
 		<a
 			class="calc-link"
 			href={calcHref}
@@ -41,32 +41,7 @@ const calcIcon = 'var(--mask-abacus)';
 		</a>
 	</div>
 	<div class="sl-hidden md:sl-flex print:hidden right-group">
-		<div class="fav-wrap">
-			<button
-				type="button"
-				class="fav-btn"
-				id="fav-btn"
-				title={fav.label}
-				aria-label={fav.label}
-				aria-expanded="false"
-				aria-controls="fav-tip"
-			>
-				<svg
-					width="1.25rem"
-					height="1.25rem"
-					viewBox="0 0 24 24"
-					fill="none"
-					stroke="currentColor"
-					stroke-width="1.8"
-					stroke-linecap="round"
-					stroke-linejoin="round"
-					aria-hidden="true"
-				>
-					<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.6 9.7l5.8-.8z" />
-				</svg>
-			</button>
-			<div class="fav-tip" id="fav-tip" role="tooltip" hidden>{fav.tip}</div>
-		</div>
+		<FavoriteButton />
 		<div class="sl-flex social-icons"><SocialIcons /></div>
 		<ThemeSelect />
 		<LanguageSelect />
@@ -109,6 +84,16 @@ const calcIcon = 'var(--mask-abacus)';
 			align-items: center;
 			min-width: 0;
 		}
+		/* 手机端顶栏也放一个收藏按钮（首页没有侧栏/手机菜单也能点到）；桌面端由 right-group 里那个负责 */
+		.fav-mobile-only {
+			display: flex;
+			align-items: center;
+		}
+		@media (min-width: 50rem) {
+			.fav-mobile-only {
+				display: none;
+			}
+		}
 		.calc-link {
 			display: inline-flex;
 			align-items: center;
@@ -135,55 +120,6 @@ const calcIcon = 'var(--mask-abacus)';
 			background-color: currentColor;
 			-webkit-mask: var(--calc-icon);
 			mask: var(--calc-icon);
-		}
-
-		/* 收藏本站按钮（2026-12-17）：放在 Steam 图标（SocialIcons）左侧 */
-		.fav-wrap {
-			position: relative;
-			display: inline-flex;
-			align-items: center;
-		}
-		.fav-btn {
-			display: inline-flex;
-			align-items: center;
-			justify-content: center;
-			width: 2.25rem;
-			height: 2.25rem;
-			padding: 0;
-			border: 0;
-			border-radius: 0.45rem;
-			background: transparent;
-			color: var(--sl-color-text-accent);
-			cursor: pointer;
-		}
-		.fav-btn:hover {
-			color: var(--sl-color-white);
-			background: var(--sl-color-gray-6);
-		}
-		.fav-btn:focus-visible {
-			outline: 2px solid var(--sl-color-text-accent);
-			outline-offset: 1px;
-		}
-		.fav-tip {
-			position: absolute;
-			top: calc(100% + 0.5rem);
-			right: 0;
-			z-index: 100;
-			width: max-content;
-			max-width: min(18rem, 78vw);
-			padding: 0.5rem 0.65rem;
-			border: 1px solid var(--sl-color-gray-5);
-			border-radius: 0.45rem;
-			background: var(--sl-color-bg);
-			box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
-			font-size: var(--sl-text-xs);
-			line-height: 1.6;
-			color: var(--sl-color-gray-2);
-			white-space: normal;
-			text-align: left;
-		}
-		.fav-tip[hidden] {
-			display: none;
 		}
 
 		@media (min-width: 50rem) {
@@ -218,29 +154,3 @@ const calcIcon = 'var(--mask-abacus)';
 		}
 	}
 </style>
-
-<script>
-	const favBtn = document.getElementById('fav-btn');
-	const favTip = document.getElementById('fav-tip');
-	if (favBtn instanceof HTMLButtonElement && favTip) {
-		const close = () => {
-			favTip.hidden = true;
-			favBtn.setAttribute('aria-expanded', 'false');
-		};
-		favBtn.addEventListener('click', (e) => {
-			e.stopPropagation();
-			const show = favTip.hidden;
-			favTip.hidden = !show;
-			favBtn.setAttribute('aria-expanded', String(show));
-		});
-		document.addEventListener('click', (e) => {
-			if (favTip.hidden) return;
-			const t = e.target;
-			if (t instanceof Node && (favTip.contains(t) || favBtn.contains(t))) return;
-			close();
-		});
-		document.addEventListener('keydown', (e) => {
-			if (e.key === 'Escape') close();
-		});
-	}
-</script>

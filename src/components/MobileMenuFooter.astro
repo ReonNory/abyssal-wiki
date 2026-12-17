@@ -1,0 +1,38 @@
+---
+// 覆盖 Starlight 的手机菜单底部（2026-12-17）：照抄原组件，并在 Steam 图标左边加「收藏本站」按钮。
+import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
+import SocialIcons from 'virtual:starlight/components/SocialIcons';
+import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
+import FavoriteButton from './FavoriteButton.astro';
+---
+
+<div class="mobile-preferences sl-flex">
+	<FavoriteButton align="start" />
+	<div class="social-icons"><SocialIcons /></div>
+	<ThemeSelect />
+	<LanguageSelect />
+</div>
+
+<style>
+	@layer starlight.core {
+		.social-icons {
+			display: flex;
+			margin-inline-end: auto;
+			gap: 1rem;
+			align-items: center;
+			padding-block: 1rem;
+		}
+		.social-icons:empty {
+			display: none;
+		}
+		.mobile-preferences {
+			justify-content: space-between;
+			flex-wrap: wrap;
+			column-gap: 1rem;
+			align-items: center;
+			border-top: 1px solid var(--sl-color-gray-6);
+			padding: 0.5rem 0;
+			row-gap: 0.5rem;
+		}
+	}
+</style>
