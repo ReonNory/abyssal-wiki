@@ -334,6 +334,7 @@ const uiJson = JSON.stringify(ui).replace(/</g, '\\u003c');
 		grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
 		gap: 1.5rem;
 		align-items: start;
+		max-width: 64rem;
 	}
 	.calc-panel,
 	.calc-result {
@@ -554,6 +555,6 @@ const uiJson = JSON.stringify(ui).replace(/</g, '\\u003c');
 
 <style is:global>
 	body:has(.calc-page) {
-		--sl-content-width: 64rem;
+		--sl-content-width: 118rem;
 	}
 </style>
