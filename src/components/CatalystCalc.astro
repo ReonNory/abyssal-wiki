@@ -1,0 +1,481 @@
+---
+// 催化石碑计算器（2026-12-17）：输入各矿石原始价值 + 石碑升级 → 预计消耗 + 可能产出（按单次概率排序）。
+// 页面不解释计算方式；数据（88 种可输出矿种的基础估值）打包在客户端脚本里。
+import catalystOres from '../data/catalyst-ores.json';
+import { catalystCalcUI } from '../i18n/catalyst-calc';
+
+interface Props {
+	locale: string;
+}
+const { locale } = Astro.props;
+const ui = catalystCalcUI(locale);
+const nameKey = locale === 'zh-CN' ? 'zh' : locale;
+const minerals = (catalystOres as any[]).map((r) => ({
+	v: Number(r.est),
+	n: (r.names?.[nameKey] || r.zh) as string,
+}));
+const dataJson = JSON.stringify({ minerals }).replace(/</g, '\\u003c');
+---
+
+<section class="cc not-content" id="catalyst-calculator" data-locale={locale}>
+	<h2 class="cc-title">{ui.title}</h2>
+	<p class="cc-lead">{ui.lead}</p>
+
+	<form class="cc-layout" id="cc-form" novalidate>
+		<div class="cc-panel">
+			<fieldset class="cc-group">
+				<legend>{ui.groupOres}</legend>
+				<div class="cc-ores">
+					{Array.from({ length: 5 }, (_, i) => (
+						<label class="cc-row" data-row={i + 1}>
+							<span>{ui.ore} {i + 1}</span>
+							<input type="number" inputmode="decimal" step="any" min="0" value="" />
+						</label>
+					))}
+				</div>
+				<p class="cc-total-line">
+					<span>{ui.total}</span>
+					<strong id="cc-total">0</strong>
+				</p>
+			</fieldset>
+
+			<fieldset class="cc-group">
+				<legend>{ui.groupUpgrade}</legend>
+				<div class="cc-upgrades">
+					<label class="cc-field" for="cc-capacity">
+						<span>{ui.capacity}</span>
+						<select id="cc-capacity">
+							<option value="3">3</option>
+							<option value="4">4</option>
+							<option value="5" selected>5</option>
+						</select>
+					</label>
+					<label class="cc-field" for="cc-efficiency">
+						<span>{ui.efficiency}</span>
+						<select id="cc-efficiency">
+							<option value="100" selected>100%</option>
+							<option value="90">90%</option>
+							<option value="75">75%</option>
+							<option value="60">60%</option>
+						</select>
+					</label>
+				</div>
+			</fieldset>
+
+			<div class="cc-actions">
+				<button type="button" class="cc-reset" id="cc-reset">{ui.reset}</button>
+			</div>
+		</div>
+
+		<aside class="cc-result" aria-live="polite">
+			<h3 class="cc-result-title">{ui.cost}</h3>
+			<div class="cc-cost">
+				<div class="cc-cost-card">
+					<span>{ui.coin}</span>
+					<strong id="cc-coin">—</strong>
+				</div>
+				<div class="cc-cost-card">
+					<span>{ui.metal}</span>
+					<strong><span id="cc-metal">—</span> <small>g</small></strong>
+				</div>
+			</div>
+			<div class="cc-outputs">
+				<div class="cc-out-head">
+					<span>{ui.possible}</span>
+					<span>{ui.chance}</span>
+				</div>
+				<ol class="cc-out-list" id="cc-out-list" hidden></ol>
+				<p class="cc-empty" id="cc-empty">{ui.empty}</p>
+			</div>
+			<p class="cc-note">{ui.disclaimer}</p>
+		</aside>
+	</form>
+
+	<script is:inline type="application/json" id="cc-data" set:html={dataJson}></script>
+</section>
+
+<script>
+	const form = document.getElementById('cc-form');
+	const root = document.getElementById('catalyst-calculator');
+	const dataEl = document.getElementById('cc-data');
+	if (form instanceof HTMLFormElement && root instanceof HTMLElement && dataEl) {
+		const payload = JSON.parse(dataEl.textContent || '{}');
+		const minerals: { v: number; n: string }[] = Array.isArray(payload.minerals) ? payload.minerals : [];
+		const locale = root.dataset.locale || document.documentElement.lang || 'en';
+		const nf = new Intl.NumberFormat(locale, { maximumFractionDigits: 2 });
+		const nfInt = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 });
+		const pctFmt = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 });
+
+		// 尺寸点（克）与对应的价值系数：V(L)^1.3，V = 19 / 57 / 93 / 195 / 341
+		const SIZES = [19, 57, 93, 195, 341];
+		const POW = SIZES.map((v) => Math.pow(v, 1.3));
+		const FACTOR93 = POW[2];
+
+		type Item = { v: number; n: string; unit: number };
+		type Group = { v: number; lo: number; hi: number; members: Item[] };
+		const items: Item[] = minerals
+			.filter((m) => Number.isFinite(m.v) && m.v > 0)
+			.map((m) => ({ ...m, unit: m.v / FACTOR93 }));
+		items.sort((a, b) => a.v - b.v);
+
+		const groups: Group[] = [];
+		let gi = 0;
+		while (gi < items.length) {
+			let gj = gi + 1;
+			while (gj < items.length && Math.abs(items[gj].v - items[gi].v) <= 1e-6) gj++;
+			const v = items[gi].v;
+			const prev = gi > 0 ? items[gi - 1].v : null;
+			const next = gj < items.length ? items[gj].v : null;
+			groups.push({
+				v,
+				lo: prev === null ? -Infinity : (prev + v) / 2,
+				hi: next === null ? Infinity : (v + next) / 2,
+				members: items.slice(gi, gj),
+			});
+			gi = gj;
+		}
+
+		// 三角分布（0.8 / 1.0 / 1.2）的累积分布
+		function triCdf(r: number): number {
+			const lo = 0.8;
+			const hi = 1.2;
+			if (r <= lo) return 0;
+			if (r >= hi) return 1;
+			if (r <= 1) {
+				const x = r - lo;
+				return (x * x) / (2 * 0.2 * 0.2);
+			}
+			const y = hi - r;
+			return 1 - (y * y) / (2 * 0.2 * 0.2);
+		}
+
+		function intervalProb(lo: number, hi: number, t: number): number {
+			if (hi <= lo) return 0;
+			const a = lo === -Infinity ? 0 : triCdf(lo / t);
+			const b = hi === Infinity ? 1 : triCdf(hi / t);
+			return Math.max(0, b - a);
+		}
+
+		type Result = { n: string; g: number; p: number };
+		function computeOutputs(t: number): Result[] {
+			const out: Result[] = [];
+			for (const g of groups) {
+				const share = 1 / g.members.length;
+				for (const m of g.members) {
+					const s = POW.map((f) => m.unit * f);
+					for (let k = 0; k < SIZES.length; k++) {
+						const slo = k === 0 ? -Infinity : (s[k - 1] + s[k]) / 2;
+						const shi = k === SIZES.length - 1 ? Infinity : (s[k] + s[k + 1]) / 2;
+						const lo = Math.max(g.lo, slo);
+						const hi = Math.min(g.hi, shi);
+						const p = intervalProb(lo, hi, t) * share;
+						if (p > 0) out.push({ n: m.n, g: SIZES[k], p });
+					}
+				}
+			}
+			out.sort((a, b) => b.p - a.p);
+			return out;
+		}
+
+		const $ = (id: string) => document.getElementById(id);
+		const totalEl = $('cc-total');
+		const coinEl = $('cc-coin');
+		const metalEl = $('cc-metal');
+		const listEl = $('cc-out-list');
+		const emptyEl = $('cc-empty');
+		const capSel = $('cc-capacity');
+		const effSel = $('cc-efficiency');
+		const rows = [...form.querySelectorAll('.cc-row')] as HTMLElement[];
+
+		function calc() {
+			const cap = capSel instanceof HTMLSelectElement ? Number(capSel.value) : 5;
+			const capN = Number.isFinite(cap) ? Math.min(5, Math.max(1, Math.round(cap))) : 5;
+			let total = 0;
+			rows.forEach((row, i) => {
+				const hidden = i >= capN;
+				row.hidden = hidden;
+				const input = row.querySelector('input');
+				if (!hidden && input instanceof HTMLInputElement) {
+					const v = Number.parseFloat(input.value);
+					if (Number.isFinite(v) && v > 0) total += v;
+				}
+			});
+
+			const eff = effSel instanceof HTMLSelectElement ? Number(effSel.value) : 100;
+			const effN = Number.isFinite(eff) ? eff : 100;
+
+			if (totalEl) totalEl.textContent = nf.format(total);
+			if (!(total > 0)) {
+				if (coinEl) coinEl.textContent = '—';
+				if (metalEl) metalEl.textContent = '—';
+				if (listEl) {
+					listEl.replaceChildren();
+					listEl.hidden = true;
+				}
+				if (emptyEl) emptyEl.hidden = false;
+				return;
+			}
+			if (emptyEl) emptyEl.hidden = true;
+
+			// 预计消耗：千年币 + 贵金属 (g)
+			const x = Math.min(Math.max(total, 1000), 100000);
+			const rate = 15 + 15 * Math.log(x / 1000) / Math.log(100);
+			const coin = Math.ceil((rate * total) / 100 + 100);
+			const metal = Math.ceil((total * 0.01 + 100) * (effN / 100));
+			if (coinEl) coinEl.textContent = nfInt.format(coin);
+			if (metalEl) metalEl.textContent = nfInt.format(metal);
+
+			// 可能产出：按单次概率从高到低取前 8 个
+			if (!listEl) return;
+			const results = computeOutputs(total).slice(0, 8);
+			listEl.replaceChildren(
+				...results.map((r) => {
+					const li = document.createElement('li');
+					const name = document.createElement('span');
+					name.className = 'cc-out-name';
+					name.textContent = `${r.n} · ${nfInt.format(r.g)} g`;
+					const pr = document.createElement('strong');
+					pr.textContent = `${pctFmt.format(r.p * 100)}%`;
+					li.append(name, pr);
+					return li;
+				}),
+			);
+			listEl.hidden = results.length === 0;
+		}
+
+		form.addEventListener('submit', (e) => e.preventDefault());
+		form.addEventListener('input', calc);
+		form.addEventListener('change', calc);
+		$('cc-reset')?.addEventListener('click', () => {
+			form.reset();
+			calc();
+		});
+		calc();
+	}
+</script>
+
+<style is:global>
+	.cc {
+		margin-block: 1.35rem 0.5rem;
+	}
+	.cc-title {
+		margin: 0 0 0.35rem;
+		font-size: 1.05rem;
+		color: var(--sl-color-white);
+	}
+	.cc-lead {
+		margin: 0 0 0.9rem;
+		max-width: 60rem;
+		font-size: var(--sl-text-sm);
+		line-height: 1.75;
+		color: var(--sl-color-gray-2);
+	}
+	.cc-layout {
+		display: grid;
+		grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+		gap: 1.2rem;
+		align-items: start;
+		max-width: 64rem;
+	}
+	.cc-panel,
+	.cc-result {
+		background: var(--sl-color-bg-nav);
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.6rem;
+		padding: 0.95rem 1.05rem;
+		min-width: 0;
+	}
+	.cc-group {
+		border: 0;
+		padding: 0;
+		margin: 0 0 0.85rem;
+		min-width: 0;
+	}
+	.cc-group legend {
+		display: block;
+		width: 100%;
+		padding: 0;
+		margin-bottom: 0.5rem;
+		padding-bottom: 0.35rem;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		font-size: var(--sl-text-sm);
+		font-weight: 600;
+		color: var(--sl-color-gray-2);
+	}
+	.cc-ores {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.5rem 0.75rem;
+	}
+	.cc-row,
+	.cc-field {
+		display: flex;
+		flex-direction: column;
+		gap: 0.22rem;
+		min-width: 0;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-2);
+	}
+	.cc-row input,
+	.cc-field select {
+		width: 100%;
+		box-sizing: border-box;
+		font: inherit;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-white);
+		background: var(--sl-color-black);
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.4rem;
+		padding: 0.38rem 0.5rem;
+	}
+	.cc-row input:focus-visible,
+	.cc-field select:focus-visible {
+		outline: 2px solid var(--sl-color-text-accent);
+		outline-offset: 1px;
+	}
+	.cc-row[hidden] {
+		display: none;
+	}
+	.cc-total-line {
+		display: flex;
+		justify-content: space-between;
+		align-items: baseline;
+		gap: 1rem;
+		margin: 0.55rem 0 0;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.cc-total-line strong {
+		color: var(--sl-color-white);
+		font-weight: 600;
+		font-variant-numeric: tabular-nums;
+	}
+	.cc-upgrades {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.75rem;
+	}
+	.cc-actions {
+		display: flex;
+		justify-content: flex-end;
+	}
+	.cc-reset {
+		font: inherit;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-2);
+		background: transparent;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.4rem;
+		padding: 0.35rem 0.85rem;
+		cursor: pointer;
+	}
+	.cc-reset:hover {
+		color: var(--sl-color-white);
+		border-color: var(--sl-color-text-accent);
+	}
+	.cc-result-title {
+		margin: 0 0 0.5rem;
+		font-size: var(--sl-text-sm);
+		font-weight: 600;
+		color: var(--sl-color-gray-2);
+	}
+	.cc-cost {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0.6rem;
+		margin-bottom: 0.9rem;
+	}
+	.cc-cost-card {
+		border: 1px solid var(--sl-color-gray-6);
+		border-radius: 0.45rem;
+		padding: 0.55rem 0.65rem;
+		min-width: 0;
+	}
+	.cc-cost-card > span {
+		display: block;
+		margin-bottom: 0.2rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.cc-cost-card strong {
+		display: block;
+		font-size: 1.45rem;
+		font-weight: 600;
+		line-height: 1.15;
+		color: var(--sl-color-white);
+		font-variant-numeric: tabular-nums;
+		overflow-wrap: anywhere;
+	}
+	.cc-cost-card small {
+		font-size: 0.7em;
+		font-weight: 400;
+		color: var(--sl-color-gray-3);
+	}
+	.cc-outputs {
+		border-top: 1px solid var(--sl-color-gray-6);
+		padding-top: 0.6rem;
+	}
+	.cc-out-head {
+		display: flex;
+		justify-content: space-between;
+		gap: 0.75rem;
+		margin-bottom: 0.3rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.cc-out-list {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+	}
+	.cc-out-list li {
+		display: flex;
+		justify-content: space-between;
+		align-items: baseline;
+		gap: 0.75rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.cc-out-list li:first-child .cc-out-name {
+		color: var(--sl-color-white);
+	}
+	.cc-out-name {
+		min-width: 0;
+		overflow-wrap: anywhere;
+	}
+	.cc-out-list strong {
+		flex: none;
+		color: var(--sl-color-white);
+		font-weight: 600;
+		font-variant-numeric: tabular-nums;
+	}
+	.cc-out-list[hidden] {
+		display: none;
+	}
+	.cc-empty {
+		margin: 0;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-4);
+	}
+	.cc-empty[hidden] {
+		display: none;
+	}
+	.cc-note {
+		margin: 0.75rem 0 0;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-4);
+	}
+	@media (max-width: 56rem) {
+		.cc-layout {
+			grid-template-columns: 1fr;
+		}
+	}
+	@media (max-width: 42rem) {
+		.cc-ores {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>

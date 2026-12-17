@@ -7,12 +7,10 @@ import {
 	STELE_TABLE,
 	STELE_MATERIALS,
 	STELE_MAYUSE,
-	CATALYST_OUTPUTS,
 	type LocaleKey,
 } from '../i18n/stele';
 import upgradesData from '../data/stele-upgrades.json';
-import catalystOres from '../data/catalyst-ores.json';
-import { pagerUI } from '../i18n/pager';
+import CatalystCalc from './CatalystCalc.astro';
 
 interface Props {
 	locale: LocaleKey;
@@ -27,14 +25,7 @@ const upgradeNames = STELE_UPGRADE_NAMES[locale];
 const matNames = STELE_MATERIALS[locale];
 const mayUseLabel = STELE_MAYUSE[locale];
 const upgrades = (upgradesData as any)[slug] ?? [];
-const outputsUI = CATALYST_OUTPUTS[locale];
-const pager = pagerUI[locale];
 const isCatalyst = slug === 'catalyst';
-
-function oreName(o: any): string {
-	if (locale === 'zh-CN') return o.zh;
-	return o.names?.[locale] || o.zh;
-}
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -58,43 +49,7 @@ function materialsText(grams: number[]): string {
 
 		<p class="lede">{desc}</p>
 
-		{isCatalyst && (
-			<section class="outputs">
-				<h2>{outputsUI.title}</h2>
-				<p class="mayuse">{outputsUI.desc}</p>
-				<div class="table-wrap">
-					<table class="upg-table" id="catalyst-table" data-per-page="10">
-						<thead>
-							<tr>
-								<th>{outputsUI.cols.ore}</th>
-								<th class="num">{outputsUI.cols.est}</th>
-								<th class="num">{outputsUI.cols.tierDiff}</th>
-								<th class="num">{outputsUI.cols.ratio}</th>
-							</tr>
-						</thead>
-						<tbody>
-							{catalystOres.map((o: any) => (
-								<tr>
-									<td>{oreName(o)}</td>
-									<td class="num">{o.est.toFixed(2)}</td>
-									<td class="num">{o.tierDiff == null ? '—' : o.tierDiff.toFixed(2)}</td>
-									<td class="num">{o.ratio == null ? '—' : o.ratio.toFixed(3)}</td>
-								</tr>
-							))}
-						</tbody>
-					</table>
-				</div>
-				<nav
-					class="stele-pager cut-pager"
-					id="catalyst-pager"
-					aria-label={pager.label}
-					data-prev={pager.prev}
-					data-next={pager.next}
-					data-arrow-left={`${BASE}/icons/arrow-left.webp`}
-					data-arrow-right={`${BASE}/icons/arrow-right.webp`}
-				></nav>
-			</section>
-		)}
+		{isCatalyst && <CatalystCalc locale={locale} />}
 
 		{upgrades.map((u: any) => (
 			<section class="upgrade">
@@ -142,98 +97,8 @@ function materialsText(grams: number[]): string {
 		--sl-content-width: 118rem;
 	}
 
-	/* 催化石碑输出表分页（2026-12-15 用户要求每页 10 行，同刻面页切法表）
-	   按钮是 JS 动态生成，样式必须放全局块里 */
-	.stele-pager {
-		display: flex;
-		align-items: center;
-		gap: 0.75rem;
-		margin-block: 0.9rem 0.3rem;
-		font-size: var(--sl-text-sm);
-	}
-	.pager-btn {
-		font: inherit;
-		padding: 0.28rem 0.75rem;
-		border: 1px solid var(--sl-color-gray-5);
-		border-radius: 0.35rem;
-		background: transparent;
-		color: var(--sl-color-gray-2);
-		cursor: pointer;
-		display: inline-flex;
-		align-items: center;
-		gap: 0.5em;
-		transition: border-color 0.15s ease, color 0.15s ease;
-	}
-	.pager-btn:hover:not(:disabled) {
-		border-color: var(--sl-color-text-accent);
-		color: var(--sl-color-text-accent);
-	}
-	.pager-btn:disabled {
-		opacity: 0.35;
-		cursor: default;
-	}
-	.pager-arrow {
-		display: inline-block;
-		height: 1.05em;
-		width: calc(1.05em * 160 / 56);
-		background-color: currentColor;
-		-webkit-mask: var(--arrow) center / contain no-repeat;
-		mask: var(--arrow) center / contain no-repeat;
-	}
-	.pager-info {
-		color: var(--sl-color-gray-3);
-		font-variant-numeric: tabular-nums;
-	}
+	/* 催化石碑输出表分页已移除（2026-12-17：换成催化计算器） */
 </style>
-
-<script>
-	// 催化石碑输出矿种表分页：data-per-page 行一页，按钮在 #catalyst-pager 里现场生成
-	const catalystTable = document.getElementById('catalyst-table');
-	const catalystPager = document.getElementById('catalyst-pager');
-	if (catalystTable && catalystPager) {
-		const rows = [...catalystTable.querySelectorAll('tbody tr')];
-		const perPage = Number(catalystTable.dataset.perPage) || 10;
-		const totalPages = Math.max(1, Math.ceil(rows.length / perPage));
-		const prevText = catalystPager.dataset.prev || 'Prev';
-		const nextText = catalystPager.dataset.next || 'Next';
-		const arrowLeft = catalystPager.dataset.arrowLeft || '';
-		const arrowRight = catalystPager.dataset.arrowRight || '';
-		let page = 0;
-
-		const makeBtn = (text, arrow, arrowFirst, onClick, disabled) => {
-			const b = document.createElement('button');
-			b.type = 'button';
-			b.className = 'pager-btn';
-			b.disabled = disabled;
-			b.addEventListener('click', onClick);
-			const icon = document.createElement('span');
-			icon.className = 'pager-arrow';
-			icon.setAttribute('aria-hidden', 'true');
-			icon.style.setProperty('--arrow', `url('${arrow}')`);
-			const label = document.createElement('span');
-			label.textContent = text;
-			if (arrowFirst) b.append(icon, label);
-			else b.append(label, icon);
-			return b;
-		};
-
-		const render = () => {
-			rows.forEach((row, i) => {
-				row.hidden = i < page * perPage || i >= (page + 1) * perPage;
-			});
-			const info = document.createElement('span');
-			info.className = 'pager-info';
-			info.textContent = `${page + 1} / ${totalPages}`;
-			catalystPager.replaceChildren(
-				makeBtn(prevText, arrowLeft, true, () => { page = Math.max(0, page - 1); render(); }, page === 0),
-				info,
-				makeBtn(nextText, arrowRight, false, () => { page = Math.min(totalPages - 1, page + 1); render(); }, page >= totalPages - 1),
-			);
-		};
-
-		render();
-	}
-</script>
 
 <style>
 	.cat-header {
@@ -324,10 +189,6 @@ function materialsText(grams: number[]): string {
 	.upg-table th.num,
 	.upg-table td.num {
 		text-align: right;
-	}
-	/* 催化石碑的输出矿种表：88 行，行高略收紧一点 */
-	.outputs {
-		margin-block: 0 2rem;
 	}
 	.unknown {
 		color: var(--sl-color-gray-4);

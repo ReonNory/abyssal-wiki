@@ -39,6 +39,7 @@ São registradas inclusões e remoções de páginas, mudanças estruturais e co
 
 ### 2026-12-17
 
+- Página da Estela Catalisadora: a tabela de valores dos minérios produzidos foi substituída pela «Calculadora de Catálise» — informe o valor original de cada minério e as melhorias da estela para ver o custo estimado e os resultados possíveis.
 - Nova página «História e Textos»: 15 livros em 10 idiomas, recolhidos por padrão (contém spoilers; clique para ver o texto).
 - Nova «Calculadora de Lucro de Lapidação»: compara a receita estimada ao vender a mesma pedra bruta diretamente ou após a lapidação; 54 cortes e 10 idiomas. Estimativa baseada em um modelo da comunidade; não inclui criação de joias. Autor da ferramenta: Gatito. Entradas: o ícone de ábaco à direita da busca na barra superior e o cartão flutuante à direita das páginas de Minerais e Lapidação.
 - Descrições complementadas para os 156 minerais (10 idiomas); números de arquivo adicionados para 18 mercadores.

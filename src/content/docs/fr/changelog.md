@@ -39,6 +39,7 @@ Ajouts et suppressions de pages, changements structurels et corrections de donn�
 
 ### 2026-12-17
 
+- Page Stèle de Catalyse : le tableau des valeurs des minerais produits est remplacé par un « Calculateur de catalyse » — saisissez la valeur d’origine de chaque minerai et les améliorations de la stèle pour voir le coût estimé et les résultats possibles.
 - Nouvelle page « Histoire et textes » : 15 livres en 10 langues, repliés par défaut (contient des spoilers ; le texte s'affiche au clic).
 - Nouveau « Calculateur de gain de taille » : compare le revenu estimé en vendant la même pierre brute telle quelle ou après la taille ; 54 tailles et 10 langues. Estimation basée sur un modèle communautaire ; la fabrication de bijoux n'est pas incluse. Auteur de l'outil : Gatito. Accès : l'icône de boulier à droite du champ de recherche dans la barre supérieure, et la carte flottante à droite des pages Minéraux et Facettage.
 - Descriptions complétées pour les 156 minéraux (10 langues) ; numéros de dossier ajoutés pour 18 marchands.

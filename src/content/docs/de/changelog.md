@@ -39,6 +39,7 @@ Erfasst werden Seiten hinzufügen/entfernen, strukturelle Änderungen und Datenk
 
 ### 2026-12-17
 
+- Katalysestele-Seite: Die Tabelle der Ausgabeerzeugnisse wurde durch einen »Katalysator-Rechner« ersetzt — Erzwerte und Stelen-Upgrades eingeben, um geschätzte Kosten und mögliche Ergebnisse zu sehen.
 - Neue Seite »Geschichte & Texte«: 15 Bücher in 10 Sprachen, standardmäßig eingeklappt (enthält Spoiler; der Text wird erst beim Klick angezeigt).
 - Neuer »Schliffgewinn-Rechner«: vergleicht die erwarteten Einnahmen, wenn man denselben Rohstein direkt verkauft oder vorher facettiert; 54 Schliffarten und 10 Sprachen. Schätzung auf Basis eines Community-Modells; Schmuckherstellung ist nicht enthalten. Tool-Autor: Gatito. Zugänge: das Abakus-Symbol rechts neben dem Suchfeld in der Kopfleiste und die schwebende Karte rechts auf den Mineral- und Facettier-Seiten.
 - Beschreibungen für alle 156 Minerale ergänzt (10 Sprachen); Aktennummern für 18 Händler ergänzt.

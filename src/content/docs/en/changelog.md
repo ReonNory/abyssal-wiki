@@ -39,6 +39,7 @@ Page additions and removals, structural changes and data corrections are recorde
 
 ### 2026-12-17
 
+- Catalyst Stele page: the output ore value table is replaced by a "Catalyst Calculator" — enter each ore's original value and stele upgrades to see the estimated cost and possible results.
 - New "Story & Texts" page: 15 books in 10 languages, collapsed by default (contains spoilers; click to reveal the text).
 - New "Faceting Profit Calculator": compares the expected income from selling the same rough stone directly or after faceting, with 54 cuts and 10 languages. Estimate based on a community model; jewelry crafting is not included. Tool author: Gatito. Entry points: the abacus icon to the right of the search box in the top bar, and the floating card on the right of the Minerals and Faceting pages.
 - Mineral descriptions completed for all 156 minerals (10 languages); archive numbers added for 18 merchants.

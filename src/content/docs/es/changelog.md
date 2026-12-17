@@ -39,6 +39,7 @@ Se registran altas y bajas de páginas, cambios estructurales y correcciones de 
 
 ### 2026-12-17
 
+- Página del Monolito catalizador: la tabla de valores de los minerales producidos se sustituye por una «Calculadora de catálisis» — introduce el valor original de cada mineral y las mejoras de la estela para ver el coste estimado y los resultados posibles.
 - Nueva página «Historia y textos»: 15 libros en 10 idiomas, plegados por defecto (contiene spoilers; el texto se muestra al hacer clic).
 - Nueva «Calculadora de ganancia de talla»: compara los ingresos estimados al vender la misma piedra en bruto tal cual o después de tallarla; 54 tallas y 10 idiomas. Estimación basada en un modelo comunitario; no incluye fabricación de joyas. Autor de la herramienta: Gatito. Accesos: el icono de ábaco a la derecha del buscador en la barra superior y la tarjeta flotante a la derecha de las páginas de Minerales y Talla.
 - Descripciones completadas para los 156 minerales (10 idiomas); números de archivo añadidos para 18 mercaderes.
