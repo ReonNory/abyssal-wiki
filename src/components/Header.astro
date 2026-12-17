@@ -1,6 +1,6 @@
 ---
-// 覆盖 Starlight 的顶部栏（2026-12-17）：在搜索框右侧加一个算盘图标入口 → /calc/。
-// 结构照抄 @astrojs/starlight 的 Header.astro（0.43.3），只多一个搜索框后的链接。
+// 覆盖 Starlight 的顶部栏（2026-12-17）：在搜索框右侧加一个算盘图标下拉菜单（刻面收益 / 催化石碑）。
+// 结构照抄 @astrojs/starlight 的 Header.astro（0.43.3），只多一个搜索框后的菜单。
 import config from 'virtual:starlight/user-config';
 
 import LanguageSelect from 'virtual:starlight/components/LanguageSelect';
@@ -9,6 +9,7 @@ import SiteTitle from 'virtual:starlight/components/SiteTitle';
 import SocialIcons from 'virtual:starlight/components/SocialIcons';
 import ThemeSelect from 'virtual:starlight/components/ThemeSelect';
 import { calcTitle } from '../i18n/calc';
+import { STELE_TITLES } from '../i18n/stele';
 import FavoriteButton from './FavoriteButton.astro';
 
 /**
@@ -19,9 +20,24 @@ const shouldRenderSearch =
 
 const locale: string = Astro.locals.starlightRoute?.locale ?? 'zh-CN';
 const calcLabel = calcTitle(locale);
+const catalystLabel = STELE_TITLES[locale as keyof typeof STELE_TITLES]?.catalyst ?? STELE_TITLES['zh-CN'].catalyst;
+const menuLabel: Record<string, string> = {
+	'zh-CN': '计算器',
+	en: 'Calculators',
+	'zh-Hant': '計算器',
+	ja: '計算機',
+	ko: '계산기',
+	de: 'Rechner',
+	fr: 'Calculateurs',
+	es: 'Calculadoras',
+	ru: 'Калькуляторы',
+	'pt-BR': 'Calculadoras',
+};
+const toggleLabel = menuLabel[locale] ?? menuLabel['zh-CN'];
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 const calcHref = `${BASE}${LP}/calc/`;
+const catalystHref = `${BASE}${LP}/stele/catalyst/`;
 const calcIcon = 'var(--mask-abacus)';
 ---
 
@@ -30,15 +46,25 @@ const calcIcon = 'var(--mask-abacus)';
 	<div class="sl-flex print:hidden search-wrap">
 		{shouldRenderSearch && <Search />}
 		<div class="fav-mobile-only"><FavoriteButton /></div>
-		<a
-			class="calc-link"
-			href={calcHref}
-			title={calcLabel}
-			aria-label={calcLabel}
-			style={`--calc-icon: ${calcIcon}`}
-		>
-			<span class="calc-glyph" aria-hidden="true"></span>
-		</a>
+		<div class="calc-menu">
+			<button
+				type="button"
+				class="calc-link"
+				id="calc-menu-toggle"
+				aria-haspopup="true"
+				aria-expanded="false"
+				aria-controls="calc-menu"
+				title={toggleLabel}
+				aria-label={toggleLabel}
+				style={`--calc-icon: ${calcIcon}`}
+			>
+				<span class="calc-glyph" aria-hidden="true"></span>
+			</button>
+			<div class="calc-menu-panel" id="calc-menu" hidden>
+				<a href={calcHref}>{calcLabel}</a>
+				<a href={catalystHref}>{catalystLabel}</a>
+			</div>
+		</div>
 	</div>
 	<div class="sl-hidden md:sl-flex print:hidden right-group">
 		<FavoriteButton />
@@ -47,6 +73,29 @@ const calcIcon = 'var(--mask-abacus)';
 		<LanguageSelect />
 	</div>
 </div>
+
+<script>
+	const toggle = document.getElementById('calc-menu-toggle');
+	const menu = document.getElementById('calc-menu');
+	if (toggle instanceof HTMLButtonElement && menu instanceof HTMLElement) {
+		const wrap = toggle.closest('.calc-menu');
+		const setOpen = (open: boolean) => {
+			menu.hidden = !open;
+			toggle.setAttribute('aria-expanded', String(open));
+		};
+		toggle.addEventListener('click', () => setOpen(menu.hidden));
+		document.addEventListener('click', (e) => {
+			if (menu.hidden) return;
+			if (e.target instanceof Node && !wrap?.contains(e.target)) setOpen(false);
+		});
+		document.addEventListener('keydown', (e) => {
+			if (e.key === 'Escape' && !menu.hidden) {
+				setOpen(false);
+				toggle.focus();
+			}
+		});
+	}
+</script>
 
 <style>
 	@layer starlight.core {
@@ -101,9 +150,16 @@ const calcIcon = 'var(--mask-abacus)';
 			flex: 0 0 auto;
 			width: 2.25rem;
 			height: 2.25rem;
+			padding: 0;
+			border: 0;
 			border-radius: 0.45rem;
+			background: transparent;
+			cursor: pointer;
+			font: inherit;
 			color: var(--sl-color-text-accent);
 			text-decoration: none;
+			-webkit-appearance: none;
+			appearance: none;
 		}
 		.calc-link:hover {
 			color: var(--sl-color-white);
@@ -120,6 +176,50 @@ const calcIcon = 'var(--mask-abacus)';
 			background-color: currentColor;
 			-webkit-mask: var(--calc-icon);
 			mask: var(--calc-icon);
+		}
+		/* 算盘下拉菜单（2026-12-17）：点算盘展开，选刻面收益或催化石碑 */
+		.calc-menu {
+			position: relative;
+			display: flex;
+			align-items: center;
+			flex: 0 0 auto;
+		}
+		.calc-menu-panel {
+			position: absolute;
+			top: calc(100% + 0.45rem);
+			right: 0;
+			z-index: 60;
+			display: flex;
+			flex-direction: column;
+			gap: 0.1rem;
+			min-width: 12rem;
+			max-width: min(20rem, calc(100vw - 1rem));
+			padding: 0.3rem;
+			background: var(--sl-color-bg-nav);
+			border: 1px solid var(--sl-color-gray-5);
+			border-radius: 0.5rem;
+			box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+		}
+		.calc-menu-panel[hidden] {
+			display: none;
+		}
+		.calc-menu-panel a {
+			display: block;
+			padding: 0.5rem 0.7rem;
+			border-radius: 0.35rem;
+			color: var(--sl-color-gray-2);
+			font-size: var(--sl-text-sm);
+			line-height: 1.45;
+			text-decoration: none;
+		}
+		.calc-menu-panel a:hover {
+			color: var(--sl-color-white);
+			background: var(--sl-color-gray-6);
+		}
+		.calc-menu-panel a:focus-visible {
+			outline: 2px solid var(--sl-color-text-accent);
+			outline-offset: -2px;
+			color: var(--sl-color-white);
 		}
 
 		@media (min-width: 50rem) {
