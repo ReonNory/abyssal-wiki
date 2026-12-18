@@ -204,14 +204,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: „Grauer Egel“-Extraktionsnadel",
-   "en": "Crafting Blueprint: “Grey Leech” Extraction Needle",
-   "es": "Plano de fabricación: aguja extractora «Sanguijuela gris»",
-   "fr": "Plan de fabrication : aiguille d’extraction « Sangsue grise »",
+   "de": "„Grauer Egel“-Extraktionsnadel (Bauplan)",
+   "en": "“Grey Leech” Extraction Needle Blueprint",
+   "es": "Aguja extractora «Sanguijuela gris» (plano)",
+   "fr": "Aiguille d’extraction « Sangsue grise » (plan)",
    "ja": "設計図：「灰ヒル」置換針",
    "ko": "제작 도면: ‘회색 거머리’ 치환침",
-   "pt-BR": "Projeto de fabricação: Agulha Extratora \"Sanguessuga Cinzenta\"",
-   "ru": "Чертёж: Вытяжная игла «Серая пиявка»",
+   "pt-BR": "Agulha Extratora \"Sanguessuga Cinzenta\" (projeto)",
+   "ru": "Вытяжная игла «Серая пиявка» (чертёж)",
    "zh-Hant": "製作圖紙：「灰水蛭」置換針"
   }
  },
@@ -228,14 +228,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: „Weißer Egel“-Extraktionsnadel",
-   "en": "Crafting Blueprint: “White Leech” Extraction Needle",
-   "es": "Plano de fabricación: aguja extractora «Sanguijuela blanca»",
-   "fr": "Plan de fabrication : aiguille d’extraction « Sangsue blanche »",
+   "de": "„Weißer Egel“-Extraktionsnadel (Bauplan)",
+   "en": "“White Leech” Extraction Needle Blueprint",
+   "es": "Aguja extractora «Sanguijuela blanca» (plano)",
+   "fr": "Aiguille d’extraction « Sangsue blanche » (plan)",
    "ja": "設計図：「白ヒル」置換針",
    "ko": "제작 도면: ‘흰 거머리’ 치환침",
-   "pt-BR": "Projeto de fabricação: Agulha Extratora \"Sanguessuga Branca\"",
-   "ru": "Чертёж: Вытяжная игла «Белая пиявка»",
+   "pt-BR": "Agulha Extratora \"Sanguessuga Branca\" (projeto)",
+   "ru": "Вытяжная игла «Белая пиявка» (чертёж)",
    "zh-Hant": "製作圖紙：「白水蛭」置換針"
   }
  },
@@ -252,14 +252,14 @@
    "zh-Hant": "持有圖紙即可在工具站選用以生體組織為主體的原礦，製作對應品質的修補脂罐。"
   },
   "names": {
-   "de": "Bauplan: Reparaturfettbehälter",
-   "en": "Blueprint: Repair Grease Canister",
-   "es": "Plano de fabricación: depósito de grasa reparadora",
-   "fr": "Plan de fabrication : réservoir de graisse réparatrice",
+   "de": "Reparaturfettbehälter (Bauplan)",
+   "en": "Repair Grease Canister Blueprint",
+   "es": "Depósito de grasa reparadora (plano)",
+   "fr": "Réservoir de graisse réparatrice (plan)",
    "ja": "製作図：補修グリース缶",
    "ko": "제작 도면: 보수 그리스 통",
-   "pt-BR": "Projeto de reservatório de graxa reparadora",
-   "ru": "Чертёж баллона с ремонтной смазкой",
+   "pt-BR": "Reservatório de Graxa Reparadora (projeto)",
+   "ru": "Баллон с ремонтной смазкой (чертёж)",
    "zh-Hant": "製作圖紙：修補脂罐"
   }
  },
@@ -276,14 +276,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Reinigungspfahl",
-   "en": "Crafting Blueprint: Purification Spike",
-   "es": "Plano de fabricación: estaca de purificación",
-   "fr": "Plan de fabrication : pieu de purification",
+   "de": "Reinigungspfahl (Bauplan)",
+   "en": "Purification Spike Blueprint",
+   "es": "Estaca de purificación (plano)",
+   "fr": "Pieu de purification (plan)",
    "ja": "設計図：浄化杭",
    "ko": "제작 도면: 정화 말뚝",
-   "pt-BR": "Projeto de fabricação: Estaca de Purificação",
-   "ru": "Чертёж: Очищающий кол",
+   "pt-BR": "Estaca de Purificação (projeto)",
+   "ru": "Очищающий кол (чертёж)",
    "zh-Hant": "製作圖紙：淨化樁"
   }
  },
@@ -300,14 +300,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Korundsägeblatt",
-   "en": "Crafting Blueprint: Corundum Saw Blade",
-   "es": "Plano de fabricación: hoja de sierra de corindón",
-   "fr": "Plan de fabrication : lame de scie au corindon",
+   "de": "Korundsägeblatt (Bauplan)",
+   "en": "Corundum Saw Blade Blueprint",
+   "es": "Hoja de sierra de corindón (plano)",
+   "fr": "Lame de scie en corindon (plan)",
    "ja": "設計図：コランダムのこ刃",
    "ko": "제작 도면: 강옥 톱날",
-   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Coríndon",
-   "ru": "Чертёж: корундовое полотно",
+   "pt-BR": "Lâmina de Serra de Coríndon (projeto)",
+   "ru": "Корундовое пильное полотно (чертёж)",
    "zh-Hant": "製作圖紙：剛玉鋸條"
   }
  },
@@ -324,14 +324,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Meistersägeblatt",
-   "en": "Crafting Blueprint: Master Fretsaw Blade",
-   "es": "Plano de fabricación: hoja de sierra maestra",
-   "fr": "Plan de fabrication : lame de scie de maître",
+   "de": "Meistersägeblatt (Bauplan)",
+   "en": "Master Fretsaw Blade Blueprint",
+   "es": "Hoja de sierra maestra (plano)",
+   "fr": "Lame de scie de maître (plan)",
    "ja": "設計図：名工ののこ刃",
    "ko": "제작 도면: 장인의 톱날",
-   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Mestre",
-   "ru": "Чертёж: пильное полотно мастера",
+   "pt-BR": "Lâmina de Serra de Mestre (projeto)",
+   "ru": "Мастерское пильное полотно (чертёж)",
    "zh-Hant": "製作圖紙：大師鋸條"
   }
  },
@@ -348,14 +348,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Sicherheitssprengstoff",
-   "en": "Crafting Blueprint: Safety Dynamite",
-   "es": "Plano de fabricación: dinamita de seguridad",
-   "fr": "Plan de fabrication : explosif de sûreté",
+   "de": "Sicherheitssprengstoff (Bauplan)",
+   "en": "Safety Dynamite Blueprint",
+   "es": "Dinamita de seguridad (plano)",
+   "fr": "Explosif de sûreté (plan)",
    "ja": "設計図：安全爆薬",
    "ko": "제작 도면: 안전 다이너마이트",
-   "pt-BR": "Projeto de fabricação: Dinamite Segura",
-   "ru": "Чертёж: безопасная взрывчатка",
+   "pt-BR": "Dinamite Segura (projeto)",
+   "ru": "Безопасная взрывчатка (чертёж)",
    "zh-Hant": "製作圖紙：安全炸藥"
   }
  },
@@ -372,14 +372,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Großer Brennstoffbehälter",
-   "en": "Crafting Blueprint: High-Capacity Fuel Canister",
-   "es": "Plano de fabricación: Depósito ampliado de combustible",
-   "fr": "Plan de fabrication : Grand réservoir de combustible",
+   "de": "Großer Brennstoffbehälter (Bauplan)",
+   "en": "High-Capacity Fuel Canister Blueprint",
+   "es": "Depósito ampliado de combustible (plano)",
+   "fr": "Grand réservoir de combustible (plan)",
    "ja": "設計図：大容量燃料缶",
    "ko": "제작 도면: 대용량 연료통",
-   "pt-BR": "Projeto de fabricação: Reservatório Ampliado de Combustível",
-   "ru": "Чертёж: Вместительный топливный баллон",
+   "pt-BR": "Reservatório Ampliado de Combustível (projeto)",
+   "ru": "Вместительный топливный баллон (чертёж)",
    "zh-Hant": "製作圖紙：擴容燃料罐"
   }
  },
@@ -396,14 +396,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Großer Hochtemperatur-Brennstoffbehälter",
-   "en": "Crafting Blueprint: High-Capacity High-Temperature Fuel Canister",
-   "es": "Plano de fabricación: Depósito ampliado de combustible de alta temperatura",
-   "fr": "Plan de fabrication : Grand réservoir de combustible haute température",
+   "de": "Großer Hochtemperatur-Brennstoffbehälter (Bauplan)",
+   "en": "High-Capacity High-Temperature Fuel Canister Blueprint",
+   "es": "Depósito ampliado de combustible de alta temperatura (plano)",
+   "fr": "Grand réservoir de combustible haute température (plan)",
    "ja": "設計図：大容量高温燃料缶",
    "ko": "제작 도면: 대용량 고온 연료통",
-   "pt-BR": "Projeto de fabricação: Reservatório Ampliado de Combustível de Alta Temperatura",
-   "ru": "Чертёж: Вместительный баллон высокотемпературного топлива",
+   "pt-BR": "Reservatório Ampliado de Combustível de Alta Temperatura (projeto)",
+   "ru": "Вместительный баллон высокотемпературного топлива (чертёж)",
    "zh-Hant": "製作圖紙：擴容高溫燃料罐"
   }
  },
@@ -420,14 +420,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Hemmstofftank",
-   "en": "Crafting Blueprint: Suppressant Canister",
-   "es": "Plano de fabricación: depósito de inhibidor",
-   "fr": "Plan de fabrication : réservoir d’inhibiteur",
+   "de": "Hemmstofftank (Bauplan)",
+   "en": "Suppressant Canister Blueprint",
+   "es": "Depósito de inhibidor (plano)",
+   "fr": "Réservoir d’inhibiteur (plan)",
    "ja": "設計図：抑制剤スプレー缶",
    "ko": "제작 도면: 억제제 통",
-   "pt-BR": "Projeto de fabricação: Reservatório de Supressor",
-   "ru": "Чертёж: баллон с ингибитором",
+   "pt-BR": "Reservatório de Inibidor (projeto)",
+   "ru": "Баллон с ингибитором (чертёж)",
    "zh-Hant": "製作圖紙：抑制劑液罐"
   }
  },
@@ -444,14 +444,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Sprengstoff",
-   "en": "Crafting Blueprint: Dynamite",
-   "es": "Plano de fabricación: dinamita",
-   "fr": "Plan de fabrication : dynamite",
+   "de": "Sprengstoff (Bauplan)",
+   "en": "Dynamite Blueprint",
+   "es": "Dinamita (plano)",
+   "fr": "Dynamite (plan)",
    "ja": "設計図：爆薬",
    "ko": "제작 도면: 다이너마이트",
-   "pt-BR": "Projeto de fabricação: Dinamite",
-   "ru": "Чертёж: взрывчатка",
+   "pt-BR": "Dinamite (projeto)",
+   "ru": "Динамит (чертёж)",
    "zh-Hant": "製作圖紙：炸藥"
   }
  },
@@ -468,14 +468,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Brennstoffbehälter",
-   "en": "Crafting Blueprint: Fuel Canister",
-   "es": "Plano de fabricación: Depósito de combustible",
-   "fr": "Plan de fabrication : Réservoir de combustible",
+   "de": "Brennstoffbehälter (Bauplan)",
+   "en": "Fuel Canister Blueprint",
+   "es": "Depósito de combustible (plano)",
+   "fr": "Réservoir de combustible (plan)",
    "ja": "設計図：燃料缶",
    "ko": "제작 도면: 연료통",
-   "pt-BR": "Projeto de fabricação: Reservatório de Combustível",
-   "ru": "Чертёж: Топливный баллон",
+   "pt-BR": "Reservatório de Combustível (projeto)",
+   "ru": "Топливный баллон (чертёж)",
    "zh-Hant": "製作圖紙：燃料罐"
   }
  },
@@ -492,14 +492,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Feinstahlsägeblatt",
-   "en": "Crafting Blueprint: Fine Steel Blade",
-   "es": "Plano de fabricación: hoja de sierra de acero refinado",
-   "fr": "Plan de fabrication : lame de scie en acier raffiné",
+   "de": "Feinstahlsägeblatt (Bauplan)",
+   "en": "Fine Steel Blade Blueprint",
+   "es": "Hoja de sierra de acero refinado (plano)",
+   "fr": "Lame de scie en acier raffiné (plan)",
    "ja": "設計図：精鋼のこ刃",
    "ko": "제작 도면: 고급 강철 톱날",
-   "pt-BR": "Projeto de fabricação: Lâmina de Aço Refinado",
-   "ru": "Чертёж: полотно из высококачественной стали",
+   "pt-BR": "Lâmina de Aço Refinado (projeto)",
+   "ru": "Полотно из высококачественной стали (чертёж)",
    "zh-Hant": "製作圖紙：精鋼鋸條"
   }
  },
@@ -516,14 +516,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Verderbnis-Impfnadel",
-   "en": "Crafting Blueprint: Corruption Inoculation Needle",
-   "es": "Plano de fabricación: Aguja de inoculación de corrupción",
-   "fr": "Plan de fabrication : Aiguille d’inoculation de corruption",
+   "de": "Verderbnis-Impfnadel (Bauplan)",
+   "en": "Corruption Inoculation Needle Blueprint",
+   "es": "Aguja de inoculación de corrupción (plano)",
+   "fr": "Aiguille d’inoculation de corruption (plan)",
    "ja": "設計図：腐化接種針",
    "ko": "제작 도면: 부패 접종침",
-   "pt-BR": "Projeto de fabricação: Agulha de Inoculação de Corrupção",
-   "ru": "Чертёж: Игла для прививки порчи",
+   "pt-BR": "Agulha de Inoculação de Corrupção (projeto)",
+   "ru": "Игла для прививки порчи (чертёж)",
    "zh-Hant": "製作圖紙：腐化接種針"
   }
  },
@@ -540,14 +540,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Durchleuchterkern – Qualität",
-   "en": "Crafting Blueprint: Transilluminator Core - Quality",
-   "es": "Plano de fabricación: núcleo del transiluminador: calidad",
-   "fr": "Plan de fabrication : noyau de transilluminateur — qualité",
+   "de": "Durchleuchterkern – Qualität (Bauplan)",
+   "en": "Transilluminator Core (Quality) Blueprint",
+   "es": "Núcleo del transiluminador – calidad (plano)",
+   "fr": "Noyau de transilluminateur – Qualité (plan)",
    "ja": "設計図：透視器コア・品質",
    "ko": "제작 도면: 투과 관측기 코어-품질",
-   "pt-BR": "Projeto de fabricação: Núcleo do Transiluminador - Qualidade",
-   "ru": "Чертёж: ядро просвечивателя — качество",
+   "pt-BR": "Núcleo do Transiluminador – Qualidade (projeto)",
+   "ru": "Ядро просвечивателя – качество (чертёж)",
    "zh-Hant": "製作圖紙：透照儀核心-品質"
   }
  },
@@ -564,14 +564,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Durchleuchterkern – Mineraltyp",
-   "en": "Crafting Blueprint: Transilluminator Core - Mineral Type",
-   "es": "Plano de fabricación: núcleo del transiluminador: tipo de mineral",
-   "fr": "Plan de fabrication : noyau de transilluminateur — type de minéral",
+   "de": "Durchleuchterkern – Mineraltyp (Bauplan)",
+   "en": "Transilluminator Core (Mineral Type) Blueprint",
+   "es": "Núcleo del transiluminador – tipo de mineral (plano)",
+   "fr": "Noyau de transilluminateur – Type de minéral (plan)",
    "ja": "設計図：透視器コア・鉱物の分類",
    "ko": "제작 도면: 투과 관측기 코어-광물 유형",
-   "pt-BR": "Projeto de fabricação: Núcleo do Transiluminador - Tipo de Mineral",
-   "ru": "Чертёж: ядро просвечивателя — тип минерала",
+   "pt-BR": "Núcleo do Transiluminador – Tipo de Mineral (projeto)",
+   "ru": "Ядро просвечивателя – тип минерала (чертёж)",
    "zh-Hant": "製作圖紙：透照儀核心-礦物類型"
   }
  },
@@ -588,14 +588,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Durchleuchterkern – Beschädigungsgrad",
-   "en": "Crafting Blueprint: Transilluminator Core — Damage",
-   "es": "Plano de fabricación: núcleo del transiluminador: grado de daño",
-   "fr": "Plan de fabrication : noyau de transilluminateur — Dégradation",
+   "de": "Durchleuchterkern – Beschädigungsgrad (Bauplan)",
+   "en": "Transilluminator Core (Damage) Blueprint",
+   "es": "Núcleo del transiluminador – grado de daño (plano)",
+   "fr": "Noyau de transilluminateur – Dégradation (plan)",
    "ja": "設計図：透視器コア・損傷度",
    "ko": "제작 도면: 투과 관측기 코어-손상도",
-   "pt-BR": "Projeto de fabricação: Núcleo do Transiluminador - Danos",
-   "ru": "Чертёж: Ядро просвечивателя — повреждения",
+   "pt-BR": "Núcleo do Transiluminador – Danos (projeto)",
+   "ru": "Ядро просвечивателя – повреждения (чертёж)",
    "zh-Hant": "製作圖紙：透照儀核心－破損度"
   }
  },
@@ -612,14 +612,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Durchleuchterkern – Farbe",
-   "en": "Crafting Blueprint: Transilluminator Core - Colour",
-   "es": "Plano de fabricación: núcleo del transiluminador: color",
-   "fr": "Plan de fabrication : noyau de transilluminateur — Couleur",
+   "de": "Durchleuchterkern – Farbe (Bauplan)",
+   "en": "Transilluminator Core (Colour) Blueprint",
+   "es": "Núcleo del transiluminador – color (plano)",
+   "fr": "Noyau de transilluminateur – Couleur (plan)",
    "ja": "設計図：透視器コア・色",
    "ko": "제작 도면: 투과 관측기 코어-색상",
-   "pt-BR": "Projeto de fabricação: Núcleo do Transiluminador - Cor",
-   "ru": "Чертёж: ядро просвечивателя — цвет",
+   "pt-BR": "Núcleo do Transiluminador – Cor (projeto)",
+   "ru": "Ядро просвечивателя – цвет (чертёж)",
    "zh-Hant": "製作圖紙：透照儀核心-顏色"
   }
  },
@@ -636,14 +636,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Säuretank",
-   "en": "Crafting Blueprint: Acid Canister",
-   "es": "Plano de fabricación: depósito de ácido",
-   "fr": "Plan de fabrication : réservoir d’acide",
+   "de": "Säuretank (Bauplan)",
+   "en": "Acid Canister Blueprint",
+   "es": "Depósito de ácido (plano)",
+   "fr": "Réservoir d’acide (plan)",
    "ja": "設計図：酸液スプレー缶",
    "ko": "제작 도면: 산성 용액 탱크",
-   "pt-BR": "Projeto de fabricação: Reservatório de Ácido",
-   "ru": "Чертёж: баллон с кислотой",
+   "pt-BR": "Reservatório de Ácido (projeto)",
+   "ru": "Баллон с кислотой (чертёж)",
    "zh-Hant": "製作圖紙：酸液罐"
   }
  },
@@ -660,14 +660,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Diamantsägeblatt",
-   "en": "Crafting Blueprint: Diamond Blade",
-   "es": "Plano de fabricación: hoja de sierra de diamante",
-   "fr": "Plan de fabrication : lame de scie diamantée",
+   "de": "Diamantsägeblatt (Bauplan)",
+   "en": "Diamond Blade Blueprint",
+   "es": "Hoja de sierra de diamante (plano)",
+   "fr": "Lame de scie diamantée (plan)",
    "ja": "設計図：ダイヤモンドのこ刃",
    "ko": "제작 도면: 다이아몬드 톱날",
-   "pt-BR": "Projeto de fabricação: Lâmina de Diamante",
-   "ru": "Чертёж: алмазное полотно",
+   "pt-BR": "Lâmina de Diamante (projeto)",
+   "ru": "Алмазное полотно (чертёж)",
    "zh-Hant": "製作圖紙：金剛石鋸條"
   }
  },
@@ -684,14 +684,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Stahlsägeblatt",
-   "en": "Crafting Blueprint: Steel Fretsaw Blade",
-   "es": "Plano de fabricación: hoja de sierra de acero",
-   "fr": "Plan de fabrication : lame de scie en acier",
+   "de": "Stahlsägeblatt (Bauplan)",
+   "en": "Steel Fretsaw Blade Blueprint",
+   "es": "Hoja de sierra de acero (plano)",
+   "fr": "Lame de scie en acier (plan)",
    "ja": "設計図：鋼のこ刃",
    "ko": "제작 도면: 강철 톱날",
-   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Aço",
-   "ru": "Чертёж: стальное пильное полотно",
+   "pt-BR": "Lâmina de Serra de Aço (projeto)",
+   "ru": "Стальное полотно (чертёж)",
    "zh-Hant": "製作圖紙：鋼鋸條"
   }
  },
@@ -708,14 +708,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Eisensägeblatt",
-   "en": "Crafting Blueprint: Iron Saw Blade",
-   "es": "Plano de fabricación: hoja de sierra de hierro",
-   "fr": "Plan de fabrication : lame de scie en fer",
+   "de": "Eisensägeblatt (Bauplan)",
+   "en": "Iron Saw Blade Blueprint",
+   "es": "Hoja de sierra de hierro (plano)",
+   "fr": "Lame de scie en fer (plan)",
    "ja": "設計図：鉄のこ刃",
    "ko": "제작 도면: 철 톱날",
-   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Ferro",
-   "ru": "Чертёж: железное пильное полотно",
+   "pt-BR": "Lâmina de Serra de Ferro (projeto)",
+   "ru": "Железное пильное полотно (чертёж)",
    "zh-Hant": "製作圖紙：鐵鋸條"
   }
  },
@@ -732,14 +732,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Hochtemperatur-Brennstoffbehälter",
-   "en": "Crafting Blueprint: High-Temperature Fuel Canister",
-   "es": "Plano de fabricación: Depósito de combustible de alta temperatura",
-   "fr": "Plan de fabrication : Réservoir de combustible haute température",
+   "de": "Hochtemperatur-Brennstoffbehälter (Bauplan)",
+   "en": "High-Temperature Fuel Canister Blueprint",
+   "es": "Depósito de combustible de alta temperatura (plano)",
+   "fr": "Réservoir de combustible haute température (plan)",
    "ja": "設計図：高温燃料缶",
    "ko": "제작 도면: 고온 연료통",
-   "pt-BR": "Projeto de fabricação: Reservatório de Combustível de Alta Temperatura",
-   "ru": "Чертёж: Баллон высокотемпературного топлива",
+   "pt-BR": "Reservatório de Combustível de Alta Temperatura (projeto)",
+   "ru": "Баллон высокотемпературного топлива (чертёж)",
    "zh-Hant": "製作圖紙：高溫燃料罐"
   }
  },
@@ -756,14 +756,14 @@
    "zh-Hant": "持有圖紙即可在工具站消耗材料製作道具。"
   },
   "names": {
-   "de": "Bauplan: Sägeblatt aus schwarzem Diamant",
-   "en": "Crafting Blueprint: Black Diamond Saw Blade",
-   "es": "Plano de fabricación: hoja de sierra de diamante negro",
-   "fr": "Plan de fabrication : lame de scie en diamant noir",
+   "de": "Sägeblatt aus schwarzem Diamant (Bauplan)",
+   "en": "Black Diamond Saw Blade Blueprint",
+   "es": "Hoja de sierra de diamante negro (plano)",
+   "fr": "Lame de scie en diamant noir (plan)",
    "ja": "設計図：ブラックダイヤモンドののこ刃",
    "ko": "제작 도면: 블랙 다이아몬드 톱날",
-   "pt-BR": "Projeto de fabricação: Lâmina de Serra de Diamante Negro",
-   "ru": "Чертёж: пильное полотно с чёрным алмазом",
+   "pt-BR": "Lâmina de Serra de Diamante Negro (projeto)",
+   "ru": "Полотно с чёрным алмазом (чертёж)",
    "zh-Hant": "製作圖紙：黑金剛鋸條"
   }
  },

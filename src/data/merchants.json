@@ -136,7 +136,8 @@
     "ru": "Сотрудник компании «Кельвин и сын — Петрохимия» дёшево скупает эту руду у шахтёров компании и перепродаёт её вам. Самая обычная сделка.\nРуду ещё не проверяли. Она может ничего не стоить, а может скрывать редкие самоцветы.",
     "pt-BR": "Um funcionário da Petroquímica Kelvin & Filho compra minério barato dos mineiros da companhia e o revende a você. Um negócio perfeitamente natural.\nOs minérios não foram avaliados e podem não valer nada. Mas também podem esconder gemas raras."
    },
-   "locName": "/4182F98848D834C8F96494A3DF092F1F"
+   "locName": "/4182F98848D834C8F96494A3DF092F1F",
+   "locDesc": "/676DCA0848CFE3D29B8FF5ABA810CE32"
   },
   {
    "group": "原矿商人",
@@ -793,7 +794,8 @@
     "ru": "Торговец рудой, о происхождении которого ничего не известно.",
     "pt-BR": "Um comerciante de minério de origem desconhecida."
    },
-   "locName": "/F1E7CD654ECD0C65FDFF579EFE7BD0A9"
+   "locName": "/F1E7CD654ECD0C65FDFF579EFE7BD0A9",
+   "locDesc": "/0082A1894F2455B16394AEB487F1BB2C"
   },
   {
    "group": "其他客人",

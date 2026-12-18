@@ -7,9 +7,9 @@ description: La version du jeu à laquelle correspondent les données, l'effet d
 
 | Élément | Valeur |
 | --- | --- |
-| Version du jeu | 1.0.6 |
-| Steam buildid | 27375866 |
-| Dernier calage | 2026-12-17 |
+| Version du jeu | 1.0.7 |
+| Steam buildid | 27480323 |
+| Dernier calage | 2026-12-18 |
 
 Les données proviennent de trois sources : un tableur « Référence rapide des gemmes (version finale) » préparé par un ami, les résultats décompilés d'un outil de consultation communautaire, et le dépaquetage du jeu lui-même (textes de localisation et ressources). Les tailles de facettes et les améliorations de l'établi de facettage ont été lues directement dans les ressources du jeu.
 
@@ -18,6 +18,12 @@ Le site n'enregistre que les prix en difficulté **Standard**. Le jeu propose tr
 ## Effet des mises à jour du jeu sur les données
 
 Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à jour à chaud pendant que je dormais ?
+
+### 1.0.7
+
+- Les textes de localisation ont été réextraits pour la 1.0.7 (7159 entrées) : quelques traductions de titres, les textes de cotisation de guilde et le nom de l’effet de revenus de ventes aux enchères ont été mis à jour.
+- L’effet minéral lié aux ventes aux enchères s’appelle désormais « Revenus des ventes aux enchères ».
+- Les autres effets de la 1.0.7 sur les données seront ajoutés après vérification.
 
 ### 1.0.6
 

@@ -288,16 +288,16 @@
    "ru": "Эффективность накопления потока",
    "pt-BR": "Eficiência de Acúmulo de Fluxo"
   },
-  "拍卖会售出物品价值": {
-   "en": "Value of items sold at auction",
-   "zh-Hant": "拍賣會售出物品價值",
-   "ja": "オークションの売却額",
-   "ko": "경매 판매 금액",
-   "de": "Auktionserlös",
-   "fr": "Valeur des objets vendus aux enchères",
-   "es": "Valor de los objetos vendidos en subastas",
-   "ru": "Ценность проданных на аукционе предметов",
-   "pt-BR": "Valor dos itens vendidos no leilão"
+  "拍卖会售出物品获得金钱": {
+   "en": "Money earned from auction sales",
+   "zh-Hant": "拍賣會出售物品所得金額",
+   "ja": "オークションでの売却収入",
+   "ko": "경매 물품 판매 수입",
+   "de": "Erlös aus Auktionsverkäufen",
+   "fr": "Revenus des ventes aux enchères",
+   "es": "Ingresos por ventas en subastas",
+   "ru": "Доход от продажи предметов на аукционе",
+   "pt-BR": "Dinheiro obtido com vendas em leilão"
   },
   "拍卖会拍下物品消耗金钱": {
    "en": "Money spent on auction purchases",

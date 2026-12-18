@@ -7,9 +7,9 @@ description: The game version the data matches, how game updates affect the data
 
 | Item | Value |
 | --- | --- |
-| Game version | 1.0.6 |
-| Steam buildid | 27375866 |
-| Last calibrated | 2026-12-17 |
+| Game version | 1.0.7 |
+| Steam buildid | 27480323 |
+| Last calibrated | 2026-12-18 |
 
 The data comes from three sources: a friend's *Release Gem Quick Reference* spreadsheet, decompiled results from a community lookup tool, and unpacking the game itself (localization text and assets). Faceting cuts and faceting-table upgrades were parsed directly from game assets.
 
@@ -18,6 +18,12 @@ The site only records prices at **Standard** difficulty. The game has three diff
 ## How game updates affect the data
 
 What do you mean the game data I hadn't finished got hot-updated while I was asleep?
+
+### 1.0.7
+
+- Localization text was re-extracted for 1.0.7 (7159 entries): some title translations, association-fee wording, and the auction-income effect name were updated.
+- The mineral effect for auction income is now “Money earned from auction sales”.
+- Other data impacts of 1.0.7 are pending verification.
 
 ### 1.0.6
 

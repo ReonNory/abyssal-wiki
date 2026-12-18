@@ -7,9 +7,9 @@ description: La versión del juego a la que corresponden los datos, cómo afecta
 
 | Elemento | Valor |
 | --- | --- |
-| Versión del juego | 1.0.6 |
-| Steam buildid | 27375866 |
-| Última calibración | 2026-12-17 |
+| Versión del juego | 1.0.7 |
+| Steam buildid | 27480323 |
+| Última calibración | 2026-12-18 |
 
 Los datos vienen de tres fuentes: una hoja «Referencia rápida de gemas (versión final)» preparada por un amigo, los resultados descompilados de una herramienta de consulta de la comunidad, y el desempaquetado del propio juego (textos de localización y recursos). Las tallas de facetas y las mejoras del banco de facetado se leyeron directamente de los recursos del juego.
 
@@ -18,6 +18,12 @@ El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres 
 ## Cómo afectan las actualizaciones del juego a los datos
 
 ¿Cómo que los datos del juego que aún no había terminado se actualizaron en caliente mientras dormía?
+
+### 1.0.7
+
+- Los textos de localización se volvieron a extraer para la 1.0.7 (7159 entradas): se actualizaron algunas traducciones de títulos, los textos de la cuota de asociación y el nombre del efecto de ingresos por subastas.
+- El efecto mineral de ingresos por subastas pasa a llamarse «Ingresos por ventas en subastas».
+- Otros efectos de la 1.0.7 en los datos se añadirán tras comprobarlos.
 
 ### 1.0.6
 

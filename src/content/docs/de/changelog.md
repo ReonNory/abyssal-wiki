@@ -7,9 +7,9 @@ description: Die Spielversion, zu der die Daten passen, wie Spiel-Updates die Da
 
 | Punkt | Wert |
 | --- | --- |
-| Spielversion | 1.0.6 |
-| Steam buildid | 27375866 |
-| Zuletzt abgeglichen | 2026-12-17 |
+| Spielversion | 1.0.7 |
+| Steam buildid | 27480323 |
+| Zuletzt abgeglichen | 2026-12-18 |
 
 Die Daten stammen aus drei Quellen: einer von einem Freund zusammengestellten Tabelle »Edelstein-Kurzreferenz (Release)«, den dekompilierten Ergebnissen eines Community-Nachschlagewerkzeugs und dem Auspacken des Spiels selbst (Lokalisierungstexte und Assets). Facettenschliffe und Upgrades des Facettiertisches wurden direkt aus den Spiel-Assets ausgelesen.
 
@@ -18,6 +18,12 @@ Die Seite erfasst Preise nur auf Schwierigkeit **Standard**. Das Spiel kennt dre
 ## Wie Spiel-Updates die Daten beeinflussen
 
 Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war, im Schlaf ein Hotfix bekamen?
+
+### 1.0.7
+
+- Lokalisierungstexte wurden für 1.0.7 neu eingelesen (7159 Einträge): Einige Titelübersetzungen, Texte zum Gildenbeitrag und der Effektname für Auktionserlöse wurden aktualisiert.
+- Der Mineraleffekt für Auktionserlöse heißt jetzt „Erlös aus Auktionsverkäufen“.
+- Weitere Datenauswirkungen von 1.0.7 werden nach Prüfung ergänzt.
 
 ### 1.0.6
 

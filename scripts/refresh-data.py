@@ -75,6 +75,7 @@ STEPS = [
     step("merge-heat", "heat-deep → 回写 minerals.json 的 tempChanges",
          [f"{DECOMPILED}/Data.cs"]),
     step("patch-mineral-106", "1.0.6 矿物补丁：金之梦 / 饕餮 价值、蓝方石效果、玻璃块无打磨效果", [], []),
+    step("patch-mineral-107", "1.0.7 矿物补丁：拍卖收益效果名改为新本地化写法", [], []),
     step("build-anomalies", "locres → anomalies.json", LOC_CSV),
     step("build-codex", "locres → codex.json", LOC_CSV),
     step("build-merchants", "矿物表 + locres → merchants.json（沿用已有描述）", [], []),

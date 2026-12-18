@@ -7,9 +7,9 @@ description: A versão do jogo a que os dados correspondem, como as atualizaçõ
 
 | Item | Valor |
 | --- | --- |
-| Versão do jogo | 1.0.6 |
-| Steam buildid | 27375866 |
-| Última calibração | 2026-12-17 |
+| Versão do jogo | 1.0.7 |
+| Steam buildid | 27480323 |
+| Última calibração | 2026-12-18 |
 
 Os dados vêm de três fontes: uma planilha «Referência rápida de gemas (versão final)» preparada por um amigo, os resultados descompilados de uma ferramenta de consulta da comunidade, e a desempacotamento do próprio jogo (textos de localização e recursos). Os cortes de facetas e as melhorias da bancada de facetamento foram lidos diretamente dos recursos do jogo.
 
@@ -18,6 +18,12 @@ O site registra preços apenas na dificuldade **Padrão**. O jogo tem três difi
 ## Como as atualizações do jogo afetam os dados
 
 Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualização a quente enquanto eu dormia?
+
+### 1.0.7
+
+- Os textos de localização foram extraídos novamente para a 1.0.7 (7159 entradas): algumas traduções de títulos, textos de contribuição da associação e o nome do efeito de receita de leilão foram atualizados.
+- O efeito mineral de receita de leilão agora é «Dinheiro obtido com vendas em leilão».
+- Outros efeitos da 1.0.7 nos dados serão adicionados após verificação.
 
 ### 1.0.6
 
