@@ -50,7 +50,9 @@ $jobs = @(
 	@{ src = 'NotoSerifKR-Korean-400.woff2'; text = 'chars-hangul.txt';      out = 'SourceHanSerifKR-Hangul-Regular.woff2' },
 	@{ src = 'NotoSerifKR-Korean-700.woff2'; text = 'chars-hangul.txt';      out = 'SourceHanSerifKR-Hangul-Bold.woff2' },
 	@{ src = 'NotoSerifKR-Korean-400.woff2'; text = 'chars-hangul-nav.txt';  out = 'SourceHanSerifKR-Nav-Regular.woff2' },
-	@{ src = 'NotoSerifKR-Korean-700.woff2'; text = 'chars-hangul-nav.txt';  out = 'SourceHanSerifKR-Nav-Bold.woff2' }
+	@{ src = 'NotoSerifKR-Korean-700.woff2'; text = 'chars-hangul-nav.txt';  out = 'SourceHanSerifKR-Nav-Bold.woff2' },
+	# 2026-12-18：顶部搜索「矿物直达」用（只在 .mineral-search 中作为首选字体，按需下载）
+	@{ src = 'SourceHanSerifCN-Regular.otf'; text = 'chars-mineral.txt';      out = 'SourceHanSerifCN-Mineral-Regular.woff2' }
 )
 
 foreach ($j in $jobs) {

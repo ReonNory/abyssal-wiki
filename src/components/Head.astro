@@ -116,6 +116,17 @@ const FULL_HAN_RANGE =
 const HAN_LOCALES = new Set(['zh-CN', 'zh-Hant', 'zh-TW', 'ja']);
 const locale: string = Astro.locals.starlightRoute?.locale ?? 'zh-CN';
 
+// 2026-12-18：顶部搜索的「矿物直达」会动态渲染所有矿物名（含很偏的汉字），
+// 按页字体分片收不到这些字。单独给搜索弹窗准备一份固定分片（只做 Regular，
+// 粗体由浏览器合成；少下载一份 165 KB 的 Bold 分片）：
+// 只在 .mineral-search 元素里作为首选字体使用，所以中文/日文页面平时不会下载它；
+// unicode-range 只圈 CJK，拉丁/西里尔/谚文继续走站点原来的字体栈。
+const MINERAL_FONT_CSS =
+	`@font-face{font-family:'Source Han Serif CN Mineral';` +
+	`src:url('${BASE}/fonts/SourceHanSerifCN-Mineral-Regular.woff2') format('woff2');` +
+	`font-weight:400;font-style:normal;font-display:swap;` +
+	`unicode-range:U+3040-30FF,U+31F0-31FF,U+3400-4DBF,U+4E00-9FFF,U+F900-FAFF}`;
+
 let fontCss = '';
 let fontPreload = '';
 if (entry) {
@@ -152,3 +163,4 @@ if (entry) {
 	/>
 )}
 {fontCss && <style is:inline set:html={fontCss} />}
+<style is:inline set:html={MINERAL_FONT_CSS} />

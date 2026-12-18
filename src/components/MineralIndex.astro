@@ -252,6 +252,7 @@ const hasFacetEffects = effectOptions.length > 0;
 					)}
 					{grouped.get(cat)!.map((m) => (
 						<tr
+							id={`m-${m.nameEn}`}
 							data-category={cat}
 							data-grade={(m.grade.match(/\d+/) ?? [''])[0]}
 							data-color={m.color}
@@ -541,6 +542,10 @@ const hasFacetEffects = effectOptions.length > 0;
 	.special { color: var(--sl-color-accent-high); }
 	.commission { color: var(--sl-color-gray-3); }
 	tbody[id^="cat-"] { scroll-margin-top: 6rem; }
+	/* 顶部搜索「矿物直达」跳到对应行时高亮（2026-12-18） */
+	.mineral-table tbody tr[id] { scroll-margin-top: 6rem; }
+	.mineral-table tbody tr:target > td { background-color: var(--sl-color-accent-low); }
+	.mineral-table tbody tr:target > .sticky-col { background-color: var(--sl-color-accent-low); }
 	.mineral-empty {
 		padding: 1rem;
 		color: var(--sl-color-gray-3);

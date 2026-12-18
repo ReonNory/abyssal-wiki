@@ -144,6 +144,26 @@ def main():
     for p in DIST.rglob("*.js"):
         js_han |= set(HAN_CHAR.findall(p.read_text(encoding="utf-8", errors="ignore")))
 
+    # 2026-12-18：顶部搜索的「矿物直达」结果（dist 下各语言的 mineral-search.json）。
+    # 这些名字是运行时 fetch 的，不在 HTML/JS 里；单独出一个固定分片，
+    # 只在搜索弹窗的 .mineral-search 里使用（见 Head.astro 的 Source Han Serif CN Mineral）。
+    mineral_han = set()
+
+    def add_mineral_text(value):
+        if isinstance(value, str):
+            mineral_han.update(HAN_CHAR.findall(value))
+
+    for p in DIST.rglob("mineral-search.json"):
+        try:
+            feed = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        add_mineral_text(feed.get("title", ""))
+        for item in feed.get("items", []):
+            # zh / en 只用于匹配，不在结果里显示；不收集它们的汉字，避免分片变大
+            for key in ("name", "category", "color", "gradeLabel"):
+                add_mineral_text(item.get(key, ""))
+
     groups = {}
     pages = []
     for p in DIST.rglob("*.html"):
@@ -183,6 +203,7 @@ def main():
         "chars-latin.txt": latin,
         "chars-hangul.txt": hangul,
         "chars-hangul-nav.txt": nav_hangul,
+        "chars-mineral.txt": mineral_han,
     }
 
     OUT.mkdir(parents=True, exist_ok=True)

@@ -38,12 +38,13 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 const calcHref = `${BASE}${LP}/calc/`;
 const catalystHref = `${BASE}${LP}/stele/catalyst/`;
+const mineralFeed = `${BASE}${LP}/mineral-search.json`;
 const calcIcon = 'var(--mask-abacus)';
 ---
 
 <div class="header">
 	<div class="title-wrapper sl-flex"><SiteTitle /></div>
-	<div class="sl-flex print:hidden search-wrap">
+	<div class="sl-flex print:hidden search-wrap" data-mineral-feed={mineralFeed}>
 		{shouldRenderSearch && <Search />}
 		<div class="fav-mobile-only"><FavoriteButton /></div>
 		<div class="calc-menu">
@@ -95,6 +96,163 @@ const calcIcon = 'var(--mask-abacus)';
 			}
 		});
 	}
+</script>
+
+<script>
+	// 2026-12-18：顶部搜索弹窗（Starlight / Pagefind）里加「矿物直达」结果。
+	// Pagefind 只索引整页，搜「黑玉」时先出现商人页；这里用同一条搜索词
+	// 先列出匹配的矿物，点击后跳到矿物表的对应行（行带 id，见 MineralIndex.astro）。
+	type MineralItem = {
+		name: string;
+		zh: string;
+		en: string;
+		category: string;
+		color: string;
+		gradeLabel: string;
+		href: string;
+	};
+	type MineralFeed = { title: string; items: MineralItem[] };
+
+	const searchWrap = document.querySelector<HTMLElement>('.header .search-wrap');
+	const feedUrl = searchWrap?.dataset.mineralFeed ?? '';
+	const norm = (s: string) => s.normalize('NFKC').trim().toLowerCase();
+	const MAX_RESULTS = 10;
+
+	let feedPromise: Promise<MineralFeed | null> | null = null;
+	const ensureFeed = () => {
+		if (!feedPromise) {
+			feedPromise = feedUrl
+				? fetch(feedUrl)
+						.then((r) => (r.ok ? (r.json() as Promise<MineralFeed>) : null))
+						.catch(() => null)
+				: Promise.resolve(null);
+		}
+		return feedPromise;
+	};
+
+	const inputOf = () =>
+		document.querySelector<HTMLInputElement>('site-search .pagefind-ui__search-input');
+	const drawerOf = () => document.querySelector<HTMLElement>('site-search .pagefind-ui__drawer');
+
+	const box = document.createElement('div');
+	box.className = 'mineral-search';
+	box.setAttribute('role', 'region');
+	box.hidden = true;
+	let renderSeq = 0;
+
+	const hideBox = () => {
+		box.hidden = true;
+		box.replaceChildren();
+	};
+
+	function appendHighlighted(parent: HTMLElement, text: string, q: string) {
+		const lower = text.toLowerCase();
+		const idx = q ? lower.indexOf(q) : -1;
+		if (idx === -1) {
+			parent.textContent = text;
+			return;
+		}
+		if (idx > 0) parent.append(text.slice(0, idx));
+		const mark = document.createElement('mark');
+		mark.className = 'mineral-search-mark';
+		mark.textContent = text.slice(idx, idx + q.length);
+		parent.append(mark, text.slice(idx + q.length));
+	}
+
+	function scoreItem(item: MineralItem, q: string): number {
+		let best = Number.POSITIVE_INFINITY;
+		for (const field of [item.name, item.zh, item.en]) {
+			const f = norm(field);
+			if (!f) continue;
+			const idx = f.indexOf(q);
+			if (idx === 0) best = Math.min(best, f === q ? 0 : 1);
+			else if (idx > 0) best = Math.min(best, 2);
+		}
+		return best;
+	}
+
+	function renderFeed(feed: MineralFeed | null, q: string) {
+		if (!feed || !q) {
+			hideBox();
+			return;
+		}
+		const matches = feed.items
+			.map((item, order) => ({ item, order, score: scoreItem(item, q) }))
+			.filter((m) => Number.isFinite(m.score))
+			.sort((a, b) => a.score - b.score || a.order - b.order)
+			.slice(0, MAX_RESULTS);
+		if (matches.length === 0) {
+			hideBox();
+			return;
+		}
+
+		const title = document.createElement('p');
+		title.className = 'mineral-search-title';
+		title.textContent = feed.title;
+
+		const list = document.createElement('ul');
+		list.className = 'mineral-search-list';
+		for (const { item } of matches) {
+			const li = document.createElement('li');
+			const a = document.createElement('a');
+			a.className = 'mineral-search-link';
+			a.href = item.href;
+			const name = document.createElement('span');
+			name.className = 'mineral-search-name';
+			appendHighlighted(name, item.name, q);
+			const meta = document.createElement('span');
+			meta.className = 'mineral-search-meta';
+			meta.textContent = [item.category, item.color, item.gradeLabel].filter(Boolean).join(' · ');
+			a.append(name, meta);
+			li.append(a);
+			list.append(li);
+		}
+		box.replaceChildren(title, list);
+		box.setAttribute('aria-label', feed.title);
+		box.hidden = false;
+	}
+
+	async function update(raw: string) {
+		const q = norm(raw);
+		if (!q) {
+			renderSeq++;
+			hideBox();
+			return;
+		}
+		const my = ++renderSeq;
+		const feed = await ensureFeed();
+		const input = inputOf();
+		if (my !== renderSeq || !input || norm(input.value) !== q) return;
+		const drawer = drawerOf();
+		if (!drawer) return;
+		if (!drawer.contains(box)) drawer.insertBefore(box, drawer.firstChild);
+		renderFeed(feed, q);
+	}
+
+	document.addEventListener('input', (e) => {
+		const t = e.target;
+		if (t instanceof HTMLInputElement && t.classList.contains('pagefind-ui__search-input')) {
+			void update(t.value);
+		}
+	});
+	document.addEventListener('click', (e) => {
+		const t = e.target;
+		if (!(t instanceof Element)) return;
+		if (t.closest('.pagefind-ui__search-clear')) {
+			// Pagefind 的清空按钮可能不派发 input 事件；稍后同步一次
+			setTimeout(() => {
+				const input = inputOf();
+				void update(input?.value ?? '');
+			}, 0);
+		} else if (t.closest('button[data-open-modal]')) {
+			void ensureFeed();
+		}
+	});
+	box.addEventListener('click', (e) => {
+		const t = e.target;
+		// Starlight 只在点击目标自身带 href 时关弹窗；点击我们链接里的 <span>/<mark> 时要自己关
+		if (t instanceof Element && t.closest('a')) box.closest('dialog')?.close();
+	});
 </script>
 
 <style>
@@ -252,5 +410,71 @@ const calcIcon = 'var(--mask-abacus)';
 				align-content: center;
 			}
 		}
+	}
+</style>
+
+<style is:global>
+	/* 顶部搜索弹窗里的「矿物直达」结果块（2026-12-18）。元素由 Header 脚本动态创建，
+	   所以用全局样式。字体族 Source Han Serif CN Mineral 由 Head.astro 注入，
+	   unicode-range 只覆盖 CJK，拉丁/西里尔/谚文仍走站点原来的回退链。 */
+	.mineral-search {
+		font-family: 'Source Han Serif CN Mineral', var(--sl-font);
+		width: 100%;
+		box-sizing: border-box;
+		margin: 0.85rem 0 0.2rem;
+		padding: 0.6rem 0.7rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.5rem;
+		background: var(--sl-color-gray-6);
+	}
+	.mineral-search[hidden] {
+		display: none;
+	}
+	.mineral-search-title {
+		margin: 0 0 0.3rem;
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-xs);
+		font-weight: 700;
+		letter-spacing: 0.04em;
+	}
+	.mineral-search-list {
+		display: grid;
+		gap: 0.1rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.mineral-search .mineral-search-link {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.2rem 0.55rem;
+		padding: 0.3rem 0.35rem;
+		border-radius: 0.3rem;
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+	}
+	.mineral-search .mineral-search-link:hover,
+	.mineral-search .mineral-search-link:focus-visible {
+		background: var(--sl-color-gray-5);
+		color: var(--sl-color-white);
+		outline: none;
+	}
+	.mineral-search .mineral-search-link:focus-visible {
+		box-shadow: 0 0 0 2px var(--sl-color-text-accent);
+	}
+	.mineral-search .mineral-search-name {
+		color: var(--sl-color-white);
+		font-weight: 600;
+	}
+	.mineral-search .mineral-search-meta {
+		color: var(--sl-color-gray-3);
+		font-size: 0.82em;
+	}
+	.mineral-search mark {
+		padding: 0;
+		background: transparent;
+		color: var(--sl-color-text-accent);
+		font-weight: inherit;
 	}
 </style>
