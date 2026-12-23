@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import starlight from '@astrojs/starlight';
+import { satteri } from '@astrojs/markdown-satteri';
 import { MINERAL_CATEGORIES } from './src/data/mineral-categories.js';
 import sidebarHant from './src/data/sidebar-labels.json';
 import { SPRITE_SIZE, spritePos } from './src/utils/sprite.js';
@@ -145,6 +146,10 @@ const BG_VARS_CSS =
 export default defineConfig({
 	...(SITE_URL ? { site: SITE_URL } : {}),
 	...(SITE_BASE ? { base: SITE_BASE } : {}),
+	// 2026-12-23：关闭 Markdown 的 smart punctuation（英文直撇号不要再被转成 ’）。
+	markdown: {
+		processor: satteri({ features: { smartPunctuation: false } }),
+	},
 	integrations: [
 		starlight({
 			// 站点名。「朱红馆」是游戏内主角店铺的官方译名（取自游戏本地化）
