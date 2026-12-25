@@ -1,4 +1,6 @@
 ---
+import rankLabels from '../data/hunter-i18n.json';
+import notes from '../i18n/upgrade-notes.json';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import FloatingCalc from './FloatingCalc.astro';
 import { JEWELRY_TITLE, JEWELRY_DESC, JEWELRY_GROUPS, JEWELRY_UNLOCKS, JEWELRY_SETTINGS, type LocaleKey } from '../i18n/jewelry';
@@ -12,6 +14,7 @@ interface Props {
 	locale: LocaleKey;
 }
 const { locale } = Astro.props;
+const rankName = (zh: string) => locale === 'zh-CN' ? zh : (rankLabels.licenses as any)[zh][locale];
 const title = JEWELRY_TITLE[locale];
 const desc = JEWELRY_DESC[locale];
 const names = JEWELRY_GROUPS[locale];
@@ -88,7 +91,6 @@ function matText(lv: any): string {
 			<section class="upgrade">
 				<h2>
 					{names?.[g.key] ?? g.key}
-					<span class="lic-badge">{licLabel(g.licence)}</span>
 				</h2>
 				{unlocks?.[g.key] ? <p class="unlock-note">{unlocks[g.key]}</p> : null}
 				<div class="table-wrap">
@@ -96,6 +98,7 @@ function matText(lv: any): string {
 						<thead>
 							<tr>
 								<th>{ui.level}</th>
+								<th>{ui.license}</th>
 								<th class="num">{ui.coin}</th>
 								<th>{ui.time}</th>
 								<th>{ui.materials}</th>
@@ -105,6 +108,7 @@ function matText(lv: any): string {
 							{g.levels.map((lv: any) => (
 								<tr>
 									<td>{lv.level}</td>
+									<td>{lv.level === 1 ? licLabel(g.licence) : lv.rankCandidate ? <>{rankName(lv.rankCandidate)} <small>({notes[locale].inferred})</small></> : '—'}</td>
 									<td class="num">{lv.coin}</td>
 									<td>{timeText(lv.minutes)}</td>
 									<td>{matText(lv)}</td>
@@ -165,7 +169,8 @@ function matText(lv: any): string {
 	}
 	.cat-title {
 		margin: 0;
-		font-size: 2.6rem;
+		font-size: min(2.6rem, 8vw);
+		overflow-wrap: anywhere;
 		font-weight: 700;
 		line-height: 1.15;
 		color: var(--sl-color-white);

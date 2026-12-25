@@ -1,0 +1,62 @@
+{
+  "zh-CN": {
+    "filter": "矿石筛选",
+    "inferred": "推断",
+    "raw": "未标单位的数值取自游戏数据，可能与界面显示不同。",
+    "on": "开启"
+  },
+  "en": {
+    "filter": "Ore filters",
+    "inferred": "inferred",
+    "raw": "Values without units come from game data and may differ from the display in game.",
+    "on": "On"
+  },
+  "zh-Hant": {
+    "filter": "礦石篩選",
+    "inferred": "推測",
+    "raw": "未標單位的數值取自遊戲資料，可能與介面顯示不同。",
+    "on": "開啟"
+  },
+  "ja": {
+    "filter": "鉱石の絞り込み",
+    "inferred": "推定",
+    "raw": "単位のない数値はゲームデータの値で、画面の表示と異なる場合があります。",
+    "on": "オン"
+  },
+  "ko": {
+    "filter": "광석 필터",
+    "inferred": "추정",
+    "raw": "단위가 없는 수치는 게임 데이터의 원본 값으로 화면 표시와 다를 수 있습니다.",
+    "on": "켜짐"
+  },
+  "de": {
+    "filter": "Erzfilter",
+    "inferred": "abgeleitet",
+    "raw": "Werte ohne Einheit stammen aus den Spieldaten und können von der Anzeige im Spiel abweichen.",
+    "on": "Ein"
+  },
+  "fr": {
+    "filter": "Filtrage du minerai",
+    "inferred": "déduit",
+    "raw": "Les valeurs sans unité proviennent des données du jeu et peuvent différer des valeurs affichées.",
+    "on": "Activé"
+  },
+  "es": {
+    "filter": "Filtro de minerales",
+    "inferred": "estimada",
+    "raw": "Los valores sin unidad proceden de los datos del juego y pueden diferir de los que aparecen en pantalla.",
+    "on": "Activado"
+  },
+  "ru": {
+    "filter": "Фильтр руды",
+    "inferred": "предположительно",
+    "raw": "Значения без единиц взяты из данных игры и могут отличаться от показанных на экране.",
+    "on": "Вкл."
+  },
+  "pt-BR": {
+    "filter": "Filtro de minérios",
+    "inferred": "estimada",
+    "raw": "Valores sem unidade vêm dos dados do jogo e podem diferir dos exibidos na tela.",
+    "on": "Ativado"
+  }
+}

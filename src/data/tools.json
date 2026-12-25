@@ -19,7 +19,10 @@
   ],
   "locName": "D2BF4DAE2EA58C9A24072B4BC51E9CD3/FA871CCE426D34A2E72E889D0015A6A3",
   "locDesc": "D2BF4DAE2EA58C9A24072B4BC51E9CD3/9210DB7846EB01F9E7E886B613343A2E",
-  "price": 5200
+  "price": 5200,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "Chisel_Hammer",
@@ -47,7 +50,10 @@
   "descZh": "放置在工作台上自动吸入矿物碎块。",
   "locName": "/E6AE43614F82B318936B988456FFEB9E",
   "locDesc": "/C3959F104EE2D3A892DB6DAF50633E12",
-  "price": 7800
+  "price": 7800,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "CorruptionDetector",
@@ -65,7 +71,10 @@
   "descZh": "透照矿石内部，检测内容由装载的核心决定。",
   "locName": "/11B1E4FC4F0A5CF82B043DA0EE211C8D",
   "locDesc": "/5B983631458081E4EBE9B3AD8FC81F75",
-  "price": 6800
+  "price": 6800,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "Sprayer_Rebuilt",
@@ -83,14 +92,20 @@
   "descZh": "放在工作台上，检测当前矿石中可评定品质的矿物活化比例。指针越靠右，晶体的震动和声响越强；红色区域表示活化强烈。",
   "locName": "/26D3B61C497ADC9FBD21E7A90A40AF7A",
   "locDesc": "/00224C964C3947F26CCE049A0C2E3F12",
-  "price": 6800
+  "price": 6800,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "Chisel_Precision",
   "zh": "精密小凿",
   "descZh": "精密处理的加工工具，同时有着高硬度和韧度处理等级",
   "locName": "/B6F0BDF642454BE1B3728F928B1CACFE",
-  "locDesc": "/39A15D5E4C9114813B0AC8BBCD835EA8"
+  "locDesc": "/39A15D5E4C9114813B0AC8BBCD835EA8",
+  "count": 1,
+  "license": "水晶执照",
+  "licenseInferred": true
  },
  {
   "id": "Chisel_NoduleDetectHammer",
@@ -108,7 +123,10 @@
   "descZh": "更高级的炸药，大幅减少爆炸对宝石造成的损害。",
   "locName": "/49393C983B7544059B1AAE6859125EC9",
   "locDesc": "/7F77DD93FA4643C8B645D930602E4FF2",
-  "price": 120
+  "price": 120,
+  "count": 3,
+  "license": "水晶执照",
+  "licenseInferred": true
  },
  {
   "id": "CorruptionInjector",
@@ -116,7 +134,10 @@
   "descZh": "装载腐化接种针可注入腐化，装载“水蛭”置换针可抽取腐化。\n抽取腐化时会提升觉知。",
   "locName": "/EB5D0A73489705BA026AAD8ACF8B6908",
   "locDesc": "/465D8F04483F076E499752B06ED654CA",
-  "price": 15600
+  "price": 15600,
+  "count": 1,
+  "license": "红宝石执照",
+  "licenseInferred": true
  },
  {
   "id": "PurificationStake",
@@ -124,7 +145,10 @@
   "descZh": "用于涤除腐化的一次性工具。\n插入矿石表面后，用工具敲击任一净化桩即可触发净化。\n插入净化桩时会对矿石造成局部破损。矿物过硬时会弹开。同一矿石上的数个净化桩会产生连锁效果。",
   "locName": "/5CD7CEED4A22FB37B26C12A7D3165131",
   "locDesc": "/F58FF5F94F76CB803260409CFD86CB1C",
-  "price": 800
+  "price": 800,
+  "count": 4,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "CopingSaw",
@@ -142,7 +166,10 @@
   "descZh": "在矿石表面来回摩擦，能多少消除矿石表面的损伤。对深处的损伤无能为力。",
   "locName": "/78EDB86738CB66A1A4BD9666FAD5EF14",
   "locDesc": "/78EDB86738CB66A1A4BD9666DF157E71",
-  "price": 2600
+  "price": 2600,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "RepairGreaseInjector",
@@ -150,7 +177,10 @@
   "descZh": "装载修补脂罐，从接触处向矿石内部修补破损。高品质的脂罐才能完全修补破损。",
   "locName": "/071A6498FD9B9020A4BD9666FAD5EF14",
   "locDesc": "/071A6498FD9B9020A4BD9666DF157E71",
-  "price": 10400
+  "price": 10400,
+  "count": 1,
+  "license": "蓝宝石执照",
+  "licenseInferred": true
  },
  {
   "id": "Dynamite",

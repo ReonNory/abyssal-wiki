@@ -166,5 +166,2168 @@
     ]
    }
   ]
+ },
+ "ProbeInspector": {
+  "desc": {
+   "en": "Scans the interior of ore. What it detects depends on the core installed.",
+   "zh": "透照矿石内部，检测内容由装载的核心决定。",
+   "zh-Hant": "透照礦石內部，檢測內容由裝載的核心決定。",
+   "pt-BR": "Examina o interior do minério. O que detecta depende do núcleo instalado.",
+   "es": "Ilumina el interior del mineral. Lo que detecta depende del núcleo instalado.",
+   "de": "Durchleuchtet das Erzinnere. Was erkannt wird, hängt vom eingesetzten Kern ab.",
+   "fr": "Éclaire l’intérieur du minerai. Les éléments détectés dépendent du noyau installé.",
+   "ja": "鉱石の内部を透視する。検出できるものは装着したコアによって異なる。",
+   "ko": "광석 내부를 투과해 비춥니다. 탐지 대상은 장착한 코어에 따라 달라집니다.",
+   "ru": "Просвечивает руду изнутри. Обнаруживаемые объекты зависят от установленного ядра."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Radius Step",
+     "zh": "探测半径档位",
+     "zh-Hant": "探測檔位",
+     "pt-BR": "Nível de alcance",
+     "es": "Nivel de alcance",
+     "de": "Reichweitenstufe",
+     "fr": "Niveau de portée",
+     "ja": "探知範囲レベル",
+     "ko": "탐지 반경 단계",
+     "ru": "Уровень радиуса"
+    },
+    "levels": [
+     {
+      "from": "1",
+      "to": "2",
+      "coin": 200,
+      "materials": []
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "coin": 250,
+      "materials": []
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 550,
+      "materials": []
+     }
+    ]
+   }
+  ]
+ },
+ "CorruptionDetector": {
+  "desc": {
+   "en": "This instrument can detect the activity and degree of corruption in ore.",
+   "zh": "这个仪器能检测矿石腐化的活性与腐化程度。",
+   "zh-Hant": "這個儀器能檢測礦石腐化的活性與腐化程度。",
+   "pt-BR": "Este instrumento detecta a atividade e o grau de corrupção do minério.",
+   "es": "Este instrumento mide el grado de corrupción del mineral e indica si sigue activa.",
+   "de": "Dieses Gerät misst Aktivität und Grad der Verderbnis von Erzen.",
+   "fr": "Cet instrument détecte l'activité et le degré de corruption des minerais.",
+   "ja": "鉱石の腐化がどれほど活発か、どこまで進んでいるかを測定する。",
+   "ko": "이 장비는 광석의 부패 활성도와 부패 정도를 감지할 수 있습니다.",
+   "ru": "Этот прибор способен обнаруживать активность и степень Порчи руды."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Cooldown",
+     "zh": "冷却时间",
+     "zh-Hant": "冷卻時間",
+     "pt-BR": "Tempo de Recarga",
+     "es": "Tiempo de reutilización",
+     "de": "Abklingzeit",
+     "fr": "Temps de recharge",
+     "ja": "クールダウン",
+     "ko": "재사용 대기시간",
+     "ru": "Время восстановления"
+    },
+    "levels": [
+     {
+      "from": "2",
+      "to": "1",
+      "coin": 90,
+      "materials": []
+     },
+     {
+      "from": "1",
+      "to": "0.5",
+      "coin": 120,
+      "materials": []
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Range",
+     "zh": "范围",
+     "zh-Hant": "範圍",
+     "pt-BR": "Alcance",
+     "es": "Alcance",
+     "de": "Reichweite",
+     "fr": "Portée",
+     "ja": "範囲",
+     "ko": "범위",
+     "ru": "Радиус действия"
+    },
+    "levels": [
+     {
+      "from": "11",
+      "to": "14",
+      "coin": 90,
+      "materials": []
+     },
+     {
+      "from": "14",
+      "to": "17",
+      "coin": 120,
+      "materials": []
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Show Suppression Rate",
+     "zh": "显示抑制率",
+     "zh-Hant": "顯示抑制率",
+     "pt-BR": "Mostrar Taxa de Supressão",
+     "es": "Mostrar tasa de supresión",
+     "de": "Unterdrückungsrate anzeigen",
+     "fr": "Afficher le taux de suppression",
+     "ja": "抑制率を表示",
+     "ko": "억제율 표시",
+     "ru": "Показывать уровень подавления"
+    },
+    "levels": [
+     {
+      "from": null,
+      "to": "true",
+      "coin": 60,
+      "materials": []
+     }
+    ]
+   }
+  ]
+ },
+ "DebrisRecycler": {
+  "desc": {
+   "en": "Place it on the workbench to draw in mineral fragments automatically.",
+   "zh": "放置在工作台上自动吸入矿物碎块。",
+   "zh-Hant": "放在工作台上即可自動吸入礦物碎塊。",
+   "pt-BR": "Coloque na bancada para atrair fragmentos de mineral automaticamente.",
+   "es": "Colócalo en el banco de trabajo para que atraiga automáticamente los fragmentos de mineral.",
+   "de": "Auf die Werkbank stellen, um Mineralfragmente automatisch einzusaugen.",
+   "fr": "Posé sur l’établi, il aspire automatiquement les fragments de minéraux.",
+   "ja": "作業台に置くと、鉱物の破片を自動で吸い込む。",
+   "ko": "작업대에 놓으면 광물 파편을 자동으로 빨아들입니다.",
+   "ru": "Поставьте на верстак, чтобы устройство автоматически притягивало минеральные осколки."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Recovery Bonus",
+     "zh": "回收加成",
+     "zh-Hant": "回收加成",
+     "pt-BR": "Bônus de Recuperação",
+     "es": "Bonificación de recuperación",
+     "de": "Rückgewinnungsbonus",
+     "fr": "Bonus de récupération",
+     "ja": "回収ボーナス",
+     "ko": "회수 보너스",
+     "ru": "Бонус к возврату материалов"
+    },
+    "levels": [
+     {
+      "from": "1.5",
+      "to": "2.0",
+      "coin": 300,
+      "materials": []
+     },
+     {
+      "from": "2.0",
+      "to": "2.5",
+      "coin": 500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Chisel_PointedChisel": {
+  "desc": {
+   "en": "Used to break ore structures, effective against minerals with high hardness and low toughness.",
+   "zh": "用于破坏矿石结构，善于对付硬度较高，韧度较低的矿物。",
+   "zh-Hant": "用於破壞礦石結構，善於對付硬度較高，韌度較低的礦物。",
+   "pt-BR": "Para quebrar a estrutura do minério. Eficaz contra minerais de alta dureza e baixa tenacidade.",
+   "es": "Sirve para romper la estructura del mineral. Es especialmente eficaz en minerales de alta dureza y baja tenacidad.",
+   "de": "Zerstört Erzstrukturen. Gut gegen Mineralien mit hoher Härte und geringer Zähigkeit.",
+   "fr": "Sert à briser la structure du minerai, particulièrement efficace sur les minéraux de forte dureté et de faible ténacité.",
+   "ja": "鉱石の構造を壊すための工具。硬度が高く、靭度の低い鉱物の加工に向く。",
+   "ko": "광석 구조를 파괴하는 데 사용되며, 경도가 높고 인성이 낮은 광물에 효과적입니다.",
+   "ru": "Используется для разрушения структуры руды, эффективен против минералов с высокой твёрдостью и низкой вязкостью."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Handling Speed",
+     "zh": "操作速度",
+     "zh-Hant": "操作速度",
+     "pt-BR": "Velocidade de Operação",
+     "es": "Velocidad de trabajo",
+     "de": "Arbeitsgeschwindigkeit",
+     "fr": "Vitesse d'opération",
+     "ja": "操作速度",
+     "ko": "조작 속도",
+     "ru": "Скорость работы"
+    },
+    "levels": [
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 35,
+      "materials": []
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 45,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 90,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 500
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 170,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 800
+       },
+       {
+        "kind": "organic",
+        "amount": 700
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Max Durability",
+     "zh": "最大耐久",
+     "zh-Hant": "最大耐久",
+     "pt-BR": "Durabilidade Máxima",
+     "es": "Durabilidad máxima",
+     "de": "Maximale Haltbarkeit",
+     "fr": "Durabilité maximale",
+     "ja": "最大耐久度",
+     "ko": "최대 내구도",
+     "ru": "Макс. прочность"
+    },
+    "levels": [
+     {
+      "from": "50",
+      "to": "100",
+      "coin": 25,
+      "materials": []
+     },
+     {
+      "from": "100",
+      "to": "200",
+      "coin": 35,
+      "materials": [
+       {
+        "kind": "rock",
+        "amount": 3000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Hardness Rating",
+     "zh": "硬度处理等级",
+     "zh-Hant": "硬度處理等級",
+     "pt-BR": "Nível de Processamento por Dureza",
+     "es": "Nivel de procesamiento de dureza",
+     "de": "Härteverarbeitungsstufe",
+     "fr": "Niveau de traitement de la dureté",
+     "ja": "硬度処理レベル",
+     "ko": "경도 처리 등급",
+     "ru": "Уровень обработки твёрдости"
+    },
+    "levels": [
+     {
+      "from": "2",
+      "to": "3",
+      "coin": 100,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 250,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 1000,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 3100,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 300
+       },
+       {
+        "kind": "corundum",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 5500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 400
+       },
+       {
+        "kind": "diamond",
+        "amount": 100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Break Efficiency",
+     "zh": "破坏效率",
+     "zh-Hant": "破壞效率",
+     "pt-BR": "Eficiência de Quebra",
+     "es": "Eficiencia de destrucción",
+     "de": "Zerstörungseffizienz",
+     "fr": "Efficacité de destruction",
+     "ja": "破壊効率",
+     "ko": "파괴 효율",
+     "ru": "Эффективность разрушения"
+    },
+    "levels": [
+     {
+      "from": "1",
+      "to": "1.2",
+      "coin": 50,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "1.2",
+      "to": "1.4",
+      "coin": 120,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "1.4",
+      "to": "1.6",
+      "coin": 500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "1.6",
+      "to": "1.8",
+      "coin": 1600,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 150
+       },
+       {
+        "kind": "corundum",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "1.8",
+      "to": "2",
+      "coin": 2800,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       },
+       {
+        "kind": "diamond",
+        "amount": 50
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Chisel_CurvedChisel": {
+  "desc": {
+   "en": "Used to break ore structures, effective against minerals with lower hardness but higher toughness.",
+   "zh": "用于破坏矿石结构，善于对付硬度较低，韧度较高的矿物。",
+   "zh-Hant": "用於破壞礦石結構，善於對付硬度較低，韌度較高的礦物。",
+   "pt-BR": "Para quebrar a estrutura do minério. Eficaz contra minerais de baixa dureza e alta tenacidade.",
+   "es": "Sirve para romper la estructura del mineral. Es especialmente eficaz en minerales de baja dureza y alta tenacidad.",
+   "de": "Zerstört Erzstrukturen. Gut gegen Mineralien mit geringer Härte und hoher Zähigkeit.",
+   "fr": "Sert à briser la structure du minerai, particulièrement efficace sur les minéraux de faible dureté et de forte ténacité.",
+   "ja": "鉱石の構造を壊す道具。硬度が低く、靭度の高い鉱物に向く。",
+   "ko": "광석 구조를 파괴하는 데 사용되며, 경도가 낮고 인성이 높은 광물에 효과적입니다.",
+   "ru": "Используется для разрушения структуры руды, эффективен против минералов с низкой твёрдостью и высокой вязкостью."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Handling Speed",
+     "zh": "操作速度",
+     "zh-Hant": "操作速度",
+     "pt-BR": "Velocidade de Operação",
+     "es": "Velocidad de trabajo",
+     "de": "Arbeitsgeschwindigkeit",
+     "fr": "Vitesse d'opération",
+     "ja": "操作速度",
+     "ko": "조작 속도",
+     "ru": "Скорость работы"
+    },
+    "levels": [
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 35,
+      "materials": []
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 45,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 90,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 500
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 170,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 800
+       },
+       {
+        "kind": "organic",
+        "amount": 700
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Max Durability",
+     "zh": "最大耐久",
+     "zh-Hant": "最大耐久",
+     "pt-BR": "Durabilidade Máxima",
+     "es": "Durabilidad máxima",
+     "de": "Maximale Haltbarkeit",
+     "fr": "Durabilité maximale",
+     "ja": "最大耐久度",
+     "ko": "최대 내구도",
+     "ru": "Макс. прочность"
+    },
+    "levels": [
+     {
+      "from": "50",
+      "to": "100",
+      "coin": 25,
+      "materials": []
+     },
+     {
+      "from": "100",
+      "to": "200",
+      "coin": 35,
+      "materials": [
+       {
+        "kind": "rock",
+        "amount": 3000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Toughness Rating",
+     "zh": "韧度处理等级",
+     "zh-Hant": "韌度處理等級",
+     "pt-BR": "Nível de Processamento por Tenacidade",
+     "es": "Nivel de procesamiento de tenacidad",
+     "de": "Zähigkeitsverarbeitungsstufe",
+     "fr": "Niveau de traitement de la ténacité",
+     "ja": "靭度処理レベル",
+     "ko": "인성 처리 등급",
+     "ru": "Уровень обработки вязкости"
+    },
+    "levels": [
+     {
+      "from": "2",
+      "to": "3",
+      "coin": 100,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 250,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 1000,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 3100,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 300
+       },
+       {
+        "kind": "corundum",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 5500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 400
+       },
+       {
+        "kind": "diamond",
+        "amount": 100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Break Efficiency",
+     "zh": "破坏效率",
+     "zh-Hant": "破壞效率",
+     "pt-BR": "Eficiência de Quebra",
+     "es": "Eficiencia de destrucción",
+     "de": "Zerstörungseffizienz",
+     "fr": "Efficacité de destruction",
+     "ja": "破壊効率",
+     "ko": "파괴 효율",
+     "ru": "Эффективность разрушения"
+    },
+    "levels": [
+     {
+      "from": "1",
+      "to": "1.2",
+      "coin": 50,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "1.2",
+      "to": "1.4",
+      "coin": 120,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "1.4",
+      "to": "1.6",
+      "coin": 500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "1.6",
+      "to": "1.8",
+      "coin": 1600,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 150
+       },
+       {
+        "kind": "corundum",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "1.8",
+      "to": "2",
+      "coin": 2800,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       },
+       {
+        "kind": "diamond",
+        "amount": 50
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Chisel_Shovel": {
+  "desc": {
+   "en": "Used to remove minerals with high toughness and low hardness over a large area.",
+   "zh": "用于大范围铲除韧度高、硬度低的矿物。",
+   "zh-Hant": "用於大範圍剷除韌度高、硬度低的礦物。",
+   "pt-BR": "Para remover grandes áreas de minerais de alta tenacidade e baixa dureza.",
+   "es": "Sirve para retirar grandes zonas de mineral de alta tenacidad y baja dureza.",
+   "de": "Zum großflächigen Entfernen zäher Mineralien mit geringer Härte.",
+   "fr": "Permet de retirer sur une vaste zone les minéraux à forte ténacité et à faible dureté.",
+   "ja": "靭度が高く硬度の低い鉱物を、広範囲に削り取るための工具。",
+   "ko": "인성이 높고 경도가 낮은 광물을 넓은 범위에 걸쳐 긁어내는 데 사용한다.",
+   "ru": "Для удаления больших участков минералов с высокой вязкостью и низкой твёрдостью."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Handling Speed",
+     "zh": "操作速度",
+     "zh-Hant": "操作速度",
+     "pt-BR": "Velocidade de Operação",
+     "es": "Velocidad de trabajo",
+     "de": "Arbeitsgeschwindigkeit",
+     "fr": "Vitesse d'opération",
+     "ja": "操作速度",
+     "ko": "조작 속도",
+     "ru": "Скорость работы"
+    },
+    "levels": [
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 35,
+      "materials": []
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 45,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 90,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 500
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 170,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 800
+       },
+       {
+        "kind": "organic",
+        "amount": 700
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Max Durability",
+     "zh": "最大耐久",
+     "zh-Hant": "最大耐久",
+     "pt-BR": "Durabilidade Máxima",
+     "es": "Durabilidad máxima",
+     "de": "Maximale Haltbarkeit",
+     "fr": "Durabilité maximale",
+     "ja": "最大耐久度",
+     "ko": "최대 내구도",
+     "ru": "Макс. прочность"
+    },
+    "levels": [
+     {
+      "from": "120",
+      "to": "240",
+      "coin": 25,
+      "materials": []
+     },
+     {
+      "from": "240",
+      "to": "480",
+      "coin": 35,
+      "materials": [
+       {
+        "kind": "rock",
+        "amount": 3000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Toughness Rating",
+     "zh": "韧度处理等级",
+     "zh-Hant": "韌度處理等級",
+     "pt-BR": "Nível de Processamento por Tenacidade",
+     "es": "Nivel de procesamiento de tenacidad",
+     "de": "Zähigkeitsverarbeitungsstufe",
+     "fr": "Niveau de traitement de la ténacité",
+     "ja": "靭度処理レベル",
+     "ko": "인성 처리 등급",
+     "ru": "Уровень обработки вязкости"
+    },
+    "levels": [
+     {
+      "from": "2",
+      "to": "3",
+      "coin": 100,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 250,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 1000,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 3100,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 300
+       },
+       {
+        "kind": "corundum",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 5500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 400
+       },
+       {
+        "kind": "diamond",
+        "amount": 100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Break Efficiency",
+     "zh": "破坏效率",
+     "zh-Hant": "破壞效率",
+     "pt-BR": "Eficiência de Quebra",
+     "es": "Eficiencia de destrucción",
+     "de": "Zerstörungseffizienz",
+     "fr": "Efficacité de destruction",
+     "ja": "破壊効率",
+     "ko": "파괴 효율",
+     "ru": "Эффективность разрушения"
+    },
+    "levels": [
+     {
+      "from": "0.5",
+      "to": "0.6",
+      "coin": 50,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "0.6",
+      "to": "0.7",
+      "coin": 120,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "0.7",
+      "to": "0.8",
+      "coin": 500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "0.8",
+      "to": "0.9",
+      "coin": 1600,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 150
+       },
+       {
+        "kind": "corundum",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "0.9",
+      "to": "1",
+      "coin": 2800,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       },
+       {
+        "kind": "diamond",
+        "amount": 50
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Chisel_NoduleDetectHammer": {
+  "desc": {
+   "en": "Tap the ore lightly to detect potential stress nodules inside through feel.",
+   "zh": "轻敲矿石，通过手感探知矿石内部可能存在的应力结节。",
+   "zh-Hant": "輕敲礦石，透過手感探知礦石內部可能存在的應力結節。",
+   "pt-BR": "Dê leves batidas no minério para sentir a resposta e detectar possíveis nódulos de tensão em seu interior.",
+   "es": "Golpea suavemente el mineral para detectar mediante el tacto posibles nódulos de tensión en su interior.",
+   "de": "Klopfe leicht auf das Erz, um mögliche Spannungsknoten im Inneren zu ertasten.",
+   "fr": "Permet de détecter au toucher d'éventuels nodules de contrainte à l'intérieur du minerai en le tapotant.",
+   "ja": "鉱石を軽く叩き、手応えを頼りに、内部に応力結節があるか探る。",
+   "ko": "광석을 가볍게 두드리고 손의 감각으로 내부에 응력 결절이 있는지 살핍니다.",
+   "ru": "Легко постучите по руде, чтобы на ощупь определить возможные узлы напряжений внутри."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Range",
+     "zh": "范围",
+     "zh-Hant": "範圍",
+     "pt-BR": "Alcance",
+     "es": "Alcance",
+     "de": "Reichweite",
+     "fr": "Portée",
+     "ja": "範囲",
+     "ko": "범위",
+     "ru": "Радиус действия"
+    },
+    "levels": [
+     {
+      "from": "14",
+      "to": "17",
+      "coin": 50,
+      "materials": []
+     },
+     {
+      "from": "17",
+      "to": "20",
+      "coin": 70,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Max Durability",
+     "zh": "最大耐久",
+     "zh-Hant": "最大耐久",
+     "pt-BR": "Durabilidade Máxima",
+     "es": "Durabilidad máxima",
+     "de": "Maximale Haltbarkeit",
+     "fr": "Durabilité maximale",
+     "ja": "最大耐久度",
+     "ko": "최대 내구도",
+     "ru": "Макс. прочность"
+    },
+    "levels": [
+     {
+      "from": "30",
+      "to": "60",
+      "coin": 50,
+      "materials": []
+     },
+     {
+      "from": "60",
+      "to": "100",
+      "coin": 70,
+      "materials": []
+     }
+    ]
+   }
+  ]
+ },
+ "Chisel_Hammer": {
+  "desc": {
+   "en": "Used for large-scale destruction of minerals with high hardness and low toughness.",
+   "zh": "用于大范围破坏硬度高，韧度低的矿物。",
+   "zh-Hant": "用於大範圍破壞硬度高，韌度低的礦物。",
+   "pt-BR": "Para quebrar grandes áreas de minerais de alta dureza e baixa tenacidade.",
+   "es": "Se utiliza para destruir minerales de alta dureza y baja tenacidad en un área amplia.",
+   "de": "Zerstört großflächig Mineralien mit hoher Härte und geringer Zähigkeit.",
+   "fr": "Sert à briser sur une large zone les minéraux de forte dureté et de faible ténacité.",
+   "ja": "硬度が高く、靭度の低い鉱物を広範囲に砕く工具。",
+   "ko": "경도가 높고 인성이 낮은 광물을 넓은 범위에서 파괴하는 데 쓰입니다.",
+   "ru": "Используется для разрушения минералов с высокой твёрдостью и низкой вязкостью на большой площади."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Handling Speed",
+     "zh": "操作速度",
+     "zh-Hant": "操作速度",
+     "pt-BR": "Velocidade de Operação",
+     "es": "Velocidad de trabajo",
+     "de": "Arbeitsgeschwindigkeit",
+     "fr": "Vitesse d'opération",
+     "ja": "操作速度",
+     "ko": "조작 속도",
+     "ru": "Скорость работы"
+    },
+    "levels": [
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 35,
+      "materials": []
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 45,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 90,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 500
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 170,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 800
+       },
+       {
+        "kind": "organic",
+        "amount": 700
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Max Durability",
+     "zh": "最大耐久",
+     "zh-Hant": "最大耐久",
+     "pt-BR": "Durabilidade Máxima",
+     "es": "Durabilidad máxima",
+     "de": "Maximale Haltbarkeit",
+     "fr": "Durabilité maximale",
+     "ja": "最大耐久度",
+     "ko": "최대 내구도",
+     "ru": "Макс. прочность"
+    },
+    "levels": [
+     {
+      "from": "120",
+      "to": "240",
+      "coin": 25,
+      "materials": []
+     },
+     {
+      "from": "240",
+      "to": "480",
+      "coin": 35,
+      "materials": [
+       {
+        "kind": "rock",
+        "amount": 3000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Hardness Rating",
+     "zh": "硬度处理等级",
+     "zh-Hant": "硬度處理等級",
+     "pt-BR": "Nível de Processamento por Dureza",
+     "es": "Nivel de procesamiento de dureza",
+     "de": "Härteverarbeitungsstufe",
+     "fr": "Niveau de traitement de la dureté",
+     "ja": "硬度処理レベル",
+     "ko": "경도 처리 등급",
+     "ru": "Уровень обработки твёрдости"
+    },
+    "levels": [
+     {
+      "from": "2",
+      "to": "3",
+      "coin": 100,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 250,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 1000,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 3100,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 300
+       },
+       {
+        "kind": "corundum",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 5500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 400
+       },
+       {
+        "kind": "diamond",
+        "amount": 100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Break Efficiency",
+     "zh": "破坏效率",
+     "zh-Hant": "破壞效率",
+     "pt-BR": "Eficiência de Quebra",
+     "es": "Eficiencia de destrucción",
+     "de": "Zerstörungseffizienz",
+     "fr": "Efficacité de destruction",
+     "ja": "破壊効率",
+     "ko": "파괴 효율",
+     "ru": "Эффективность разрушения"
+    },
+    "levels": [
+     {
+      "from": "0.5",
+      "to": "0.6",
+      "coin": 50,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "0.6",
+      "to": "0.7",
+      "coin": 120,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "0.7",
+      "to": "0.8",
+      "coin": 500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "0.8",
+      "to": "0.9",
+      "coin": 1600,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 150
+       },
+       {
+        "kind": "corundum",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "0.9",
+      "to": "1",
+      "coin": 2800,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       },
+       {
+        "kind": "diamond",
+        "amount": 50
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Sprayer_Rebuilt": {
+  "desc": {
+   "en": "Load different canisters to acid-etch ore, suppress corruption, and more.",
+   "zh": "可装载不同液罐，对矿石进行酸蚀，腐化抑制等作用。",
+   "zh-Hant": "可裝載不同液罐，對礦石進行酸蝕、腐化抑制等處理。",
+   "pt-BR": "Pode receber diferentes reservatórios para corroer o minério com ácido, suprimir corrupção e outros efeitos.",
+   "es": "Admite distintos depósitos de líquido para tratar el mineral con ácido, inhibir la corrupción y otros efectos.",
+   "de": "Kann mit verschiedenen Tanks bestückt werden, um Erz zu ätzen, Verderbnis zu hemmen und mehr.",
+   "fr": "Peut recevoir différentes cartouches pour attaquer le minerai à l’acide, freiner la corruption ou produire d’autres effets.",
+   "ja": "タンクを付け替えることで、鉱石を酸で侵食したり、腐化の広がりを抑えたりできる。",
+   "ko": "여러 종류의 액체 탱크를 장착해 광석에 산 부식이나 부패 억제 등의 효과를 줄 수 있다.",
+   "ru": "Можно устанавливать разные баллоны для кислотного травления руды, подавления порчи и других воздействий."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Thrift",
+     "zh": "节约",
+     "zh-Hant": "節約",
+     "pt-BR": "Economia",
+     "es": "Ahorro",
+     "de": "Sparsamkeit",
+     "fr": "Économie",
+     "ja": "節約",
+     "ko": "절약",
+     "ru": "Экономия"
+    },
+    "levels": [
+     {
+      "from": "0",
+      "to": "0.2",
+      "coin": 110,
+      "materials": []
+     },
+     {
+      "from": "0.2",
+      "to": "0.4",
+      "coin": 140,
+      "materials": []
+     },
+     {
+      "from": "0.4",
+      "to": "0.5",
+      "coin": 300,
+      "materials": []
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Penetration",
+     "zh": "穿透力",
+     "zh-Hant": "穿透力",
+     "pt-BR": "Penetração",
+     "es": "Poder de penetración",
+     "de": "Durchschlagskraft",
+     "fr": "Pénétration",
+     "ja": "貫通力",
+     "ko": "관통력",
+     "ru": "Пробивная сила"
+    },
+    "levels": [
+     {
+      "from": "1",
+      "to": "2",
+      "coin": 400,
+      "materials": []
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "coin": 500,
+      "materials": []
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Angle Steps",
+     "zh": "角度调节档位",
+     "zh-Hant": "角度調節檔位",
+     "pt-BR": "Etapas de Ajuste de Ângulo",
+     "es": "Nivel de ajuste del ángulo",
+     "de": "Winkelverstellstufe",
+     "fr": "Crans de réglage de l'angle",
+     "ja": "角度調整の段数",
+     "ko": "각도 조절 단계",
+     "ru": "Ступень регулировки угла"
+    },
+    "levels": [
+     {
+      "from": "1",
+      "to": "2",
+      "coin": 160,
+      "materials": []
+     },
+     {
+      "from": "2",
+      "to": "3",
+      "coin": 200,
+      "materials": []
+     }
+    ]
+   }
+  ]
+ },
+ "Blowtorch": {
+  "desc": {
+   "en": "Load a fuel canister, then hold the blowtorch close to the ore for sustained heating. The heat output is adjustable—the higher the heat, the faster the temperature climbs and the more fuel it burns.",
+   "zh": "装入燃料罐，靠近矿石持续加热。可调节火力；火力越高，升温越快，燃料消耗越多。",
+   "zh-Hant": "裝入燃料罐，靠近礦石持續加熱。可調節火力；火力越高，升溫越快，燃料消耗越多。",
+   "pt-BR": "Instale um reservatório de combustível e aproxime a ferramenta do minério para aquecê-lo continuamente. É possível ajustar a intensidade da chama: quanto maior, mais rápido o aquecimento e maior o consumo de combustível.",
+   "es": "Carga un depósito de combustible y acerca la herramienta al mineral para calentarlo de forma continua. Puedes ajustar la llama: cuanto más intensa, más rápido calienta y más combustible consume.",
+   "de": "Setze einen Brennstoffbehälter ein und erhitze das Erz aus der Nähe. Die Flammenstärke ist einstellbar: Höhere Leistung heizt schneller, verbraucht aber mehr Brennstoff.",
+   "fr": "Installez un réservoir de combustible et approchez l’outil du minerai pour le chauffer en continu. La flamme est réglable : plus elle est forte, plus la chauffe est rapide et la consommation élevée.",
+   "ja": "燃料缶を取り付け、鉱石に近づけたまま加熱する。火力は調整できる。火力が強いほど温度は早く上がるが、燃料の消費も増える。",
+   "ko": "연료통을 장착하고 광석에 가까이 대어 계속 가열합니다. 화력을 조절할 수 있으며, 화력이 높을수록 온도가 빨리 오르고 연료 소모도 늘어납니다.",
+   "ru": "Установите топливный баллон и держите инструмент у руды для непрерывного нагрева. Мощность пламени регулируется: чем она выше, тем быстрее нагрев и больше расход топлива."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Heating Efficiency",
+     "zh": "升温效率",
+     "zh-Hant": "升溫效率",
+     "pt-BR": "Eficiência de aquecimento",
+     "es": "Eficiencia de calentamiento",
+     "de": "Aufheizeffizienz",
+     "fr": "Efficacité de chauffe",
+     "ja": "加熱効率",
+     "ko": "가열 효율",
+     "ru": "Эффективность нагрева"
+    },
+    "levels": [
+     {
+      "from": "100%",
+      "to": "125%",
+      "coin": 900,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "125%",
+      "to": "150%",
+      "coin": 1800,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "Chisel_HandDrill": {
+  "desc": {
+   "en": "A tool for breaking ore structures quickly and precisely. Switch between Hardness and Toughness modes at any time.",
+   "zh": "用于精确快速破坏矿石结构的工具，可随时切换硬度、韧度处理模式。",
+   "zh-Hant": "用於精確快速破壞礦石結構的工具，可隨時切換硬度、韌度處理模式。",
+   "pt-BR": "Uma ferramenta que quebra a estrutura do minério com rapidez e precisão. Permite alternar a qualquer momento entre os modos de dureza e tenacidade.",
+   "es": "Herramienta para romper la estructura del mineral con rapidez y precisión. Puedes alternar en todo momento entre el modo de dureza y el de tenacidad.",
+   "de": "Ein Werkzeug zum schnellen, präzisen Aufbrechen von Erzstrukturen. Härte- und Zähigkeitsmodus lassen sich jederzeit wechseln.",
+   "fr": "Un outil pour briser rapidement et précisément la structure du minerai. Alternez à tout moment entre les modes dureté et ténacité.",
+   "ja": "鉱石の構造を狙いどおりに素早く壊すための工具。硬度に対応するモードと靭度に対応するモードを、いつでも切り替えられる。",
+   "ko": "광석 구조를 빠르고 정밀하게 파괴하는 도구입니다. 경도 및 인성 처리 모드를 언제든 전환할 수 있습니다.",
+   "ru": "Инструмент для быстрого и точного разрушения структуры руды. Режимы обработки по твёрдости и вязкости можно переключать в любой момент."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Handling Speed",
+     "zh": "操作速度",
+     "zh-Hant": "操作速度",
+     "pt-BR": "Velocidade de Operação",
+     "es": "Velocidad de trabajo",
+     "de": "Arbeitsgeschwindigkeit",
+     "fr": "Vitesse d'opération",
+     "ja": "操作速度",
+     "ko": "조작 속도",
+     "ru": "Скорость работы"
+    },
+    "levels": [
+     {
+      "from": null,
+      "to": "100",
+      "coin": 110,
+      "materials": []
+     },
+     {
+      "from": "100",
+      "to": "110",
+      "coin": 140,
+      "materials": []
+     },
+     {
+      "from": "110",
+      "to": "130",
+      "coin": 150,
+      "materials": []
+     },
+     {
+      "from": "130",
+      "to": "140",
+      "coin": 300,
+      "materials": []
+     },
+     {
+      "from": "140",
+      "to": "150",
+      "coin": 600,
+      "materials": []
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Max Durability",
+     "zh": "最大耐久",
+     "zh-Hant": "最大耐久",
+     "pt-BR": "Durabilidade Máxima",
+     "es": "Durabilidad máxima",
+     "de": "Maximale Haltbarkeit",
+     "fr": "Durabilité maximale",
+     "ja": "最大耐久度",
+     "ko": "최대 내구도",
+     "ru": "Макс. прочность"
+    },
+    "levels": [
+     {
+      "from": "50",
+      "to": "100",
+      "coin": 25,
+      "materials": []
+     },
+     {
+      "from": "100",
+      "to": "200",
+      "coin": 35,
+      "materials": [
+       {
+        "kind": "rock",
+        "amount": 3000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Hardness/Toughness Rating",
+     "zh": "硬度/韧度处理等级",
+     "zh-Hant": "硬度／韌度處理等級",
+     "pt-BR": "Nível de Dureza/Tenacidade",
+     "es": "Nivel de procesamiento de dureza/tenacidad",
+     "de": "Härte-/Zähigkeitsverarbeitungsstufe",
+     "fr": "Niveaux de traitement de la dureté et de la ténacité",
+     "ja": "対応硬度／対応靭度レベル",
+     "ko": "경도/인성 처리 등급",
+     "ru": "Показатель обработки по твёрдости/вязкости"
+    },
+    "levels": [
+     {
+      "from": "2",
+      "to": "3",
+      "coin": 100,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 250,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 1000,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 3100,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 300
+       },
+       {
+        "kind": "corundum",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 5500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 400
+       },
+       {
+        "kind": "diamond",
+        "amount": 100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Break Efficiency",
+     "zh": "破坏效率",
+     "zh-Hant": "破壞效率",
+     "pt-BR": "Eficiência de Quebra",
+     "es": "Eficiencia de destrucción",
+     "de": "Zerstörungseffizienz",
+     "fr": "Efficacité de destruction",
+     "ja": "破壊効率",
+     "ko": "파괴 효율",
+     "ru": "Эффективность разрушения"
+    },
+    "levels": [
+     {
+      "from": "1",
+      "to": "1.2",
+      "coin": 50,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "1.2",
+      "to": "1.4",
+      "coin": 120,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "1.4",
+      "to": "1.6",
+      "coin": 500,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "1.6",
+      "to": "1.8",
+      "coin": 1600,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 150
+       },
+       {
+        "kind": "corundum",
+        "amount": 50
+       }
+      ]
+     },
+     {
+      "from": "1.8",
+      "to": "2",
+      "coin": 2800,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       },
+       {
+        "kind": "diamond",
+        "amount": 50
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "CorruptionInjector": {
+  "desc": {
+   "en": "Load a Corruption Inoculation Needle to inject corruption, or a “Leech” Extraction Needle to draw it out.\n\nExtracting corruption raises Awareness.",
+   "zh": "装载腐化接种针可注入腐化，装载“水蛭”置换针可抽取腐化。\n\n抽取腐化时会提升觉知。",
+   "zh-Hant": "裝入腐化接種針可注入腐化，裝入「水蛭」置換針可抽取腐化。\n\n抽取腐化時會提高覺知。",
+   "pt-BR": "Instale uma Agulha de Inoculação de Corrupção para injetar corrupção, ou uma Agulha Extratora \"Sanguessuga\" para extraí-la.\n\nExtrair corrupção aumenta a Consciência.",
+   "es": "Coloca una aguja de inoculación para inyectar corrupción o una aguja extractora «Sanguijuela» para extraerla.\n\nExtraer corrupción aumenta la Conciencia.",
+   "de": "Eine Verderbnis-Impfnadel injiziert Verderbnis; eine „Egel“-Extraktionsnadel saugt sie ab.\n\nDas Absaugen von Verderbnis erhöht das Bewusstsein.",
+   "fr": "L’aiguille d’inoculation injecte la corruption. Les aiguilles « Sangsue » l’extraient.\n\nExtraire la corruption augmente la Conscience.",
+   "ja": "腐化接種針を装着すると腐化を注入でき、「ヒル」置換針を装着すると吸い出せる。\n\n腐化を吸い出すと覚知が上昇する。",
+   "ko": "부패 접종침을 장착하면 부패를 주입하고, ‘거머리’ 치환침을 장착하면 부패를 추출합니다.\n\n부패를 추출하면 각성도가 상승합니다.",
+   "ru": "Игла для прививки порчи вводит порчу, а вытяжная игла «Пиявка» извлекает её.\n\nИзвлечение порчи повышает Осознание."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Thrift",
+     "zh": "节约",
+     "zh-Hant": "節約",
+     "pt-BR": "Economia",
+     "es": "Ahorro",
+     "de": "Sparsamkeit",
+     "fr": "Économie",
+     "ja": "節約",
+     "ko": "절약",
+     "ru": "Экономия"
+    },
+    "levels": [
+     {
+      "from": "0",
+      "to": "0.2",
+      "coin": 600,
+      "materials": []
+     },
+     {
+      "from": "0.2",
+      "to": "0.4",
+      "coin": 950,
+      "materials": []
+     },
+     {
+      "from": "0.4",
+      "to": "0.5",
+      "coin": 1400,
+      "materials": []
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Penetration",
+     "zh": "穿透力",
+     "zh-Hant": "穿透力",
+     "pt-BR": "Penetração",
+     "es": "Poder de penetración",
+     "de": "Durchschlagskraft",
+     "fr": "Pénétration",
+     "ja": "貫通力",
+     "ko": "관통력",
+     "ru": "Пробивная сила"
+    },
+    "levels": [
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 1200,
+      "materials": []
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 2000,
+      "materials": []
+     }
+    ]
+   }
+  ]
+ },
+ "RepairGreaseInjector": {
+  "desc": {
+   "en": "Load a Repair Grease Canister to repair damage inwards from the point of contact. Only a high-quality canister can repair all the damage.",
+   "zh": "装载修补脂罐，从接触处向矿石内部修补破损。高品质的脂罐才能完全修补破损。",
+   "zh-Hant": "裝入修補脂罐，從接觸處向礦石內部修補破損。只有高品質的脂罐才能完全修復破損。",
+   "pt-BR": "Instale um reservatório de graxa reparadora. O reparo avança do ponto de contato para dentro do minério. Só um reservatório de alta qualidade permite reparar todos os danos.",
+   "es": "Carga un depósito de grasa reparadora para reparar el mineral desde el punto de contacto hacia dentro. Solo un depósito de alta calidad permite reparar todos los daños.",
+   "de": "Setze einen Reparaturfettbehälter ein, um Schäden vom Kontaktpunkt aus bis ins Innere des Erzes zu beheben. Nur mit einem hochwertigen Behälter lassen sich alle Schäden reparieren.",
+   "fr": "Installez un réservoir de graisse réparatrice pour réparer le minerai depuis le point de contact vers l’intérieur. Seul un réservoir de haute qualité permet de réparer tous les dégâts.",
+   "ja": "補修グリース缶を装着し、接触した箇所から鉱石の内側に向けて損傷を補修する。損傷を完全に直せるのは高品質の缶だけ。",
+   "ko": "보수 그리스 통을 장착해 접촉 지점에서 광석 안쪽으로 손상을 보수합니다. 손상을 완전히 복구하려면 고품질 그리스 통이 필요합니다.",
+   "ru": "Установите баллон с ремонтной смазкой, чтобы восстанавливать руду от точки контакта вглубь. Полностью устранить повреждения можно только с качественным баллоном."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Thrift",
+     "zh": "节约",
+     "zh-Hant": "節約",
+     "pt-BR": "Economia",
+     "es": "Ahorro",
+     "de": "Sparsamkeit",
+     "fr": "Économie",
+     "ja": "節約",
+     "ko": "절약",
+     "ru": "Экономия"
+    },
+    "levels": [
+     {
+      "from": "0",
+      "to": "0.2",
+      "coin": 400,
+      "materials": []
+     },
+     {
+      "from": "0.2",
+      "to": "0.4",
+      "coin": 650,
+      "materials": []
+     },
+     {
+      "from": "0.4",
+      "to": "0.5",
+      "coin": 900,
+      "materials": []
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Penetration",
+     "zh": "穿透力",
+     "zh-Hant": "穿透力",
+     "pt-BR": "Penetração",
+     "es": "Poder de penetración",
+     "de": "Durchschlagskraft",
+     "fr": "Pénétration",
+     "ja": "貫通力",
+     "ko": "관통력",
+     "ru": "Пробивная сила"
+    },
+    "levels": [
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 800,
+      "materials": []
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 1300,
+      "materials": []
+     }
+    ]
+   }
+  ]
+ },
+ "Whetstone": {
+  "desc": {
+   "en": "Rub it back and forth over the ore's surface to take off some of the surface damage. It can do nothing for deeper damage.",
+   "zh": "在矿石表面来回摩擦，能多少消除矿石表面的损伤。对深处的损伤无能为力。",
+   "zh-Hant": "在礦石表面來回摩擦，能多少消除礦石表面的損傷。對深處的損傷無能為力。",
+   "pt-BR": "Esfregue-a sobre o minério para reduzir um pouco os danos superficiais. Não repara danos profundos.",
+   "es": "Frótala sobre el mineral para reducir los daños superficiales. No puede reparar daños profundos.",
+   "de": "Reibe damit über das Erz, um Oberflächenschäden etwas zu mindern. Tiefere Schäden lassen sich damit nicht reparieren.",
+   "fr": "Frottez la surface du minerai pour atténuer ses dégâts superficiels. Les dégâts en profondeur ne peuvent pas être réparés ainsi.",
+   "ja": "鉱石の表面を前後にこすると、表面の損傷をある程度取り除ける。内部の深い損傷には効果がない。",
+   "ko": "광석 표면을 앞뒤로 문지르면 표면 손상을 어느 정도 줄일 수 있습니다. 깊은 곳의 손상에는 효과가 없습니다.",
+   "ru": "Трите поверхность руды возвратно-поступательными движениями, чтобы немного уменьшить поверхностные повреждения. Глубокие повреждения восстановить не удастся."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Max Durability",
+     "zh": "最大耐久",
+     "zh-Hant": "最大耐久",
+     "pt-BR": "Durabilidade Máxima",
+     "es": "Durabilidad máxima",
+     "de": "Maximale Haltbarkeit",
+     "fr": "Durabilité maximale",
+     "ja": "最大耐久度",
+     "ko": "최대 내구도",
+     "ru": "Макс. прочность"
+    },
+    "levels": [
+     {
+      "from": "12",
+      "to": "24",
+      "coin": 500,
+      "materials": []
+     },
+     {
+      "from": "24",
+      "to": "36",
+      "coin": 800,
+      "materials": []
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Polishing Efficiency",
+     "zh": "抛光效率",
+     "zh-Hant": "拋光效率",
+     "pt-BR": "Eficiência de Polimento",
+     "es": "Eficiencia de pulido",
+     "de": "Poliereffizienz",
+     "fr": "Efficacité de polissage",
+     "ja": "研磨効率",
+     "ko": "연마 효율",
+     "ru": "Эффективность полировки"
+    },
+    "levels": [
+     {
+      "from": "4",
+      "to": "6",
+      "coin": 650,
+      "materials": []
+     },
+     {
+      "from": "6",
+      "to": "8",
+      "coin": 1000,
+      "materials": []
+     }
+    ]
+   }
+  ]
+ },
+ "Chisel_Precision": {
+  "desc": {
+   "en": "A precision tool with high Hardness and Toughness Ratings.",
+   "zh": "精密处理的加工工具，同时有着高硬度和韧度处理等级",
+   "zh-Hant": "精密處理的加工工具，同時有著高硬度和韌度處理等級",
+   "pt-BR": "Uma ferramenta de precisão com níveis altos de dureza e tenacidade.",
+   "es": "Una herramienta de precisión con altos niveles de procesamiento de dureza y tenacidad.",
+   "de": "Ein Präzisionswerkzeug mit hoher Härte- und Zähigkeitsverarbeitungsstufe",
+   "fr": "Un outil de précision doté de capacités élevées de traitement de la dureté et de la ténacité.",
+   "ja": "精密加工用の工具。対応硬度レベルも対応靭度レベルも高い。",
+   "ko": "경도와 인성 처리 등급이 모두 높은 정밀 가공 도구입니다.",
+   "ru": "Инструмент для точной обработки с высокими показателями обработки по твёрдости и вязкости."
+  },
+  "attrs": [
+   {
+    "name": {
+     "en": "Handling Speed",
+     "zh": "操作速度",
+     "zh-Hant": "操作速度",
+     "pt-BR": "Velocidade de Operação",
+     "es": "Velocidad de trabajo",
+     "de": "Arbeitsgeschwindigkeit",
+     "fr": "Vitesse d'opération",
+     "ja": "操作速度",
+     "ko": "조작 속도",
+     "ru": "Скорость работы"
+    },
+    "levels": [
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 35,
+      "materials": []
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 45,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 90,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 500
+       }
+      ]
+     },
+     {
+      "from": "6",
+      "to": "7",
+      "coin": 170,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 800
+       },
+       {
+        "kind": "organic",
+        "amount": 700
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Max Durability",
+     "zh": "最大耐久",
+     "zh-Hant": "最大耐久",
+     "pt-BR": "Durabilidade Máxima",
+     "es": "Durabilidad máxima",
+     "de": "Maximale Haltbarkeit",
+     "fr": "Durabilité maximale",
+     "ja": "最大耐久度",
+     "ko": "최대 내구도",
+     "ru": "Макс. прочность"
+    },
+    "levels": [
+     {
+      "from": "50",
+      "to": "100",
+      "coin": 25,
+      "materials": []
+     },
+     {
+      "from": "100",
+      "to": "200",
+      "coin": 35,
+      "materials": [
+       {
+        "kind": "rock",
+        "amount": 3000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Break Efficiency",
+     "zh": "破坏效率",
+     "zh-Hant": "破壞效率",
+     "pt-BR": "Eficiência de Quebra",
+     "es": "Eficiencia de destrucción",
+     "de": "Zerstörungseffizienz",
+     "fr": "Efficacité de destruction",
+     "ja": "破壊効率",
+     "ko": "파괴 효율",
+     "ru": "Эффективность разрушения"
+    },
+    "levels": [
+     {
+      "from": "0.6",
+      "to": "1",
+      "coin": 400,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "General Tool Rating",
+     "zh": "通用处理等级",
+     "zh-Hant": "通用處理等級",
+     "pt-BR": "Nível Geral de Processamento",
+     "es": "Nivel de procesamiento general",
+     "de": "Allgemeine Verarbeitungsstufe",
+     "fr": "Niveau général de traitement",
+     "ja": "汎用処理レベル",
+     "ko": "범용 처리 등급",
+     "ru": "Общий уровень обработки"
+    },
+    "levels": [
+     {
+      "from": "3",
+      "to": "4",
+      "coin": 250,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     },
+     {
+      "from": "4",
+      "to": "5",
+      "coin": 1000,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "5",
+      "to": "6",
+      "coin": 3100,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 300
+       },
+       {
+        "kind": "diamond",
+        "amount": 25
+       }
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

@@ -9,7 +9,7 @@ description: A versão do jogo a que os dados correspondem, como as atualizaçõ
 | --- | --- |
 | Versão do jogo | 1.0.7 |
 | Steam buildid | 27480323 |
-| Última calibração | 2026-12-18 |
+| Última calibração | 2026-12-25 |
 
 Os dados vêm de três fontes: uma planilha «Referência rápida de gemas (versão final)» preparada por um amigo, os resultados descompilados de uma ferramenta de consulta da comunidade, e a desempacotamento do próprio jogo (textos de localização e recursos). Os cortes de facetas e as melhorias da bancada de facetamento foram lidos diretamente dos recursos do jogo.
 
@@ -42,6 +42,14 @@ Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualiza�
 ## Mudanças no site
 
 São registradas inclusões e remoções de páginas, mudanças estruturais e correções de dados. Ajustes de estilo e layout não entram.
+
+### 2026-12-25
+
+- As páginas das três estelas mostram onde obter os documentos e quais gemas e lapidações usar para ativá-las.
+- Clique no nome de uma das 17 ferramentas para ver os efeitos, custos e materiais das melhorias.
+- Adicionamos materiais de melhoria das estelas e bancadas, filtros de minérios e requisitos para desbloquear o triturador. As melhorias da mesa de lapidação estão nos 10 idiomas.
+- Adicionamos quantidades e licenças de 49 produtos de Mason e da comerciante de chá. As licenças estimadas estão marcadas. Corrigimos os efeitos de dois consumíveis.
+- Adicionamos os valores dos efeitos das gemas e corrigimos os efeitos do polimento de quatro minerais.
 
 ### 2026-12-17
 

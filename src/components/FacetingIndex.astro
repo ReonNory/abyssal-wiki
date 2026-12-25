@@ -1,4 +1,5 @@
 ---
+import notes from '../i18n/upgrade-notes.json';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import FloatingCalc from './FloatingCalc.astro';
 import f from '../data/faceting-deep.json';
@@ -274,6 +275,7 @@ const TIER_COL: Record<string, string> = {
 				<thead>
 					<tr>
 						<th class="center">{forge.cols.level}</th>
+						<th>{forge.cols.licence}</th>
 						<th>{forge.cols.effect}</th>
 						<th class="num">{forge.cols.coin}</th>
 						<th>{forge.cols.time}</th>
@@ -284,10 +286,11 @@ const TIER_COL: Record<string, string> = {
 					{(tracks.memory.entries as any[]).map((e, i) => (
 						<tr>
 							<td class="center">{e.level}</td>
-							<td>{forge.memoryEffects[i] ?? forge.cols.none}</td>
+							<td>{licLabel(e.rankCandidate)} <small>({notes[locale].inferred})</small></td>
+						<td>{forge.memoryEffects[i] ?? forge.cols.none}</td>
 							<td class="num">{e.millenniumCoin.toLocaleString('en-US')}</td>
 							<td>{durationLabel(e.duration)}</td>
-							<td class="mat-cell">{e.materials.map((m: any) => m.amount).join(' + ')}</td>
+							<td class="mat-cell">{materialsText(e.materials)}</td>
 						</tr>
 					))}
 				</tbody>
@@ -299,6 +302,7 @@ const TIER_COL: Record<string, string> = {
 				<thead>
 					<tr>
 						<th class="center">{forge.cols.level}</th>
+						<th>{forge.cols.licence}</th>
 						<th>{forge.cols.effect}</th>
 						<th class="num">{forge.cols.coin}</th>
 						<th>{forge.cols.time}</th>
@@ -309,10 +313,11 @@ const TIER_COL: Record<string, string> = {
 					{(tracks.recovery.entries as any[]).map((e, i) => (
 						<tr>
 							<td class="center">{e.level}</td>
-							<td>{forge.recoveryRates[i] ?? forge.cols.none}</td>
+							<td>{licLabel(e.rankCandidate)} <small>({notes[locale].inferred})</small></td>
+						<td>{forge.recoveryRates[i] ?? forge.cols.none}</td>
 							<td class="num">{e.millenniumCoin.toLocaleString('en-US')}</td>
 							<td>{durationLabel(e.duration)}</td>
-							<td class="mat-cell">{e.materials.map((m: any) => m.amount).join(' + ')}</td>
+							<td class="mat-cell">{materialsText(e.materials)}</td>
 						</tr>
 					))}
 				</tbody>

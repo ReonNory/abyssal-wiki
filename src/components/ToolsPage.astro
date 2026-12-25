@@ -1,6 +1,6 @@
 ---
-// 「工具」页（2026-12-15 新增）：目前只有「可升级工具」一组图标清单（18 件，顺序按用户截图），
-// 说明 / 数值先不写。图标从游戏工具物品资产引用的纹理提取，见 scripts/extract-tool-icons.py。
+// 升级表按工具 id 关联，截图与资产校验见 scripts/audit-upgrades-107.py。
+import notes from '../i18n/upgrade-notes.json';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import tools from '../data/tools-upgradeable.json';
 import toolsSprite from '../data/tools-sprite.json';
@@ -60,7 +60,7 @@ function toolIconKey(it: any) {
 						class="tool-icon"
 						style={`--icon:url('${TOOLS_SPRITE}');--icon-size:${toolSprite.size};--icon-pos:${toolSprite.pos(toolIconKey(it))}`}
 						aria-hidden="true"></span>
-					<span class="tool-name">{toolName(it)}</span>
+					{upgrades[it.id] ? <a class="tool-name" href={`#tool-${it.id}`}>{toolName(it)}</a> : <span class="tool-name">{toolName(it)}</span>}
 				</div>
 			))}
 		</div>
@@ -68,6 +68,7 @@ function toolIconKey(it: any) {
 		{upgradedItems.length > 0 && (
 			<>
 				<h2>{ui.upgrades}</h2>
+				<p class="tool-desc">{notes[locale].raw}</p>
 				{upgradedItems.map((it) => (
 					<section class="tool-detail" id={`tool-${it.id}`}>
 						<div class="tool-detail-head">
@@ -98,7 +99,7 @@ function toolIconKey(it: any) {
 											{attr.levels.map((lv: any, i: number) => (
 												<tr>
 													<td class="center">{i + 1}</td>
-													<td class="change-cell">{lv.from} → {lv.to}</td>
+													<td class="change-cell">{lv.from != null && `${lv.from} → `}{lv.to === 'true' ? notes[locale].on : lv.to}</td>
 													<td class="num">{lv.coin}</td>
 													<td>
 														{lv.materials.length
@@ -163,6 +164,7 @@ function toolIconKey(it: any) {
 	}
 	/* 升级项：图标 + 名字 + 描述，下面按属性各一张小表 */
 	.tool-detail {
+		scroll-margin-top: 6rem;
 		margin-block: 0 1.6rem;
 	}
 	.tool-detail-head {

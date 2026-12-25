@@ -143,7 +143,10 @@
       "es": "Aumenta el peso total admisible de minerales de 20,0 kg a 30,0 kg.",
       "ru": "Увеличивает общий допустимый вес руды с 20,0 кг до 30,0 кг.",
       "pt-BR": "Aumenta a capacidade total de minério de 20,0 kg para 30,0 kg."
-     }
+     },
+     "matKinds": [
+      "rock"
+     ]
     },
     {
      "level": 2,
@@ -164,7 +167,11 @@
       "es": "Aumenta el peso total admisible de minerales de 30,0 kg a 45,0 kg.",
       "ru": "Увеличивает общий допустимый вес руды с 30,0 кг до 45,0 кг.",
       "pt-BR": "Aumenta a capacidade total de minério de 30,0 kg para 45,0 kg."
-     }
+     },
+     "matKinds": [
+      "rock",
+      "base"
+     ]
     },
     {
      "level": 3,
@@ -185,7 +192,11 @@
       "es": "Aumenta el peso total admisible de minerales de 45,0 kg a 60,0 kg.",
       "ru": "Увеличивает общий допустимый вес руды с 45,0 кг до 60,0 кг.",
       "pt-BR": "Aumenta a capacidade total de minério de 45,0 kg para 60,0 kg."
-     }
+     },
+     "matKinds": [
+      "rock",
+      "base"
+     ]
     }
    ]
   },
@@ -210,7 +221,10 @@
       "es": "Aumenta del 60% al 75% los materiales obtenidos al triturar minerales.",
       "ru": "Выход материалов при дроблении руды увеличивается с 60% до 75%.",
       "pt-BR": "Aumenta a quantidade de material obtido ao triturar minério de 60% para 75%."
-     }
+     },
+     "matKinds": [
+      "base"
+     ]
     },
     {
      "level": 2,
@@ -231,7 +245,11 @@
       "es": "Aumenta los materiales obtenidos al triturar minerales del 75% al 90%.",
       "ru": "Увеличивает выход материалов при дроблении руды с 75% до 90%.",
       "pt-BR": "Aumenta a quantidade de material obtido ao triturar minério de 75% para 90%."
-     }
+     },
+     "matKinds": [
+      "base",
+      "metal"
+     ]
     }
    ]
   },
@@ -244,7 +262,11 @@
      "minutes": 60,
      "materials": [
       200
-     ]
+     ],
+     "matKinds": [
+      "base"
+     ],
+     "rankCandidate": "祖母绿执照"
     },
     {
      "level": 2,
@@ -253,7 +275,12 @@
      "materials": [
       400,
       50
-     ]
+     ],
+     "matKinds": [
+      "base",
+      "corundum"
+     ],
+     "rankCandidate": "蓝宝石执照"
     },
     {
      "level": 3,
@@ -262,7 +289,12 @@
      "materials": [
       100,
       30
-     ]
+     ],
+     "matKinds": [
+      "metal",
+      "diamond"
+     ],
+     "rankCandidate": "红宝石执照"
     }
    ]
   }

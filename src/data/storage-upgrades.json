@@ -18,6 +18,23 @@
    ]
   },
   {
+   "key": "filter",
+   "licence": null,
+   "levels": [
+    {
+     "level": 1,
+     "coin": 240,
+     "minutes": 30,
+     "materials": [
+      1500
+     ],
+     "matKinds": [
+      "rock"
+     ]
+    }
+   ]
+  },
+  {
    "key": "storage1",
    "licence": null,
    "levels": [
@@ -53,8 +70,8 @@
       100
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "base",
+      "metal"
      ],
      "level": 3
     },
@@ -66,8 +83,8 @@
       200
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "base",
+      "metal"
      ],
      "level": 4
     },
@@ -79,10 +96,11 @@
       300
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "base",
+      "metal"
      ],
-     "level": 5
+     "level": 5,
+     "rankCandidate": "水晶执照"
     },
     {
      "coin": 18000,
@@ -92,10 +110,11 @@
       50
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "metal",
+      "diamond"
      ],
-     "level": 6
+     "level": 6,
+     "rankCandidate": "祖母绿执照"
     }
    ]
   },
@@ -148,8 +167,8 @@
       100
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "base",
+      "metal"
      ],
      "level": 3
     },
@@ -161,8 +180,8 @@
       200
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "base",
+      "metal"
      ],
      "level": 4
     },
@@ -174,10 +193,11 @@
       300
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "base",
+      "metal"
      ],
-     "level": 5
+     "level": 5,
+     "rankCandidate": "水晶执照"
     },
     {
      "coin": 18000,
@@ -187,10 +207,11 @@
       50
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "metal",
+      "diamond"
      ],
-     "level": 6
+     "level": 6,
+     "rankCandidate": "祖母绿执照"
     }
    ]
   },
@@ -245,8 +266,8 @@
       100
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "base",
+      "metal"
      ],
      "level": 3
     },
@@ -258,8 +279,8 @@
       200
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "base",
+      "metal"
      ],
      "level": 4
     },
@@ -271,10 +292,11 @@
       300
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "base",
+      "metal"
      ],
-     "level": 5
+     "level": 5,
+     "rankCandidate": "水晶执照"
     },
     {
      "coin": 18000,
@@ -284,10 +306,11 @@
       50
      ],
      "matKinds": [
-      "rock",
-      "base"
+      "metal",
+      "diamond"
      ],
-     "level": 6
+     "level": 6,
+     "rankCandidate": "祖母绿执照"
     }
    ]
   }

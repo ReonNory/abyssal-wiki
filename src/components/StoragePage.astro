@@ -1,4 +1,6 @@
 ---
+import rankLabels from '../data/hunter-i18n.json';
+import notes from '../i18n/upgrade-notes.json';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import FloatingCalc from './FloatingCalc.astro';
 import { STORAGE_TITLE, STORAGE_GROUPS, STORAGE_OPEN, type LocaleKey } from '../i18n/storage';
@@ -10,6 +12,7 @@ interface Props {
 	locale: LocaleKey;
 }
 const { locale } = Astro.props;
+const rankName = (zh: string) => locale === 'zh-CN' ? zh : (rankLabels.licenses as any)[zh][locale];
 const title = STORAGE_TITLE[locale];
 const names = STORAGE_GROUPS[locale];
 const openLabel = STORAGE_OPEN[locale];
@@ -75,7 +78,7 @@ function matText(lv: any): string {
 
 		{groups.map((g: any) => (
 			<section class="upgrade">
-				<h2>{names?.[g.key] ?? g.key}</h2>
+				<h2>{g.key === 'filter' ? notes[locale].filter : names?.[g.key] ?? g.key}</h2>
 				<div class="table-wrap">
 					<table class="upg-table">
 						<thead>
@@ -100,7 +103,7 @@ function matText(lv: any): string {
 							{g.levels.map((lv: any) => (
 								<tr>
 									<td>{lv.level}</td>
-									<td>—</td>
+									<td>{lv.rankCandidate ? <>{rankName(lv.rankCandidate)} <small>({notes[locale].inferred})</small></> : '—'}</td>
 									<td class="num">{lv.coin}</td>
 									<td>{timeText(lv.minutes)}</td>
 									<td>{matText(lv)}</td>

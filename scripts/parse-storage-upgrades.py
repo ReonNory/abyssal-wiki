@@ -12,7 +12,7 @@
     开放仓库 III  5500 币 / 1.5 小时 / 岩石 3.5 kg + 贱金属 850 g + 贵金属 200 g ← 第 15 块
     仓库 III 扩容 850 → 18000                             ← 第 16~21 块
 
-材料顺序从截图确认：岩石 / 贱金属 / 贵金属（有三种时按这个顺序）。
+1.0.7 在自动整理后新增矿石筛选。材料和执照按 patch-upgrades-107.py 的名称表结果补齐。
 
 前置：先导出资产
     ueparse.dll <Paks> save GCMC/Content/AGCMC/HouseUpgrade/HouseUpgradeUnit_矿石仓储 F:\\wiki\\.tools\\storage
@@ -62,6 +62,10 @@ def scan_levels(data):
 def main():
     data = io.open(SRC, "rb").read()
     levels = scan_levels(data)
+    # 先取出 1.0.7 的独立筛选功能，保留原 21 条的截图校验索引。
+    filter_level = None
+    if len(levels) == 22 and levels[1] == dict(coin=240, minutes=30, materials=[1500]):
+        filter_level = dict(levels.pop(1), matKinds=['rock'], level=1)
     if len(levels) != 21:
         raise SystemExit("块数异常：扫到 %d 个，预期 21 个（游戏内界面有变更？）" % len(levels))
 
@@ -99,6 +103,9 @@ def main():
             "levels": [dict(lvl(i), level=n) for n, i in enumerate(range(15, 21), 1)],
         },
     ]
+
+    if filter_level:
+        groups.insert(1, dict(key="filter", licence=None, levels=[filter_level]))
 
     # 截图校验：这几级的币/分必须对得上，对不上说明块顺序变了，别静默写错
     checks = [

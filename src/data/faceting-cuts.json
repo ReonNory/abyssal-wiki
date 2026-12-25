@@ -57,7 +57,7 @@
       "duration": "1小时",
       "costs": [
        {
-        "item": "贱金属(推断)",
+        "item": "贱金属",
         "grams": 500,
         "amount": "500 g"
        }
@@ -129,9 +129,11 @@
       "materials": [
        {
         "grams": 400,
-        "amount": "400 g"
+        "amount": "400 g",
+        "item": "贱金属"
        }
-      ]
+      ],
+      "rankCandidate": "金执照"
      },
      {
       "level": 2,
@@ -140,13 +142,16 @@
       "materials": [
        {
         "grams": 800,
-        "amount": "800 g"
+        "amount": "800 g",
+        "item": "贱金属"
        },
        {
         "grams": 100,
-        "amount": "100 g"
+        "amount": "100 g",
+        "item": "贵金属"
        }
-      ]
+      ],
+      "rankCandidate": "水晶执照"
      },
      {
       "level": 3,
@@ -155,13 +160,16 @@
       "materials": [
        {
         "grams": 300,
-        "amount": "300 g"
+        "amount": "300 g",
+        "item": "贵金属"
        },
        {
         "grams": 60,
-        "amount": "60 g"
+        "amount": "60 g",
+        "item": "贵晶余料"
        }
-      ]
+      ],
+      "rankCandidate": "祖母绿执照"
      }
     ]
    },
@@ -175,9 +183,11 @@
       "materials": [
        {
         "grams": 2000,
-        "amount": "2.0 kg"
+        "amount": "2.0 kg",
+        "item": "岩石"
        }
-      ]
+      ],
+      "rankCandidate": "银执照"
      },
      {
       "level": 2,
@@ -186,9 +196,11 @@
       "materials": [
        {
         "grams": 500,
-        "amount": "500 g"
+        "amount": "500 g",
+        "item": "贱金属"
        }
-      ]
+      ],
+      "rankCandidate": "金执照"
      },
      {
       "level": 3,
@@ -197,13 +209,16 @@
       "materials": [
        {
         "grams": 800,
-        "amount": "800 g"
+        "amount": "800 g",
+        "item": "贱金属"
        },
        {
         "grams": 100,
-        "amount": "100 g"
+        "amount": "100 g",
+        "item": "贵金属"
        }
-      ]
+      ],
+      "rankCandidate": "水晶执照"
      },
      {
       "level": 4,
@@ -212,13 +227,16 @@
       "materials": [
        {
         "grams": 300,
-        "amount": "300 g"
+        "amount": "300 g",
+        "item": "贵金属"
        },
        {
         "grams": 60,
-        "amount": "60 g"
+        "amount": "60 g",
+        "item": "贵晶余料"
        }
-      ]
+      ],
+      "rankCandidate": "祖母绿执照"
      }
     ]
    },

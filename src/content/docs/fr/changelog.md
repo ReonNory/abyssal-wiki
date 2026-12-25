@@ -9,7 +9,7 @@ description: La version du jeu à laquelle correspondent les données, l'effet d
 | --- | --- |
 | Version du jeu | 1.0.7 |
 | Steam buildid | 27480323 |
-| Dernier calage | 2026-12-18 |
+| Dernier calage | 2026-12-25 |
 
 Les données proviennent de trois sources : un tableur « Référence rapide des gemmes (version finale) » préparé par un ami, les résultats décompilés d'un outil de consultation communautaire, et le dépaquetage du jeu lui-même (textes de localisation et ressources). Les tailles de facettes et les améliorations de l'établi de facettage ont été lues directement dans les ressources du jeu.
 
@@ -42,6 +42,14 @@ Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à j
 ## Changements du site
 
 Ajouts et suppressions de pages, changements structurels et corrections de données sont notés. Les ajustements de style et de mise en page ne le sont pas.
+
+### 2026-12-25
+
+- Les trois stèles indiquent où trouver les documents et quelle gemme et quelle taille utiliser pour les activer.
+- Cliquez sur le nom de l’un des 17 outils pour consulter les effets, coûts et matériaux des améliorations.
+- Ajout des matériaux des stèles et des ateliers, des filtres de minerai et des conditions de déblocage du concasseur. Les améliorations de la table de facettage sont disponibles dans les 10 langues.
+- Ajout des quantités et licences pour 49 articles chez Mason et la marchande de thé. Les licences déduites sont signalées. Correction des effets de deux consommables.
+- Ajout des valeurs des effets des gemmes et correction des effets de polissage de quatre minéraux.
 
 ### 2026-12-17
 

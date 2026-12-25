@@ -36,7 +36,7 @@ export interface FacetingUI {
 	shapesTitle: string;
 	shapesNote: string;
 	note: string;
-	/** 刻面台升级（2026-12-13 新增）。暂时只有中文，其余语言回退中文。 */
+	/** 刻面台升级（2026-12-13 新增）。十种语言。 */
 	forge?: {
 		title: string;
 		desc: string;
@@ -416,6 +416,55 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		},
 	},
 	ko: {
+		forge: {
+			"title": "보석 커팅 작업대",
+			"desc": "보석 패싯 작업대에 쌓인 폐목재와 부품을 치우고 작업대를 사용하세요.",
+			"first": "패싯 작업대 사용 해금",
+			"unitMinute": "분",
+			"unitHour": "시간",
+			"materialNames": {
+				"贵晶余料": "귀정 파편"
+			},
+			"memory": {
+				"title": "기억 능력",
+				"desc": "커팅 방식을 고를 때 같은 광물에 그 방식으로 세운 최고 기록을 적용해 즉시 커팅을 완료할 수 있습니다."
+			},
+			"cuts": {
+				"title": "커팅 방식 확장",
+				"desc": "더 많은 커팅 방식을 배웁니다. 패싯 수가 많고 보너스가 높은 방식일수록 더 높은 레벨이 필요합니다."
+			},
+			"recovery": {
+				"title": "파편 회수율",
+				"desc": "커팅 중 깎여 나온 파편에서 재료로 회수하는 양이 증가합니다."
+			},
+			"concave": {
+				"title": "오목 커팅",
+				"desc": "폭이 좁은 연마 휠로 보석 가장자리에 홈을 팝니다. 외곽을 다듬은 뒤 커팅 버튼을 길게 눌러 깎다가 바늘이 완벽 구간에 들어오면 놓으세요.",
+				"note": "세 단계 모두 게임 내 업그레이드 화면에서 확인했습니다.",
+				"inferred": " (추정)"
+			},
+			"memoryEffects": [
+				"최고 기록을 재사용하면 10점이 차감됩니다.",
+				"최고 기록을 재사용하면 5점이 차감됩니다.",
+				"최고 기록 적용 시 감점되지 않습니다."
+			],
+			"recoveryRates": [
+				"100% → 150%",
+				"150% → 200%",
+				"200% → 250%",
+				"250% → 300%"
+			],
+			"cols": {
+				"level": "레벨",
+				"licence": "면허",
+				"coin": "천년화폐",
+				"time": "소요 시간",
+				"materials": "재료",
+				"unlocks": "잠금 해제",
+				"effect": "효과",
+				"none": "—"
+			}
+		},
 		title: '보석 커팅 작업대',
 		lede: '수익을 좌우하는 것은 자를지 여부가 아니라 얼마나 잘 자르는가입니다. 컷 이득과 광석 활용률이 가공품 가격을 정하고, 점수가 0.1~2.0의 계수를 곱합니다. 70이 기준입니다.',
 		intro: '원석을 커팅해 투명한 패싯 보석으로 가공하는 장비.', // ko
@@ -465,6 +514,55 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: '데이터는 커뮤니티 조회 도구를 디컴파일한 내장 표를 따릅니다. 해당 도구의 수록 범위이며 게임 내에는 더 많은 컷이 있을 수 있습니다.',
 	},
 	de: {
+		forge: {
+			"title": "Edelstein-Facettentisch",
+			"desc": "Räume Altholz und Teile vom Edelstein-Facettentisch, um ihn nutzen zu können.",
+			"first": "Nutzung des Facettentischs freischalten",
+			"unitMinute": " Min.",
+			"unitHour": " Std.",
+			"materialNames": {
+				"贵晶余料": "Edelkristallbruchstücke"
+			},
+			"memory": {
+				"title": "Erinnerungsfähigkeit",
+				"desc": "Bei der Wahl einer Schliffart kannst du deine Bestleistung mit dieser Schliffart und derselben Mineralart übernehmen und die Facettierung dadurch abschließen."
+			},
+			"cuts": {
+				"title": "Weitere Schliffe",
+				"desc": "Lerne weitere Schliffe. Schliffe mit mehr Facetten und höheren Boni erfordern eine höhere Stufe."
+			},
+			"recovery": {
+				"title": "Bruchstück-Rückgewinnungsrate",
+				"desc": "Erhöht die Menge an Material, die aus den beim Schneiden abgetrennten Bruchstücken zurückgewonnen wird."
+			},
+			"concave": {
+				"title": "Konkavschliff",
+				"desc": "Schleife mit einem schmalen Schleifrad Nuten in den Rand des Edelsteins. Halte nach dem Formen des Umrisses die Schneidetaste gedrückt, um das Rad vorzuschieben. Lass los, sobald der Zeiger den perfekten Bereich erreicht.",
+				"note": "Alle drei Stufen wurden anhand von Screenshots aus dem Spiel bestätigt.",
+				"inferred": " (abgeleitet)"
+			},
+			"memoryEffects": [
+				"Bei Übernahme der Bestleistung werden 10 Punkte abgezogen.",
+				"Bei Übernahme der Bestleistung werden 5 Punkte abgezogen.",
+				"Bei Übernahme der Bestleistung kein Punktabzug."
+			],
+			"recoveryRates": [
+				"100% → 150%",
+				"150% → 200%",
+				"200% → 250%",
+				"250% → 300%"
+			],
+			"cols": {
+				"level": "Stufe",
+				"licence": "Lizenz",
+				"coin": "Jahrtausendmünze",
+				"time": "Dauer",
+				"materials": "Material",
+				"unlocks": "Freischaltungen",
+				"effect": "Effekt",
+				"none": "—"
+			}
+		},
 		title: 'Edelstein-Facettentisch',
 		lede: 'Entscheidend ist nicht, ob geschliffen wird, sondern wie gut. Schliffgewinn und Erzausbeute bestimmen den Wert nach dem Schliff, danach multipliziert die Bewertung mit 0,1–2,0. 70 ist die Basis.',
 		intro: 'Eine Vorrichtung, mit der Rohsteine zu transparenten, facettierten Edelsteinen geschliffen werden.', // de
@@ -514,6 +612,55 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: 'Daten aus den dekompilierten Tabellen des Community-Tools. Das ist dessen Abdeckung; im Spiel kann es weitere Schliffe geben.',
 	},
 	fr: {
+		forge: {
+			"title": "Table de facettage",
+			"desc": "Débarrassez la table de facettage des chutes de bois et des pièces qui l’encombrent pour commencer à l’utiliser.",
+			"first": "Débloquer la table de facettage",
+			"unitMinute": " min",
+			"unitHour": " h",
+			"materialNames": {
+				"贵晶余料": "Fragments de cristal précieux"
+			},
+			"memory": {
+				"title": "Capacité de mémorisation",
+				"desc": "Lors du choix d’une taille, vous pouvez reprendre le meilleur résultat obtenu avec cette taille sur le même minéral pour terminer immédiatement la taille."
+			},
+			"cuts": {
+				"title": "Nouvelles tailles",
+				"desc": "Apprenez de nouvelles méthodes de taille. Celles qui offrent davantage de facettes et de meilleurs bonus exigent un niveau plus élevé."
+			},
+			"recovery": {
+				"title": "Taux de récupération des fragments",
+				"desc": "Augmente la quantité de matériaux récupérés à partir des fragments détachés lors de la taille."
+			},
+			"concave": {
+				"title": "Taille concave",
+				"desc": "Creusez des rainures sur les bords de la gemme avec une meule étroite. Une fois le contour taillé, maintenez la touche de taille pour avancer et relâchez-la quand l’aiguille atteint la zone parfaite.",
+				"note": "Les trois niveaux ont été vérifiés sur des captures d’écran du jeu.",
+				"inferred": " (déduit)"
+			},
+			"memoryEffects": [
+				"10 points de pénalité quand vous réutilisez votre meilleur score.",
+				"5 points de pénalité quand vous réutilisez votre meilleur score.",
+				"Aucune pénalité quand vous réutilisez votre meilleur score."
+			],
+			"recoveryRates": [
+				"100% → 150%",
+				"150% → 200%",
+				"200% → 250%",
+				"250% → 300%"
+			],
+			"cols": {
+				"level": "Niveau",
+				"licence": "Licence",
+				"coin": "Pièce millénaire",
+				"time": "Durée",
+				"materials": "Matériaux",
+				"unlocks": "Déblocages",
+				"effect": "Effet",
+				"none": "—"
+			}
+		},
 		title: 'Table de facettage',
 		lede: 'Ce qui décide du profit n’est pas de tailler ou non, mais de bien tailler. Le gain de taille et le rendement du minerai déterminent la valeur taillée, puis le score multiplie par 0,1 à 2,0. 70 est la base.',
 		intro: 'Équipement pour tailler les pierres brutes en gemmes facettées transparentes.', // fr
@@ -563,6 +710,55 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: 'Données issues des tables décompilées de l’outil communautaire. C’est sa couverture ; le jeu peut contenir d’autres tailles.',
 	},
 	es: {
+		forge: {
+			"title": "Mesa de facetado de gemas",
+			"desc": "Retira los restos de madera y las piezas acumuladas sobre la mesa de facetado para poder usarla.",
+			"first": "Desbloquear la mesa de facetado",
+			"unitMinute": " min",
+			"unitHour": " h",
+			"materialNames": {
+				"贵晶余料": "Fragmentos de cristal noble"
+			},
+			"memory": {
+				"title": "Capacidad de memoria",
+				"desc": "Al elegir una talla, puedes reutilizar tu mejor puntuación con esa talla en el mismo mineral y completar el facetado al instante."
+			},
+			"cuts": {
+				"title": "Ampliar tallas",
+				"desc": "Aprende más tallas. Las tallas con más facetas y mayores bonificaciones requieren un nivel más alto."
+			},
+			"recovery": {
+				"title": "Tasa de recuperación de fragmentos",
+				"desc": "Aumenta la cantidad de material que se recupera de los fragmentos al facetar."
+			},
+			"concave": {
+				"title": "Talla cóncava",
+				"desc": "Abre ranuras en el borde de la gema con una muela estrecha. Tras dar forma al contorno, mantén pulsado el botón de corte para avanzar y suéltalo cuando el indicador llegue a la zona perfecta.",
+				"note": "Los tres niveles se verificaron con capturas del juego.",
+				"inferred": " (estimada)"
+			},
+			"memoryEffects": [
+				"Se descuentan 10 puntos al reutilizar tu mejor puntuación.",
+				"Se descuentan 5 puntos al reutilizar tu mejor puntuación.",
+				"No se descuentan puntos al reutilizar tu mejor puntuación."
+			],
+			"recoveryRates": [
+				"100% → 150%",
+				"150% → 200%",
+				"200% → 250%",
+				"250% → 300%"
+			],
+			"cols": {
+				"level": "Nivel",
+				"licence": "Licencia",
+				"coin": "Moneda milenaria",
+				"time": "Duración",
+				"materials": "Materiales",
+				"unlocks": "Desbloqueos",
+				"effect": "Efecto",
+				"none": "—"
+			}
+		},
 		title: 'Mesa de facetado de gemas',
 		lede: 'Lo que decide el beneficio no es si cortar, sino qué tan bien. La ganancia del corte y el rendimiento del mineral fijan el valor tallado, y luego la puntuación multiplica por 0,1–2,0. 70 es la base.',
 		intro: 'Equipo para tallar piedras en bruto y convertirlas en gemas facetadas transparentes.', // es
@@ -612,6 +808,55 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: 'Datos de las tablas descompiladas de la herramienta comunitaria. Ese es su alcance; el juego puede tener más cortes.',
 	},
 	ru: {
+		forge: {
+			"title": "Стол для огранки самоцветов",
+			"desc": "Уберите с ограночного стола обрезки дерева и детали, чтобы начать пользоваться столом для огранки самоцветов.",
+			"first": "Открывает доступ к столу для огранки",
+			"unitMinute": " мин",
+			"unitHour": " ч",
+			"materialNames": {
+				"贵晶余料": "Осколки драгоценных кристаллов"
+			},
+			"memory": {
+				"title": "Память",
+				"desc": "Выбирая способ огранки, можно применить лучший результат для этого же способа и того же минерала, чтобы сразу завершить огранку."
+			},
+			"cuts": {
+				"title": "Дополнительные виды огранки",
+				"desc": "Позволяет освоить больше видов огранки. Чем больше граней и выше бонусы, тем выше требуемый уровень."
+			},
+			"recovery": {
+				"title": "Выход осколков",
+				"desc": "Увеличивает количество материалов, получаемых из осколков, срезанных при огранке."
+			},
+			"concave": {
+				"title": "Вогнутая огранка",
+				"desc": "Узким шлифовальным кругом прорежьте канавки по краю самоцвета. Закончив обработку контура, зажмите кнопку резки, чтобы углубить круг. Отпустите её, когда указатель достигнет зоны идеального попадания.",
+				"note": "Все три уровня проверены по снимкам экрана улучшений в игре.",
+				"inferred": " (предположительно)"
+			},
+			"memoryEffects": [
+				"При использовании лучшего результата вычитается 10 очков.",
+				"Использование лучшего результата отнимает 5 очков.",
+				"При использовании лучшего результата очки не вычитаются."
+			],
+			"recoveryRates": [
+				"100% → 150%",
+				"150% → 200%",
+				"200% → 250%",
+				"250% → 300%"
+			],
+			"cols": {
+				"level": "Уровень",
+				"licence": "Лицензия",
+				"coin": "Монета тысячелетия",
+				"time": "Время",
+				"materials": "Материалы",
+				"unlocks": "Открывает",
+				"effect": "Эффект",
+				"none": "—"
+			}
+		},
 		title: 'Стол для огранки самоцветов',
 		lede: 'Прибыль определяет не то, гранить или нет, а то, насколько хорошо. Прирост огранки и выход руды задают стоимость после огранки, затем оценка умножает на 0,1–2,0. База — 70.',
 		intro: 'Оборудование для превращения необработанных камней в прозрачные огранённые самоцветы.', // ru
@@ -661,6 +906,55 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 		note: 'Данные из декомпилированных таблиц инструмента сообщества. Это его охват; в игре огранок может быть больше.',
 	},
 	'pt-BR': {
+		forge: {
+			"title": "Mesa de Lapidação",
+			"desc": "Retire a madeira velha e as peças empilhadas na Mesa de Lapidação para começar a usá-la.",
+			"first": "Desbloquear Mesa de Lapidação",
+			"unitMinute": " min",
+			"unitHour": " h",
+			"materialNames": {
+				"贵晶余料": "Fragmentos de Cristal Nobre"
+			},
+			"memory": {
+				"title": "Memória Muscular",
+				"desc": "Ao escolher um método de corte, permite usar seu melhor resultado anterior com o mesmo mineral para concluir o corte imediatamente."
+			},
+			"cuts": {
+				"title": "Novos Cortes",
+				"desc": "Aprenda mais métodos de corte. Cortes com mais facetas e bônus maiores exigem níveis mais altos."
+			},
+			"recovery": {
+				"title": "Taxa de Recuperação de Fragmentos",
+				"desc": "Aumenta a quantidade de material recuperado dos fragmentos removidos durante a lapidação."
+			},
+			"concave": {
+				"title": "Corte Côncavo",
+				"desc": "Use um rebolo estreito para abrir sulcos na borda da gema. Após dar forma ao contorno, segure o botão de corte para avançar e solte quando o ponteiro chegar à zona perfeita.",
+				"note": "Os três níveis foram confirmados por capturas de tela do jogo.",
+				"inferred": " (estimada)"
+			},
+			"memoryEffects": [
+				"Desconta 10 pontos ao reutilizar seu melhor resultado.",
+				"Desconta 5 pontos ao reutilizar seu melhor resultado.",
+				"Nenhum ponto é descontado ao reutilizar seu melhor resultado."
+			],
+			"recoveryRates": [
+				"100% → 150%",
+				"150% → 200%",
+				"200% → 250%",
+				"250% → 300%"
+			],
+			"cols": {
+				"level": "Nível",
+				"licence": "Licença",
+				"coin": "Moeda do Milênio",
+				"time": "Duração",
+				"materials": "Materiais",
+				"unlocks": "Desbloqueios",
+				"effect": "Efeito",
+				"none": "—"
+			}
+		},
 		title: 'Mesa de Lapidação',
 		lede: 'O que decide o lucro não é lapidar ou não, mas quão bem. O ganho do corte e o aproveitamento do minério definem o valor lapidado, e a pontuação multiplica por 0,1–2,0. 70 é a base.',
 		intro: 'Equipamento que transforma pedras brutas em gemas transparentes lapidadas.', // pt-BR

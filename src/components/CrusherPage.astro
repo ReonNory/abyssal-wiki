@@ -1,8 +1,9 @@
 ---
+import notes from '../i18n/upgrade-notes.json';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import FloatingCalc from './FloatingCalc.astro';
 import type { LocaleKey } from '../i18n/storage';
-import { STELE_TABLE } from '../i18n/stele';
+import { STELE_TABLE, STELE_MATERIALS } from '../i18n/stele';
 import crusherData from '../data/crusher-upgrades.json';
 import hunterI18n from '../data/hunter-i18n.json';
 
@@ -10,6 +11,7 @@ interface Props {
 	locale: LocaleKey;
 }
 const { locale } = Astro.props;
+const rankName = (zh: string) => locale === 'zh-CN' ? zh : (hunterI18n.licenses as any)[zh][locale];
 const data = crusherData as any;
 const ui = STELE_TABLE[locale];
 const L = locale === 'zh-CN' ? 'zh' : locale;
@@ -106,6 +108,7 @@ const viewGroups = (data.groups as any[]).map((g: any) => {
 						<thead>
 							<tr>
 								<th>{ui.level}</th>
+								<th>{ui.license}</th>
 								<th>{EFFECT[locale] ?? EFFECT['zh-CN']}</th>
 								<th class="num">{ui.coin}</th>
 								<th>{ui.time}</th>
@@ -116,10 +119,11 @@ const viewGroups = (data.groups as any[]).map((g: any) => {
 							{g.levels.map((lv: any) => (
 								<tr>
 									<td>{lv.level}</td>
+									<td>{lv.rankCandidate ? <>{rankName(lv.rankCandidate)} <small>({notes[locale].inferred})</small></> : '—'}</td>
 									<td>{lv.effect ? pick(lv.effect) : '—'}</td>
 									<td class="num">{lv.coin}</td>
 									<td>{timeText(lv.minutes)}</td>
-									<td>{lv.materials.map(gramsText).join(' + ')}</td>
+									<td>{lv.materials.map((g: number, i: number) => `${STELE_MATERIALS[locale][lv.matKinds[i]]} ${gramsText(g)}`).join(' + ')}</td>
 								</tr>
 							))}
 						</tbody>

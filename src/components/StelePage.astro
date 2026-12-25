@@ -6,9 +6,9 @@ import {
 	STELE_UPGRADE_NAMES,
 	STELE_TABLE,
 	STELE_MATERIALS,
-	STELE_MAYUSE,
 	type LocaleKey,
 } from '../i18n/stele';
+import activation from '../i18n/stele-activation.json';
 import upgradesData from '../data/stele-upgrades.json';
 import CatalystCalc from './CatalystCalc.astro';
 
@@ -19,20 +19,17 @@ interface Props {
 const { locale, slug } = Astro.props;
 const title = STELE_TITLES[locale]?.[slug];
 if (!title) throw new Error(`Unknown stele page: ${slug}`);
+const guide = activation[locale];
+const entry = guide[slug as 'unity' | 'catalyst' | 'radiant'];
 const desc = STELE_DESCS[locale]?.[slug] ?? '';
 const ui = STELE_TABLE[locale];
 const upgradeNames = STELE_UPGRADE_NAMES[locale];
 const matNames = STELE_MATERIALS[locale];
-const mayUseLabel = STELE_MAYUSE[locale];
 const upgrades = (upgradesData as any)[slug] ?? [];
 const isCatalyst = slug === 'catalyst';
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
-/** 材料只有克数（资产里读不出种类），多种材料用「+」连起来 */
-function materialsText(grams: number[]): string {
-	return grams.map((g) => `${g} g`).join(' + ');
-}
 ---
 
 <StarlightPage frontmatter={{ title, description: desc }}>
@@ -49,17 +46,18 @@ function materialsText(grams: number[]): string {
 
 		<p class="lede">{desc}</p>
 
+		<section class="upgrade activation">
+			<h2>{guide.title}</h2>
+			<p>{entry.route}</p>
+			{entry.gate && <p class="mayuse">{entry.gate}</p>}
+			<p><strong>{entry.activation}</strong></p>
+		</section>
+
 		{isCatalyst && <CatalystCalc locale={locale} />}
 
 		{upgrades.map((u: any) => (
 			<section class="upgrade">
 				<h2>{upgradeNames?.[u.key] ?? u.key}</h2>
-				{/* 每级具体用哪种材料在资产里读不出来，只能给出该项可能用到的材料集合 */}
-				{u.mayUse?.length ? (
-					<p class="mayuse">
-						{mayUseLabel}: {u.mayUse.map((k: string) => matNames?.[k] ?? k).join(' / ')}
-					</p>
-				) : null}
 				<div class="table-wrap">
 					<table class="upg-table">
 						<thead>
@@ -79,7 +77,7 @@ function materialsText(grams: number[]): string {
 									<td class="unknown">—</td>
 									<td class="num">{lv.coin}</td>
 									<td>{ui.hours(lv.minutes / 60)}</td>
-									<td>{materialsText(lv.materials)}</td>
+									<td>{lv.materials.map((g: number, i: number) => `${matNames[lv.matKinds[i]]} ${g} g`).join(' + ')}</td>
 								</tr>
 							))}
 						</tbody>
@@ -116,7 +114,8 @@ function materialsText(grams: number[]): string {
 	}
 	.cat-title {
 		margin: 0;
-		font-size: 2.6rem;
+		font-size: min(2.6rem, 9vw);
+		overflow-wrap: anywhere;
 		font-weight: 700;
 		line-height: 1.15;
 		color: var(--sl-color-white);
@@ -143,6 +142,15 @@ function materialsText(grams: number[]): string {
 	.upgrade h2 {
 		font-size: 1.05rem;
 		margin-block: 0 0.5rem;
+	}
+	.activation {
+		max-width: 48rem;
+		margin-bottom: 1.6rem;
+		font-size: var(--sl-text-sm);
+		overflow-wrap: anywhere;
+	}
+	.activation p {
+		margin-block: 0.4rem;
 	}
 	.mayuse {
 		margin-block: 0 0.5rem;

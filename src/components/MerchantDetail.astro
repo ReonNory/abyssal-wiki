@@ -1,4 +1,5 @@
 ---
+import notes from '../i18n/upgrade-notes.json';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import pages from '../data/merchant-pages.json';
 import ores from '../data/merchant-ores.json';
@@ -544,6 +545,7 @@ const mapTool = (t: any) => ({
 	price: t.price ?? null,
 	count: t.count ?? null,
 	license: t.license ?? null,
+	licenseInferred: t.licenseInferred,
 	effects: t.attrs ? t.attrs.map((a: any) => ({ attr: a.k, value: a.v })) : null,
 	special: '',
 });
@@ -553,6 +555,7 @@ const mapItem = (t: any) => ({
 	price: t.price ?? null,
 	count: t.count ?? null,
 	license: t.license ?? null,
+	licenseInferred: t.licenseInferred,
 	effects: null,
 	special: '',
 });
@@ -645,7 +648,8 @@ const supplyTotal = isBookMerchant
 										</div>
 										{it.special ? (
 											<div class="tag">{indulgenceText(it.special)}</div>
-										) : it.license ? (
+										) : null}
+										{it.license ? (
 											<div
 												class="tag lic-tag"
 												style={licOf(it.license)
@@ -653,7 +657,7 @@ const supplyTotal = isBookMerchant
 													: undefined}
 											>
 												{licOf(it.license) ? <i class="lic-icon" aria-hidden="true" /> : null}
-												{licLabel(it.license)}
+												{licLabel(it.license)}{it.licenseInferred && ` (${notes[locale].inferred})`}
 											</div>
 										) : null}
 										{it.descZh ? <p class="ind-desc">{itemDesc(it.zh, it.descZh)}</p> : <p class="ind-desc na">{ui.na}</p>}

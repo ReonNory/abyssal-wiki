@@ -1,0 +1,182 @@
+{
+  "zh-CN": {
+    "title": "文献获取与激活",
+    "unity": {
+      "route": "开局即可阅读「一则笔记」。",
+      "gate": "",
+      "activation": "将点切法的钻石嵌入石碑顶部的凹槽。"
+    },
+    "catalyst": {
+      "route": "找卖书的放贷人选择「谈谈项链生意」，自备材料制作一条以告解石或俯首石为主石的项链，换取《侵入体利用》撤回稿。也可直接花 12,000 千年币购买该稿。",
+      "gate": "据对话数据推断，委托需要声望等级 6 或以上（蓝宝石执照对应等级）。",
+      "activation": "将六边形阶梯切法的蓝锥石嵌入石碑顶部的凹槽。"
+    },
+    "radiant": {
+      "route": "再次与大图书馆颜料师交谈，选择「你在找什么特殊的矿石吗？」。交付一块红食色者、绿食色者或蓝食色者，换取《侵入体利用论文·辐光节抄本》。",
+      "gate": "据对话数据推断，委托需要声望等级 7 或以上（红宝石执照对应等级）。",
+      "activation": "将雷迪恩切法的粉色钻石嵌入石碑顶部的凹槽。"
+    }
+  },
+  "zh-Hant": {
+    "title": "文獻取得與啟動",
+    "unity": {
+      "route": "遊戲開始時即可閱讀「一則筆記」。",
+      "gate": "",
+      "activation": "將點切法的鑽石嵌入石碑頂端的凹槽。"
+    },
+    "catalyst": {
+      "route": "找賣書的放貸人選擇「談談項鏈生意」，自備材料製作一條以告解石或俯首石為主石的項鍊，換取《侵入體利用》撤回稿。也可直接花 12,000 千年幣購買該稿。",
+      "gate": "據對話資料推測，委託需要聲望等級 6 以上（藍寶石執照對應等級）。",
+      "activation": "將六邊形階梯切法的藍錐石嵌入石碑頂端的凹槽。"
+    },
+    "radiant": {
+      "route": "再次與大圖書館顏料師交談，選擇「你在找什麼特殊的礦石嗎？」。交付一塊紅食色者、綠食色者或藍食色者，換取《侵入體利用論文‧輻光章節抄本》。",
+      "gate": "據對話資料推測，委託需要聲望等級 7 以上（紅寶石執照對應等級）。",
+      "activation": "將雷迪恩切法的粉色鑽石嵌入石碑頂端的凹槽。"
+    }
+  },
+  "en": {
+    "title": "Documents and activation",
+    "unity": {
+      "route": "You can read “A Note” from the start of the game.",
+      "gate": "",
+      "activation": "Insert a Diamond cut with the Point Cut into the slot atop the stele."
+    },
+    "catalyst": {
+      "route": "Speak to the Book-selling Moneylender and choose “Discuss a Necklace Commission”. Supply your own materials and make a necklace with a Shrift Stone or Kneeling Stone as the centre stone to receive “Using Intrusions (Withdrawn Manuscript)”. You can also buy the manuscript for 12,000 Millennium Coins.",
+      "gate": "Dialogue data suggests the commission requires reputation level 6 or higher (Sapphire Licence tier).",
+      "activation": "Insert a Benitoite cut with the Hexagonal Step Cut into the slot atop the stele."
+    },
+    "radiant": {
+      "route": "Speak to the Great Library Pigment Master again and select “Is there a particular kind of ore you're looking for?” Trade one ore (Red Chromophage, Green Chromophage or Blue Chromophage) for “Using Intrusions: Handwritten Excerpt on the Radiant Stele”.",
+      "gate": "Dialogue data suggests the commission requires reputation level 7 or higher (Ruby Licence tier).",
+      "activation": "Insert a Pink Diamond cut with the Radiant Cut into the slot atop the stele."
+    }
+  },
+  "ja": {
+    "title": "文献の入手と起動",
+    "unity": {
+      "route": "ゲーム開始時から「覚え書き」を読めます。",
+      "gate": "",
+      "activation": "ポイントカットで加工したダイヤモンドを石碑上部のくぼみにはめます。"
+    },
+    "catalyst": {
+      "route": "「本を売る金貸し」に話しかけ、「ネックレスの商談をする」を選択。材料を自分で用意し、告解石か服従の石を主石にしたネックレスを作ると「『侵入体の利用』撤回稿」が手に入ります。原稿は12,000千年貨で購入することもできます。",
+      "gate": "会話データから、依頼には名声レベル6以上（サファイアライセンス相当）が必要と推定されます。",
+      "activation": "六角形ステップカットで加工したベニトアイトを石碑上部のくぼみにはめます。"
+    },
+    "radiant": {
+      "route": "「大図書館の顔料師」と再び話し、「何か特別な鉱石をお探しですか？」を選択。赤の色喰い、緑の色喰い、青の色喰いのいずれかを1個渡すと「侵入体利用に関する論文・輻光の節の写し」が手に入ります。",
+      "gate": "会話データから、依頼には名声レベル7以上（ルビーライセンス相当）が必要と推定されます。",
+      "activation": "ラディアントカットで加工したピンクダイヤモンドを石碑上部のくぼみにはめます。"
+    }
+  },
+  "ko": {
+    "title": "문헌 획득과 활성화",
+    "unity": {
+      "route": "게임 시작 직후부터 「한 장의 메모」를 읽을 수 있습니다.",
+      "gate": "",
+      "activation": "비석 상단 홈에 다음 조합으로 가공한 보석을 끼우세요. 다이아몬드 · 포인트 컷"
+    },
+    "catalyst": {
+      "route": "책 파는 대금업자에게 말을 걸어 “목걸이 거래 이야기하기” 선택지를 고르세요. 재료를 직접 준비하고 중심석으로 고해석 또는 고개 숙이는 돌을 사용한 목걸이를 만들어 주면 「『침입체 활용』 철회 원고」를 받습니다. 원고를 12,000 천년화폐에 구입할 수도 있습니다.",
+      "gate": "대화 데이터에 따르면 의뢰에는 평판 레벨 6 이상(사파이어 면허증 단계)이 필요한 것으로 보입니다.",
+      "activation": "비석 상단 홈에 다음 조합으로 가공한 보석을 끼우세요. 베니토아이트 · 육각 스텝 컷"
+    },
+    "radiant": {
+      "route": "대도서관 안료 장인에게 다시 말을 걸어 “특별히 찾으시는 광석이 있나요?” 선택지를 고르세요. 붉은 식색자, 녹색 식색자, 푸른 식색자 중 하나를 건네면 「침입체 활용 논문 · 광휘 절 필사본」를 받습니다.",
+      "gate": "대화 데이터에 따르면 의뢰에는 평판 레벨 7 이상(루비 면허증 단계)이 필요한 것으로 보입니다.",
+      "activation": "비석 상단 홈에 다음 조합으로 가공한 보석을 끼우세요. 핑크 다이아몬드 · 래디언트 컷"
+    }
+  },
+  "de": {
+    "title": "Dokumente und Aktivierung",
+    "unity": {
+      "route": "„Eine Notiz“ ist von Spielbeginn an lesbar.",
+      "gate": "",
+      "activation": "Setze den geschliffenen Stein oben in die Stele ein. Diamant · Punktschliff"
+    },
+    "catalyst": {
+      "route": "Wähle bei „Geldverleiher und Buchhändler“ die Option „Über den Auftrag für eine Halskette sprechen“. Fertige aus eigenem Material eine Halskette mit einem der beiden Hauptsteine (Beichtstein oder Demutsstein) an. Als Lohn erhältst du „Nutzung von Intrusionen – zurückgezogenes Manuskript“. Du kannst das Manuskript auch für 12.000 Jahrtausendmünzen kaufen.",
+      "gate": "Laut Dialogdaten ist für den Auftrag vermutlich mindestens Rufstufe 6 (Saphirlizenz) nötig.",
+      "activation": "Setze den geschliffenen Stein oben in die Stele ein. Benitoit · Sechseckiger Treppenschliff"
+    },
+    "radiant": {
+      "route": "Sprich erneut mit „Pigmentmacher der Großen Bibliothek“ und wähle „Suchen Sie ein bestimmtes Erz?“ Gib ein Stück Erz (Roter Farbenfresser, Grüner Farbenfresser oder Blauer Farbenfresser) für „Abhandlung über die Nutzung von Intrusionen – Abschrift des Abschnitts über Strahlungslicht“ ab.",
+      "gate": "Laut Dialogdaten ist für den Auftrag vermutlich mindestens Rufstufe 7 (Rubinlizenz) nötig.",
+      "activation": "Setze den geschliffenen Stein oben in die Stele ein. Rosa Diamant · Radiantschliff"
+    }
+  },
+  "fr": {
+    "title": "Documents et activation",
+    "unity": {
+      "route": "Vous pouvez lire « Une note » dès le début du jeu.",
+      "gate": "",
+      "activation": "Insérez la gemme taillée dans l’encoche au sommet de la stèle. Diamant · Taille en pointe"
+    },
+    "catalyst": {
+      "route": "Chez « Le prêteur libraire », choisissez « Parler de l’affaire du collier ». Avec vos propres matériaux, fabriquez un collier dont la pierre principale est au choix Pierre de confession ou Pierre de soumission. Vous recevrez « Usages des intrusions – manuscrit retiré ». Vous pouvez aussi acheter le manuscrit pour 12 000 pièces millénaires.",
+      "gate": "D’après les dialogues, la commande semble exiger au moins le niveau de réputation 6 (licence de saphir).",
+      "activation": "Insérez la gemme taillée dans l’encoche au sommet de la stèle. Bénitoïte · Taille hexagonale à degrés"
+    },
+    "radiant": {
+      "route": "Reparlez à « Préparateur de pigments de la Grande Bibliothèque » et choisissez « Cherchez-vous un minerai en particulier ? » Échangez un seul minerai (Dévoreur de rouge, Dévoreur de vert ou Dévoreur de bleu) contre « Thèse sur les usages des intrusions – copie de la section sur la radiance ».",
+      "gate": "D’après les dialogues, la commande semble exiger au moins le niveau de réputation 7 (Licence de rubis).",
+      "activation": "Insérez la gemme taillée dans l’encoche au sommet de la stèle. Diamant rose · Taille radiant"
+    }
+  },
+  "es": {
+    "title": "Documentos y activación",
+    "unity": {
+      "route": "Puedes leer «Una nota» desde el inicio del juego.",
+      "gate": "",
+      "activation": "Inserta la gema tallada en la ranura superior del monolito. diamante · Talla en punta"
+    },
+    "catalyst": {
+      "route": "Habla con «El prestamista librero» y elige «Hablar del negocio del collar». Fabrica un collar con tus propios materiales y usa Piedra de confesión o Piedra de sumisión como piedra central para recibir «Aprovechamiento de las intrusiones: manuscrito retirado». También puedes comprar el manuscrito por 12 000 monedas milenarias.",
+      "gate": "Según los datos del diálogo, el encargo parece requerir un nivel de reputación de 6 o superior (Licencia Zafiro).",
+      "activation": "Inserta la gema tallada en la ranura superior del monolito. Benitoíta · Talla hexagonal escalonada"
+    },
+    "radiant": {
+      "route": "Vuelve a hablar con «Pigmentador de la Gran Biblioteca» y elige «¿Busca algún mineral especial?» Entrega una pieza de mineral (Cromófago rojo, Cromófago verde o Cromófago azul) a cambio de «Tesis sobre el aprovechamiento de las intrusiones: copia del apartado sobre la radiancia».",
+      "gate": "Según los datos del diálogo, el encargo parece requerir un nivel de reputación de 7 o superior (Licencia Rubí).",
+      "activation": "Inserta la gema tallada en la ranura superior del monolito. Diamante rosa · Talla radiante"
+    }
+  },
+  "ru": {
+    "title": "Документы и активация",
+    "unity": {
+      "route": "«Записка» можно прочитать с самого начала игры.",
+      "gate": "",
+      "activation": "Вставьте огранённый камень в углубление наверху стелы. алмаз · Точечная огранка"
+    },
+    "catalyst": {
+      "route": "В диалоге с персонажем «Книготорговец-ростовщик» выберите «Обсудить заказ на ожерелье». Из своих материалов сделайте ожерелье с центральным камнем на выбор (Камень исповеди или Камень преклонения). В награду вы получите «Отозванная рукопись «Применения вторгшегося камня»». Рукопись также можно купить за 12 000 монет тысячелетия.",
+      "gate": "Судя по данным диалога, для заказа нужен уровень репутации не ниже 6 (Сапфировая лицензия).",
+      "activation": "Вставьте огранённый камень в углубление наверху стелы. Бенитоит · Шестигранная ступенчатая огранка"
+    },
+    "radiant": {
+      "route": "Снова поговорите с персонажем «Изготовитель пигментов Великой библиотеки» и выберите «Ты ищешь какую-то особенную руду?» Обменяйте один кусок руды (Красный цветоед, Зелёный цветоед или Синий цветоед) на «Применение вторгшегося камня. Копия раздела о сиянии».",
+      "gate": "Судя по данным диалога, для заказа нужен уровень репутации не ниже 7 (Рубиновая лицензия).",
+      "activation": "Вставьте огранённый камень в углубление наверху стелы. Розовый алмаз · Огранка «радиант»"
+    }
+  },
+  "pt-BR": {
+    "title": "Documentos e ativação",
+    "unity": {
+      "route": "Você pode ler “Uma anotação” desde o início do jogo.",
+      "gate": "",
+      "activation": "Insira a gema lapidada na ranhura no topo da estela. Diamante · Corte em Ponta"
+    },
+    "catalyst": {
+      "route": "Fale com “Credor Livreiro” e escolha “Conversar sobre o negócio do colar”. Faça um colar com seus próprios materiais e use Pedra da Confissão ou Pedra da Submissão como pedra central para receber “Manuscrito retirado de circulação de “Uso da Rocha Intrusa””. Você também pode comprar o manuscrito por 12.000 moedas do milênio.",
+      "gate": "Os dados do diálogo sugerem que a encomenda exige pelo menos o nível 6 de reputação (Licença de Safira).",
+      "activation": "Insira a gema lapidada na ranhura no topo da estela. Benitoíta · Corte Hexagonal em Degraus"
+    },
+    "radiant": {
+      "route": "Fale novamente com “Mestre de Pigmentos da Grande Biblioteca” e escolha “Está procurando algum tipo especial de minério?” Entregue um minério (Cromófago Vermelho, Cromófago Verde ou Cromófago Azul) em troca de “Uso da Rocha Intrusa: cópia da seção sobre a Estela Radiante”.",
+      "gate": "Os dados do diálogo sugerem que a encomenda exige pelo menos o nível 7 de reputação (Licença de Rubi).",
+      "activation": "Insira a gema lapidada na ranhura no topo da estela. Diamante Rosa · Corte Radiante"
+    }
+  }
+}

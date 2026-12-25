@@ -21,7 +21,10 @@
   ],
   "special": "特殊货",
   "locName": "/C65A41CC4EDC0DAD670BF5BE52A38EB1",
-  "locDesc": "/15311AA74FBC96F0A655B18EFF772A04"
+  "locDesc": "/15311AA74FBC96F0A655B18EFF772A04",
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "ThousandwoodLeafCigar",
@@ -41,7 +44,10 @@
   ],
   "special": "",
   "locName": "/39AA43274A352834E201299DA6287A4C",
-  "locDesc": "/161589584C488B9FA082818AD30D8940"
+  "locDesc": "/161589584C488B9FA082818AD30D8940",
+  "count": 2,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "SilverBud",
@@ -61,7 +67,10 @@
   ],
   "special": "",
   "locName": "/B7AB6DF8451EEEC37002BD920C4F4687",
-  "locDesc": "/3B461AD24CFF0C2411852DBBE5EBF9BA"
+  "locDesc": "/3B461AD24CFF0C2411852DBBE5EBF9BA",
+  "count": 2,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "StarPatternIceWine",
@@ -77,7 +86,10 @@
   ],
   "special": "",
   "locName": "/A39D3D5D4598FF4A7C86F7B89A73E3AD",
-  "locDesc": "/F8AC251943E3278C169788ADCD4B930C"
+  "locDesc": "/F8AC251943E3278C169788ADCD4B930C",
+  "count": 2,
+  "license": "水晶执照",
+  "licenseInferred": true
  },
  {
   "id": "ThreeBoilBlackTea",
@@ -252,16 +264,19 @@
   "effects": [
    {
     "attr": "综合破坏效率",
-    "value": "-15%"
+    "value": "+20%"
    },
    {
     "attr": "加工耗时",
-    "value": "+20%"
+    "value": "-15%"
    }
   ],
   "special": "特殊货 · 雷暴天气才有货",
   "locName": "/74D195724218C53CFB51EFB359B7BB6F",
-  "locDesc": "/8897D4A04DF73AC712E0F393E384F050"
+  "locDesc": "/8897D4A04DF73AC712E0F393E384F050",
+  "count": 3,
+  "license": "铜执照",
+  "licenseInferred": true
  },
  {
   "id": "EquatorialTableColdWine",
@@ -277,7 +292,10 @@
   ],
   "special": "特殊货",
   "locName": "/7338735D471BA5EBE69726A1602A0A88",
-  "locDesc": "/33D20B4845EDAFBADE26888CA4A349D1"
+  "locDesc": "/33D20B4845EDAFBADE26888CA4A349D1",
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "NinetyTwoDayTea",
@@ -288,15 +306,18 @@
   "effects": [
    {
     "attr": "经验获取速度",
-    "value": "+15%"
+    "value": "+30%"
    },
    {
     "attr": "觉知上限",
-    "value": "+30%"
+    "value": "+15%"
    }
   ],
   "special": "特殊货 · 年末才有货",
   "locName": "/92D3AE324510D657DD8C268A2AB0023B",
-  "locDesc": "/8133B41D44D8DF3AD112CABD6982EAA1"
+  "locDesc": "/8133B41D44D8DF3AD112CABD6982EAA1",
+  "count": 2,
+  "license": "铜执照",
+  "licenseInferred": true
  }
 ]

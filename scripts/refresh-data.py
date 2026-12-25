@@ -76,6 +76,8 @@ STEPS = [
          [f"{DECOMPILED}/Data.cs"]),
     step("patch-mineral-106", "1.0.6 矿物补丁：金之梦 / 饕餮 价值、蓝方石效果、玻璃块无打磨效果", [], []),
     step("patch-mineral-107", "1.0.7 矿物补丁：拍卖收益效果名改为新本地化写法", [], []),
+    step("patch-upgrades-107", "1.0.7 资产 → 工位、工具、商品与嗜好品",
+         [".tools/ueparse/bin/Release/net10.0/ueparse.exe", r"E:\SteamLibrary\steamapps\common\Abyssal Lapidary\GCMC\Content\Paks\GCMC-Windows.utoc"], ["--export"]),
     step("patch-gem-effects", "宝石效果数值补丁：修 4 个隐藏词条 + 补 effectValue/effectAttr（gem-effects.json）", [], []),
     step("build-anomalies", "locres → anomalies.json", LOC_CSV),
     step("build-codex", "locres → codex.json", LOC_CSV),

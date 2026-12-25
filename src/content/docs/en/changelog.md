@@ -9,7 +9,7 @@ description: The game version the data matches, how game updates affect the data
 | --- | --- |
 | Game version | 1.0.7 |
 | Steam buildid | 27480323 |
-| Last calibrated | 2026-12-18 |
+| Last calibrated | 2026-12-25 |
 
 The data comes from three sources: a friend's *Release Gem Quick Reference* spreadsheet, decompiled results from a community lookup tool, and unpacking the game itself (localization text and assets). Faceting cuts and faceting-table upgrades were parsed directly from game assets.
 
@@ -42,6 +42,14 @@ What do you mean the game data I hadn't finished got hot-updated while I was asl
 ## Site changes
 
 Page additions and removals, structural changes and data corrections are recorded. Style and layout tweaks are not.
+
+### 2026-12-25
+
+- All three stele pages now explain where to find the documents and which gem and cut activate each stele.
+- Click a tool name to see upgrade effects, costs and materials for 17 tools.
+- Added upgrade materials for steles and workstations, ore filters and the crusher unlock requirements. Faceting upgrades are now available in all 10 languages.
+- Added quantities and licence tiers for 49 items sold by Mason and the tea merchant. Inferred tiers are marked. Corrected the effects of Blue Arc Soda and Ninety-Two-Day Tea.
+- Added gem effect values and corrected the effects for turquoise, agate, jadeite and lapis lazuli.
 
 ### 2026-12-17
 

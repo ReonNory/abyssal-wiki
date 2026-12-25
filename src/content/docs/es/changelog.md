@@ -9,7 +9,7 @@ description: La versión del juego a la que corresponden los datos, cómo afecta
 | --- | --- |
 | Versión del juego | 1.0.7 |
 | Steam buildid | 27480323 |
-| Última calibración | 2026-12-18 |
+| Última calibración | 2026-12-25 |
 
 Los datos vienen de tres fuentes: una hoja «Referencia rápida de gemas (versión final)» preparada por un amigo, los resultados descompilados de una herramienta de consulta de la comunidad, y el desempaquetado del propio juego (textos de localización y recursos). Las tallas de facetas y las mejoras del banco de facetado se leyeron directamente de los recursos del juego.
 
@@ -42,6 +42,14 @@ El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres 
 ## Cambios del sitio
 
 Se registran altas y bajas de páginas, cambios estructurales y correcciones de datos. Los ajustes de estilo y maquetación no se incluyen.
+
+### 2026-12-25
+
+- Las tres páginas de monolitos indican dónde conseguir los documentos y qué gema y talla se necesitan para activarlos.
+- Pulsa el nombre de una de las 17 herramientas para ver los efectos, costes y materiales de mejora.
+- Se añadieron materiales de mejora, filtros de minerales y requisitos para desbloquear la trituradora. Las mejoras de la mesa de facetado ya están en los 10 idiomas.
+- Se añadieron cantidades y licencias para 49 artículos de Mason y la comerciante de té. Las licencias estimadas están marcadas. Se corrigieron dos efectos de consumibles.
+- Se añadieron valores de efectos de gemas y se corrigieron los efectos del pulido de cuatro minerales.
 
 ### 2026-12-17
 

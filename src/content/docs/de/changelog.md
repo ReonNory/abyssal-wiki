@@ -9,7 +9,7 @@ description: Die Spielversion, zu der die Daten passen, wie Spiel-Updates die Da
 | --- | --- |
 | Spielversion | 1.0.7 |
 | Steam buildid | 27480323 |
-| Zuletzt abgeglichen | 2026-12-18 |
+| Zuletzt abgeglichen | 2026-12-25 |
 
 Die Daten stammen aus drei Quellen: einer von einem Freund zusammengestellten Tabelle »Edelstein-Kurzreferenz (Release)«, den dekompilierten Ergebnissen eines Community-Nachschlagewerkzeugs und dem Auspacken des Spiels selbst (Lokalisierungstexte und Assets). Facettenschliffe und Upgrades des Facettiertisches wurden direkt aus den Spiel-Assets ausgelesen.
 
@@ -42,6 +42,14 @@ Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war,
 ## Änderungen an der Seite
 
 Erfasst werden Seiten hinzufügen/entfernen, strukturelle Änderungen und Datenkorrekturen. Stil- und Layout-Anpassungen nicht.
+
+### 2026-12-25
+
+- Alle drei Stelen zeigen nun den Fundort der Dokumente sowie Edelstein und Schliff zur Aktivierung.
+- Ein Klick auf den Namen zeigt für 17 Werkzeuge die Effekte, Kosten und Materialien der Aufwertungen.
+- Materialien für Stelen und Werkstationen, Erzfilter und Freischaltung des Brechers ergänzt. Aufwertungen des Facettentischs sind in allen 10 Sprachen verfügbar.
+- Mengen und Lizenzstufen für 49 Waren bei Mason und im Teehandel ergänzt. Abgeleitete Stufen sind markiert. Zwei Genussmitteleffekte korrigiert.
+- Werte für Edelsteineffekte ergänzt und vier Schleifeffekte korrigiert.
 
 ### 2026-12-17
 

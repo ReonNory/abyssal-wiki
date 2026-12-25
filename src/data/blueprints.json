@@ -22,7 +22,10 @@
   "zh": "制作图纸：黑金刚锯条",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "锯条",
-  "price": 16800
+  "price": 16800,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "SawBlade_Steel",
@@ -38,14 +41,20 @@
   "zh": "制作图纸：金刚石锯条",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "锯条",
-  "price": 4400
+  "price": 4400,
+  "count": 1,
+  "license": "水晶执照",
+  "licenseInferred": true
  },
  {
   "id": "SawBlade_Master",
   "zh": "制作图纸：大师锯条",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "锯条",
-  "price": 84000
+  "price": 84000,
+  "count": 1,
+  "license": "红宝石执照",
+  "licenseInferred": true
  },
  {
   "id": "SawBlade_Mk2",
@@ -61,56 +70,80 @@
   "zh": "制作图纸：扩容高温燃料罐",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "燃料罐",
-  "price": 25200
+  "price": 25200,
+  "count": 1,
+  "license": "钻石执照",
+  "licenseInferred": true
  },
  {
   "id": "FuelCanister_Mk2",
   "zh": "制作图纸：扩容燃料罐",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "燃料罐",
-  "price": 10800
+  "price": 10800,
+  "count": 1,
+  "license": "蓝宝石执照",
+  "licenseInferred": true
  },
  {
   "id": "FuelCanister_HighTemp",
   "zh": "制作图纸：高温燃料罐",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "燃料罐",
-  "price": 10200
+  "price": 10200,
+  "count": 1,
+  "license": "红宝石执照",
+  "licenseInferred": true
  },
  {
   "id": "FuelCanister",
   "zh": "制作图纸：燃料罐",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "燃料罐",
-  "price": 4400
+  "price": 4400,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "ProbeCore_L",
   "zh": "制作图纸：透照仪核心-颜色",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "透照仪核心",
-  "price": 20000
+  "price": 20000,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "ProbeCore_D",
   "zh": "制作图纸：透照仪核心-破损度",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "透照仪核心",
-  "price": 20000
+  "price": 20000,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "ProbeCore_Q",
   "zh": "制作图纸：透照仪核心-品质",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "透照仪核心",
-  "price": 20000
+  "price": 20000,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "ProbeCore_M",
   "zh": "制作图纸：透照仪核心-矿物类型",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "透照仪核心",
-  "price": 20000
+  "price": 20000,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  },
  {
   "id": "SprayCan_Suppress",
@@ -135,21 +168,30 @@
   "zh": "制作图纸：修补脂罐",
   "descZh": "持有图纸即可在工具站选用以生体组织为主的原矿，制作对应品质的修补脂罐。",
   "group": "修补脂罐",
-  "price": 15600
+  "price": 15600,
+  "count": 1,
+  "license": "蓝宝石执照",
+  "licenseInferred": true
  },
  {
   "id": "CorruptionSeed",
   "zh": "制作图纸：腐化接种针",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "腐化穿刺",
-  "price": 22800
+  "price": 22800,
+  "count": 1,
+  "license": "红宝石执照",
+  "licenseInferred": true
  },
  {
   "id": "Dynamite_Blue",
   "zh": "制作图纸：安全炸药",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "炸药",
-  "price": 2800
+  "price": 2800,
+  "count": 1,
+  "license": "水晶执照",
+  "licenseInferred": true
  },
  {
   "id": "Dynamite",
@@ -165,20 +207,29 @@
   "zh": "制作图纸：“灰水蛭”置换针",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "腐化穿刺",
-  "price": 30000
+  "price": 30000,
+  "count": 1,
+  "license": "红宝石执照",
+  "licenseInferred": true
  },
  {
   "id": "CorruptionBindingCore_HardCrystal",
   "zh": "制作图纸：“白水蛭”置换针",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "腐化穿刺",
-  "price": 40000
+  "price": 40000,
+  "count": 1,
+  "license": "钻石执照",
+  "licenseInferred": true
  },
  {
   "id": "PurificationStake",
   "zh": "制作图纸：净化桩",
   "descZh": "持有图纸即可在工具站消耗材料制作道具。",
   "group": "净化",
-  "price": 20000
+  "price": 20000,
+  "count": 1,
+  "license": "祖母绿执照",
+  "licenseInferred": true
  }
 ]

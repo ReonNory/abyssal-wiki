@@ -14,7 +14,8 @@
      ],
      "matKinds": [
       "base"
-     ]
+     ],
+     "rankCandidate": "祖母绿执照"
     },
     {
      "level": 2,
@@ -24,7 +25,11 @@
       600,
       80
      ],
-     "matKinds": null
+     "matKinds": [
+      "base",
+      "metal"
+     ],
+     "rankCandidate": "蓝宝石执照"
     },
     {
      "level": 3,
@@ -34,7 +39,11 @@
       1000,
       160
      ],
-     "matKinds": null
+     "matKinds": [
+      "base",
+      "metal"
+     ],
+     "rankCandidate": "钻石执照"
     }
    ]
   },
@@ -52,7 +61,8 @@
      ],
      "matKinds": [
       "rock"
-     ]
+     ],
+     "rankCandidate": "金执照"
     },
     {
      "level": 2,
@@ -61,7 +71,10 @@
      "materials": [
       300
      ],
-     "matKinds": null
+     "matKinds": [
+      "base"
+     ],
+     "rankCandidate": "水晶执照"
     }
    ]
   }
