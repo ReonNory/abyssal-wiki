@@ -84,5 +84,87 @@
     ]
    }
   ]
+ },
+ "DebrisCleaner_Brush": {
+  "desc": {
+   "zh": "用于清理并回收矿石碎块。",
+   "en": "Used to clean and recycle ore fragments.",
+   "zh-Hant": "用於清理並回收礦石碎塊。",
+   "ja": "鉱石の破片を掃き集め、回収するためのブラシ。",
+   "ko": "광석 파편을 청소하고 회수하는 데 사용됩니다.",
+   "de": "Zum Aufsammeln und Verwerten von Erzbruchstücken.",
+   "fr": "Utilisé pour nettoyer et récupérer les fragments de minerai.",
+   "es": "Se utiliza para limpiar y recuperar fragmentos de minerales.",
+   "ru": "Используется для очистки и сбора обломков руды.",
+   "pt-BR": "Para limpar e recuperar fragmentos de minério."
+  },
+  "attrs": [
+   {
+    "name": {
+     "zh": "范围",
+     "en": "Range",
+     "zh-Hant": "範圍",
+     "ja": "範囲",
+     "ko": "범위",
+     "de": "Reichweite",
+     "fr": "Portée",
+     "es": "Alcance",
+     "ru": "Радиус действия",
+     "pt-BR": "Alcance"
+    },
+    "levels": [
+     {
+      "from": "5cm",
+      "to": "6cm",
+      "coin": 50,
+      "materials": []
+     },
+     {
+      "from": "6cm",
+      "to": "7cm",
+      "coin": 70,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": {
+     "zh": "操作速度",
+     "en": "Handling Speed",
+     "zh-Hant": "操作速度",
+     "ja": "操作速度",
+     "ko": "조작 속도",
+     "de": "Arbeitsgeschwindigkeit",
+     "fr": "Vitesse d'opération",
+     "es": "Velocidad de trabajo",
+     "ru": "Скорость работы",
+     "pt-BR": "Velocidade de Operação"
+    },
+    "levels": [
+     {
+      "from": "5",
+      "to": "7",
+      "coin": 80,
+      "materials": []
+     },
+     {
+      "from": "7",
+      "to": "9",
+      "coin": 110,
+      "materials": [
+       {
+        "kind": "organic",
+        "amount": 200
+       }
+      ]
+     }
+    ]
+   }
+  ]
  }
 }

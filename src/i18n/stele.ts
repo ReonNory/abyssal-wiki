@@ -205,16 +205,16 @@ export const STELE_TABLE: Record<LocaleKey, SteleTableUI> = {
 
 /** 材料种类的官方译名（沿用矿物分类的译名，见 minerals-i18n.json 的 categories） */
 export const STELE_MATERIALS: Record<LocaleKey, Record<string, string>> = {
-	'zh-CN': { base: '贱金属', crystal: '贵晶', metal: '贵金属', rock: '岩石', corundum: '刚玉' },
-	en: { base: 'Base Metals', crystal: 'Noble Crystal', metal: 'Precious Metals', rock: 'Rock', corundum: 'Corundum' },
-	'zh-Hant': { base: '賤金屬', crystal: '貴晶', metal: '貴金屬', rock: '岩石', corundum: '剛玉' },
-	ja: { base: '卑金属', crystal: '貴晶', metal: '貴金属', rock: '岩石', corundum: '剛玉' },
-	ko: { base: '비귀금속', crystal: '귀정', metal: '귀금속', rock: '암석', corundum: '강옥' },
-	de: { base: 'Unedles Metall', crystal: 'Edelkristall', metal: 'Edelmetall', rock: 'Gestein', corundum: 'Korund' },
-	fr: { base: 'Métaux communs', crystal: 'Cristal précieux', metal: 'Métaux précieux', rock: 'Roche', corundum: 'Corindon' },
-	es: { base: 'Metal base', crystal: 'Cristal noble', metal: 'Metal precioso', rock: 'Roca', corundum: 'Corindón' },
-	ru: { base: 'Неблагородные металлы', crystal: 'Драгоценный кристалл', metal: 'Благородные металлы', rock: 'Порода', corundum: 'Корунд' },
-	'pt-BR': { base: 'Metais Comuns', crystal: 'Cristal Nobre', metal: 'Metais Preciosos', rock: 'Rocha', corundum: 'Coríndon' },
+	'zh-CN': { base: '贱金属', crystal: '贵晶', metal: '贵金属', rock: '岩石', corundum: '刚玉', organic: '生体组织' },
+	en: { base: 'Base Metals', crystal: 'Noble Crystal', metal: 'Precious Metals', rock: 'Rock', corundum: 'Corundum', organic: 'Living Tissue' },
+	'zh-Hant': { base: '賤金屬', crystal: '貴晶', metal: '貴金屬', rock: '岩石', corundum: '剛玉', organic: '生體組織' },
+	ja: { base: '卑金属', crystal: '貴晶', metal: '貴金属', rock: '岩石', corundum: '剛玉', organic: '生体組織' },
+	ko: { base: '비귀금속', crystal: '귀정', metal: '귀금속', rock: '암석', corundum: '강옥', organic: '생체 조직' },
+	de: { base: 'Unedles Metall', crystal: 'Edelkristall', metal: 'Edelmetall', rock: 'Gestein', corundum: 'Korund', organic: 'Biologisches Gewebe' },
+	fr: { base: 'Métaux communs', crystal: 'Cristal précieux', metal: 'Métaux précieux', rock: 'Roche', corundum: 'Corindon', organic: 'Tissus organiques' },
+	es: { base: 'Metal base', crystal: 'Cristal noble', metal: 'Metal precioso', rock: 'Roca', corundum: 'Corindón', organic: 'Tejido orgánico' },
+	ru: { base: 'Неблагородные металлы', crystal: 'Драгоценный кристалл', metal: 'Благородные металлы', rock: 'Порода', corundum: 'Корунд', organic: 'Биологическая ткань' },
+	'pt-BR': { base: 'Metais Comuns', crystal: 'Cristal Nobre', metal: 'Metais Preciosos', rock: 'Rocha', corundum: 'Coríndon', organic: 'Tecido Vivo' },
 };
 
 /** 升级项下面那行「可能用到的材料」的标签 */
