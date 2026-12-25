@@ -134,7 +134,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			concave: {
 				title: '凹面切割',
 				desc: '用窄磨轮在宝石边缘开槽。磨完外形后，按住切割键进刀，在指针到达完美区时松开。',
-				note: '第 1 级条件来自游戏内截图；第 2、3 级的执照与材料种类为推断：其配置块（千年币 / 用时 / 材料克数）与「拓展切法」批次 5、7 完全一致。',
+				note: '3 级条件均来自游戏内升级界面截图（2026-12-15 确认第 1 级，2026-12-25 确认第 2、3 级）。',
 				inferred: '（推断）',
 			},
 			memoryEffects: ['沿用最佳成绩时扣 10 分', '扣分降为 5 分', '不再扣分'],
@@ -222,7 +222,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			concave: {
 				title: 'Concave Cutting',
 				desc: "Use a narrow grinding wheel to cut grooves along the edge of the gem. Once you've shaped the gem, hold the cut button to advance the wheel. Release it when the pointer reaches the perfect zone.",
-				note: 'Level 1 is confirmed from an in-game screenshot. The licences and material types for levels 2–3 are inferred: their data blocks (coins, time, material amounts) match Faceting batches 5 and 7 exactly.',
+				note: 'All three levels are confirmed from in-game upgrade screenshots (level 1 on 2026-12-15; levels 2–3 on 2026-12-25).',
 				inferred: ' (inferred)',
 			},
 			memoryEffects: ['−10 points when reusing a best result', 'Penalty reduced to 5 points', 'No penalty'],
@@ -310,7 +310,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			concave: {
 				title: '凹面切割',
 				desc: '用窄磨輪在寶石邊緣開槽。磨好外形後，按住切割鍵進刀，在指針到達完美區時放開。',
-				note: '第 1 級條件來自遊戲內截圖；第 2、3 級的執照與材料種類為推斷：其配置塊（千年幣 / 用時 / 材料克數）與「拓展切法」批次 5、7 完全一致。',
+				note: '3 級條件均來自遊戲內升級介面截圖（2026-12-15 確認第 1 級，2026-12-25 確認第 2、3 級）。',
 				inferred: '（推斷）',
 			},
 			memoryEffects: ['沿用最佳成績時扣 10 分', '扣分降為 5 分', '不再扣分'],
@@ -398,7 +398,7 @@ export const facetingUI: Record<LocaleKey, FacetingUI> = {
 			concave: {
 				title: 'コンケーブカット',
 				desc: '幅の狭い砥石で宝石の縁に溝を切る。外形を整えたら、カットボタンを長押しして削り進め、針がパーフェクトの範囲に入ったら離す。',
-				note: 'レベル1はゲーム内スクリーンショットで確認済み。レベル2・3のライセンスと素材の種類は推定：設定ブロック（千年貨幣 / 所要時間 / 素材のグラム数）が「カット方法を追加」の第5・7バッチと完全一致する。',
+				note: 'レベル1〜3の条件はすべてゲーム内のアップグレード画面のスクリーンショットで確認済みです（レベル1は2026-12-15、レベル2・3は2026-12-25確認）。',
 				inferred: '（推定）',
 			},
 			memoryEffects: ['最高記録の利用時に −10 点', '控除が 5 点に減少', '控除なし'],

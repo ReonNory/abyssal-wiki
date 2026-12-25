@@ -107,19 +107,22 @@ SCREENSHOT_CHECK = {
     7: (4300, 180, [400, 120]),
 }
 
-# 凹面切割（1.0.6 新增，3 级）：2026-12-15 用户提供第 1 级游戏内截图
-#   水晶执照 / 500 千年币 / 岩石 2.0 kg + 贱金属 200 g / 1 小时
-# 资产里读不出执照和材料名（软引用）。但 3 个凹面配置块与「拓展切法」批次 3、5、7
-# 的（币 / 分钟 / 材料克数）逐一相同，材料引用索引也逐字节一致：
-#   L1 ↔ 批次 3（水晶）  岩石 2000 + 贱金属 200
-#   L2 ↔ 批次 5（蓝宝石）贱金属 800 + 贵金属 100
-#   L3 ↔ 批次 7（钻石）  贵金属 400 + 贵晶余料 120
-# 所以 L2/L3 的执照与材料种类按对应批次推断（数据里标 inferred）。
+# 凹面切割（1.0.6 新增，3 级）：3 级条件均经游戏内截图确认（L1 2026-12-15，L2/L3 2026-12-25）：
+#   L1 水晶执照 / 500 千年币 / 岩石 2.0 kg + 贱金属 200 g / 1 小时
+#   L2 蓝宝石执照 / 1900 千年币 / 贱金属 800 g + 贵金属 100 g / 1 小时 30 分钟
+#   L3 钻石执照 / 4300 千年币 / 贵金属 400 g + 贵晶余料 120 g / 3 小时
+# 资产里读不出执照和材料名（软引用）；3 个凹面配置块的（币 / 分钟 / 材料克数）与
+# 「拓展切法」批次 3、5、7 逐一相同，材料引用索引也逐字节一致（下面仍做交叉校验）。
 CONCAVE_LICENCES = {1: '水晶执照', 2: '蓝宝石执照', 3: '钻石执照'}
 CONCAVE_MATERIALS = {
     1: ['岩石', '贱金属'],
     2: ['贱金属', '贵金属'],
     3: ['贵金属', '贵晶余料'],
+}
+CONCAVE_SCREENSHOT_CHECK = {
+    1: (500, 60, [2000, 200]),
+    2: (1900, 90, [800, 100]),
+    3: (4300, 180, [400, 120]),
 }
 
 
@@ -255,18 +258,19 @@ def main():
         if got != exp:
             raise SystemExit(f'批次 {bi} 与截图不一致：资产 {got} vs 截图 {exp}')
 
-    # 凹面切割第 1 级：2026-12-15 用户截图（水晶执照 / 500 / 60 分钟 / 岩石 2000 g + 贱金属 200 g）
-    cb = concave_blocks[0]
-    if (cb['millenniumCoin'], cb['minutes'], cb['materials']) != (500, 60, [2000, 200]):
-        raise SystemExit('凹面切割第 1 级与用户截图不一致：'
-                         f'资产 {(cb["millenniumCoin"], cb["minutes"], cb["materials"])}')
-    # 交叉校验：凹面各级应与对应拓展切法批次在（币/分钟/材料克数）上完全一致（推断依据）
+    # 凹面切割 3 级：2026-12-25 用户三张截图确认（执照/材料名见 CONCAVE_LICENCES / CONCAVE_MATERIALS）
+    for lv, blk in enumerate(concave_blocks, start=1):
+        exp = CONCAVE_SCREENSHOT_CHECK[lv]
+        got = (blk['millenniumCoin'], blk['minutes'], blk['materials'])
+        if got != exp:
+            raise SystemExit(f'凹面切割第 {lv} 级与用户截图不一致：资产 {got} vs 截图 {exp}')
+    # 交叉校验：凹面各级应与对应拓展切法批次在（币/分钟/材料克数）上完全一致
     for lv, bi in zip((1, 2, 3), (3, 5, 7)):
         ab = concave_blocks[lv - 1]
         bb = cut_blocks[bi - 2]
         if (ab['millenniumCoin'], ab['minutes'], ab['materials']) != (
             bb['millenniumCoin'], bb['minutes'], bb['materials']):
-            raise SystemExit(f'凹面切割第 {lv} 级与拓展切法批次 {bi} 的数值不再一致，推断需要重查')
+            raise SystemExit(f'凹面切割第 {lv} 级与拓展切法批次 {bi} 的数值不再一致，需要重查')
 
     batch_info = {}
     for bi, blk in enumerate(cut_blocks, start=2):
@@ -302,12 +306,11 @@ def main():
         for i, b in enumerate(recovery)
     ]
     # 凹面切割：2026-12-14 的 1.0.6 新增，3 级 / 每级 4 种切法。
-    # 第 1 级执照/材料来自 2026-12-15 用户截图；第 2、3 级的执照与材料名按同数值配置块推断（inferred）。
+    # 3 级条件均由游戏内截图确认（2026-12-15 L1 / 2026-12-25 L2、L3）；不再标 inferred。
     concave_info = [
         {
             'level': i + 1,
             'licence': CONCAVE_LICENCES.get(i + 1),
-            'inferred': i + 1 >= 2,
             'millenniumCoin': b['millenniumCoin'],
             'duration': fmt_duration(b['minutes']),
             'materials': [
@@ -328,7 +331,7 @@ def main():
         'note': '批次 = 第几批拓展切法解锁（批次 1 是开局自带的三种）；'
                 '凹面切割是 1.0.6 新增的独立三级升级线，每级解锁 4 种切法。'
                 '升级消耗的是千年币 + 刻面余料材料；材料克数全部读自资产。'
-                '凹面第 1 级执照/材料名来自 2026-12-15 用户截图，第 2、3 级（inferred）按同数值配置块与拓展切法批次 5、7 推断。',
+                '凹面切割 3 级条件（执照 / 材料名 / 千年币 / 用时 / 材料克数）均经游戏内截图确认（2026-12-15 L1，2026-12-25 L2、L3）。',
         'upgradeUnit': {
             'locName': '/F0BE57014D9EEAC688EEAD9FBDAC3D9A',
             'names': {lg: LOC.get('/F0BE57014D9EEAC688EEAD9FBDAC3D9A', {}).get(lg) for lg in LANGS},
