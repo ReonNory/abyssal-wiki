@@ -269,7 +269,14 @@ const hasFacetEffects = effectOptions.length > 0;
 							<td class="center num">{m.toughness}</td>
 							<td class="num">{m.unitPrice}</td>
 							<td class="color-cell">{hv(m.color)}</td>
-							<td class="effect-cell">{localEffect(m.effect)}</td>
+							<td class="effect-cell">
+								{localEffect(m.effect)}
+								{(m as any).effectValue ? (
+									<span class="effect-value">
+										{(m as any).effectValue === '1.0' ? ui.effectOn : (m as any).effectValue}
+									</span>
+								) : null}
+							</td>
 							<td class="temp-cell">
 								{m.tempChanges.map((t) => <div>{hv(t)}</div>)}
 							</td>
@@ -297,6 +304,7 @@ const hasFacetEffects = effectOptions.length > 0;
 	</div>
 
 	<p class="source-note">{ui.note}</p>
+	<p class="source-note">{ui.effectNote}</p>
 	<p class="source-note polish-note">{POLISH_NOTE[locale] ?? POLISH_NOTE['zh-CN']}</p>
 	</div>
 	<FloatingCalc locale={locale} />
@@ -500,6 +508,14 @@ const hasFacetEffects = effectOptions.length > 0;
 	.num { font-variant-numeric: tabular-nums; white-space: nowrap; width: 1%; }
 	.color-cell { white-space: nowrap; width: 1%; }
 	.effect-cell { min-width: 8rem; }
+	.effect-value {
+		display: block;
+		margin-top: 0.12rem;
+		color: var(--sl-color-gray-3);
+		font-size: 0.75rem;
+		font-variant-numeric: tabular-nums;
+		white-space: nowrap;
+	}
 	.temp-cell {
 		min-width: 10rem;
 		color: var(--sl-color-gray-2);

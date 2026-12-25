@@ -18,7 +18,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/633D87F941C5CA21AB24938F5ADAA059"
+  "locName": "/633D87F941C5CA21AB24938F5ADAA059",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "WorkSpeed"
  },
  {
   "sheet": "贵晶",
@@ -39,7 +41,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/DB133B7D430FA575A7DF35A8FDD8ACFF"
+  "locName": "/DB133B7D430FA575A7DF35A8FDD8ACFF",
+  "effectValue": "×1.02 (+2%)",
+  "effectAttr": "WorkSpeed"
  },
  {
   "sheet": "贵晶",
@@ -67,7 +71,9 @@
   "tempChanges": [
    "1000°F：分解"
   ],
-  "locName": "DT_MineralMaterial/Realgar_Name"
+  "locName": "DT_MineralMaterial/Realgar_Name",
+  "effectValue": "+4%",
+  "effectAttr": "AwarenessPollutionResist"
  },
  {
   "sheet": "贵晶",
@@ -88,7 +94,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/GoldenZircon_Name"
+  "locName": "DT_MineralMaterial/GoldenZircon_Name",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "WorkSpeed"
  },
  {
   "sheet": "贵晶",
@@ -113,7 +121,9 @@
   "tempChanges": [
    "1000°F：分解"
   ],
-  "locName": "/5894D59749BB8A32B0B22EB071DD7EB4"
+  "locName": "/5894D59749BB8A32B0B22EB071DD7EB4",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "MaxAwareness"
  },
  {
   "sheet": "贵晶",
@@ -141,7 +151,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/0325854F484C454AF5A7D18D71C1F85F"
+  "locName": "/0325854F484C454AF5A7D18D71C1F85F",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "WorkSpeed"
  },
  {
   "sheet": "贵晶",
@@ -166,7 +178,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/6A3146CF499F947DEB0BC681F6D1F74D"
+  "locName": "/6A3146CF499F947DEB0BC681F6D1F74D",
+  "effectValue": "×1.02 (+2%)",
+  "effectAttr": "ExpGrowth"
  },
  {
   "sheet": "贵晶",
@@ -202,7 +216,9 @@
   "tempChanges": [
    "1200°F：韧性变为 1"
   ],
-  "locName": "/6568734549C35092422A95833B596DAA"
+  "locName": "/6568734549C35092422A95833B596DAA",
+  "effectValue": "+8%",
+  "effectAttr": "AwarenessPollutionResist"
  },
  {
   "sheet": "贵晶",
@@ -239,7 +255,9 @@
    "1300°F：硬度变为 6；韧性变为 1",
    "1600°F：崩解"
   ],
-  "locName": "/7B39DC1C4DED7D9A8AF157A80E5737CA"
+  "locName": "/7B39DC1C4DED7D9A8AF157A80E5737CA",
+  "effectValue": "×1.02 (+2%)",
+  "effectAttr": "ExpGrowth"
  },
  {
   "sheet": "贵晶",
@@ -265,7 +283,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/3FC276B04841BC7765303886D50550AA"
+  "locName": "/3FC276B04841BC7765303886D50550AA",
+  "effectValue": "+4%",
+  "effectAttr": "UsageSaving"
  },
  {
   "sheet": "贵晶",
@@ -297,7 +317,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/BCA87ADD2B1740FEA6D265560C9305FB"
+  "locName": "/BCA87ADD2B1740FEA6D265560C9305FB",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "WorkRange"
  },
  {
   "sheet": "贵晶",
@@ -327,7 +349,9 @@
   "tempChanges": [
    "1200°F：硬度变为 3"
   ],
-  "locName": "DT_MineralMaterial/Aquamarine_Name"
+  "locName": "DT_MineralMaterial/Aquamarine_Name",
+  "effectValue": "×1.03 (+3%)",
+  "effectAttr": "JewelrySell"
  },
  {
   "sheet": "贵晶",
@@ -356,7 +380,9 @@
   "tempChanges": [
    "1300°F：硬度变为 4"
   ],
-  "locName": "DT_MineralMaterial/Morganite_Name"
+  "locName": "DT_MineralMaterial/Morganite_Name",
+  "effectValue": "×1.02 (+2%)",
+  "effectAttr": "AuctionGain"
  },
  {
   "sheet": "贵晶",
@@ -379,7 +405,9 @@
   "tempChanges": [
    "1200°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Scapolite_Name"
+  "locName": "DT_MineralMaterial/Scapolite_Name",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "FacetFlowGain"
  },
  {
   "sheet": "贵晶",
@@ -400,7 +428,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Rhodolite_Name"
+  "locName": "DT_MineralMaterial/Rhodolite_Name",
+  "effectValue": "+6%",
+  "effectAttr": "UsageSaving"
  },
  {
   "sheet": "贵晶",
@@ -426,7 +456,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/PinkTourmaline_Name"
+  "locName": "DT_MineralMaterial/PinkTourmaline_Name",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "ExpGrowth"
  },
  {
   "sheet": "贵晶",
@@ -447,7 +479,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Spessartine_Name"
+  "locName": "DT_MineralMaterial/Spessartine_Name",
+  "effectValue": "+6%",
+  "effectAttr": "DurabilitySaving"
  },
  {
   "sheet": "贵晶",
@@ -473,7 +507,9 @@
   "tempChanges": [
    "1400°F：硬度变为 5"
   ],
-  "locName": "DT_MineralMaterial/ChromeDiopside_Name"
+  "locName": "DT_MineralMaterial/ChromeDiopside_Name",
+  "effectValue": "×1.02 (+2%)",
+  "effectAttr": "JewelrySell"
  },
  {
   "sheet": "贵晶",
@@ -516,7 +552,9 @@
   "tempChanges": [
    "1450°F：崩解"
   ],
-  "locName": "/6BCDCDBA4336B3CCE910A797E63E19E3"
+  "locName": "/6BCDCDBA4336B3CCE910A797E63E19E3",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "JewelrySell"
  },
  {
   "sheet": "贵晶",
@@ -553,7 +591,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/1BD0B73F4B7BBB384C7D57AB65F3C920"
+  "locName": "/1BD0B73F4B7BBB384C7D57AB65F3C920",
+  "effectValue": "×0.96 (−4%)",
+  "effectAttr": "AuctionCost"
  },
  {
   "sheet": "贵晶",
@@ -596,7 +636,9 @@
   "tempChanges": [
    "900°F：崩解"
   ],
-  "locName": "/0827AB4F97814944B1B47FD87FE9362E"
+  "locName": "/0827AB4F97814944B1B47FD87FE9362E",
+  "effectValue": "×1.08 (+8%)",
+  "effectAttr": "MaterialGain"
  },
  {
   "sheet": "贵晶",
@@ -640,7 +682,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/E3AA7DB2F27C40529A824FEF41A074F5"
+  "locName": "/E3AA7DB2F27C40529A824FEF41A074F5",
+  "effectValue": "×1.05 (+5%)",
+  "effectAttr": "AuctionGain"
  },
  {
   "sheet": "贵晶",
@@ -685,7 +729,9 @@
    "【委托】器具经办人"
   ],
   "tempChanges": [],
-  "locName": "/5384B5C214B2430FB9EFACD258D77046"
+  "locName": "/5384B5C214B2430FB9EFACD258D77046",
+  "effectValue": "×1.05 (+5%)",
+  "effectAttr": "FacetedGemSell"
  },
  {
   "sheet": "贵晶",
@@ -712,7 +758,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/DE59D6BDDE1044FA970C427B7D65054B"
+  "locName": "/DE59D6BDDE1044FA970C427B7D65054B",
+  "effectValue": "×1.03 (+3%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "贵晶",
@@ -742,7 +790,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Kelvinite_Name"
+  "locName": "DT_MineralMaterial/Kelvinite_Name",
+  "effectValue": "×1.05 (+5%)",
+  "effectAttr": "RequestGainMoney"
  },
  {
   "sheet": "贵晶",
@@ -766,7 +816,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/ImperialTopaz_Name"
+  "locName": "DT_MineralMaterial/ImperialTopaz_Name",
+  "effectValue": "×1.1 (+10%)",
+  "effectAttr": "ExpGrowth"
  },
  {
   "sheet": "贵晶",
@@ -803,7 +855,9 @@
   "tempChanges": [
    "1050°F：韧性变为 4"
   ],
-  "locName": "DT_MineralMaterial/Shrivestone_Name"
+  "locName": "DT_MineralMaterial/Shrivestone_Name",
+  "effectValue": "×0.94 (−6%)",
+  "effectAttr": "MaxAwareness"
  },
  {
   "sheet": "贵晶",
@@ -840,7 +894,9 @@
   "tempChanges": [
    "1050°F：韧性变为 4"
   ],
-  "locName": "DT_MineralMaterial/Thrallstone_Name"
+  "locName": "DT_MineralMaterial/Thrallstone_Name",
+  "effectValue": "×1.06 (+6%) / ×0.94 (−6%)",
+  "effectAttr": "OverallBuy；OverallSell"
  },
  {
   "sheet": "贵晶",
@@ -877,7 +933,9 @@
   "tempChanges": [
    "1450°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Demantoid_Name"
+  "locName": "DT_MineralMaterial/Demantoid_Name",
+  "effectValue": "+12%",
+  "effectAttr": "UsageSaving"
  },
  {
   "sheet": "贵晶",
@@ -922,7 +980,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/CobaltSpinel_Name"
+  "locName": "DT_MineralMaterial/CobaltSpinel_Name",
+  "effectValue": "×1.12 (+12%)",
+  "effectAttr": "WorkSpeed"
  },
  {
   "sheet": "贵晶",
@@ -961,7 +1021,9 @@
   "tempChanges": [
    "1200°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Hauyne_Name"
+  "locName": "DT_MineralMaterial/Hauyne_Name",
+  "effectValue": "+12% / +6",
+  "effectAttr": "FacetPerfectExpansion；FacetScoreBonus"
  },
  {
   "sheet": "贵晶",
@@ -988,7 +1050,9 @@
    "【委托】大图书馆颜料师"
   ],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Shrineteal_Name"
+  "locName": "DT_MineralMaterial/Shrineteal_Name",
+  "effectValue": "×1.12 (+12%)",
+  "effectAttr": "RequestGainReputation"
  },
  {
   "sheet": "贵晶",
@@ -1019,7 +1083,9 @@
   "tempChanges": [
    "1200°F：韧性变为 5"
   ],
-  "locName": "DT_MineralMaterial/Savorbane_Name"
+  "locName": "DT_MineralMaterial/Savorbane_Name",
+  "effectValue": "×0.94 (−6%)",
+  "effectAttr": "IndulgenceEffect"
  },
  {
   "sheet": "贵晶",
@@ -1065,7 +1131,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Taaffeite_Name"
+  "locName": "DT_MineralMaterial/Taaffeite_Name",
+  "effectValue": "×0.93 (−7%)",
+  "effectAttr": "OreBuy"
  },
  {
   "sheet": "贵晶",
@@ -1095,7 +1163,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Grandidierite_Name"
+  "locName": "DT_MineralMaterial/Grandidierite_Name",
+  "effectValue": "×1.07 (+7%)",
+  "effectAttr": "AuctionGain"
  },
  {
   "sheet": "贵晶",
@@ -1134,7 +1204,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Musgravite_Name"
+  "locName": "DT_MineralMaterial/Musgravite_Name",
+  "effectValue": "×0.93 (−7%)",
+  "effectAttr": "ToolBuy"
  },
  {
   "sheet": "贵晶",
@@ -1172,7 +1244,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Jeremejevite_Name"
+  "locName": "DT_MineralMaterial/Jeremejevite_Name",
+  "effectValue": "×1.16 (+16%)",
+  "effectAttr": "WorkRange"
  },
  {
   "sheet": "贵晶",
@@ -1211,7 +1285,9 @@
   "tempChanges": [
    "1450°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Poudretteite_Name"
+  "locName": "DT_MineralMaterial/Poudretteite_Name",
+  "effectValue": "×1.16 (+16%)",
+  "effectAttr": "MaterialGain"
  },
  {
   "sheet": "贵晶",
@@ -1236,7 +1312,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/ThirdCityGilt_Name"
+  "locName": "DT_MineralMaterial/ThirdCityGilt_Name",
+  "effectValue": "×1.16 (+16%)",
+  "effectAttr": "MaterialGain_NobleMetal"
  },
  {
   "sheet": "贵晶",
@@ -1262,7 +1340,9 @@
   "tempChanges": [
    "1400°F：韧性变为 6"
   ],
-  "locName": "DT_MineralMaterial/LeadenKingsTear_Name"
+  "locName": "DT_MineralMaterial/LeadenKingsTear_Name",
+  "effectValue": "×0.94 (−6%)",
+  "effectAttr": "WorkSpeed"
  },
  {
   "sheet": "贵晶",
@@ -1293,7 +1373,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Painite_Name"
+  "locName": "DT_MineralMaterial/Painite_Name",
+  "effectValue": "×1.1 (+10%)",
+  "effectAttr": "AuctionGain"
  },
  {
   "sheet": "贵晶",
@@ -1320,7 +1402,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Serendibite_Name"
+  "locName": "DT_MineralMaterial/Serendibite_Name",
+  "effectValue": "×1.2 (+20%)",
+  "effectAttr": "FacetFlowGain"
  },
  {
   "sheet": "水晶",
@@ -1354,7 +1438,9 @@
   "tempChanges": [
    "850°F：转化为 黄水晶"
   ],
-  "locName": "/2CE563264F72E8BA7A0E2A8D154ED0F1"
+  "locName": "/2CE563264F72E8BA7A0E2A8D154ED0F1",
+  "effectValue": "×1.02 (+2%)",
+  "effectAttr": "MaterialGain"
  },
  {
   "sheet": "水晶",
@@ -1383,7 +1469,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/16DDE8884C36FB9F9993E4931589CE97"
+  "locName": "/16DDE8884C36FB9F9993E4931589CE97",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "WorkRange"
  },
  {
   "sheet": "水晶",
@@ -1412,7 +1500,9 @@
   "tempChanges": [
    "1000°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Fluorite_Name"
+  "locName": "DT_MineralMaterial/Fluorite_Name",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "MaterialGain"
  },
  {
   "sheet": "水晶",
@@ -1451,7 +1541,9 @@
   "tempChanges": [
    "950°F：转化为 黄水晶"
   ],
-  "locName": "/53D0723E4EC870376EFCCC8DC47CF755"
+  "locName": "/53D0723E4EC870376EFCCC8DC47CF755",
+  "effectValue": "+4%",
+  "effectAttr": "DurabilitySaving"
  },
  {
   "sheet": "水晶",
@@ -1484,7 +1576,9 @@
   "tempChanges": [
    "1150°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Apatite_Name"
+  "locName": "DT_MineralMaterial/Apatite_Name",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "IdentifySpeed"
  },
  {
   "sheet": "水晶",
@@ -1520,7 +1614,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/RockCrystal_Name"
+  "locName": "DT_MineralMaterial/RockCrystal_Name",
+  "effectValue": "×1.03 (+3%)",
+  "effectAttr": "JewelrySell"
  },
  {
   "sheet": "水晶",
@@ -1539,7 +1635,9 @@
   ],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/AmethystBroodstone_Name"
+  "locName": "DT_MineralMaterial/AmethystBroodstone_Name",
+  "effectValue": "×1.08 (+8%)",
+  "effectAttr": "MaterialGain"
  },
  {
   "sheet": "水晶",
@@ -1558,7 +1656,9 @@
   ],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/CitrineBroodstone_Name"
+  "locName": "DT_MineralMaterial/CitrineBroodstone_Name",
+  "effectValue": "×1.08 (+8%)",
+  "effectAttr": "WorkRange"
  },
  {
   "sheet": "水晶",
@@ -1580,7 +1680,9 @@
   "tempChanges": [
    "1400°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Boltglass_Name"
+  "locName": "DT_MineralMaterial/Boltglass_Name",
+  "effectValue": "×0.92 (−8%)",
+  "effectAttr": "ProcessTimeCost"
  },
  {
   "sheet": "水晶",
@@ -1602,7 +1704,9 @@
    "【委托】收藏家"
   ],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/MotherOfCorruption_Name"
+  "locName": "DT_MineralMaterial/MotherOfCorruption_Name",
+  "effectValue": "×1.16 (+16%) / ×0.9 (−10%)",
+  "effectAttr": "AllPower；MaxAwareness"
  },
  {
   "sheet": "水晶",
@@ -1637,7 +1741,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Phenakite_Name"
+  "locName": "DT_MineralMaterial/Phenakite_Name",
+  "effectValue": "×1.05 (+5%)",
+  "effectAttr": "FacetedGemSell"
  },
  {
   "sheet": "水晶",
@@ -1696,7 +1802,9 @@
   ],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/RockCrystalBroodstone_Name"
+  "locName": "DT_MineralMaterial/RockCrystalBroodstone_Name",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "JewelrySell"
  },
  {
   "sheet": "水晶",
@@ -1728,7 +1836,9 @@
   "tempChanges": [
    "1450°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Firmamentspar_Name"
+  "locName": "DT_MineralMaterial/Firmamentspar_Name",
+  "effectValue": "×1.1 (+10%)",
+  "effectAttr": "WorkRange"
  },
  {
   "sheet": "水晶",
@@ -1770,7 +1880,9 @@
   "tempChanges": [
    "1550°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Glarespar_Name"
+  "locName": "DT_MineralMaterial/Glarespar_Name",
+  "effectValue": "+14%",
+  "effectAttr": "AwarenessPollutionResist"
  },
  {
   "sheet": "水晶",
@@ -1832,7 +1944,9 @@
   "tempChanges": [
    "1550°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/Starhollow_Name"
+  "locName": "DT_MineralMaterial/Starhollow_Name",
+  "effectValue": "×1.16 (+16%)",
+  "effectAttr": "Power"
  },
  {
   "sheet": "水晶",
@@ -1893,7 +2007,9 @@
   "tempChanges": [
    "1450°F：崩解"
   ],
-  "locName": "DT_MineralMaterial/LimperRelic_Name"
+  "locName": "DT_MineralMaterial/LimperRelic_Name",
+  "effectValue": "×1.12 (+12%)",
+  "effectAttr": "IdentifySpeed"
  },
  {
   "sheet": "水晶",
@@ -1961,7 +2077,9 @@
    "【委托】威廉明娜，寰茵目录长"
   ],
   "tempChanges": [],
-  "locName": "/665C04324B20D8E90A7428A9510AA21C"
+  "locName": "/665C04324B20D8E90A7428A9510AA21C",
+  "effectValue": "×1.03 (+3%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2000,7 +2118,9 @@
    "【委托】威廉明娜，寰茵目录长"
   ],
   "tempChanges": [],
-  "locName": "/06B33055006D4D85BFCE121E014E2DFD"
+  "locName": "/06B33055006D4D85BFCE121E014E2DFD",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2039,7 +2159,9 @@
    "【委托】器具经办人"
   ],
   "tempChanges": [],
-  "locName": "/CC5D1C8E3D47451AA01531BB23134C97"
+  "locName": "/CC5D1C8E3D47451AA01531BB23134C97",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2078,7 +2200,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/GreenDiamond_Name"
+  "locName": "DT_MineralMaterial/GreenDiamond_Name",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2097,7 +2221,9 @@
   ],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Returnscape_Name"
+  "locName": "DT_MineralMaterial/Returnscape_Name",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2142,7 +2268,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/OrangeDiamond_Name"
+  "locName": "DT_MineralMaterial/OrangeDiamond_Name",
+  "effectValue": "×1.05 (+5%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2179,7 +2307,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/60EA12D07A394C02B39F0464D6389331"
+  "locName": "/60EA12D07A394C02B39F0464D6389331",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2198,7 +2328,9 @@
   ],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/RedReturnscape_Name"
+  "locName": "DT_MineralMaterial/RedReturnscape_Name",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2217,7 +2349,9 @@
   ],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/BlueReturnscape_Name"
+  "locName": "DT_MineralMaterial/BlueReturnscape_Name",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2236,7 +2370,9 @@
   ],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/PinkReturnscape_Name"
+  "locName": "DT_MineralMaterial/PinkReturnscape_Name",
+  "effectValue": "×1.06 (+6%)",
+  "effectAttr": "OverallSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2260,7 +2396,9 @@
    "1050°F：韧性变为 2",
    "1450°F：崩解"
   ],
-  "locName": "/0E27550949D34412F6C1AE9B1AEBFCB0"
+  "locName": "/0E27550949D34412F6C1AE9B1AEBFCB0",
+  "effectValue": "1.0",
+  "effectAttr": "HearingLoss"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2281,7 +2419,9 @@
    "【委托】大图书馆颜料师"
   ],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/GreenChromavore_Name"
+  "locName": "DT_MineralMaterial/GreenChromavore_Name",
+  "effectValue": "1.0",
+  "effectAttr": "GreenChromavore"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2332,7 +2472,9 @@
    "【委托】前跛行者"
   ],
   "tempChanges": [],
-  "locName": "/3C579C8B43CB76C57A6468A746B92EE7"
+  "locName": "/3C579C8B43CB76C57A6468A746B92EE7",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "FacetedGemSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2382,7 +2524,9 @@
    "【委托】前跛行者"
   ],
   "tempChanges": [],
-  "locName": "/81F7E3FA451D6CE933190698DE655325"
+  "locName": "/81F7E3FA451D6CE933190698DE655325",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "OreSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2409,7 +2553,9 @@
    "【委托】大图书馆颜料师"
   ],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/BlueChromavore_Name"
+  "locName": "DT_MineralMaterial/BlueChromavore_Name",
+  "effectValue": "1.0",
+  "effectAttr": "BlueChromavore"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2430,7 +2576,9 @@
    "【委托】缎白夫人"
   ],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/BlindMansCandle_Name"
+  "locName": "DT_MineralMaterial/BlindMansCandle_Name",
+  "effectValue": "1.0",
+  "effectAttr": "VisualLoss"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2458,7 +2606,9 @@
    "【委托】大图书馆颜料师"
   ],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/RedChromavore_Name"
+  "locName": "DT_MineralMaterial/RedChromavore_Name",
+  "effectValue": "1.0",
+  "effectAttr": "RedChromavore"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2488,7 +2638,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/Padparadscha_Name"
+  "locName": "DT_MineralMaterial/Padparadscha_Name",
+  "effectValue": "×1.04 (+4%) / ×1.04 (+4%)",
+  "effectAttr": "FacetedGemSell；OreSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2522,7 +2674,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/PigeonBloodRuby_Name"
+  "locName": "DT_MineralMaterial/PigeonBloodRuby_Name",
+  "effectValue": "×1.08 (+8%)",
+  "effectAttr": "FacetedGemSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2557,7 +2711,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/CornflowerSapphire_Name"
+  "locName": "DT_MineralMaterial/CornflowerSapphire_Name",
+  "effectValue": "×1.08 (+8%)",
+  "effectAttr": "OreSell"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2579,7 +2735,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/DropOfVermilion_Name"
+  "locName": "DT_MineralMaterial/DropOfVermilion_Name",
+  "effectValue": "+6",
+  "effectAttr": "FacetScoreBonus"
  },
  {
   "sheet": "金刚石+刚玉",
@@ -2605,7 +2763,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "DT_MineralMaterial/EpochCorundum_Name"
+  "locName": "DT_MineralMaterial/EpochCorundum_Name",
+  "effectValue": "×1.1 (+10%)",
+  "effectAttr": "FacetedGemSell"
  },
  {
   "sheet": "类玉+生体",
@@ -2617,7 +2777,7 @@
   "toughness": "2",
   "unitPrice": "0.11",
   "color": "淡青绿色",
-  "effect": "无法打磨",
+  "effect": "拍卖会售出物品获得金钱",
   "sources": {
    "银执照": [
     "玉石商人|银执照"
@@ -2634,7 +2794,9 @@
   "tempChanges": [
    "1000°F：崩解"
   ],
-  "locName": "/007A548B424B33F3A293968FACC9E614"
+  "locName": "/007A548B424B33F3A293968FACC9E614",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "AuctionGain"
  },
  {
   "sheet": "类玉+生体",
@@ -2646,7 +2808,7 @@
   "toughness": "2",
   "unitPrice": "0.19",
   "color": "蓝色",
-  "effect": "无法打磨",
+  "effect": "消耗品使用节约概率",
   "sources": {
    "银执照": [
     "玉石商人|银执照"
@@ -2665,7 +2827,9 @@
   "tempChanges": [
    "1200°F：崩解"
   ],
-  "locName": "/3444556445264CFE824868BD70DBD4E1"
+  "locName": "/3444556445264CFE824868BD70DBD4E1",
+  "effectValue": "+4%",
+  "effectAttr": "UsageSaving"
  },
  {
   "sheet": "类玉+生体",
@@ -2677,7 +2841,7 @@
   "toughness": "3",
   "unitPrice": "0.33",
   "color": "浅紫色",
-  "effect": "无法打磨",
+  "effect": "拍卖会售出物品获得金钱",
   "sources": {
    "金执照": [
     "玉石商人|金执照",
@@ -2697,7 +2861,9 @@
    "1050°F：韧性变为 1",
    "1450°F：崩解"
   ],
-  "locName": "/163D76844C3B8C5278E232B88225BD3B"
+  "locName": "/163D76844C3B8C5278E232B88225BD3B",
+  "effectValue": "×1.04 (+4%)",
+  "effectAttr": "AuctionGain"
  },
  {
   "sheet": "类玉+生体",
@@ -2709,7 +2875,7 @@
   "toughness": "1",
   "unitPrice": "0.33",
   "color": "绿色",
-  "effect": "无法打磨",
+  "effect": "觉知污染抗性",
   "sources": {
    "水晶执照": [
     "玉石商人|水晶执照"
@@ -2727,7 +2893,9 @@
   "special": [],
   "commission": [],
   "tempChanges": [],
-  "locName": "/1276619F487F30220D137E9F723BBCE4"
+  "locName": "/1276619F487F30220D137E9F723BBCE4",
+  "effectValue": "+10%",
+  "effectAttr": "AwarenessPollutionResist"
  },
  {
   "sheet": "类玉+生体",

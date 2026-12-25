@@ -1,0 +1,506 @@
+{
+ "尖晶石": {
+  "nameEn": "Spinel",
+  "attr": "WorkSpeed",
+  "effect": "矿石工具使用速度",
+  "value": "×1.04 (+4%)"
+ },
+ "蓝锆石": {
+  "nameEn": "BlueZircon",
+  "attr": "WorkSpeed",
+  "effect": "矿石工具使用速度",
+  "value": "×1.02 (+2%)"
+ },
+ "雄黄": {
+  "nameEn": "Realgar",
+  "attr": "AwarenessPollutionResist",
+  "effect": "觉知污染抗性",
+  "value": "+4%"
+ },
+ "金色锆石": {
+  "nameEn": "GoldenZircon",
+  "attr": "WorkSpeed",
+  "effect": "矿石工具使用速度",
+  "value": "×1.04 (+4%)"
+ },
+ "朱砂": {
+  "nameEn": "Cinnabar",
+  "attr": "MaxAwareness",
+  "effect": "觉知上限",
+  "value": "×1.06 (+6%)"
+ },
+ "金红石": {
+  "nameEn": "Rutile",
+  "attr": "WorkSpeed",
+  "effect": "矿石工具使用速度",
+  "value": "×1.06 (+6%)"
+ },
+ "绿碧玺": {
+  "nameEn": "GreenTourmaline",
+  "attr": "ExpGrowth",
+  "effect": "经验获取速度",
+  "value": "×1.02 (+2%)"
+ },
+ "橄榄石": {
+  "nameEn": "Olivine",
+  "attr": "AwarenessPollutionResist",
+  "effect": "觉知污染抗性",
+  "value": "+8%"
+ },
+ "黄玉": {
+  "nameEn": "Topaz",
+  "attr": "ExpGrowth",
+  "effect": "经验获取速度",
+  "value": "×1.02 (+2%)"
+ },
+ "石榴石": {
+  "nameEn": "RedGarnet",
+  "attr": "UsageSaving",
+  "effect": "消耗品使用节约概率",
+  "value": "+4%"
+ },
+ "暮蓝石": {
+  "nameEn": "Tanzanite",
+  "attr": "WorkRange",
+  "effect": "矿石工具加工范围",
+  "value": "×1.06 (+6%)"
+ },
+ "海蓝宝石": {
+  "nameEn": "Aquamarine",
+  "attr": "JewelrySell",
+  "effect": "饰品售价",
+  "value": "×1.03 (+3%)"
+ },
+ "摩根石": {
+  "nameEn": "Morganite",
+  "attr": "AuctionGain",
+  "effect": "拍卖会售出物品获得金钱",
+  "value": "×1.02 (+2%)"
+ },
+ "方柱石": {
+  "nameEn": "Scapolite",
+  "attr": "FacetFlowGain",
+  "effect": "心流积累效率",
+  "value": "×1.06 (+6%)"
+ },
+ "紫牙乌": {
+  "nameEn": "Rhodolite",
+  "attr": "UsageSaving",
+  "effect": "消耗品使用节约概率",
+  "value": "+6%"
+ },
+ "玫红碧玺": {
+  "nameEn": "PinkTourmaline",
+  "attr": "ExpGrowth",
+  "effect": "经验获取速度",
+  "value": "×1.06 (+6%)"
+ },
+ "锰铝榴石": {
+  "nameEn": "Spessartine",
+  "attr": "DurabilitySaving",
+  "effect": "工具耐久节约概率",
+  "value": "+6%"
+ },
+ "铬透辉石": {
+  "nameEn": "ChromeDiopside",
+  "attr": "JewelrySell",
+  "effect": "饰品售价",
+  "value": "×1.02 (+2%)"
+ },
+ "祖母绿": {
+  "nameEn": "Emerald",
+  "attr": "JewelrySell",
+  "effect": "饰品售价",
+  "value": "×1.04 (+4%)"
+ },
+ "金绿宝石": {
+  "nameEn": "Chrysoberyl",
+  "attr": "AuctionCost",
+  "effect": "拍卖会拍下物品消耗金钱",
+  "value": "×0.96 (−4%)"
+ },
+ "磷叶石": {
+  "nameEn": "Phosphophyllite",
+  "attr": "MaterialGain",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "value": "×1.08 (+8%)"
+ },
+ "蓝锥石": {
+  "nameEn": "BlueBenitoite",
+  "attr": "AuctionGain",
+  "effect": "拍卖会售出物品获得金钱",
+  "value": "×1.05 (+5%)"
+ },
+ "红色绿柱石": {
+  "nameEn": "RedBeryl",
+  "attr": "FacetedGemSell",
+  "effect": "刻面宝石售价",
+  "value": "×1.05 (+5%)"
+ },
+ "霓蓝碧玺": {
+  "nameEn": "ParaibaTourmaline",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.03 (+3%)"
+ },
+ "开尔文石": {
+  "nameEn": "Kelvinite",
+  "attr": "RequestGainMoney",
+  "effect": "完成委托获得金钱",
+  "value": "×1.05 (+5%)"
+ },
+ "贵族黄玉": {
+  "nameEn": "ImperialTopaz",
+  "attr": "ExpGrowth",
+  "effect": "经验获取速度",
+  "value": "×1.1 (+10%)"
+ },
+ "告解石": {
+  "nameEn": "Shrivestone",
+  "attr": "MaxAwareness",
+  "effect": "觉知上限",
+  "value": "×0.94 (−6%)"
+ },
+ "俯首石": {
+  "nameEn": "Thrallstone",
+  "attr": "OverallBuy；OverallSell",
+  "effect": "全局购买价格；全局售价",
+  "value": "×1.06 (+6%) / ×0.94 (−6%)"
+ },
+ "翠榴石": {
+  "nameEn": "Demantoid",
+  "attr": "UsageSaving",
+  "effect": "消耗品使用节约概率",
+  "value": "+12%"
+ },
+ "钴尖晶石": {
+  "nameEn": "CobaltSpinel",
+  "attr": "WorkSpeed",
+  "effect": "矿石工具使用速度",
+  "value": "×1.12 (+12%)"
+ },
+ "蓝方石": {
+  "nameEn": "Hauyne",
+  "attr": "FacetPerfectExpansion；FacetScoreBonus",
+  "effect": "完美区间占比；刻面完成加分",
+  "value": "+12% / +6"
+ },
+ "识宫青": {
+  "nameEn": "Shrineteal",
+  "attr": "RequestGainReputation",
+  "effect": "完成委托获取声誉",
+  "value": "×1.12 (+12%)"
+ },
+ "斋戒石": {
+  "nameEn": "Savorbane",
+  "attr": "IndulgenceEffect",
+  "effect": "嗜好品效果",
+  "value": "×0.94 (−6%)"
+ },
+ "塔菲石": {
+  "nameEn": "Taaffeite",
+  "attr": "OreBuy",
+  "effect": "矿石购买价格",
+  "value": "×0.93 (−7%)"
+ },
+ "硅硼镁铝石": {
+  "nameEn": "Grandidierite",
+  "attr": "AuctionGain",
+  "effect": "拍卖会售出物品获得金钱",
+  "value": "×1.07 (+7%)"
+ },
+ "铍铝镁锌石": {
+  "nameEn": "Musgravite",
+  "attr": "ToolBuy",
+  "effect": "工具类购买价格",
+  "value": "×0.93 (−7%)"
+ },
+ "硼铝石": {
+  "nameEn": "Jeremejevite",
+  "attr": "WorkRange",
+  "effect": "矿石工具加工范围",
+  "value": "×1.16 (+16%)"
+ },
+ "硅硼钾钠石": {
+  "nameEn": "Poudretteite",
+  "attr": "MaterialGain",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "value": "×1.16 (+16%)"
+ },
+ "第三城鎏晶": {
+  "nameEn": "ThirdCityGilt",
+  "attr": "MaterialGain_NobleMetal",
+  "effect": "收集贵金属碎块的材料获得量",
+  "value": "×1.16 (+16%)"
+ },
+ "铅王泪": {
+  "nameEn": "LeadenKingsTear",
+  "attr": "WorkSpeed",
+  "effect": "矿石工具使用速度",
+  "value": "×0.94 (−6%)"
+ },
+ "铝硼锆钙石": {
+  "nameEn": "Painite",
+  "attr": "AuctionGain",
+  "effect": "拍卖会售出物品获得金钱",
+  "value": "×1.1 (+10%)"
+ },
+ "蓝硅硼钙石": {
+  "nameEn": "Serendibite",
+  "attr": "FacetFlowGain",
+  "effect": "心流积累效率",
+  "value": "×1.2 (+20%)"
+ },
+ "紫水晶": {
+  "nameEn": "Amethyst",
+  "attr": "MaterialGain",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "value": "×1.02 (+2%)"
+ },
+ "黄水晶": {
+  "nameEn": "Citrine",
+  "attr": "WorkRange",
+  "effect": "矿石工具加工范围",
+  "value": "×1.06 (+6%)"
+ },
+ "萤石": {
+  "nameEn": "Fluorite",
+  "attr": "MaterialGain",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "value": "×1.04 (+4%)"
+ },
+ "烟晶": {
+  "nameEn": "SmokyQuartz",
+  "attr": "DurabilitySaving",
+  "effect": "工具耐久节约概率",
+  "value": "+4%"
+ },
+ "磷灰石": {
+  "nameEn": "Apatite",
+  "attr": "IdentifySpeed",
+  "effect": "矿石鉴定速度",
+  "value": "×1.06 (+6%)"
+ },
+ "白水晶": {
+  "nameEn": "RockCrystal",
+  "attr": "JewelrySell",
+  "effect": "饰品售价",
+  "value": "×1.03 (+3%)"
+ },
+ "丰饶晶母·紫水晶": {
+  "nameEn": "AmethystBroodstone",
+  "attr": "MaterialGain",
+  "effect": "收集任何矿物碎块的材料获得量",
+  "value": "×1.08 (+8%)"
+ },
+ "丰饶晶母·黄水晶": {
+  "nameEn": "CitrineBroodstone",
+  "attr": "WorkRange",
+  "effect": "矿石工具加工范围",
+  "value": "×1.08 (+8%)"
+ },
+ "闪电水晶": {
+  "nameEn": "Boltglass",
+  "attr": "ProcessTimeCost",
+  "effect": "加工耗时",
+  "value": "×0.92 (−8%)"
+ },
+ "腐化之母": {
+  "nameEn": "MotherOfCorruption",
+  "attr": "AllPower；MaxAwareness",
+  "effect": "综合破坏效率；觉知上限",
+  "value": "×1.16 (+16%) / ×0.9 (−10%)"
+ },
+ "硅铍石": {
+  "nameEn": "Phenakite",
+  "attr": "FacetedGemSell",
+  "effect": "刻面宝石售价",
+  "value": "×1.05 (+5%)"
+ },
+ "丰饶晶母·白水晶": {
+  "nameEn": "RockCrystalBroodstone",
+  "attr": "JewelrySell",
+  "effect": "饰品售价",
+  "value": "×1.04 (+4%)"
+ },
+ "天穹水晶": {
+  "nameEn": "Firmamentspar",
+  "attr": "WorkRange",
+  "effect": "矿石工具加工范围",
+  "value": "×1.1 (+10%)"
+ },
+ "眩光晶": {
+  "nameEn": "Glarespar",
+  "attr": "AwarenessPollutionResist",
+  "effect": "觉知污染抗性",
+  "value": "+14%"
+ },
+ "星腔水晶": {
+  "nameEn": "Starhollow",
+  "attr": "Power",
+  "effect": "破坏效率",
+  "value": "×1.16 (+16%)"
+ },
+ "跛行者舍利": {
+  "nameEn": "LimperRelic",
+  "attr": "IdentifySpeed",
+  "effect": "矿石鉴定速度",
+  "value": "×1.12 (+12%)"
+ },
+ "钻石": {
+  "nameEn": "Diamond",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.03 (+3%)"
+ },
+ "蓝钻石": {
+  "nameEn": "BlueDiamond",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.04 (+4%)"
+ },
+ "粉色钻石": {
+  "nameEn": "PinkDiamond",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.04 (+4%)"
+ },
+ "绿钻石": {
+  "nameEn": "GreenDiamond",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.04 (+4%)"
+ },
+ "回归景": {
+  "nameEn": "Returnscape",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.06 (+6%)"
+ },
+ "橙钻石": {
+  "nameEn": "OrangeDiamond",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.05 (+5%)"
+ },
+ "红钻石": {
+  "nameEn": "RedDiamond",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.06 (+6%)"
+ },
+ "红回归景": {
+  "nameEn": "RedReturnscape",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.06 (+6%)"
+ },
+ "蓝回归景": {
+  "nameEn": "BlueReturnscape",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.06 (+6%)"
+ },
+ "粉回归景": {
+  "nameEn": "PinkReturnscape",
+  "attr": "OverallSell",
+  "effect": "全局售价",
+  "value": "×1.06 (+6%)"
+ },
+ "静默石": {
+  "nameEn": "HushStone",
+  "attr": "HearingLoss",
+  "effect": "听觉丧失",
+  "value": "1.0"
+ },
+ "绿食色者": {
+  "nameEn": "GreenChromavore",
+  "attr": "GreenChromavore",
+  "effect": "食色",
+  "value": "1.0"
+ },
+ "红宝石": {
+  "nameEn": "Ruby",
+  "attr": "FacetedGemSell",
+  "effect": "刻面宝石售价",
+  "value": "×1.04 (+4%)"
+ },
+ "蓝宝石": {
+  "nameEn": "Sapphire",
+  "attr": "OreSell",
+  "effect": "矿石售价",
+  "value": "×1.04 (+4%)"
+ },
+ "蓝食色者": {
+  "nameEn": "BlueChromavore",
+  "attr": "BlueChromavore",
+  "effect": "食色",
+  "value": "1.0"
+ },
+ "盲者烛": {
+  "nameEn": "BlindMansCandle",
+  "attr": "VisualLoss",
+  "effect": "视觉丧失",
+  "value": "1.0"
+ },
+ "红食色者": {
+  "nameEn": "RedChromavore",
+  "attr": "RedChromavore",
+  "effect": "食色",
+  "value": "1.0"
+ },
+ "帕帕拉恰": {
+  "nameEn": "Padparadscha",
+  "attr": "FacetedGemSell；OreSell",
+  "effect": "刻面宝石售价；矿石售价",
+  "value": "×1.04 (+4%) / ×1.04 (+4%)"
+ },
+ "鸽血红宝石": {
+  "nameEn": "PigeonBloodRuby",
+  "attr": "FacetedGemSell",
+  "effect": "刻面宝石售价",
+  "value": "×1.08 (+8%)"
+ },
+ "矢车菊蓝宝石": {
+  "nameEn": "CornflowerSapphire",
+  "attr": "OreSell",
+  "effect": "矿石售价",
+  "value": "×1.08 (+8%)"
+ },
+ "一滴朱红": {
+  "nameEn": "DropOfVermilion",
+  "attr": "FacetScoreBonus",
+  "effect": "刻面完成加分",
+  "value": "+6"
+ },
+ "断代刚玉": {
+  "nameEn": "EpochCorundum",
+  "attr": "FacetedGemSell",
+  "effect": "刻面宝石售价",
+  "value": "×1.1 (+10%)"
+ },
+ "绿松石": {
+  "nameEn": "Turquoise",
+  "attr": "AuctionGain",
+  "effect": "拍卖会售出物品获得金钱",
+  "value": "×1.04 (+4%)"
+ },
+ "青金石": {
+  "nameEn": "Lapis",
+  "attr": "UsageSaving",
+  "effect": "消耗品使用节约概率",
+  "value": "+4%"
+ },
+ "玛瑙": {
+  "nameEn": "Agate",
+  "attr": "AuctionGain",
+  "effect": "拍卖会售出物品获得金钱",
+  "value": "×1.04 (+4%)"
+ },
+ "翡翠": {
+  "nameEn": "Jade",
+  "attr": "AwarenessPollutionResist",
+  "effect": "觉知污染抗性",
+  "value": "+10%"
+ }
+}

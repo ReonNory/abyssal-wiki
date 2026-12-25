@@ -23,6 +23,8 @@ export interface MineralsUI {
 	gradeAtLeast: (n: number) => string;
 	colorAny: string;
 	effectAny: string;
+	effectOn: string;
+	effectNote: string;
 	allCategories: string;
 	shown: (n: number, total: number) => string;
 	empty: string;
@@ -72,6 +74,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `显示 ${n} / ${total} 种`,
 		empty: '没有匹配的矿物。',
 		note: '数据来自测试版本整理的全矿物表，与游戏内本地化版本核对一致。',
+		effectOn: '开启',
+		effectNote: '刻面效果与数值来自游戏数据（矿物词条表）；绿松石、玛瑙、翡翠、青金石虽无法打磨，数据里仍带有效果词条（是否实际生效未实测）。',
 		catNote: zhCat,
 		cols: {
 			name: '名称', en: '英文名', category: '类别', grade: '等级',
@@ -92,6 +96,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `Showing ${n} / ${total}`,
 		empty: 'No matching minerals.',
 		note: 'Compiled from a playtest build; verified against the in-game localization data.',
+		effectOn: 'On',
+		effectNote: 'Facet effects and values come from the game data (mineral modifiers table). Turquoise, Agate, Jade, and Lapis Lazuli cannot be faceted, but still carry effect entries in the data (not yet tested in-game).',
 		catNote: {
 			'贵晶': 'Precious gems, widest grade span',
 			'水晶': 'Includes broodstone-type yields',
@@ -124,6 +130,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `顯示 ${n} / ${total} 筆`,
 		empty: '沒有符合的礦物。',
 		note: '資料來自測試版本整理的完整礦物表，已與遊戲內在地化版本核對一致。',
+		effectOn: '開啟',
+		effectNote: '刻面效果與數值來自遊戲資料（礦物詞條表）；綠松石、瑪瑙、翡翠、青金石雖無法打磨，資料裡仍帶有效果詞條（是否實際生效未實測）。',
 		catNote: {
 			'贵晶': '貴重寶石系，等級跨度最大',
 			'水晶': '含豐饒晶母等產出型礦種',
@@ -156,6 +164,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `${n} / ${total} 件を表示`,
 		empty: '該当する鉱物がありません。',
 		note: 'テスト版の全鉱物表をもとに作成し、ゲーム内ローカライズと照合済み。',
+		effectOn: '有効',
+		effectNote: 'ファセット効果と数値はゲームデータ（鉱物モディファイア表）に基づいています。ターコイズ、メノウ、ヒスイ、ラピスラズリは研磨できませんが、データ上は効果の項目があります（実際に発動するかは未検証）。',
 		catNote: {
 			'贵晶': '貴重宝石系、等級の幅が最も広い',
 			'水晶': '豊饒晶母などの産出型を含む',
@@ -188,6 +198,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `${n} / ${total}개 표시`,
 		empty: '일치하는 광물이 없습니다.',
 		note: '테스트 빌드의 전체 광물표를 바탕으로 작성했으며 게임 내 현지화와 대조 완료.',
+		effectOn: '켜짐',
+		effectNote: '패싯 효과와 수치는 게임 데이터(광물 속성표)에서 가져왔습니다. 터키석, 마노, 비취, 청금석은 연마할 수 없지만 데이터에는 효과 항목이 있습니다(실제 적용 여부는 미검증).',
 		catNote: {
 			'贵晶': '귀중 보석계, 등급 폭이 가장 넓음',
 			'水晶': '풍요 결정모 등 산출형 포함',
@@ -220,6 +232,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `${n} / ${total} angezeigt`,
 		empty: 'Keine passenden Minerale.',
 		note: 'Aus einer Testversion zusammengestellt und mit der Spiel-Lokalisierung abgeglichen.',
+		effectOn: 'An',
+		effectNote: 'Schliffeffekte und -werte stammen aus den Spieldaten (Mineralmodifikatoren-Tabelle). Türkis, Achat, Jade und Lapislazuli sind nicht polierbar, tragen aber dennoch Effekteinträge in den Daten (im Spiel nicht geprüft).',
 		catNote: {
 			'贵晶': 'Edelsteine, größte Stufenspanne',
 			'水晶': 'Enthält Brutstein-Erträge',
@@ -252,6 +266,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `${n} / ${total} affichés`,
 		empty: 'Aucun minéral correspondant.',
 		note: 'Compilé à partir d’une version de test et vérifié avec la localisation du jeu.',
+		effectOn: 'Activé',
+		effectNote: 'Les effets et valeurs de taille proviennent des données du jeu (table des modificateurs de minéraux). La turquoise, l’agate, le jade et le lapis-lazuli ne sont pas polissables, mais possèdent tout de même des entrées d’effet dans les données (non testé en jeu).',
 		catNote: {
 			'贵晶': 'Gemmes précieuses, la plus large plage de niveaux',
 			'水晶': 'Inclut les rendements de type cristal-mère',
@@ -284,6 +300,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `Mostrando ${n} / ${total}`,
 		empty: 'Ningún mineral coincide.',
 		note: 'Recopilado de una versión de prueba y verificado con la localización del juego.',
+		effectOn: 'Activado',
+		effectNote: 'Los efectos y valores de facetado proceden de los datos del juego (tabla de modificadores de minerales). La turquesa, el ágata, el jade y el lapislázuli no se pueden pulir, pero aun así tienen entradas de efecto en los datos (sin probar en el juego).',
 		catNote: {
 			'贵晶': 'Gemas preciosas, el mayor rango de niveles',
 			'水晶': 'Incluye rendimientos tipo cristal madre',
@@ -316,6 +334,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `Показано ${n} / ${total}`,
 		empty: 'Подходящих минералов нет.',
 		note: 'Составлено по тестовой сборке и сверено с локализацией игры.',
+		effectOn: 'Вкл.',
+		effectNote: 'Эффекты и значения огранки взяты из данных игры (таблица модификаторов минералов). Бирюзу, агат, нефрит и лазурит нельзя огранить, но в данных у них всё же есть записи об эффектах (в игре не проверялось).',
 		catNote: {
 			'贵晶': 'Драгоценные камни, самый широкий диапазон уровней',
 			'水晶': 'Включает кристаллы-прародители',
@@ -348,6 +368,8 @@ export const mineralsUI: Record<LocaleKey, MineralsUI> = {
 		shown: (n, total) => `Mostrando ${n} / ${total}`,
 		empty: 'Nenhum mineral correspondente.',
 		note: 'Compilado a partir de uma versão de teste e conferido com a localização do jogo.',
+		effectOn: 'Ativo',
+		effectNote: 'Os efeitos e valores de lapidação vêm dos dados do jogo (tabela de modificadores de minerais). Turquesa, ágata, jade e lápis-lazúli não podem ser polidos, mas ainda têm entradas de efeito nos dados (não testado no jogo).',
 		catNote: {
 			'贵晶': 'Gemas preciosas, maior faixa de níveis',
 			'水晶': 'Inclui rendimentos de cristal-mãe',
