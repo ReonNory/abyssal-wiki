@@ -45,6 +45,7 @@ Erfasst werden Seiten hinzufügen/entfernen, strukturelle Änderungen und Datenk
 
 ### 2026-12-25
 
+- Die Händlerliste hat 14 neue Porträts in sitzender Pose. Damit haben 30 von 31 Karten ein Bild. Halte Masons Porträt gedrückt, um eine andere Ansicht zu sehen. Beim Loslassen erscheint wieder das ursprüngliche Bild.
 - Alle drei Stelen zeigen nun den Fundort der Dokumente sowie Edelstein und Schliff zur Aktivierung.
 - Ein Klick auf den Namen zeigt für 17 Werkzeuge die Effekte, Kosten und Materialien der Aufwertungen.
 - Materialien für Stelen und Werkstationen, Erzfilter und Freischaltung des Brechers ergänzt. Aufwertungen des Facettentischs sind in allen 10 Sprachen verfügbar.

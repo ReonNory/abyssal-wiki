@@ -45,6 +45,7 @@ Se registran altas y bajas de páginas, cambios estructurales y correcciones de 
 
 ### 2026-12-25
 
+- Añadimos 14 retratos de comerciantes sentados. Ya hay imágenes en 30 de las 31 fichas. Mantén pulsado el retrato de Mason para ver su aspecto alternativo y suéltalo para volver al original.
 - Las tres páginas de monolitos indican dónde conseguir los documentos y qué gema y talla se necesitan para activarlos.
 - Pulsa el nombre de una de las 17 herramientas para ver los efectos, costes y materiales de mejora.
 - Se añadieron materiales de mejora, filtros de minerales y requisitos para desbloquear la trituradora. Las mejoras de la mesa de facetado ya están en los 10 idiomas.

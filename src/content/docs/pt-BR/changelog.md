@@ -45,6 +45,7 @@ São registradas inclusões e remoções de páginas, mudanças estruturais e co
 
 ### 2026-12-25
 
+- Adicionamos 14 retratos de comerciantes sentados. Agora 30 das 31 fichas têm imagens. Pressione e segure o retrato de Mason para ver outra aparência e solte para voltar à original.
 - As páginas das três estelas mostram onde obter os documentos e quais gemas e lapidações usar para ativá-las.
 - Clique no nome de uma das 17 ferramentas para ver os efeitos, custos e materiais das melhorias.
 - Adicionamos materiais de melhoria das estelas e bancadas, filtros de minérios e requisitos para desbloquear o triturador. As melhorias da mesa de lapidação estão nos 10 idiomas.

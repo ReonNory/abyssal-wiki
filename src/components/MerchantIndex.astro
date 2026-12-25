@@ -3,6 +3,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import data from '../data/merchants.json';
 import merchantOres from '../data/merchant-ores.json';
 import merchantPages from '../data/merchant-pages.json';
+import seated from '../data/seated-portraits.json';
 import merchantPortraits from '../data/merchant-portraits.json';
 import hantMap from '../data/merchants-values.json';
 
@@ -132,6 +133,8 @@ const GROUP_LABEL: Record<string, Record<string, string>> = {
 const items = data.items as any[];
 // 卡片里的详情链接必须拼 base：模板里的 href 模板字符串不会被 Astro 自动加前缀，
 // 写死 /merchants/xxx 在 dev 正常、线上全 404（2026-12-14 实测，原本 29 个卡片链接全缺前缀）
+const portraits: Record<string, string> = seated;
+const mason = '梅森，工具商';
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 function nm(it: any) {
@@ -169,12 +172,26 @@ function detailLabel(it: any) {
 								'merchant-card',
 								{
 									'is-link': !!(merchantPages as any)[it.zh],
-									'has-portrait': !!(merchantPortraits as any)[it.zh],
+									'has-portrait': !!portraits[it.zh] || !!(merchantPortraits as any)[it.zh],
 								},
 							]}
 							id={it.anchor}
 						>
-							{(merchantPortraits as any)[it.zh] ? (
+							{portraits[it.zh] ? (
+								<>
+									<div class="seated" aria-hidden="true" style={`--desk:url("${BASE}/merchants/collector.webp")`}>
+										{(it.zh === mason ? [portraits[mason], seated.继承人] : [portraits[it.zh]]).map((slug, index) => (
+											<div class:list={['pose', { heir: index === 1 }]}>
+												{['body', 'arm'].map(part => (
+													<img loading={it.zh === mason ? 'eager' : 'lazy'} alt="" width="2000" height="3200"
+														src={`${BASE}/merchants/seated/${slug}-${part}.webp`} />
+												))}
+											</div>
+										))}
+									</div>
+									{it.zh === mason && <button class="mason-press" aria-label={nm(it)} type="button"></button>}
+								</>
+							) : (merchantPortraits as any)[it.zh] ? (
 								<img
 									class="portrait"
 									src={`${BASE}/${(merchantPortraits as any)[it.zh]}`}
@@ -214,7 +231,80 @@ function detailLabel(it: any) {
 	}
 </style>
 
+<script>
+	for (const button of document.querySelectorAll<HTMLButtonElement>('.mason-press')) {
+		button.onpointerdown = event => {
+			if (event.button !== 0 || !event.isPrimary) return;
+			button.setPointerCapture(event.pointerId);
+			button.classList.add('pressed');
+		};
+		const reset = () => button.classList.remove('pressed');
+		button.onlostpointercapture = reset;
+		button.onpointercancel = reset;
+		button.onpointerup = reset;
+		button.onblur = reset;
+		window.addEventListener('blur', reset);
+		button.oncontextmenu = event => event.preventDefault();
+		button.onkeydown = event => {
+			if (event.key === ' ' || event.key === 'Enter') {
+				event.preventDefault();
+				button.classList.add('pressed');
+			}
+		};
+		button.onkeyup = reset;
+	}
+</script>
+
 <style>
+	.seated, .mason-press {
+		position: absolute;
+		inset: 0 0 auto;
+		width: 100%;
+		aspect-ratio: 12 / 5;
+		margin: 0;
+		overflow: hidden;
+	}
+	.seated {
+		background: linear-gradient(180deg, #433528 0%, #201e18 3%, #171813 6%, #28241e 28%, #4c3b2d 29%, #211c18 32%, #514333 33%, #30261e 54%, #100f0e 55%, #221b15 65%);
+	}
+	.pose, .pose img {
+		position: absolute;
+		inset: 0;
+		margin: 0;
+		width: 100%;
+		height: 100%;
+	}
+	.pose img {
+		object-fit: cover;
+		object-position: center 31.8%;
+		transform: scale(1.18);
+		border-radius: 0;
+	}
+	/* 只显示收藏家实机截图底端的空桌面，夹在躯干和手臂之间。 */
+	.pose::after {
+		content: '';
+		position: absolute;
+		inset: 68% 0 0;
+		background: linear-gradient(#1d0d0655, transparent 50%), var(--desk) center bottom / 100% 790% no-repeat;
+		box-shadow: inset 0 1px #b98b5e55;
+	}
+	.pose img:last-child {
+		z-index: 1;
+		filter: drop-shadow(0 2px 1px #1007049c) drop-shadow(0 4px 4px #140a0580);
+	}
+	.mason-press {
+		z-index: 4;
+		border: 0;
+		background: transparent;
+		cursor: pointer;
+		touch-action: pan-y;
+		user-select: none;
+		-webkit-touch-callout: none;
+	}
+	.mason-press:focus-visible { outline: 2px solid var(--sl-color-accent); outline-offset: -3px; }
+	.heir, .merchant-card:has(.pressed) .pose:not(.heir) { visibility: hidden; }
+	.merchant-card:has(.pressed) .heir { visibility: visible; }
+
 	.lede { color: var(--sl-color-gray-2); font-size: var(--sl-text-sm); margin-block: 0 1.5rem; max-width: 48rem; }
 	.group { margin-block: 1.5rem; }
 	.group h2 { font-size: 1.05rem; margin-block: 0 0.6rem; }
@@ -292,11 +382,12 @@ function detailLabel(it: any) {
 	}
 	.merchant-card.has-portrait .portrait {
 		position: absolute;
-		inset: 0;
+		inset: 0 0 auto;
+		aspect-ratio: 12 / 5;
 		z-index: 0;
 		display: block;
 		width: 100%;
-		height: 100%;
+		height: auto;
 		object-fit: cover;
 		object-position: center;
 		margin: 0;

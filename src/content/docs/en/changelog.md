@@ -45,6 +45,7 @@ Page additions and removals, structural changes and data corrections are recorde
 
 ### 2026-12-25
 
+- Added 14 seated portraits to the merchant list. Now 30 of 31 cards have portraits. Press and hold Mason’s portrait to see an alternate appearance, then release to switch back.
 - All three stele pages now explain where to find the documents and which gem and cut activate each stele.
 - Click a tool name to see upgrade effects, costs and materials for 17 tools.
 - Added upgrade materials for steles and workstations, ore filters and the crusher unlock requirements. Faceting upgrades are now available in all 10 languages.

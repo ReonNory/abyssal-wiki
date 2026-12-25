@@ -45,6 +45,7 @@ Ajouts et suppressions de pages, changements structurels et corrections de donn�
 
 ### 2026-12-25
 
+- Ajout de 14 portraits en position assise dans la liste des marchands. Désormais, 30 fiches sur 31 sont illustrées. Maintenez le portrait de Mason enfoncé pour voir son autre apparence et relâchez pour revenir au portrait initial.
 - Les trois stèles indiquent où trouver les documents et quelle gemme et quelle taille utiliser pour les activer.
 - Cliquez sur le nom de l’un des 17 outils pour consulter les effets, coûts et matériaux des améliorations.
 - Ajout des matériaux des stèles et des ateliers, des filtres de minerai et des conditions de déblocage du concasseur. Les améliorations de la table de facettage sont disponibles dans les 10 langues.
