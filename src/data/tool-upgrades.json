@@ -1,0 +1,88 @@
+{
+ "Plier": {
+  "desc": {
+   "zh": "用于精细操作，如取出嵌于矿石的遗物，或是摘除矿石表面的赘生物。",
+   "en": "Used for fine operations, such as extracting relics embedded in ore or removing growths from the ore's surface.",
+   "zh-Hant": "用於精細操作，如取出嵌於礦石的遺物，或是摘除礦石表面的贅生物。",
+   "ja": "鉱石に埋まった遺物を取り出したり、表面の増殖物を摘み取ったりする細かな作業に使う。",
+   "ko": "광석에 박힌 유물을 꺼내거나 표면의 부착물을 떼어 내는 등 정밀 작업에 쓰입니다.",
+   "de": "Für feine Arbeiten, wie das Entfernen von in Erz eingebetteten Relikten oder von Wucherungen auf der Erzoberfläche.",
+   "fr": "Sert aux opérations de précision, comme extraire des reliques incrustées dans le minerai ou retirer des excroissances à sa surface.",
+   "es": "Se utiliza para operaciones de precisión, como extraer reliquias incrustadas en minerales o eliminar excrecencias de la superficie de los minerales.",
+   "ru": "Используется для точных операций, например, для извлечения реликвий, встроенных в руду, или удаления наростов с поверхности руды.",
+   "pt-BR": "Para operações delicadas, como extrair relíquias presas no minério ou remover excrescências da superfície."
+  },
+  "attrs": [
+   {
+    "name": {
+     "zh": "松动效率",
+     "en": "Loosening Efficiency",
+     "zh-Hant": "鬆動效率",
+     "ja": "緩める力",
+     "ko": "이완 효율",
+     "de": "Lockerungseffizienz",
+     "fr": "Efficacité de desserrage",
+     "es": "Eficiencia de aflojamiento",
+     "ru": "Эффективность расшатывания",
+     "pt-BR": "Eficiência de Afrouxamento"
+    },
+    "levels": [
+     {
+      "from": "300%",
+      "to": "500%",
+      "coin": 100,
+      "materials": []
+     },
+     {
+      "from": "500%",
+      "to": "700%",
+      "coin": 130,
+      "materials": []
+     }
+    ]
+   },
+   {
+    "name": {
+     "zh": "最大耐久",
+     "en": "Max Durability",
+     "zh-Hant": "最大耐久",
+     "ja": "最大耐久度",
+     "ko": "최대 내구도",
+     "de": "Maximale Haltbarkeit",
+     "fr": "Durabilité maximale",
+     "es": "Durabilidad máxima",
+     "ru": "Макс. прочность",
+     "pt-BR": "Durabilidade Máxima"
+    },
+    "levels": [
+     {
+      "from": "20",
+      "to": "40",
+      "coin": 80,
+      "materials": [
+       {
+        "kind": "base",
+        "amount": 200
+       }
+      ]
+     },
+     {
+      "from": "40",
+      "to": "60",
+      "coin": 100,
+      "materials": [
+       {
+        "kind": "metal",
+        "amount": 100
+       },
+       {
+        "kind": "base",
+        "amount": 300
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
