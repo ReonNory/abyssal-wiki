@@ -105,6 +105,22 @@
    }
   }
  },
+ "unlock": {
+  "title": {
+   "zh": "解锁破碎机使用",
+   "en": "Unlock Crusher Access",
+   "zh-Hant": "解鎖破碎機使用",
+   "ja": "破砕機の使用を解放",
+   "ko": "파쇄기 사용 해금",
+   "de": "Erzbrecher freischalten",
+   "fr": "Débloquer le concasseur",
+   "es": "Desbloquear la trituradora",
+   "ru": "Открывает доступ к дробилке",
+   "pt-BR": "Desbloquear Triturador"
+  },
+  "licence": "祖母绿执照",
+  "coin": 450
+ },
  "groups": [
   {
    "key": "capacity",

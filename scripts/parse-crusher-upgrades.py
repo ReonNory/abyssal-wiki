@@ -123,6 +123,9 @@ def main():
                 },
             },
         },
+        # 2026-12-25：游戏内「解锁破碎机使用」提示（用户截图）：需要 祖母绿执照 + 450 千年币。
+        # 升级资产里没有这段；放在这里以免每次重跑 parse 时丢掉。
+        "unlock": {"title": text("解锁破碎机使用"), "licence": "祖母绿执照", "coin": 450},
         "groups": groups,
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

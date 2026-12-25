@@ -4,6 +4,7 @@ import FloatingCalc from './FloatingCalc.astro';
 import type { LocaleKey } from '../i18n/storage';
 import { STELE_TABLE } from '../i18n/stele';
 import crusherData from '../data/crusher-upgrades.json';
+import hunterI18n from '../data/hunter-i18n.json';
 
 interface Props {
 	locale: LocaleKey;
@@ -15,6 +16,24 @@ const L = locale === 'zh-CN' ? 'zh' : locale;
 const pick = (obj: any) => obj?.[L] ?? obj?.zh ?? '';
 const title = pick(data.texts.title);
 const desc = pick(data.texts.desc);
+
+// 解锁方式（2026-12-25 用户游戏内截图：解锁破碎机使用 = 祖母绿执照 + 450 千年币）
+const UNLOCK_TITLE: Record<string, string> = {
+	'zh-CN': '解锁方式',
+	en: 'How to unlock',
+	'zh-Hant': '解鎖方式',
+	ja: '解放方法',
+	ko: '해금 방법',
+	de: 'Freischaltung',
+	fr: 'Déblocage',
+	es: 'Cómo desbloquear',
+	ru: 'Как открыть',
+	'pt-BR': 'Como desbloquear',
+};
+const unlock = data.unlock;
+const unlockTitle = pick(unlock.title);
+const licenceLabel =
+	locale === 'zh-CN' ? unlock.licence : ((hunterI18n as any).licenses?.[unlock.licence]?.[locale] ?? unlock.licence);
 
 const EFFECT: Record<string, string> = {
 	'zh-CN': '效果',
@@ -66,6 +85,17 @@ const viewGroups = (data.groups as any[]).map((g: any) => {
 			<h1 class="cat-title">{title}</h1>
 		</header>
 		<p class="lede">{desc}</p>
+
+		<section class="upgrade unlock-info">
+			<h2>{UNLOCK_TITLE[locale] ?? UNLOCK_TITLE['zh-CN']}</h2>
+			<p class="unlock-line">
+				<strong>{unlockTitle}</strong>
+				<span class="unlock-sep" aria-hidden="true">·</span>
+				<span class="unlock-req">{licenceLabel}</span>
+				<span aria-hidden="true">+</span>
+				<span class="num">{unlock.coin} {ui.coin}</span>
+			</p>
+		</section>
 
 		{viewGroups.map((g: any) => (
 			<section class="upgrade">
@@ -144,6 +174,28 @@ const viewGroups = (data.groups as any[]).map((g: any) => {
 		margin-block: 0 0.6rem;
 		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-sm);
+	}
+	.unlock-info {
+		margin-block: 1.1rem 0;
+	}
+	.unlock-line {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.25rem 0.6rem;
+		margin: 0;
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+	}
+	.unlock-line strong {
+		color: var(--sl-color-white);
+		font-weight: 600;
+	}
+	.unlock-line .unlock-sep {
+		color: var(--sl-color-gray-4);
+	}
+	.unlock-line .unlock-req {
+		color: var(--sl-color-white);
 	}
 	.table-wrap {
 		overflow-x: auto;
