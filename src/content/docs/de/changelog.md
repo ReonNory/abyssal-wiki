@@ -43,6 +43,10 @@ Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war,
 
 Erfasst werden Seiten hinzufügen/entfernen, strukturelle Änderungen und Datenkorrekturen. Stil- und Layout-Anpassungen nicht.
 
+### 2026-12-27
+
+- Die 156 Mineralien sind jetzt innerhalb der 11 Kategorien in derselben Reihenfolge wie im Kodex des Spiels aufgeführt.
+
 ### 2026-12-25
 
 - Die Händlerliste hat 14 neue Porträts in sitzender Pose. Damit haben 30 von 31 Karten ein Bild. Halte Masons Porträt gedrückt, um eine andere Ansicht zu sehen. Beim Loslassen erscheint wieder das ursprüngliche Bild.

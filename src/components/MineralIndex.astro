@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import codexOrder from '../data/mineral-codex-order.json';
 import minerals from '../data/minerals.json';
 import i18n from '../data/minerals-i18n.json';
 import valueMap from '../data/minerals-values.json';
@@ -87,6 +88,13 @@ for (const m of minerals) {
 	if (!grouped.has(m.category)) grouped.set(m.category, []);
 	grouped.get(m.category)!.push(m);
 }
+// 1.0.7 DT_MineralMaterial 行号。仅调整图鉴分类内部顺序，未收录的新矿物排在末尾。
+const codexRank = new Map(Object.entries(codexOrder));
+const rankOf = (id: string) => codexRank.get(id) ?? Infinity;
+for (const group of grouped.values()) {
+	group.sort((a, b) => rankOf(a.nameEn) - rankOf(b.nameEn));
+}
+
 const categories = CATEGORY_ORDER.filter(
 	(c) => grouped.has(c) && (!category || c === category),
 );

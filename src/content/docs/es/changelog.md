@@ -43,6 +43,10 @@ El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres 
 
 Se registran altas y bajas de páginas, cambios estructurales y correcciones de datos. Los ajustes de estilo y maquetación no se incluyen.
 
+### 2026-12-27
+
+- Los 156 minerales aparecen ahora en el mismo orden que en el códice del juego dentro de cada una de las 11 categorías.
+
 ### 2026-12-25
 
 - Añadimos 14 retratos de comerciantes sentados. Ya hay imágenes en 30 de las 31 fichas. Mantén pulsado el retrato de Mason para ver su aspecto alternativo y suéltalo para volver al original.

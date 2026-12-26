@@ -43,6 +43,10 @@ Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à j
 
 Ajouts et suppressions de pages, changements structurels et corrections de données sont notés. Les ajustements de style et de mise en page ne le sont pas.
 
+### 2026-12-27
+
+- Les 156 minéraux sont désormais classés dans le même ordre que dans le codex du jeu au sein de chacune des 11 catégories.
+
 ### 2026-12-25
 
 - Ajout de 14 portraits en position assise dans la liste des marchands. Désormais, 30 fiches sur 31 sont illustrées. Maintenez le portrait de Mason enfoncé pour voir son autre apparence et relâchez pour revenir au portrait initial.

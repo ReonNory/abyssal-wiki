@@ -43,6 +43,10 @@ What do you mean the game data I hadn't finished got hot-updated while I was asl
 
 Page additions and removals, structural changes and data corrections are recorded. Style and layout tweaks are not.
 
+### 2026-12-27
+
+- All 156 minerals now appear in the same order as in the in-game codex within each of the 11 categories.
+
 ### 2026-12-25
 
 - Added 14 seated portraits to the merchant list. Now 30 of 31 cards have portraits. Press and hold Mason’s portrait to see an alternate appearance, then release to switch back.

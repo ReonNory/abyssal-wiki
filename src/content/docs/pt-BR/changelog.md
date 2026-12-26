@@ -43,6 +43,10 @@ Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualiza�
 
 São registradas inclusões e remoções de páginas, mudanças estruturais e correções de dados. Ajustes de estilo e layout não entram.
 
+### 2026-12-27
+
+- Os 156 minerais agora aparecem na mesma ordem do códice do jogo em cada uma das 11 categorias.
+
 ### 2026-12-25
 
 - Adicionamos 14 retratos de comerciantes sentados. Agora 30 das 31 fichas têm imagens. Pressione e segure o retrato de Mason para ver outra aparência e solte para voltar à original.
