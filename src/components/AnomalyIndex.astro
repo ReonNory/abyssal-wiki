@@ -8,57 +8,68 @@ const { locale } = Astro.props;
 
 const UI: Record<string, {
 	title: string;
-	lede: string;
+	curatorNote: string;
+	description: string;
 	note: string;
 }> = {
 	'zh-CN': {
 		title: '矿石异象',
-		lede: '矿石表面有时会长出或附着一些不属于矿物本身的东西。它们会影响矿石的品质，或需要先用工具处理掉。',
+		curatorNote: '照相馆常客。',
+		description: '矿石表面有时会长出或附着一些不属于矿物本身的东西。它们会影响矿石的品质，或需要先用工具处理掉。',
 		note: '图鉴「矿石异象」共 7 项，依次为：眼、心脏、放电赘生物、矿石杜鹃、矿石伞菌、地下河藤壶、封印桩。',
 	},
 	en: {
 		title: 'Ore anomalies',
-		lede: 'Ore surfaces sometimes grow or attract things that are not part of the mineral itself. They affect quality, or have to be cleared with tools first.',
+		curatorNote: 'Photo studio regulars.',
+		description: 'Ore surfaces sometimes grow or attract things that are not part of the mineral itself. They affect quality, or have to be cleared with tools first.',
 		note: 'The in-game codex lists seven ore anomalies: Eye, Heart, Discharging Excrescence, Ore Azalea, Ore Agaric, Underriver Barnacle, Seal Stake.',
 	},
 	'zh-Hant': {
 		title: '礦石異象',
-		lede: '礦石表面有時會長出或附著一些不屬於礦物本身的東西。它們會影響礦石品質，或需要先用工具處理掉。',
+		curatorNote: '照相館常客。',
+		description: '礦石表面有時會長出或附著一些不屬於礦物本身的東西。它們會影響礦石品質，或需要先用工具處理掉。',
 		note: '圖鑑「礦石異象」共 7 項，依次為：眼、心臟、放電贅生物、礦石杜鵑、礦石傘菌、地下河藤壺、封印樁。',
 	},
 	ja: {
 		title: '鉱石の異象',
-		lede: '鉱石の表面には、鉱物そのものではないものが生えたり付着したりすることがあります。品質に影響するか、道具で先に処理する必要があります。',
+		curatorNote: '写真館の常連。',
+		description: '鉱石の表面には、鉱物そのものではないものが生えたり付着したりすることがあります。品質に影響するか、道具で先に処理する必要があります。',
 		note: '図鑑の「鉱石の異象」は全 7 項目で、順に 目、心臓、放電増殖物、鉱石ツツジ、鉱石キノコ、地下河フジツボ、封印の杭です。',
 	},
 	ko: {
 		title: '광석 이상',
-		lede: '광석 표면에는 광물 자체가 아닌 것들이 자라거나 붙어 있을 때가 있습니다. 품질에 영향을 주거나 도구로 먼저 처리해야 합니다.',
+		curatorNote: '사진관 단골.',
+		description: '광석 표면에는 광물 자체가 아닌 것들이 자라거나 붙어 있을 때가 있습니다. 품질에 영향을 주거나 도구로 먼저 처리해야 합니다.',
 		note: '도감의 「광석 이상」은 총 7개 항목이며, 순서는 눈, 심장, 방전 증식체, 광석 진달래, 광석 갓버섯, 지하 하천 따개비, 봉인 말뚝입니다.',
 	},
 	de: {
 		title: 'Erzanomalien',
-		lede: 'Auf Erzoberflächen wachsen oder haften manchmal Dinge, die nicht zum Mineral selbst gehören. Sie beeinflussen die Qualität oder müssen zuerst mit Werkzeug entfernt werden.',
+		curatorNote: 'Stammgäste im Fotostudio.',
+		description: 'Auf Erzoberflächen wachsen oder haften manchmal Dinge, die nicht zum Mineral selbst gehören. Sie beeinflussen die Qualität oder müssen zuerst mit Werkzeug entfernt werden.',
 		note: 'Der Kodex führt genau sieben Erzanomalien: Auge, Herz, Entladende Wucherung, Erzazalee, Erzpilz, Unterirdische Seepocke, Siegelpfahl.',
 	},
 	fr: {
 		title: 'Anomalies du minerai',
-		lede: 'La surface du minerai porte parfois des choses qui ne font pas partie du minéral. Elles affectent la qualité ou doivent d’abord être retirées avec un outil.',
+		curatorNote: 'Les habituées du studio photo.',
+		description: 'La surface du minerai porte parfois des choses qui ne font pas partie du minéral. Elles affectent la qualité ou doivent d’abord être retirées avec un outil.',
 		note: 'Le codex recense exactement sept anomalies du minerai : Œil, Cœur, Excroissance électrique, Azalée du minerai, Agaric minéral, Balane de rivière souterraine, Pieu de scellement.',
 	},
 	es: {
 		title: 'Anomalías del mineral',
-		lede: 'La superficie del mineral a veces cría o atrae cosas que no forman parte del mineral. Afectan a la calidad o hay que retirarlas antes con una herramienta.',
+		curatorNote: 'Clientas habituales del estudio fotográfico.',
+		description: 'La superficie del mineral a veces cría o atrae cosas que no forman parte del mineral. Afectan a la calidad o hay que retirarlas antes con una herramienta.',
 		note: 'El códice recoge exactamente siete anomalías del mineral: Ojo, Corazón, Excrecencia electroactiva, Azalea mineral, Hongo de mena, Percebe de río subterráneo, Estaca de sellado.',
 	},
 	ru: {
 		title: 'Аномалии руды',
-		lede: 'На поверхности руды иногда растёт или держится то, что не относится к самому минералу. Это влияет на качество или требует предварительной обработки инструментом.',
+		curatorNote: 'Завсегдатаи фотоателье.',
+		description: 'На поверхности руды иногда растёт или держится то, что не относится к самому минералу. Это влияет на качество или требует предварительной обработки инструментом.',
 		note: 'В кодексе ровно семь аномалий руды: Глаз, Сердце, Разрядный нарост, Рудная азалия, Рудный шляпочный гриб, Усоногий рак подземной реки, Запечатывающий штырь.',
 	},
 	'pt-BR': {
 		title: 'Anomalias do minério',
-		lede: 'A superfície do minério às vezes cria ou atrai coisas que não fazem parte do mineral. Elas afetam a qualidade ou precisam ser removidas antes com uma ferramenta.',
+		curatorNote: 'Clientes assíduas do estúdio fotográfico.',
+		description: 'A superfície do minério às vezes cria ou atrai coisas que não fazem parte do mineral. Elas afetam a qualidade ou precisam ser removidas antes com uma ferramenta.',
 		note: 'O códice lista exatamente sete anomalias do minério: Olho, Coração, Excrescência Elétrica, Azaleia do Minério, Agárico do Minério, Craca do Rio Subterrâneo, Estaca de Selamento.',
 	},
 };
@@ -106,10 +117,10 @@ const items = data.items as any[];
 const rows = [...items].sort((a, b) => Number(a.codex) - Number(b.codex));
 ---
 
-<StarlightPage frontmatter={{ title: ui.title, description: ui.lede }}>
+<StarlightPage frontmatter={{ title: ui.title, description: ui.description }}>
 	<div class="anomaly-page">
 		<CategoryHeader title={ui.title} icon="oddities" />
-		<p class="lede">{ui.lede}</p>
+		<p class="lede">{ui.curatorNote}</p>
 
 		<div class="anomaly-table-wrap">
 			<table class="anomaly-table">

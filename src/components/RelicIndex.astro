@@ -155,10 +155,10 @@ function effectLabel(r: any): string {
 }
 ---
 
-<StarlightPage frontmatter={{ title: ui.title, description: ui.lede(relics.length) }}>
+<StarlightPage frontmatter={{ title: ui.title, description: ui.description(relics.length) }}>
 	<div class="relic-page">
 		<CategoryHeader title={ui.title} icon="relic" />
-		<p class="lede">{ui.lede(relics.length)}</p>
+		<p class="lede">{ui.curatorNote}</p>
 
 		<section class="relic-section">
 			<table class="relic-table">
