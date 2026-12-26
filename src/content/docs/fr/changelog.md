@@ -45,6 +45,8 @@ Ajouts et suppressions de pages, changements structurels et corrections de donn�
 
 ### 2026-12-27
 
+- Cochez les minéraux et les reliques trouvés ou affichez uniquement les éléments manquants. Pour les minéraux, suivez votre progression par catégorie et au total. Les 10 langues partagent la même sauvegarde dans ce navigateur. Effacer les données du site la supprime.
+
 - Les 156 minéraux sont désormais classés dans le même ordre que dans le codex du jeu au sein de chacune des 11 catégories.
 
 ### 2026-12-25

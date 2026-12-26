@@ -1,4 +1,5 @@
 ---
+import CollectionProgress from './CollectionProgress.astro';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import CategoryHeader from './CategoryHeader.astro';
 import relics from '../data/relics-deep.json';
@@ -160,6 +161,8 @@ function effectLabel(r: any): string {
 		<CategoryHeader title={ui.title} icon="relic" />
 		<p class="lede">{ui.curatorNote}</p>
 
+		<CollectionProgress locale={locale} kind="relics" ids={rows.map(r => r.en)} />
+
 		<section class="relic-section">
 			<table class="relic-table">
 				<thead>
@@ -175,7 +178,7 @@ function effectLabel(r: any): string {
 						const src = sourceOf(r.name);
 						return (
 						<tr>
-							<td class="name-cell">{relicName(r.name)}</td>
+							<td class="name-cell"><span data-collect={r.en}>{relicName(r.name)}</span></td>
 							<td class="effect-cell">
 								{effectLabel(r)}
 							</td>

@@ -45,6 +45,8 @@ Erfasst werden Seiten hinzufügen/entfernen, strukturelle Änderungen und Datenk
 
 ### 2026-12-27
 
+- Im Mineralien- und Reliktkodex könnt ihr Funde abhaken und nur fehlende Einträge anzeigen. Bei Mineralien seht ihr den Fortschritt je Kategorie und insgesamt. Alle 10 Sprachen teilen sich den Fortschritt in diesem Browser. Beim Löschen der Websitedaten geht er verloren.
+
 - Die 156 Mineralien sind jetzt innerhalb der 11 Kategorien in derselben Reihenfolge wie im Kodex des Spiels aufgeführt.
 
 ### 2026-12-25

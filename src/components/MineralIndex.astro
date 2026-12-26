@@ -1,4 +1,5 @@
 ---
+import CollectionProgress from './CollectionProgress.astro';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import codexOrder from '../data/mineral-codex-order.json';
 import minerals from '../data/minerals.json';
@@ -192,6 +193,8 @@ const hasFacetEffects = effectOptions.length > 0;
 		<p class="lede">{ui.lead}</p>
 	)}
 
+	<CollectionProgress locale={locale} kind="minerals" ids={minerals.map(m => m.nameEn)} category={category ? localCategory(category) : undefined} />
+
 	<div class="mineral-toolbar">
 		{!category && (
 			<select id="mineral-category" aria-label={ui.allCategories}>
@@ -267,7 +270,7 @@ const hasFacetEffects = effectOptions.length > 0;
 							data-effect={facetEffectsOf(m.effect).join('|')}
 						>
 							<td class="sticky-col name-cell">
-								<span class="name-main">{localName(m.name)}</span>
+								<span class="name-main" data-collect={m.nameEn}>{localName(m.name)}</span>
 								{localDesc(m.nameEn) ? (
 									<span class="mineral-desc">{localDesc(m.nameEn)}</span>
 								) : null}
@@ -598,10 +601,12 @@ const hasFacetEffects = effectOptions.length > 0;
 		const minGrade = Number(gradeSelect?.value ?? 0);
 		const color = colorSelect?.value ?? '';
 		const effect = effectSelect?.value ?? '';
+		const missing = document.querySelector<HTMLInputElement>('collection-progress [data-missing]')?.checked;
 		let visible = 0;
 		for (const row of rows) {
 			const grade = Number(row.dataset.grade ?? 0);
 			const match =
+				(!missing || !row.querySelector('[data-collect] input:checked')) &&
 				(!cat || row.dataset.category === cat) &&
 				(!minGrade || grade >= minGrade) &&
 				(!color || (row.dataset.color ?? '').includes(color)) &&
@@ -616,6 +621,7 @@ const hasFacetEffects = effectOptions.length > 0;
 		if (countEl) countEl.textContent = `${visible} / ${rows.length}`;
 		if (emptyEl) emptyEl.hidden = visible !== 0;
 	}
+	document.addEventListener('collection-change', apply);
 	gradeSelect?.addEventListener('change', apply);
 	colorSelect?.addEventListener('change', apply);
 	effectSelect?.addEventListener('change', apply);

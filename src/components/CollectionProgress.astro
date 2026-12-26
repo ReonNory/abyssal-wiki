@@ -1,0 +1,127 @@
+---
+const labels = {
+ 'zh-CN': ['已收集', '只看未收集', '仅保存在此浏览器', '无法保存，刷新后将丢失'],
+ 'zh-Hant': ['已收集', '只看未收集', '僅儲存在此瀏覽器', '無法儲存，重新整理後將遺失'],
+ en: ['Collected', 'Show missing only', 'Saved in this browser only', 'Cannot save. Changes will be lost on reload.'],
+ ja: ['収集済み', '未収集のみ', 'このブラウザにのみ保存', '保存できません。再読み込みで変更が失われます。'],
+ ko: ['수집 완료', '미수집만 보기', '이 브라우저에만 저장', '저장할 수 없습니다. 새로고침하면 변경 사항이 사라집니다.'],
+ de: ['Gesammelt', 'Nur fehlende anzeigen', 'Nur in diesem Browser gespeichert', 'Speichern fehlgeschlagen. Änderungen gehen beim Neuladen verloren.'],
+ fr: ['Collection', 'Voir les manquants', 'Enregistré dans ce navigateur uniquement', 'Sauvegarde impossible. Les modifications seront perdues au rechargement.'],
+ es: ['Colección', 'Solo pendientes', 'Guardado solo en este navegador', 'No se pudo guardar. Los cambios se perderán al recargar.'],
+ ru: ['Собрано', 'Только недостающие', 'Сохранено только в этом браузере', 'Сохранить не удалось. При обновлении изменения пропадут.'],
+ 'pt-BR': ['Coleção', 'Mostrar só os que faltam', 'Salvo apenas neste navegador', 'Não foi possível salvar. As alterações serão perdidas ao recarregar.'],
+};
+interface Props {
+ locale: keyof typeof labels;
+ kind: 'minerals' | 'relics';
+ ids: string[];
+ category?: string;
+}
+const { locale, kind, ids, category } = Astro.props;
+const [collected, missing, saved, error] = labels[locale];
+---
+<collection-progress hidden data-kind={kind} data-ids={JSON.stringify(ids)} data-label={collected}>
+ <div class="scores" aria-live="polite">
+  {category && <span>{category} <b data-subtotal></b></span>}
+  <span>{collected} <b data-total></b></span>
+ </div>
+ <progress max={ids.length} value="0" aria-label={collected}></progress>
+ <label><input type="checkbox" data-missing autocomplete="off" />{missing}</label>
+ <small data-saved>{saved}</small>
+ <small hidden role="alert" data-error>{error}</small>
+</collection-progress>
+<script>
+ if (!customElements.get('collection-progress')) {
+  customElements.define('collection-progress', class extends HTMLElement {
+   private controller?: AbortController;
+   disconnectedCallback() { this.controller?.abort(); }
+   connectedCallback() {
+    this.controller = new AbortController();
+    const { signal } = this.controller;
+    const ids: string[] = JSON.parse(this.dataset.ids!);
+    const prefix = 'bookshelf:collection:v1:' + this.dataset.kind + ':';
+    const missing = this.querySelector<HTMLInputElement>('[data-missing]')!;
+    const bar = this.querySelector('progress')!;
+    const total = this.querySelector<HTMLElement>('[data-total]')!;
+    const subtotal = this.querySelector<HTMLElement>('[data-subtotal]');
+    const owned = new Set<string>();
+    const warn = () => {
+     this.querySelector<HTMLElement>('[data-saved]')!.hidden = true;
+     this.querySelector<HTMLElement>('[data-error]')!.hidden = false;
+    };
+    const items = Array.from(document.querySelectorAll<HTMLElement>('[data-collect]'), name => {
+     const box = name.querySelector('input') ?? document.createElement('input');
+     box.type = 'checkbox';
+     box.autocomplete = 'off';
+     box.setAttribute('aria-label', this.dataset.label + ' · ' + name.textContent);
+     name.prepend(box);
+     return { id: name.dataset.collect!, box, row: name.closest('tr')! };
+    });
+    const render = () => {
+     let count = 0;
+     for (const { id, box, row } of items) {
+      box.checked = owned.has(id);
+      if (box.checked) count++;
+      if (this.dataset.kind === 'relics') row.hidden = missing.checked && box.checked;
+     }
+     if (subtotal) subtotal.textContent = count + ' / ' + items.length;
+     total.textContent = owned.size + ' / ' + ids.length;
+     bar.value = owned.size;
+     this.dispatchEvent(new Event('collection-change', { bubbles: true }));
+    };
+    const load = () => {
+     try {
+      const found = ids.filter(id => localStorage.getItem(prefix + id) === '1');
+      owned.clear();
+      found.forEach(id => owned.add(id));
+     } catch { warn(); }
+     render();
+    };
+    for (const { box, id } of items) {
+     box.addEventListener('change', () => {
+      if (box.checked) owned.add(id);
+      else owned.delete(id);
+      try {
+       if (box.checked) localStorage.setItem(prefix + id, '1');
+       else localStorage.removeItem(prefix + id);
+      } catch { warn(); }
+      render();
+     }, { signal });
+    }
+    missing.addEventListener('change', render, { signal });
+    window.addEventListener('storage', e => {
+     if (!e.key || e.key.startsWith(prefix)) load();
+    }, { signal });
+    window.addEventListener('pageshow', e => { if (e.persisted) load(); }, { signal });
+    load();
+    this.hidden = false;
+   }
+  });
+ }
+</script>
+<style>
+ collection-progress:not([hidden]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin: 1rem 0;
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-2);
+ }
+ collection-progress > *, .scores span, label input { margin: 0; }
+ .scores, label { display: flex; gap: .8rem; flex-wrap: wrap; align-items: center; }
+ b { color: var(--sl-color-white); font-variant-numeric: tabular-nums; white-space: nowrap; }
+ progress { flex: 1 1 7rem; max-width: 16rem; height: .55rem; accent-color: var(--sl-color-text-accent); }
+ label { gap: .4rem; cursor: pointer; }
+ small { color: var(--sl-color-gray-3); }
+ [data-error] { color: var(--sl-color-text-accent); }
+ label input, :global([data-collect] > input) {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--sl-color-text-accent);
+  cursor: pointer;
+  vertical-align: middle;
+ }
+ :global([data-collect] > input) { margin: 0 .45rem 0 0; }
+</style>

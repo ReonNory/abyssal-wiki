@@ -45,6 +45,8 @@ Se registran altas y bajas de páginas, cambios estructurales y correcciones de 
 
 ### 2026-12-27
 
+- Marca los minerales y las reliquias que ya tienes o muestra solo los que te faltan. Puedes ver el progreso de los minerales por categoría y en total. Los 10 idiomas comparten el progreso en este navegador. Si borras los datos del sitio, se perderá.
+
 - Los 156 minerales aparecen ahora en el mismo orden que en el códice del juego dentro de cada una de las 11 categorías.
 
 ### 2026-12-25

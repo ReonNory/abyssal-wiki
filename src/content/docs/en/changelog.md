@@ -45,6 +45,8 @@ Page additions and removals, structural changes and data corrections are recorde
 
 ### 2026-12-27
 
+- Track your mineral and relic collections. Tick the box beside a name or filter the list to see what you’re missing. Mineral pages show both category and overall progress. All 10 languages share your progress in this browser. Clearing site data resets it.
+
 - All 156 minerals now appear in the same order as in the in-game codex within each of the 11 categories.
 
 ### 2026-12-25

@@ -45,6 +45,8 @@ São registradas inclusões e remoções de páginas, mudanças estruturais e co
 
 ### 2026-12-27
 
+- Marque os minerais e as relíquias que já encontrou ou veja só o que falta. Acompanhe o progresso dos minerais por categoria e no total. Os 10 idiomas compartilham o progresso neste navegador. Limpar os dados do site apaga o registro.
+
 - Os 156 minerais agora aparecem na mesma ordem do códice do jogo em cada uma das 11 categorias.
 
 ### 2026-12-25
