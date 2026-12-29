@@ -227,15 +227,15 @@
   "ore": false,
   "descZh": "一位转而从事香水工艺的医师。",
   "descs": {
-   "en": "Supply a Lenten Stone and set it as the main stone in a necklace for the Master Perfumer.",
-   "zh-Hant": "自備一顆齋戒石作為主石，替香水大師訂製一條項鍊。",
-   "ja": "斎戒の石を自分で用意し、それを主石にして調香の名匠のためにネックレスを仕立てる。",
-   "ko": "금식석을 직접 구해 중심석으로 쓰고, 조향의 대가를 위한 목걸이를 제작한다.",
-   "de": "Besorge einen Fastenstein und fasse ihn als Hauptstein in eine Halskette für den Meisterparfümeur.",
-   "fr": "Fournissez une pierre de jeûne et sertissez-la comme pierre principale d’un collier pour le maître parfumeur.",
-   "es": "Consigue una piedra del ayuno y engástala como piedra principal en un collar para el maestro perfumista.",
-   "ru": "Раздобудьте Постный камень и вставьте его в центр ожерелья для мастера-парфюмера.",
-   "pt-BR": "Consiga uma Pedra do Jejum e use-a como pedra principal de um colar sob medida para o Mestre Perfumista."
+   "en": "A physician who turned to perfumery.",
+   "zh-Hant": "一位轉而從事香水工藝的醫師。",
+   "ja": "医師から調香師に転じた人物。",
+   "ko": "향수 제조로 전향한 의사.",
+   "de": "Ein Arzt, der sich der Parfümherstellung zugewandt hat.",
+   "fr": "Un médecin reconverti dans la parfumerie.",
+   "es": "Médico reconvertido en perfumista.",
+   "ru": "Врач, сменивший медицину на парфюмерное дело.",
+   "pt-BR": "Um médico que passou a se dedicar à perfumaria."
   }
  },
  "矿石收购商": {

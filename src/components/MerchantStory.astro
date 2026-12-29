@@ -12,7 +12,10 @@ const source = localization as Record<string, Record<string, string>>;
 function translate(key: string) {
   const value = source[key]?.[lang];
   if (!value) throw new Error(`Missing story text for ${lang}: ${key}`);
-  return value.replaceAll('{reputationlevel3}', source['StringTable_ReputationLicense/Gold'][lang]);
+  return value
+    .replaceAll('{reputationlevel3}', source['StringTable_ReputationLicense/Gold'][lang])
+    .replaceAll('{gold.facetmethod}', source['/F3A86596E2CA7F1D5DA58917FAD5EF14'][lang])
+    .replaceAll('{gold.mineral}', source['/CC5D1C8E3D47451AA01531BB23134C97'][lang]);
 }
 ---
 {scenes && (
