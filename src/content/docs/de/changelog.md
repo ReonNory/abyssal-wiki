@@ -43,6 +43,11 @@ Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war,
 
 Erfasst werden Seiten hinzufügen/entfernen, strukturelle Änderungen und Datenkorrekturen. Stil- und Layout-Anpassungen nicht.
 
+### 2026-12-29
+
+- Neue eigenständige Seite »Fathomholm-Chronik« in allen 10 Sprachen: eine interaktive Zeitleiste mit beim Scrollen mitlaufender Datumsanzeige sowie Umschaltung zwischen Volltext und Übersicht. Band I (*Der Laden öffnet wieder*) umfasst die Tage 1–6 (vorläufig), Tage 7–9 (im Spiel bestätigt) sowie undatierte Begegnungen und Aufgaben.
+- Ein hölzerner Tischkalender im Bücherregal der Startseite führt direkt zur Chronik; auf Mobilgeräten wird das Regal nun zweistöckig dargestellt.
+
 ### 2026-12-27
 
 - Im Mineralien- und Reliktkodex könnt ihr Funde abhaken und nur fehlende Einträge anzeigen. Bei Mineralien seht ihr den Fortschritt je Kategorie und insgesamt. Alle 10 Sprachen teilen sich den Fortschritt in diesem Browser. Beim Löschen der Websitedaten geht er verloren.

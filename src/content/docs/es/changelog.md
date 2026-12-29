@@ -43,6 +43,11 @@ El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres 
 
 Se registran altas y bajas de páginas, cambios estructurales y correcciones de datos. Los ajustes de estilo y maquetación no se incluyen.
 
+### 2026-12-29
+
+- Se añadió la página independiente «Crónica de Fathomholm» en los 10 idiomas: una línea temporal con indicador de fecha sincronizado con el desplazamiento y cambio entre «Texto completo / Resumen». El Volumen I (*La tienda vuelve a abrir*) recoge los días 1 a 6 (provisionales), los días 7 a 9 (verificados en el juego) y los encuentros y tareas sin fecha.
+- Se añadió un calendario de escritorio de madera en la estantería de inicio como acceso directo a la Crónica, y la versión móvil ahora muestra una estantería de dos niveles.
+
 ### 2026-12-27
 
 - Marca los minerales y las reliquias que ya tienes o muestra solo los que te faltan. Puedes ver el progreso de los minerales por categoría y en total. Los 10 idiomas comparten el progreso en este navegador. Si borras los datos del sitio, se perderá.

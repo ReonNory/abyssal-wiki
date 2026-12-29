@@ -2,6 +2,7 @@
 // 「剧情与文本」页（2026-12-16）：先收录游戏内 15 本书的标题 / 简介 / 正文（10 语言）。
 // 数据由 scripts/build-story-books.py 从 books.json + localization.json 生成（story-books.json）。
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import chronicleCopy from '../i18n/chronicle.json';
 import story from '../data/story-books.json';
 
 interface Props {
@@ -78,6 +79,10 @@ const UI: Record<string, { intro: string; toc: string; books: string }> = {
 const lk = locale === 'zh-CN' ? 'zh' : locale;
 const ui = UI[locale] ?? UI['zh-CN'];
 const title = TITLES[locale] ?? TITLES['zh-CN'];
+const cUi = chronicleCopy[locale as keyof typeof chronicleCopy] ?? chronicleCopy.en;
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const LP = locale === 'zh-CN' ? '' : `/${locale}`;
+const chronicleHref = `${BASE}${LP}/chronicle/`;
 
 function pick(obj: Record<string, string> | undefined): string {
 	if (!obj) return '';
@@ -93,7 +98,16 @@ const books = (story as any).books as any[];
 
 <StarlightPage frontmatter={{ title, description: ui.intro }}>
 	<div class="story-page">
-		<p class="lede">{ui.intro}</p>
+		<div class="story-top-row">
+			<p class="lede">{ui.intro}</p>
+			<a class="chronicle-pill" href={chronicleHref}>
+				<span class="chronicle-pill-icon" aria-hidden="true"></span>
+				<span>{cUi.toChronicle}</span>
+				<svg class="pill-arrow" viewBox="0 0 16 16" aria-hidden="true">
+					<path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+				</svg>
+			</a>
+		</div>
 
 		<nav class="story-toc" aria-label={ui.toc}>
 			<h2>{ui.toc}</h2>
@@ -127,12 +141,53 @@ const books = (story as any).books as any[];
 	.story-page {
 		margin-top: 0.5rem;
 	}
+	.story-top-row {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 0.75rem 1.25rem;
+		max-width: 46rem;
+		margin-block: 0 1.5rem;
+	}
+	.story-top-row > * {
+		margin-top: 0;
+	}
 	.lede {
 		color: var(--sl-color-gray-2);
 		font-size: var(--sl-text-sm);
 		line-height: 1.75;
-		max-width: 54rem;
-		margin-block: 0 1.5rem;
+		max-width: 34rem;
+		margin: 0;
+	}
+	.chronicle-pill {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.42rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-text-accent);
+		text-decoration: none;
+		padding: 0.4rem 0.78rem;
+		border: 1px solid rgba(249, 227, 206, 0.28);
+		border-radius: 6px;
+		background: rgba(249, 227, 206, 0.05);
+		white-space: nowrap;
+		transition: background-color 0.18s ease, border-color 0.18s ease;
+	}
+	.chronicle-pill:hover {
+		background: rgba(249, 227, 206, 0.12);
+		border-color: rgba(249, 227, 206, 0.55);
+	}
+	.chronicle-pill-icon {
+		width: 14px;
+		height: 14px;
+		background-color: currentColor;
+		-webkit-mask: var(--mask-calendar);
+		mask: var(--mask-calendar);
+	}
+	.pill-arrow {
+		width: 14px;
+		height: 14px;
 	}
 	.story-toc {
 		border: 1px solid var(--sl-color-gray-6);

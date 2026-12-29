@@ -72,6 +72,8 @@ UI_LABELS = {
              'fr': 'Outils', 'es': 'Herramientas', 'ru': 'Инструменты', 'pt-BR': 'Ferramentas'},
     '剧情与文本': {'en': 'Story & Texts', 'ja': 'ストーリーとテキスト', 'ko': '스토리와 텍스트', 'de': 'Geschichte & Texte',
                    'fr': 'Histoire et textes', 'es': 'Historia y textos', 'ru': 'Сюжет и тексты', 'pt-BR': 'História e Textos'},
+    '法顿霍姆记事': {'en': 'Fathomholm Chronicle', 'ja': 'ファゾムホルム年代記', 'ko': '패덤홀름 연대기', 'de': 'Fathomholm-Chronik',
+                     'fr': 'Chronique de Fathomholm', 'es': 'Crónica de Fathomholm', 'ru': 'Хроника Фатомхольма', 'pt-BR': 'Crônica de Fathomholm'},
     '常见问题': {'en': 'FAQ', 'ja': 'よくある質問', 'ko': '자주 묻는 질문', 'de': 'Häufige Fragen',
                  'fr': 'Questions fréquentes', 'es': 'Preguntas frecuentes', 'ru': 'Частые вопросы', 'pt-BR': 'Perguntas frequentes'},
 }

@@ -103,6 +103,7 @@ const SIDEBAR_ICONS = [
 	{ href: '/lapidary/other', icon: 'microscope' },
 	{ href: '/anomalies', icon: 'oddities' },
 	{ href: '/relics', icon: 'relic' },
+	{ href: '/chronicle', icon: 'calendar' },
 	// 石碑三座与「刻面加工」的图标不放侧边栏了（2026-12-14 用户反馈）：
 	// 那几张是细线稿，缩到 13px 后糊成一片，看不清。页面标题上那枚大的保留。
 ];
@@ -133,6 +134,7 @@ const ICON_VARS_CSS = `:root{--mask-sprite:url("${SPRITE_URL}");` +
 	// 完整 mask 简写（含雪碧图位置），各组件直接 `mask: var(--mask-xxx)` 用
 	`--mask-license:${spriteMask('license')};` +
 	`--mask-abacus:${spriteMask('abacus')};` +
+	`--mask-calendar:${spriteMask('calendar')};` +
 	`--icon-codex:url("${SITE_BASE || ''}/icons/codex.png");}`;
 
 // 首页书架的背景图。CSS 里手写 url('/xxx') 不会自动带 base 前缀（线上会 404），
@@ -422,6 +424,7 @@ export default defineConfig({
 						{ label: '饰品制作台', link: '/faceting/jewelry' },
 					],
 				},
+				{ label: '法顿霍姆记事', link: '/chronicle' },
 				{ label: '剧情与文本', link: '/story' },
 				{ label: '成就', translations: { en: 'Achievements' }, link: '/achievements' },
 				{ slug: 'changelog' },

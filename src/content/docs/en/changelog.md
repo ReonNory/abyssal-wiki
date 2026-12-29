@@ -43,6 +43,11 @@ What do you mean the game data I hadn't finished got hot-updated while I was asl
 
 Page additions and removals, structural changes and data corrections are recorded. Style and layout tweaks are not.
 
+### 2026-12-29
+
+- Added the standalone "Fathomholm Chronicle" page in all 10 languages: an interactive chronicle timeline with a scroll-synced calendar dial and full-text / outline view toggle. Volume I (*The Shop Reopens*) includes Days 1–6 (tentative), Days 7–9 (verified in-game), and undated opening encounters and tasks.
+- Added a wooden desk calendar on the homepage bookshelf linking directly to the Chronicle, and arranged the mobile homepage into a two-tier bookshelf.
+
 ### 2026-12-27
 
 - Track your mineral and relic collections. Tick the box beside a name or filter the list to see what you’re missing. Mineral pages show both category and overall progress. All 10 languages share your progress in this browser. Clearing site data resets it.

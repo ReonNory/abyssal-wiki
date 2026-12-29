@@ -43,6 +43,11 @@ Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualiza�
 
 São registradas inclusões e remoções de páginas, mudanças estruturais e correções de dados. Ajustes de estilo e layout não entram.
 
+### 2026-12-29
+
+- Nova página independente «Crônica de Fathomholm» nos 10 idiomas: linha do tempo interativa com marcador de data sincronizado à rolagem e alternância entre «Texto completo / Resumo». O Volume I (*A loja reabre*) reúne os dias 1–6 (provisórios), os dias 7–9 (confirmados no jogo) e os encontros e tarefas iniciais sem data.
+- Adicionado um calendário de mesa de madeira na estante da página inicial levando diretamente à Crônica, com estante em dois níveis no celular.
+
 ### 2026-12-27
 
 - Marque os minerais e as relíquias que já encontrou ou veja só o que falta. Acompanhe o progresso dos minerais por categoria e no total. Os 10 idiomas compartilham o progresso neste navegador. Limpar os dados do site apaga o registro.

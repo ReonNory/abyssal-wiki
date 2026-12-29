@@ -1,0 +1,1590 @@
+---
+// 「法顿霍姆记事」独立编年史页（2026-12-29）
+// A 方案：默认展开的流动编年史长卷 + 左侧吸顶纪年标尺与随滚动推进的活字日历牌 + 大纲/全文一键切换。
+// 所有剧情正文均按本地化键取自 src/data/localization.json，与 1.0.7 游戏原文一致。
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import loc from '../data/localization.json';
+import { labels } from '../data/story-opening';
+import { VOLUMES, type ChronicleBlock, type ChronicleEntry, type EntryPrecision, type PassageKind } from '../data/chronicle';
+import copy from '../i18n/chronicle.json';
+
+interface Props {
+	locale: string;
+}
+
+const { locale } = Astro.props;
+const ui = copy[locale as keyof typeof copy] ?? copy.en;
+const lang = locale === 'zh-CN' ? 'zh' : locale;
+const texts = loc as Record<string, Record<string, string>>;
+
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+const LP = locale === 'zh-CN' ? '' : `/${locale}`;
+const storyHref = `${BASE}${LP}/story/`;
+
+function text(key: string): string {
+	const raw = texts[key]?.[lang] ?? texts[key]?.zh ?? '';
+	return raw
+		.replace(/<highlight>|<\/>/gi, '')
+		.replaceAll('{Input_ToolAdjust1}', '〔' + ui.lower + '〕')
+		.replaceAll('{Input_ToolAdjust2}', '〔' + ui.raise + '〕');
+}
+
+function label(name: keyof typeof labels): string {
+	return text(labels[name]);
+}
+
+function dayLabel(entry: ChronicleEntry): string {
+	if (typeof entry.dayNum === 'number') {
+		return ui.day.replace('#', String(entry.dayNum));
+	}
+	return ui.undated;
+}
+
+function entryTitle(entry: ChronicleEntry): string {
+	if (entry.titleKey) return text(entry.titleKey);
+	if (entry.titleUi) return (ui as Record<string, string>)[entry.titleUi] ?? '';
+	return '';
+}
+
+function blockTitle(block: ChronicleBlock): string {
+	if (block.titleLiteral) return block.titleLiteral;
+	if (block.titleKey) return text(block.titleKey);
+	if (block.titleLabel) return label(block.titleLabel);
+	if (block.titleUi) return (ui as Record<string, string>)[block.titleUi] ?? '';
+	return '';
+}
+
+function precisionLabel(p: EntryPrecision): string {
+	if (p === 'confirmed') return ui.confirmed;
+	if (p === 'tentative') return ui.tentative;
+	if (p === 'phase') return ui.phase;
+	return ui.undated;
+}
+
+function mediaLabel(kind: PassageKind): string {
+	const map: Record<PassageKind, string> = {
+		letter: ui.mediaLetter,
+		note: ui.mediaNote,
+		broadcast: ui.mediaBroadcast,
+		signal: ui.mediaSignal,
+		scene: ui.mediaScene,
+		dialogue: ui.mediaDialogue,
+		task: ui.mediaTask,
+	};
+	return map[kind];
+}
+
+// 展平所有刻度项（供左侧纪年标尺与移动端跳转菜单复用）
+const allEntries = VOLUMES.flatMap((v) => [...v.entries, ...v.appendix]);
+const initialEntry = allEntries[0];
+---
+
+<StarlightPage frontmatter={{ title: ui.title, description: `${ui.title} · 1900 · ${ui.subtitle}` }}>
+	<div class="chronicle-page" data-mode="full">
+		<header class="chronicle-hero">
+			<div class="hero-top">
+				<span class="hero-emblem" aria-hidden="true"></span>
+				<p class="hero-subtitle">{ui.subtitle}</p>
+			</div>
+			<div class="hero-meta">
+				<p class="hero-warning">{ui.warning}</p>
+				<div class="hero-actions">
+					<div class="mode-switch" role="group" aria-label={ui.viewFull}>
+						<button type="button" class="mode-btn is-active" data-set-mode="full" aria-pressed="true">
+							{ui.viewFull}
+						</button>
+						<button type="button" class="mode-btn" data-set-mode="outline" aria-pressed="false">
+							{ui.viewOutline}
+						</button>
+					</div>
+					<a class="books-link" href={storyHref}>
+						<span>{ui.toBooks}</span>
+						<svg class="inline-arrow" viewBox="0 0 16 16" aria-hidden="true">
+							<path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+						</svg>
+					</a>
+				</div>
+			</div>
+		</header>
+
+		{/* 移动端 / 窄屏吸顶纪年进度条 */}
+		<div class="mobile-bar" id="chronicle-mobile-bar">
+			<button type="button" class="mobile-bar-now" id="mobile-jump-toggle" aria-expanded="false" aria-controls="mobile-jump-menu">
+				<span class="mobile-bar-date" data-dial-date>{initialEntry.year} · {dayLabel(initialEntry)}</span>
+				<span class="mobile-bar-title" data-dial-title>{entryTitle(initialEntry)}</span>
+				<svg class="mobile-chevron" viewBox="0 0 16 16" aria-hidden="true">
+					<path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+				</svg>
+			</button>
+			<button type="button" class="mobile-mode-btn" id="mobile-mode-toggle" data-label-full={ui.viewFull} data-label-outline={ui.viewOutline}>
+				{ui.viewOutline}
+			</button>
+			<div class="mobile-progress" aria-hidden="true">
+				<span class="mobile-progress-fill" data-progress-x></span>
+			</div>
+			<nav class="mobile-jump-menu" id="mobile-jump-menu" hidden aria-label={ui.railLabel}>
+				{allEntries.map((entry) => (
+					<a
+						href={`#${entry.id}`}
+						class:list={['mobile-jump-item', `is-${entry.precision}`, entry.stamp === 'vermilion' && 'is-vermilion']}
+						data-rail-link={entry.id}
+					>
+						<span class="m-tick">{entry.tick}</span>
+						<span class="m-day">{dayLabel(entry)}</span>
+						<span class="m-title">{entryTitle(entry)}</span>
+					</a>
+				))}
+			</nav>
+		</div>
+
+		<div class="chronicle-layout">
+			{/* 桌面端左侧吸顶纪年标尺 */}
+			<aside class="chronicle-rail" aria-label={ui.railLabel}>
+				<div class="rail-sticky">
+					<div class="dial-card" id="chronicle-dial" data-precision={initialEntry.precision}>
+						<div class="dial-top">
+							<span class="dial-year" data-dial-year>{initialEntry.year}</span>
+							<span class="dial-badge" data-dial-badge>{precisionLabel(initialEntry.precision)}</span>
+						</div>
+						<div class="dial-window">
+							<span class="dial-seal" aria-hidden="true"></span>
+							<span class="dial-num" data-dial-tick>{initialEntry.tick}</span>
+						</div>
+						<div class="dial-foot">
+							<span class="dial-day" data-dial-day>{dayLabel(initialEntry)}</span>
+							<span class="dial-title" data-dial-title-desk>{entryTitle(initialEntry)}</span>
+						</div>
+					</div>
+
+					<nav class="rail-track" aria-label={ui.railLabel}>
+						<span class="rail-groove" aria-hidden="true">
+							<span class="rail-fill" data-progress-y></span>
+						</span>
+						<ol class="rail-list">
+							{allEntries.map((entry, idx) => (
+								<li>
+									<a
+										href={`#${entry.id}`}
+										class:list={[
+											'rail-item',
+											`is-${entry.precision}`,
+											entry.stamp === 'vermilion' && 'is-vermilion',
+											idx === 0 && 'is-active',
+										]}
+										data-rail-link={entry.id}
+									>
+										<span class="rail-dot" aria-hidden="true"></span>
+										<span class="rail-meta">
+											<span class="rail-day">{dayLabel(entry)}</span>
+											<span class="rail-name">{entryTitle(entry)}</span>
+										</span>
+									</a>
+								</li>
+							))}
+						</ol>
+					</nav>
+				</div>
+			</aside>
+
+			{/* 右侧编年史正文卷轴 */}
+			<div class="chronicle-stream" id="chronicle-stream">
+				{VOLUMES.map((vol) => (
+					<section class="volume-section" id={vol.id}>
+						<div class="volume-banner">
+							<span class="volume-num">{(ui as Record<string, string>)[vol.numUi]}</span>
+							<h2 class="volume-title">{(ui as Record<string, string>)[vol.titleUi]}</h2>
+							<span class="volume-year">{ui.yearLabel}</span>
+						</div>
+
+						<div class="timeline-entries">
+							{vol.entries.map((entry) => {
+								const hasBlocks = entry.blocks.length > 0;
+								const dLabel = dayLabel(entry);
+								const eTitle = entryTitle(entry);
+								const pLabel = precisionLabel(entry.precision);
+								return (
+									<article
+										id={entry.id}
+										class:list={[
+											'entry',
+											`is-${entry.precision}`,
+											!hasBlocks && 'is-brief',
+											entry.stamp === 'vermilion' && 'is-vermilion',
+										]}
+										data-entry-id={entry.id}
+										data-year={entry.year}
+										data-tick={entry.tick}
+										data-day={dLabel}
+										data-title={eTitle}
+										data-precision={entry.precision}
+										data-precision-label={pLabel}
+									>
+										<div class="entry-node" aria-hidden="true">
+											<span class="node-marker"></span>
+										</div>
+
+										<div class="entry-card">
+											<header class="entry-head">
+												<div class="entry-date-row">
+													<span class="entry-date">{entry.year} · {dLabel}</span>
+													<span class:list={['precision-pill', `is-${entry.precision}`]}>{pLabel}</span>
+													{entry.stamp === 'vermilion' && (
+														<span class="vermilion-stamp" aria-hidden="true"></span>
+													)}
+												</div>
+												<h3 class="entry-title">{eTitle}</h3>
+												{entry.phenomena && entry.phenomena.length > 0 && (
+													<ul class="phenomena-list" aria-label={ui.mediaScene}>
+														{entry.phenomena.map((p) => (
+															<li class="phenom-tag">{label(p)}</li>
+														))}
+													</ul>
+												)}
+											</header>
+
+											{entry.emptyNoteUi && (
+												<p class="entry-empty">{(ui as Record<string, string>)[entry.emptyNoteUi]}</p>
+											)}
+
+											{hasBlocks && (
+												<div class="entry-body">
+													{entry.blocks.map((block) => {
+														const bTitle = blockTitle(block);
+														const isFoldable = Boolean(block.collapsedByDefault);
+														const station = block.stationKey ? text(block.stationKey) : '';
+														const inner = (
+															<div class:list={['passage', `kind-${block.kind}`]}>
+																{block.kind === 'broadcast' && (
+																	<div class="radio-strip" aria-hidden="true">
+																		<span class="radio-station">{station}</span>
+																		<svg class="radio-scale" viewBox="0 0 120 12" preserveAspectRatio="none">
+																			<path d="M0 6h120 M10 2v8 M20 4v4 M30 4v4 M40 2v8 M50 4v4 M60 1v10 M70 4v4 M80 4v4 M90 2v8 M100 4v4 M110 4v4" stroke="currentColor" stroke-width="1" fill="none" />
+																		</svg>
+																	</div>
+																)}
+																{block.kind === 'signal' && (
+																	<div class="signal-strip" aria-hidden="true">
+																		<span class="signal-code">??? · {ui.mediaSignal}</span>
+																		<svg class="signal-wave" viewBox="0 0 140 16" preserveAspectRatio="none">
+																			<path d="M0 8 L14 8 L18 3 L23 13 L28 6 L34 8 L50 8 L55 2 L60 14 L65 5 L70 9 L88 8 L94 4 L99 12 L105 7 L140 8" stroke="currentColor" stroke-width="1.2" fill="none" />
+																		</svg>
+																	</div>
+																)}
+																<div class="passage-head">
+																	<span class="media-badge">{mediaLabel(block.kind)}</span>
+																	{bTitle && <h4 class="passage-title">{bTitle}</h4>}
+																	{block.optional && <span class="opt-pill">{ui.optional}</span>}
+																</div>
+																<div class="passage-text">
+																	{block.keys.map((key, idx) => {
+																		const isChoice = block.choices?.includes(idx);
+																		const isHead = block.heads?.includes(idx);
+																		const isSig = block.signatureLast && idx === block.keys.length - 1;
+																		return (
+																			<p class:list={[
+																				isChoice && 'is-choice',
+																				isHead && 'is-task-head',
+																				isSig && 'is-signature',
+																			]}>
+																				{text(key)}
+																			</p>
+																		);
+																	})}
+																</div>
+															</div>
+														);
+
+														return isFoldable ? (
+															<details class:list={['block-fold', `fold-${block.kind}`]}>
+																<summary class="block-fold-summary">
+																	<span class="media-badge">{mediaLabel(block.kind)}</span>
+																	<span class="fold-title">{bTitle}</span>
+																	{block.optional && <span class="opt-pill">{ui.optional}</span>}
+																	<span class="fold-cue" aria-hidden="true"></span>
+																</summary>
+																<div class="block-fold-body">{inner}</div>
+															</details>
+														) : inner;
+													})}
+												</div>
+											)}
+										</div>
+									</article>
+								);
+							})}
+						</div>
+
+						{vol.appendix.length > 0 && (
+							<div class="appendix-band">
+								<div class="appendix-header">
+									<h3 class="appendix-title">{ui.appendixTitle}</h3>
+									<p class="appendix-desc">{ui.appendixDesc}</p>
+								</div>
+								<div class="timeline-entries is-appendix">
+									{vol.appendix.map((entry) => {
+										const dLabel = dayLabel(entry);
+										const eTitle = entryTitle(entry);
+										const pLabel = precisionLabel(entry.precision);
+										return (
+											<article
+												id={entry.id}
+												class="entry is-undated"
+												data-entry-id={entry.id}
+												data-year={entry.year}
+												data-tick={entry.tick}
+												data-day={dLabel}
+												data-title={eTitle}
+												data-precision={entry.precision}
+												data-precision-label={pLabel}
+											>
+												<div class="entry-node" aria-hidden="true">
+													<span class="node-marker"></span>
+												</div>
+												<div class="entry-card">
+													<header class="entry-head">
+														<div class="entry-date-row">
+															<span class="entry-date">{dLabel}</span>
+															<span class="precision-pill is-undated">{pLabel}</span>
+														</div>
+														<h3 class="entry-title">{eTitle}</h3>
+													</header>
+													<div class="entry-body">
+														{entry.blocks.map((block) => {
+															const bTitle = blockTitle(block);
+															const isFoldable = Boolean(block.collapsedByDefault);
+															const inner = (
+																<div class:list={['passage', `kind-${block.kind}`]}>
+																	<div class="passage-head">
+																		<span class="media-badge">{mediaLabel(block.kind)}</span>
+																		{bTitle && <h4 class="passage-title">{bTitle}</h4>}
+																		{block.optional && <span class="opt-pill">{ui.optional}</span>}
+																	</div>
+																	<div class="passage-text">
+																		{block.keys.map((key, idx) => (
+																			<p class:list={[
+																				block.choices?.includes(idx) && 'is-choice',
+																				block.heads?.includes(idx) && 'is-task-head',
+																			]}>
+																				{text(key)}
+																			</p>
+																		))}
+																	</div>
+																</div>
+															);
+															return isFoldable ? (
+																<details class:list={['block-fold', `fold-${block.kind}`]}>
+																	<summary class="block-fold-summary">
+																		<span class="media-badge">{mediaLabel(block.kind)}</span>
+																		<span class="fold-title">{bTitle}</span>
+																		{block.optional && <span class="opt-pill">{ui.optional}</span>}
+																		<span class="fold-cue" aria-hidden="true"></span>
+																	</summary>
+																	<div class="block-fold-body">{inner}</div>
+																</details>
+															) : inner;
+														})}
+													</div>
+												</div>
+											</article>
+										);
+									})}
+								</div>
+							</div>
+						)}
+					</section>
+				))}
+			</div>
+		</div>
+	</div>
+</StarlightPage>
+
+<style>
+	.chronicle-page {
+		margin-top: 0.25rem;
+	}
+	/* Starlight 的 .sl-markdown-content 会给任意非首个子元素加 margin-top: 1rem，
+	   在 flex/grid 栏里会把第二个按钮或标签往下顶，这里在交互容器内统一归零。 */
+	.chronicle-page :is(.hero-top, .hero-meta, .hero-actions, .mode-switch, .dial-top, .dial-foot, .rail-meta, .volume-banner, .entry-date-row, .phenomena-list, .passage-head, .radio-strip, .signal-strip, .block-fold-summary, .mobile-bar, .mobile-bar-now, .mobile-jump-item) > * {
+		margin-top: 0;
+	}
+
+	/* ── 顶部引言与控制区 ── */
+	.chronicle-hero {
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		padding-bottom: 1.25rem;
+		margin-bottom: 1.75rem;
+	}
+	.hero-top {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		margin-bottom: 0.75rem;
+	}
+	.hero-emblem {
+		flex: none;
+		width: 26px;
+		height: 26px;
+		background-color: var(--sl-color-text-accent);
+		-webkit-mask: var(--mask-calendar);
+		mask: var(--mask-calendar);
+		opacity: 0.9;
+	}
+	.hero-subtitle {
+		margin: 0;
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		line-height: 1.7;
+	}
+	.hero-meta {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 0.85rem 1.25rem;
+	}
+	.hero-warning {
+		margin: 0;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+		line-height: 1.65;
+	}
+	.hero-actions {
+		display: flex;
+		align-items: center;
+		gap: 0.85rem;
+		flex-wrap: wrap;
+	}
+	.mode-switch {
+		display: inline-flex;
+		padding: 2px;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 6px;
+		background: var(--sl-color-bg-nav);
+	}
+	.mode-btn {
+		border: 0;
+		background: transparent;
+		color: var(--sl-color-gray-2);
+		font-family: inherit;
+		font-size: var(--sl-text-xs);
+		padding: 0.32rem 0.72rem;
+		border-radius: 4px;
+		cursor: pointer;
+		transition: background-color 0.18s ease, color 0.18s ease;
+	}
+	.mode-btn:hover {
+		color: var(--sl-color-white);
+	}
+	.mode-btn.is-active {
+		background: var(--sl-color-accent-low);
+		color: var(--sl-color-text-accent);
+		box-shadow: inset 0 0 0 1px rgba(249, 227, 206, 0.25);
+	}
+	.books-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-text-accent);
+		text-decoration: none;
+		padding: 0.35rem 0.7rem;
+		border: 1px solid rgba(249, 227, 206, 0.24);
+		border-radius: 6px;
+		transition: border-color 0.18s ease, background-color 0.18s ease;
+	}
+	.books-link:hover {
+		background: rgba(249, 227, 206, 0.08);
+		border-color: rgba(249, 227, 206, 0.5);
+	}
+	.inline-arrow {
+		width: 14px;
+		height: 14px;
+	}
+
+	/* ── 双栏主布局：左侧吸顶纪年标尺 + 右侧正文长卷 ── */
+	.chronicle-layout {
+		display: grid;
+		grid-template-columns: 14.5rem minmax(0, 1fr);
+		gap: 2.25rem;
+		align-items: start;
+	}
+	.chronicle-layout > * {
+		margin-top: 0;
+	}
+
+	/* ── 左侧吸顶标尺 ── */
+	.chronicle-rail {
+		position: sticky;
+		top: calc(var(--sl-nav-height, 3.5rem) + 1.25rem);
+	}
+	.rail-sticky {
+		display: flex;
+		flex-direction: column;
+		gap: 1.15rem;
+	}
+
+	/* 活字日历牌：呼应台历的三窗复古气质 */
+	.dial-card {
+		border: 1px solid rgba(217, 170, 114, 0.32);
+		border-radius: 8px;
+		background:
+			linear-gradient(180deg, rgba(249, 227, 206, 0.06) 0%, rgba(28, 21, 18, 0.92) 100%),
+			var(--sl-color-bg-nav);
+		padding: 0.75rem 0.85rem;
+		box-shadow:
+			inset 0 1px 0 rgba(249, 227, 206, 0.1),
+			0 6px 18px rgba(0, 0, 0, 0.35);
+		transition: border-color 0.25s ease;
+	}
+	.dial-card[data-precision='confirmed'] {
+		border-color: rgba(232, 182, 118, 0.52);
+	}
+	.dial-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.4rem;
+		margin-bottom: 0.5rem;
+	}
+	.dial-year {
+		font-size: 0.74rem;
+		letter-spacing: 0.14em;
+		color: var(--sl-color-text-accent);
+		font-variant-numeric: tabular-nums;
+	}
+	.dial-badge {
+		font-size: 0.68rem;
+		padding: 0.08rem 0.42rem;
+		border-radius: 99px;
+		border: 1px solid var(--sl-color-gray-5);
+		color: var(--sl-color-gray-2);
+	}
+	.dial-card[data-precision='confirmed'] .dial-badge {
+		border-color: rgba(249, 227, 206, 0.42);
+		background: rgba(249, 227, 206, 0.1);
+		color: var(--sl-color-text-accent);
+	}
+	.dial-window {
+		position: relative;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		height: 4.1rem;
+		border-radius: 5px;
+		background: linear-gradient(180deg, #241914 0%, #1a120e 100%);
+		border: 1px solid rgba(217, 170, 114, 0.22);
+		box-shadow: inset 0 4px 10px rgba(0, 0, 0, 0.65);
+		overflow: hidden;
+		margin-bottom: 0.55rem;
+	}
+	.dial-seal {
+		position: absolute;
+		width: 48px;
+		height: 48px;
+		background-color: var(--sl-color-text-accent);
+		-webkit-mask: var(--mask-calendar);
+		mask: var(--mask-calendar);
+		opacity: 0.08;
+		pointer-events: none;
+	}
+	.dial-num {
+		position: relative;
+		z-index: 1;
+		font-size: 2.15rem;
+		font-weight: 700;
+		line-height: 1;
+		letter-spacing: 0.04em;
+		color: #f8e8d4;
+		font-variant-numeric: tabular-nums;
+		transition: transform 0.22s ease, opacity 0.22s ease;
+	}
+	.dial-card.is-ticking .dial-num {
+		transform: translateY(-4px);
+		opacity: 0.45;
+	}
+	.dial-foot {
+		display: flex;
+		flex-direction: column;
+		gap: 0.14rem;
+		text-align: center;
+	}
+	.dial-day {
+		font-size: 0.78rem;
+		font-weight: 600;
+		color: var(--sl-color-text-accent);
+	}
+	.dial-title {
+		font-size: 0.75rem;
+		color: var(--sl-color-gray-2);
+		line-height: 1.4;
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+
+	/* 左侧竖向刻度轨 */
+	.rail-track {
+		position: relative;
+		padding-inline-start: 0.85rem;
+		max-height: calc(100vh - 18.5rem);
+		overflow-y: auto;
+		scrollbar-width: thin;
+	}
+	.rail-groove {
+		position: absolute;
+		left: 0.36rem;
+		top: 0.55rem;
+		bottom: 0.55rem;
+		width: 2px;
+		background: var(--sl-color-gray-5);
+		border-radius: 2px;
+		overflow: hidden;
+	}
+	.rail-fill {
+		display: block;
+		width: 100%;
+		height: 100%;
+		background: linear-gradient(180deg, var(--sl-color-accent) 0%, #f9e3ce 100%);
+		transform-origin: top center;
+		transform: scaleY(0);
+		transition: transform 0.08s linear;
+	}
+	.rail-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: flex;
+		flex-direction: column;
+		gap: 0.18rem;
+	}
+	.rail-list li {
+		margin: 0;
+	}
+	.rail-item {
+		position: relative;
+		display: flex;
+		align-items: baseline;
+		gap: 0.55rem;
+		padding: 0.32rem 0.45rem 0.32rem 0.65rem;
+		border-radius: 5px;
+		text-decoration: none;
+		color: var(--sl-color-gray-3);
+		transition: color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
+	}
+	.rail-item:hover {
+		color: var(--sl-color-gray-1);
+		background: rgba(249, 227, 206, 0.05);
+	}
+	.rail-dot {
+		position: absolute;
+		left: -0.71rem;
+		top: 0.64rem;
+		width: 8px;
+		height: 8px;
+		border-radius: 50%;
+		background: var(--sl-color-black);
+		border: 1.5px solid var(--sl-color-gray-4);
+		transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+	}
+	/* 试排刻度：菱形空心 */
+	.rail-item.is-tentative .rail-dot {
+		border-radius: 1px;
+		transform: rotate(45deg) scale(0.88);
+	}
+	/* 实测刻度：圆实心亮金 */
+	.rail-item.is-confirmed .rail-dot {
+		border-color: var(--sl-color-accent);
+	}
+	/* 未定日：虚线小杠 */
+	.rail-item.is-undated .rail-dot {
+		width: 8px;
+		height: 2px;
+		top: 0.82rem;
+		border-radius: 1px;
+		border: 0;
+		background: var(--sl-color-gray-4);
+	}
+	.rail-item.is-passed .rail-dot {
+		border-color: var(--sl-color-accent);
+		background: rgba(226, 160, 88, 0.45);
+	}
+	.rail-item.is-active {
+		color: var(--sl-color-text-accent);
+		background: rgba(249, 227, 206, 0.08);
+	}
+	.rail-item.is-active .rail-dot {
+		background: var(--sl-color-text-accent);
+		border-color: var(--sl-color-text-accent);
+		box-shadow: 0 0 0 3px rgba(249, 227, 206, 0.2);
+	}
+	.rail-item.is-active.is-tentative .rail-dot {
+		transform: rotate(45deg) scale(1.05);
+	}
+	/* 预留：第四城等永久朱红戳 */
+	.rail-item.is-vermilion .rail-dot {
+		border-color: #c94048;
+		background: #9e262e;
+	}
+	.rail-meta {
+		display: flex;
+		flex-direction: column;
+		min-width: 0;
+	}
+	.rail-day {
+		font-size: 0.74rem;
+		font-weight: 600;
+		font-variant-numeric: tabular-nums;
+		line-height: 1.3;
+	}
+	.rail-name {
+		font-size: 0.72rem;
+		color: var(--sl-color-gray-3);
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		line-height: 1.35;
+	}
+	.rail-item.is-active .rail-name {
+		color: var(--sl-color-gray-1);
+	}
+
+	/* ── 右侧编年史正文卷轴 ── */
+	.chronicle-stream {
+		min-width: 0;
+		max-width: 48rem;
+	}
+	.volume-section {
+		margin-bottom: 3rem;
+	}
+	.volume-banner {
+		display: flex;
+		align-items: baseline;
+		flex-wrap: wrap;
+		gap: 0.45rem 0.9rem;
+		padding-bottom: 0.75rem;
+		margin-bottom: 1.65rem;
+		border-bottom: 1px solid rgba(249, 227, 206, 0.2);
+	}
+	.volume-num {
+		font-size: 0.75rem;
+		letter-spacing: 0.16em;
+		text-transform: uppercase;
+		color: var(--sl-color-accent);
+		font-weight: 600;
+	}
+	.volume-title {
+		margin: 0;
+		font-size: 1.45rem;
+		color: var(--sl-color-white);
+		line-height: 1.3;
+	}
+	.volume-year {
+		margin-inline-start: auto;
+		font-size: 0.8rem;
+		color: var(--sl-color-gray-3);
+		font-variant-numeric: tabular-nums;
+	}
+
+	/* 主时间轴脊 */
+	.timeline-entries {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		gap: 1.65rem;
+		padding-inline-start: 2.15rem;
+	}
+	.timeline-entries::before {
+		content: '';
+		position: absolute;
+		left: 0.72rem;
+		top: 0.95rem;
+		bottom: 0.95rem;
+		width: 2px;
+		background: linear-gradient(
+			180deg,
+			rgba(217, 170, 114, 0.18) 0%,
+			rgba(217, 170, 114, 0.45) 45%,
+			rgba(249, 227, 206, 0.55) 100%
+		);
+	}
+	.timeline-entries.is-appendix::before {
+		background: repeating-linear-gradient(
+			180deg,
+			rgba(141, 129, 119, 0.5) 0 5px,
+			transparent 5px 10px
+		);
+	}
+
+	.entry {
+		position: relative;
+		margin: 0;
+		scroll-margin-top: 6rem;
+		transition: opacity 0.3s ease;
+	}
+	.entry-node {
+		position: absolute;
+		left: -2.15rem;
+		top: 1.05rem;
+		width: 1.5rem;
+		height: 1.5rem;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.node-marker {
+		display: block;
+		width: 11px;
+		height: 11px;
+		background: var(--sl-color-black);
+		border: 2px solid var(--sl-color-gray-3);
+		border-radius: 50%;
+		transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+	}
+	/* 试排节点：空心菱形 */
+	.entry.is-tentative .node-marker {
+		border-radius: 2px;
+		border-color: rgba(217, 170, 114, 0.72);
+		transform: rotate(45deg);
+	}
+	/* 实测节点：使用游戏官方八角四芒星日历图标 */
+	.entry.is-confirmed .node-marker {
+		width: 20px;
+		height: 20px;
+		border: 0;
+		border-radius: 0;
+		background-color: var(--sl-color-text-accent);
+		-webkit-mask: var(--mask-calendar);
+		mask: var(--mask-calendar);
+		filter: drop-shadow(0 0 6px rgba(249, 227, 206, 0.35));
+	}
+	.entry.is-active .node-marker {
+		box-shadow: 0 0 0 4px rgba(249, 227, 206, 0.16);
+	}
+	.entry.is-confirmed.is-active .node-marker {
+		box-shadow: none;
+		transform: scale(1.14);
+		filter: drop-shadow(0 0 10px rgba(249, 227, 206, 0.65));
+	}
+	/* 预留：永久朱红戳 */
+	.entry.is-vermilion .node-marker {
+		background-color: #c83e46;
+		border-color: #e06a70;
+		filter: drop-shadow(0 0 8px rgba(200, 62, 70, 0.55));
+	}
+	.vermilion-stamp {
+		display: inline-block;
+		width: 14px;
+		height: 14px;
+		background-color: #c83e46;
+		-webkit-mask: var(--mask-calendar);
+		mask: var(--mask-calendar);
+	}
+
+	/* 卡片本体 */
+	.entry-card {
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 8px;
+		background: linear-gradient(180deg, rgba(43, 32, 26, 0.72) 0%, rgba(28, 21, 18, 0.85) 100%);
+		padding: 1.15rem 1.35rem 1.25rem;
+		overflow-wrap: anywhere;
+		transition: border-color 0.25s ease, box-shadow 0.25s ease;
+	}
+	.entry.is-tentative .entry-card {
+		border-style: dashed;
+		border-color: rgba(141, 129, 119, 0.42);
+	}
+	.entry.is-confirmed .entry-card {
+		border-color: rgba(217, 170, 114, 0.36);
+	}
+	.entry.is-vermilion .entry-card {
+		border-color: rgba(200, 62, 70, 0.55);
+		box-shadow: inset 3px 0 0 #b83232;
+	}
+	.entry.is-active .entry-card {
+		border-color: rgba(249, 227, 206, 0.5);
+		box-shadow: 0 8px 24px rgba(0, 0, 0, 0.34);
+	}
+	.entry.is-brief .entry-card {
+		padding-block: 0.9rem 0.95rem;
+		background: rgba(34, 25, 20, 0.58);
+	}
+
+	.entry-head {
+		display: flex;
+		flex-direction: column;
+		gap: 0.42rem;
+	}
+	.entry-date-row {
+		display: flex;
+		align-items: center;
+		gap: 0.55rem;
+		flex-wrap: wrap;
+	}
+	.entry-date {
+		font-size: 0.8rem;
+		font-weight: 600;
+		letter-spacing: 0.06em;
+		color: var(--sl-color-text-accent);
+		font-variant-numeric: tabular-nums;
+	}
+	.precision-pill {
+		font-size: 0.68rem;
+		line-height: 1.3;
+		padding: 0.1rem 0.48rem;
+		border-radius: 99px;
+		border: 1px solid var(--sl-color-gray-5);
+		color: var(--sl-color-gray-2);
+	}
+	.precision-pill.is-confirmed {
+		border-color: rgba(249, 227, 206, 0.4);
+		background: rgba(249, 227, 206, 0.1);
+		color: var(--sl-color-text-accent);
+	}
+	.precision-pill.is-tentative {
+		border-style: dashed;
+		color: var(--sl-color-gray-3);
+	}
+	.entry-title {
+		margin: 0;
+		font-size: 1.2rem;
+		font-weight: 600;
+		line-height: 1.35;
+		color: var(--sl-color-white);
+	}
+
+	/* 气象 / 城市现象徽标 */
+	.phenomena-list {
+		list-style: none;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+		margin: 0.15rem 0 0;
+		padding: 0;
+	}
+	.phenom-tag {
+		margin: 0;
+		font-size: 0.72rem;
+		color: var(--sl-color-gray-2);
+		padding: 0.14rem 0.55rem;
+		border-radius: 4px;
+		background: rgba(249, 227, 206, 0.06);
+		border: 1px solid rgba(249, 227, 206, 0.14);
+	}
+
+	.entry-empty {
+		margin: 0.55rem 0 0;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+		font-style: italic;
+	}
+
+	/* ── 正文介质区块 ── */
+	.entry-body {
+		margin-top: 1.05rem;
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+	}
+	.entry-body > * {
+		margin-top: 0;
+	}
+
+	/* 大纲模式：收起所有正文，保留日期、标题和现象标签 */
+	.chronicle-page[data-mode='outline'] .entry-body,
+	.chronicle-page[data-mode='outline'] .entry-empty {
+		display: none;
+	}
+	.chronicle-page[data-mode='outline'] .entry.is-outline-open .entry-body,
+	.chronicle-page[data-mode='outline'] .entry.is-outline-open .entry-empty {
+		display: flex;
+	}
+	.chronicle-page[data-mode='outline'] .entry.is-outline-open .entry-empty {
+		display: block;
+	}
+	.chronicle-page[data-mode='outline'] .entry-head {
+		cursor: pointer;
+	}
+	.chronicle-page[data-mode='outline'] .timeline-entries {
+		gap: 0.85rem;
+	}
+	.chronicle-page[data-mode='outline'] .entry-card {
+		padding-block: 0.8rem 0.85rem;
+	}
+
+	.passage {
+		border-radius: 6px;
+		padding: 0.95rem 1.1rem;
+		border: 1px solid rgba(249, 227, 206, 0.09);
+		background: rgba(20, 15, 12, 0.45);
+	}
+	.passage-head {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		margin-bottom: 0.65rem;
+	}
+	.media-badge {
+		font-size: 0.68rem;
+		letter-spacing: 0.06em;
+		padding: 0.1rem 0.44rem;
+		border-radius: 3px;
+		background: rgba(249, 227, 206, 0.08);
+		color: var(--sl-color-accent);
+		border: 1px solid rgba(217, 170, 114, 0.24);
+	}
+	.passage-title {
+		margin: 0;
+		font-size: 0.98rem;
+		font-weight: 600;
+		color: var(--sl-color-white);
+	}
+	.opt-pill {
+		font-size: 0.68rem;
+		padding: 0.08rem 0.42rem;
+		border-radius: 99px;
+		color: var(--sl-color-gray-3);
+		border: 1px solid var(--sl-color-gray-5);
+	}
+	.passage-text p {
+		margin: 0 0 0.62rem;
+		font-size: 0.96rem;
+		line-height: 1.9;
+		color: var(--sl-color-gray-1);
+		white-space: pre-line;
+	}
+	.passage-text p:last-child {
+		margin-bottom: 0;
+	}
+
+	/* 介质 1：信函（微暖纸底 + 细双框 + 署名右对齐） */
+	.passage.kind-letter {
+		background: linear-gradient(180deg, rgba(249, 227, 206, 0.075) 0%, rgba(249, 227, 206, 0.03) 100%);
+		border: 1px solid rgba(217, 170, 114, 0.34);
+		box-shadow: inset 0 0 0 3px rgba(28, 21, 18, 0.72), inset 0 0 0 4px rgba(217, 170, 114, 0.16);
+		padding: 1.15rem 1.3rem;
+	}
+	.passage.kind-letter .is-signature {
+		text-align: right;
+		margin-top: 0.9rem;
+		color: var(--sl-color-text-accent);
+		font-weight: 600;
+	}
+
+	/* 介质 2：手记 / 笔记（皮革装订左边线） */
+	.passage.kind-note {
+		border-inline-start: 3px solid var(--sl-color-accent);
+		background: rgba(34, 24, 19, 0.62);
+	}
+
+	/* 介质 3：法顿霍姆广播电台（无线电频率刻度眉栏） */
+	.passage.kind-broadcast {
+		background: linear-gradient(180deg, rgba(44, 34, 26, 0.75) 0%, rgba(24, 18, 15, 0.85) 100%);
+		border: 1px solid rgba(217, 170, 114, 0.32);
+	}
+	.radio-strip {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		padding-bottom: 0.55rem;
+		margin-bottom: 0.65rem;
+		border-bottom: 1px solid rgba(217, 170, 114, 0.22);
+		color: var(--sl-color-accent);
+	}
+	.radio-station {
+		font-size: 0.74rem;
+		font-weight: 600;
+		letter-spacing: 0.08em;
+		min-width: 0;
+	}
+	.radio-scale {
+		width: 110px;
+		height: 12px;
+		opacity: 0.55;
+		flex-shrink: 0;
+	}
+
+	/* 介质 4：异常信号（1827 未知信号） */
+	.passage.kind-signal {
+		background: linear-gradient(180deg, rgba(52, 22, 22, 0.4) 0%, rgba(22, 15, 14, 0.9) 100%);
+		border: 1px dashed rgba(217, 112, 108, 0.42);
+	}
+	.signal-strip {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.75rem;
+		padding-bottom: 0.5rem;
+		margin-bottom: 0.65rem;
+		border-bottom: 1px dashed rgba(217, 112, 108, 0.28);
+		color: #e08d85;
+	}
+	.signal-code {
+		font-family: 'JetBrains Mono', ui-monospace, monospace;
+		font-size: 0.72rem;
+		letter-spacing: 0.12em;
+	}
+	.signal-wave {
+		width: 124px;
+		height: 16px;
+		opacity: 0.72;
+		flex-shrink: 0;
+	}
+
+	/* 对话选项与任务小标题 */
+	.passage-text p.is-choice {
+		margin-block: 0.7rem;
+		padding: 0.32rem 0.75rem;
+		border-inline-start: 2px solid var(--sl-color-accent);
+		background: rgba(249, 227, 206, 0.055);
+		color: var(--sl-color-text-accent);
+		font-size: 0.9rem;
+		border-radius: 0 4px 4px 0;
+	}
+	.passage-text p.is-task-head {
+		margin-top: 1.05rem;
+		margin-bottom: 0.3rem;
+		font-weight: 600;
+		color: var(--sl-color-white);
+	}
+
+	/* 可选互动 / 事务小折页 */
+	.block-fold {
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 6px;
+		background: rgba(24, 18, 15, 0.55);
+		margin: 0;
+	}
+	.block-fold-summary {
+		display: flex;
+		align-items: center;
+		gap: 0.55rem;
+		padding: 0.65rem 0.95rem;
+		cursor: pointer;
+		list-style: none;
+		user-select: none;
+	}
+	.block-fold-summary::-webkit-details-marker {
+		display: none;
+	}
+	.block-fold-summary::before {
+		display: none !important;
+		content: none !important;
+	}
+	.fold-title {
+		font-size: 0.92rem;
+		font-weight: 600;
+		color: var(--sl-color-gray-1);
+	}
+	.block-fold-summary:hover .fold-title {
+		color: var(--sl-color-text-accent);
+	}
+	.fold-cue {
+		margin-inline-start: auto;
+		width: 0.45rem;
+		height: 0.45rem;
+		border-inline-end: 1.8px solid var(--sl-color-gray-3);
+		border-block-end: 1.8px solid var(--sl-color-gray-3);
+		transform: rotate(45deg);
+		transition: transform 0.2s ease;
+	}
+	.block-fold[open] .fold-cue {
+		transform: rotate(225deg);
+	}
+	.block-fold-body {
+		padding: 0 0.7rem 0.7rem;
+	}
+	.block-fold-body .passage {
+		border: 0;
+		background: transparent;
+		padding: 0.35rem 0.35rem 0.2rem;
+	}
+	.block-fold-body .passage-head {
+		display: none;
+	}
+
+	/* 卷末散页（未定日附录） */
+	.appendix-band {
+		margin-top: 2.5rem;
+		padding-top: 1.75rem;
+		border-top: 1px dashed var(--sl-color-gray-5);
+	}
+	.appendix-header {
+		margin-bottom: 1.25rem;
+	}
+	.appendix-title {
+		margin: 0 0 0.35rem;
+		font-size: 1.15rem;
+		color: var(--sl-color-text-accent);
+	}
+	.appendix-desc {
+		margin: 0;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+		line-height: 1.65;
+	}
+
+	/* ── 移动端吸顶纪年条（默认隐藏，窄屏显示） ── */
+	.mobile-bar {
+		display: none;
+	}
+
+	@media (max-width: 64rem) {
+		.chronicle-layout {
+			grid-template-columns: minmax(0, 1fr);
+		}
+		.chronicle-rail {
+			display: none;
+		}
+		.mobile-bar {
+			position: sticky;
+			top: var(--sl-nav-height, 3.5rem);
+			z-index: 15;
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) auto;
+			align-items: center;
+			gap: 0.5rem;
+			margin: 0 0 1.35rem;
+			padding: 0.52rem 0.75rem 0.62rem;
+			background: rgba(28, 21, 18, 0.94);
+			backdrop-filter: blur(8px);
+			border: 1px solid rgba(217, 170, 114, 0.28);
+			border-radius: 7px;
+			box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+		}
+		.mobile-bar-now {
+			display: flex;
+			align-items: center;
+			gap: 0.45rem;
+			min-width: 0;
+			border: 0;
+			padding: 0;
+			background: transparent;
+			color: inherit;
+			font-family: inherit;
+			text-align: left;
+			cursor: pointer;
+		}
+		.mobile-bar-date {
+			flex: none;
+			font-size: 0.76rem;
+			font-weight: 600;
+			color: var(--sl-color-text-accent);
+			font-variant-numeric: tabular-nums;
+		}
+		.mobile-bar-title {
+			font-size: 0.78rem;
+			color: var(--sl-color-gray-1);
+			white-space: nowrap;
+			overflow: hidden;
+			text-overflow: ellipsis;
+		}
+		.mobile-chevron {
+			flex: none;
+			width: 14px;
+			height: 14px;
+			color: var(--sl-color-gray-3);
+			transition: transform 0.2s ease;
+		}
+		.mobile-bar-now[aria-expanded='true'] .mobile-chevron {
+			transform: rotate(180deg);
+		}
+		.mobile-mode-btn {
+			flex: none;
+			border: 1px solid var(--sl-color-gray-5);
+			border-radius: 4px;
+			background: var(--sl-color-bg-nav);
+			color: var(--sl-color-gray-2);
+			font-family: inherit;
+			font-size: 0.72rem;
+			padding: 0.22rem 0.55rem;
+			cursor: pointer;
+		}
+		.mobile-progress {
+			position: absolute;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			height: 2px;
+			background: rgba(249, 227, 206, 0.12);
+			border-radius: 0 0 7px 7px;
+			overflow: hidden;
+		}
+		.mobile-progress-fill {
+			display: block;
+			width: 100%;
+			height: 100%;
+			background: linear-gradient(90deg, var(--sl-color-accent) 0%, #f9e3ce 100%);
+			transform-origin: left center;
+			transform: scaleX(0);
+		}
+		.mobile-jump-menu {
+			grid-column: 1 / -1;
+			margin-top: 0.45rem;
+			padding-top: 0.45rem;
+			border-top: 1px solid var(--sl-color-gray-5);
+			max-height: 45vh;
+			overflow-y: auto;
+			display: flex;
+			flex-direction: column;
+			gap: 0.18rem;
+		}
+		.mobile-jump-menu[hidden] {
+			display: none;
+		}
+		.mobile-jump-item {
+			display: flex;
+			align-items: baseline;
+			gap: 0.5rem;
+			padding: 0.35rem 0.45rem;
+			border-radius: 4px;
+			text-decoration: none;
+			color: var(--sl-color-gray-2);
+			font-size: 0.8rem;
+		}
+		.mobile-jump-item.is-active {
+			background: rgba(249, 227, 206, 0.1);
+			color: var(--sl-color-text-accent);
+		}
+		.m-tick {
+			flex: none;
+			width: 1.5rem;
+			font-size: 0.72rem;
+			color: var(--sl-color-accent);
+			font-variant-numeric: tabular-nums;
+		}
+		.m-day {
+			flex: none;
+			font-weight: 600;
+		}
+		.m-title {
+			color: var(--sl-color-gray-3);
+			white-space: nowrap;
+			overflow: hidden;
+			text-overflow: ellipsis;
+		}
+	}
+
+	@media (max-width: 36rem) {
+		.timeline-entries {
+			padding-inline-start: 1.5rem;
+		}
+		.timeline-entries::before {
+			left: 0.46rem;
+		}
+		.entry-node {
+			left: -1.5rem;
+			width: 1.05rem;
+		}
+		.entry-card {
+			padding: 0.95rem 0.95rem 1.05rem;
+		}
+		.passage {
+			padding: 0.8rem 0.85rem;
+		}
+		.passage.kind-letter {
+			padding: 0.95rem 1rem;
+		}
+		.radio-scale {
+			width: 60px;
+		}
+		.signal-wave {
+			width: 72px;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.rail-fill,
+		.dial-num,
+		.node-marker,
+		.entry-card,
+		.fold-cue {
+			transition: none !important;
+		}
+	}
+</style>
+
+<style is:global>
+	body:has(.chronicle-page) {
+		--sl-content-width: 74rem;
+	}
+</style>
+
+<script>
+	const root = document.querySelector<HTMLElement>('.chronicle-page');
+	if (root) {
+		const stream = document.getElementById('chronicle-stream');
+		const entries = Array.from(root.querySelectorAll<HTMLElement>('.entry[data-entry-id]'));
+		const railLinks = Array.from(root.querySelectorAll<HTMLAnchorElement>('[data-rail-link]'));
+		const dial = document.getElementById('chronicle-dial');
+		const dialYear = root.querySelector<HTMLElement>('[data-dial-year]');
+		const dialBadge = root.querySelector<HTMLElement>('[data-dial-badge]');
+		const dialTick = root.querySelector<HTMLElement>('[data-dial-tick]');
+		const dialDay = root.querySelector<HTMLElement>('[data-dial-day]');
+		const dialTitleDesk = root.querySelector<HTMLElement>('[data-dial-title-desk]');
+		const mobileDate = root.querySelector<HTMLElement>('[data-dial-date]');
+		const mobileTitle = root.querySelector<HTMLElement>('[data-dial-title]');
+		const progressY = root.querySelector<HTMLElement>('[data-progress-y]');
+		const progressX = root.querySelector<HTMLElement>('[data-progress-x]');
+
+		let activeId = entries[0]?.dataset.entryId ?? '';
+		let tickTimer: number | undefined;
+
+		function setActive(id: string) {
+			if (!id || id === activeId) return;
+			activeId = id;
+			const activeIndex = entries.findIndex((el) => el.dataset.entryId === id);
+			const activeEl = entries[activeIndex];
+			if (!activeEl) return;
+
+			entries.forEach((el, i) => {
+				el.classList.toggle('is-active', i === activeIndex);
+			});
+
+			railLinks.forEach((link) => {
+				const linkId = link.dataset.railLink;
+				const idx = entries.findIndex((el) => el.dataset.entryId === linkId);
+				link.classList.toggle('is-active', linkId === id);
+				link.classList.toggle('is-passed', idx >= 0 && idx < activeIndex);
+			});
+
+			const year = activeEl.dataset.year ?? '';
+			const tick = activeEl.dataset.tick ?? '';
+			const day = activeEl.dataset.day ?? '';
+			const title = activeEl.dataset.title ?? '';
+			const prec = activeEl.dataset.precision ?? 'tentative';
+			const precLabel = activeEl.dataset.precisionLabel ?? '';
+
+			if (dial) {
+				dial.dataset.precision = prec;
+				dial.classList.add('is-ticking');
+				window.clearTimeout(tickTimer);
+				tickTimer = window.setTimeout(() => dial.classList.remove('is-ticking'), 170);
+			}
+			if (dialYear) dialYear.textContent = year;
+			if (dialBadge) dialBadge.textContent = precLabel;
+			if (dialTick) dialTick.textContent = tick;
+			if (dialDay) dialDay.textContent = day;
+			if (dialTitleDesk) dialTitleDesk.textContent = title;
+			if (mobileDate) mobileDate.textContent = prec === 'undated' ? day : `${year} · ${day}`;
+			if (mobileTitle) mobileTitle.textContent = title;
+		}
+
+		// 初始化首个节点为 active
+		if (entries[0]) entries[0].classList.add('is-active');
+
+		let rafPending = false;
+		function syncTimeline() {
+			rafPending = false;
+			if (!stream || entries.length === 0) return;
+
+			// 计算卷轴阅读进度（0 -> 1）
+			const rect = stream.getBoundingClientRect();
+			const vh = window.innerHeight;
+			const total = Math.max(1, rect.height - vh * 0.45);
+			const scrolled = Math.min(total, Math.max(0, -rect.top + vh * 0.22));
+			const ratio = Math.min(1, Math.max(0, scrolled / total));
+
+			if (progressY) progressY.style.transform = `scaleY(${ratio.toFixed(4)})`;
+			if (progressX) progressX.style.transform = `scaleX(${ratio.toFixed(4)})`;
+
+			// 以视口偏上（约 30%）为阅读焦线，寻找当前正在拨动的时间节点
+			const focusLine = vh * 0.3;
+			let current = entries[0];
+			for (const el of entries) {
+				const top = el.getBoundingClientRect().top;
+				if (top <= focusLine) {
+					current = el;
+				} else {
+					break;
+				}
+			}
+			// 滚动到页面最底端时，锁定最后一条
+			if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 12) {
+				current = entries[entries.length - 1];
+			}
+			if (current?.dataset.entryId) {
+				setActive(current.dataset.entryId);
+			}
+		}
+
+		function onScroll() {
+			if (rafPending) return;
+			rafPending = true;
+			window.requestAnimationFrame(syncTimeline);
+		}
+
+		window.addEventListener('scroll', onScroll, { passive: true });
+		window.addEventListener('resize', onScroll, { passive: true });
+		syncTimeline();
+
+		// 大纲 / 全文模式切换
+		const modeBtns = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-set-mode]'));
+		const mobileModeBtn = document.getElementById('mobile-mode-toggle') as HTMLButtonElement | null;
+
+		function applyMode(mode: 'full' | 'outline') {
+			root.dataset.mode = mode;
+			modeBtns.forEach((btn) => {
+				const isMatch = btn.dataset.setMode === mode;
+				btn.classList.toggle('is-active', isMatch);
+				btn.setAttribute('aria-pressed', String(isMatch));
+			});
+			if (mobileModeBtn) {
+				mobileModeBtn.textContent =
+					mode === 'full'
+						? (mobileModeBtn.dataset.labelOutline ?? 'Outline')
+						: (mobileModeBtn.dataset.labelFull ?? 'Full');
+			}
+			if (mode === 'full') {
+				entries.forEach((el) => el.classList.remove('is-outline-open'));
+			}
+			onScroll();
+		}
+
+		modeBtns.forEach((btn) => {
+			btn.addEventListener('click', () => {
+				const m = btn.dataset.setMode === 'outline' ? 'outline' : 'full';
+				applyMode(m);
+			});
+		});
+
+		mobileModeBtn?.addEventListener('click', () => {
+			applyMode(root.dataset.mode === 'outline' ? 'full' : 'outline');
+		});
+
+		// 大纲模式下，点击单张日期卡片头部可单独展开/收起
+		entries.forEach((entry) => {
+			const head = entry.querySelector('.entry-head');
+			head?.addEventListener('click', () => {
+				if (root.dataset.mode !== 'outline') return;
+				entry.classList.toggle('is-outline-open');
+				onScroll();
+			});
+		});
+
+		// 移动端快速跳转抽屉
+		const jumpToggle = document.getElementById('mobile-jump-toggle');
+		const jumpMenu = document.getElementById('mobile-jump-menu');
+		if (jumpToggle && jumpMenu) {
+			jumpToggle.addEventListener('click', () => {
+				const open = jumpToggle.getAttribute('aria-expanded') === 'true';
+				jumpToggle.setAttribute('aria-expanded', String(!open));
+				jumpMenu.hidden = open;
+			});
+			jumpMenu.addEventListener('click', (e) => {
+				if ((e.target as Element).closest('a')) {
+					jumpToggle.setAttribute('aria-expanded', 'false');
+					jumpMenu.hidden = true;
+				}
+			});
+		}
+
+		// 若带 hash 进来（例如 #day-7），自动高亮并滚到对应位置
+		const initialHash = decodeURIComponent(location.hash.slice(1));
+		if (initialHash) {
+			setActive(initialHash);
+		}
+	}
+</script>

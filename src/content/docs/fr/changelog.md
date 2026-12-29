@@ -43,6 +43,11 @@ Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à j
 
 Ajouts et suppressions de pages, changements structurels et corrections de données sont notés. Les ajustements de style et de mise en page ne le sont pas.
 
+### 2026-12-29
+
+- Ajout de la page dédiée « Chronique de Fathomholm » dans les 10 langues : une frise chronologique avec repère de date synchronisé au défilement et bascule « Texte complet / Sommaire ». Le Volume I (*Réouverture de la boutique*) rassemble les jours 1 à 6 (provisoires), les jours 7 à 9 (vérifiés en jeu) ainsi que les rencontres et tâches sans date.
+- Ajout d'un calendrier de table en bois sur l'étagère d'accueil menant à la Chronique, avec une étagère à deux niveaux sur mobile.
+
 ### 2026-12-27
 
 - Cochez les minéraux et les reliques trouvés ou affichez uniquement les éléments manquants. Pour les minéraux, suivez votre progression par catégorie et au total. Les 10 langues partagent la même sauvegarde dans ce navigateur. Effacer les données du site la supprime.

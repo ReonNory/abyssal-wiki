@@ -54,7 +54,7 @@ SINGLE_WEBP = [
 
 def icon_list():
     names = sorted(f"minerals/{p.stem}" for p in (ICONS / "minerals").glob("*.png"))
-    names += ["microscope", "oddities", "relic", "document", "world", "awareness", "license", "abacus"]
+    names += ["microscope", "oddities", "relic", "document", "world", "awareness", "license", "abacus", "calendar"]
     return names
 
 

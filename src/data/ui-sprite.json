@@ -78,6 +78,10 @@
   "abacus": {
    "col": 4,
    "row": 2
+  },
+  "calendar": {
+   "col": 5,
+   "row": 2
   }
  }
 }
