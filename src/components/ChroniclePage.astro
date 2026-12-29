@@ -37,6 +37,9 @@ function dayLabel(entry: ChronicleEntry): string {
 	if (typeof entry.dayNum === 'number') {
 		return ui.day.replace('#', String(entry.dayNum));
 	}
+	if (entry.precision === 'phase') {
+		return entry.tick;
+	}
 	return ui.undated;
 }
 
@@ -130,7 +133,7 @@ const initialEntry = allEntries[0];
 						data-rail-link={entry.id}
 					>
 						<span class="m-tick">{entry.tick}</span>
-						<span class="m-day">{dayLabel(entry)}</span>
+						<span class="m-day">{entry.precision === 'phase' ? ui.phase : dayLabel(entry)}</span>
 						<span class="m-title">{entryTitle(entry)}</span>
 					</a>
 				))}
@@ -141,7 +144,7 @@ const initialEntry = allEntries[0];
 			{/* 桌面端左侧吸顶纪年标尺 */}
 			<aside class="chronicle-rail" aria-label={ui.railLabel}>
 				<div class="rail-sticky">
-					<div class="dial-card" id="chronicle-dial" data-precision={initialEntry.precision}>
+					<div class="dial-card" id="chronicle-dial" data-precision={initialEntry.precision} data-stamp={initialEntry.stamp ?? ''}>
 						<div class="dial-top">
 							<span class="dial-year" data-dial-year>{initialEntry.year}</span>
 							<span class="dial-badge" data-dial-badge>{precisionLabel(initialEntry.precision)}</span>
@@ -218,6 +221,7 @@ const initialEntry = allEntries[0];
 										data-title={eTitle}
 										data-precision={entry.precision}
 										data-precision-label={pLabel}
+										data-stamp={entry.stamp ?? ''}
 									>
 										<div class="entry-node" aria-hidden="true">
 											<span class="node-marker"></span>
@@ -226,7 +230,7 @@ const initialEntry = allEntries[0];
 										<div class="entry-card">
 											<header class="entry-head">
 												<div class="entry-date-row">
-													<span class="entry-date">{entry.year} · {dLabel}</span>
+													<span class="entry-date">{entry.precision === 'undated' ? entry.year : `${entry.year} · ${dLabel}`}</span>
 													<span class:list={['precision-pill', `is-${entry.precision}`]}>{pLabel}</span>
 													{entry.stamp === 'vermilion' && (
 														<span class="vermilion-stamp" aria-hidden="true"></span>
@@ -336,6 +340,7 @@ const initialEntry = allEntries[0];
 												data-title={eTitle}
 												data-precision={entry.precision}
 												data-precision-label={pLabel}
+												data-stamp={entry.stamp ?? ''}
 											>
 												<div class="entry-node" aria-hidden="true">
 													<span class="node-marker"></span>
@@ -343,7 +348,7 @@ const initialEntry = allEntries[0];
 												<div class="entry-card">
 													<header class="entry-head">
 														<div class="entry-date-row">
-															<span class="entry-date">{dLabel}</span>
+															<span class="entry-date">{entry.year}</span>
 															<span class="precision-pill is-undated">{pLabel}</span>
 														</div>
 														<h3 class="entry-title">{eTitle}</h3>
@@ -539,6 +544,18 @@ const initialEntry = allEntries[0];
 	.dial-card[data-precision='confirmed'] {
 		border-color: rgba(232, 182, 118, 0.52);
 	}
+	.dial-card[data-stamp='vermilion'] {
+		border-color: rgba(200, 62, 70, 0.62);
+	}
+	.dial-card[data-stamp='vermilion'] .dial-badge {
+		border-color: rgba(200, 62, 70, 0.52);
+		background: rgba(200, 62, 70, 0.14);
+		color: #f0a2a6;
+	}
+	.dial-card[data-stamp='vermilion'] .dial-seal {
+		background-color: #c83e46;
+		opacity: 0.18;
+	}
 	.dial-top {
 		display: flex;
 		align-items: center;
@@ -726,6 +743,15 @@ const initialEntry = allEntries[0];
 		border-color: #c94048;
 		background: #9e262e;
 	}
+	.rail-item.is-vermilion.is-passed .rail-dot {
+		border-color: #c94048;
+		background: rgba(200, 62, 70, 0.55);
+	}
+	.rail-item.is-vermilion.is-active .rail-dot {
+		background: #d64952;
+		border-color: #f08a90;
+		box-shadow: 0 0 0 3px rgba(200, 62, 70, 0.28);
+	}
 	.rail-meta {
 		display: flex;
 		flex-direction: column;
@@ -868,9 +894,19 @@ const initialEntry = allEntries[0];
 	}
 	/* 预留：永久朱红戳 */
 	.entry.is-vermilion .node-marker {
+		width: 20px;
+		height: 20px;
+		border: 0;
+		border-radius: 0;
 		background-color: #c83e46;
-		border-color: #e06a70;
+		-webkit-mask: var(--mask-calendar);
+		mask: var(--mask-calendar);
 		filter: drop-shadow(0 0 8px rgba(200, 62, 70, 0.55));
+	}
+	.entry.is-vermilion.is-active .node-marker {
+		box-shadow: none;
+		transform: scale(1.14);
+		filter: drop-shadow(0 0 11px rgba(214, 72, 80, 0.78));
 	}
 	.vermilion-stamp {
 		display: inline-block;
@@ -904,6 +940,10 @@ const initialEntry = allEntries[0];
 	.entry.is-active .entry-card {
 		border-color: rgba(249, 227, 206, 0.5);
 		box-shadow: 0 8px 24px rgba(0, 0, 0, 0.34);
+	}
+	.entry.is-vermilion.is-active .entry-card {
+		border-color: rgba(214, 78, 86, 0.82);
+		box-shadow: inset 3px 0 0 #d44242, 0 8px 24px rgba(0, 0, 0, 0.36);
 	}
 	.entry.is-brief .entry-card {
 		padding-block: 0.9rem 0.95rem;
@@ -944,6 +984,11 @@ const initialEntry = allEntries[0];
 	.precision-pill.is-tentative {
 		border-style: dashed;
 		color: var(--sl-color-gray-3);
+	}
+	.entry.is-vermilion .precision-pill {
+		border-color: rgba(200, 62, 70, 0.52);
+		background: rgba(200, 62, 70, 0.14);
+		color: #f0a2a6;
 	}
 	.entry-title {
 		margin: 0;
@@ -1350,10 +1395,13 @@ const initialEntry = allEntries[0];
 		}
 		.m-tick {
 			flex: none;
-			width: 1.5rem;
+			width: 2.1rem;
 			font-size: 0.72rem;
 			color: var(--sl-color-accent);
 			font-variant-numeric: tabular-nums;
+		}
+		.mobile-jump-item.is-vermilion .m-tick {
+			color: #e06a70;
 		}
 		.m-day {
 			flex: none;
@@ -1418,6 +1466,7 @@ const initialEntry = allEntries[0];
 		const stream = document.getElementById('chronicle-stream');
 		const entries = Array.from(root.querySelectorAll<HTMLElement>('.entry[data-entry-id]'));
 		const railLinks = Array.from(root.querySelectorAll<HTMLAnchorElement>('[data-rail-link]'));
+		const railTrack = root.querySelector<HTMLElement>('.rail-track');
 		const dial = document.getElementById('chronicle-dial');
 		const dialYear = root.querySelector<HTMLElement>('[data-dial-year]');
 		const dialBadge = root.querySelector<HTMLElement>('[data-dial-badge]');
@@ -1456,12 +1505,28 @@ const initialEntry = allEntries[0];
 			const title = activeEl.dataset.title ?? '';
 			const prec = activeEl.dataset.precision ?? 'tentative';
 			const precLabel = activeEl.dataset.precisionLabel ?? '';
+			const stamp = activeEl.dataset.stamp ?? '';
 
 			if (dial) {
 				dial.dataset.precision = prec;
+				dial.dataset.stamp = stamp;
 				dial.classList.add('is-ticking');
 				window.clearTimeout(tickTimer);
 				tickTimer = window.setTimeout(() => dial.classList.remove('is-ticking'), 170);
+			}
+			if (railTrack) {
+				const activeLink = railTrack.querySelector<HTMLElement>(`[data-rail-link="${id}"]`);
+				if (activeLink) {
+					const linkTop = activeLink.offsetTop;
+					const linkBottom = linkTop + activeLink.offsetHeight;
+					const viewTop = railTrack.scrollTop;
+					const viewBottom = viewTop + railTrack.clientHeight;
+					if (linkTop < viewTop + 24) {
+						railTrack.scrollTop = Math.max(0, linkTop - 24);
+					} else if (linkBottom > viewBottom - 24) {
+						railTrack.scrollTop = linkBottom - railTrack.clientHeight + 24;
+					}
+				}
 			}
 			if (dialYear) dialYear.textContent = year;
 			if (dialBadge) dialBadge.textContent = precLabel;

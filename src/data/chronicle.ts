@@ -1,5 +1,6 @@
 import { passages as lines, labels } from './story-opening';
 import { vol2Passages as v2 } from './story-vol2';
+import { vol3aPassages as v3a } from './story-vol3a';
 
 export type EntryPrecision = 'confirmed' | 'tentative' | 'phase' | 'undated';
 export type PassageKind = 'letter' | 'note' | 'scene' | 'dialogue' | 'broadcast' | 'signal' | 'task';
@@ -321,6 +322,343 @@ export const VOLUMES: ChronicleVolume[] = [
         titleUi: 'doorPrankTitle',
         emptyNoteUi: 'doorPrankNote',
         blocks: [],
+      },
+    ],
+    appendix: [],
+  },
+  {
+    id: 'vol-3a',
+    numUi: 'vol3aNum',
+    titleUi: 'vol3aTitle',
+    year: '1900',
+    entries: [
+      {
+        id: 'atlas-cube',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleKey: v3a.cubeTitle,
+        blocks: [
+          {
+            titleKey: v3a.cubeTitle,
+            kind: 'scene',
+            keys: v3a.cubeScene,
+            choices: [1],
+          },
+          {
+            titleKey: v3a.cubeTask[0],
+            kind: 'task',
+            keys: v3a.cubeTask.slice(1),
+          },
+          {
+            titleKey: v3a.letterTitle,
+            kind: 'letter',
+            keys: v3a.letterBody,
+            signatureLast: true,
+          },
+        ],
+      },
+      {
+        id: 'atlas-excavated',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleKey: v3a.atlasTitle,
+        emptyNoteUi: 'atlasVisionNote',
+        blocks: [
+          {
+            titleKey: v3a.atlasTitle,
+            kind: 'note',
+            keys: v3a.atlasDesc,
+          },
+          {
+            titleKey: v3a.atlasTask[0],
+            kind: 'task',
+            keys: v3a.atlasTask.slice(1),
+          },
+        ],
+      },
+      {
+        id: 'atlas-oliver',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'atlasOliverTitle',
+        blocks: [
+          {
+            titleKey: v3a.oliverLabel,
+            kind: 'dialogue',
+            keys: v3a.oliverShowAndSend,
+            choices: [1, 5, 7, 10],
+          },
+          {
+            titleKey: v3a.oliverWaitTask[0],
+            kind: 'task',
+            keys: v3a.oliverWaitTask.slice(1),
+          },
+          {
+            titleUi: 'atlasFeedbackTitle',
+            kind: 'dialogue',
+            keys: v3a.oliverFeedback,
+          },
+          {
+            titleUi: 'atlasReturnTitle',
+            kind: 'dialogue',
+            keys: v3a.oliverReturn,
+            choices: [3],
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d01',
+        year: '1900',
+        tick: 'D01',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleKey: v3a.fcD01[0],
+        blocks: [
+          {
+            titleKey: v3a.fcD01[0],
+            stationKey: v3a.radioStation,
+            kind: 'broadcast',
+            keys: [v3a.fcD01[1]],
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d02',
+        year: '1900',
+        tick: 'D02',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleUi: 'fcQuietTitle',
+        emptyNoteUi: 'fcNoBroadcast',
+        blocks: [],
+      },
+      {
+        id: 'fourth-city-d03',
+        year: '1900',
+        tick: 'D03',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleKey: v3a.fcD03[0],
+        blocks: [
+          {
+            titleKey: v3a.fcD03[0],
+            stationKey: v3a.radioStation,
+            kind: 'broadcast',
+            keys: [v3a.fcD03[1]],
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d04',
+        year: '1900',
+        tick: 'D04',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleKey: v3a.fcD04[0],
+        blocks: [
+          {
+            titleKey: v3a.fcD04[0],
+            stationKey: v3a.radioStation,
+            kind: 'broadcast',
+            keys: [v3a.fcD04[1]],
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d05',
+        year: '1900',
+        tick: 'D05',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleKey: v3a.fcD05[0],
+        phenomena: ['强烈地震'],
+        blocks: [
+          {
+            titleKey: v3a.fcD05[0],
+            stationKey: v3a.radioStation,
+            kind: 'broadcast',
+            keys: [v3a.fcD05[1]],
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d06',
+        year: '1900',
+        tick: 'D06',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleKey: v3a.fcD06[0],
+        blocks: [
+          {
+            titleKey: v3a.fcD06[0],
+            stationKey: v3a.radioStation,
+            kind: 'broadcast',
+            keys: [v3a.fcD06[1]],
+          },
+          {
+            titleLabel: '矿石收购商',
+            kind: 'dialogue',
+            keys: v3a.fcD06Buyer,
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d07',
+        year: '1900',
+        tick: 'D07',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleKey: v3a.fcD07[0],
+        blocks: [
+          {
+            titleKey: v3a.fcD07[0],
+            stationKey: v3a.radioStation,
+            kind: 'broadcast',
+            keys: [v3a.fcD07[1]],
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d08',
+        year: '1900',
+        tick: 'D08',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleKey: v3a.fcD08[0],
+        blocks: [
+          {
+            titleKey: v3a.fcD08[0],
+            stationKey: v3a.radioStation,
+            kind: 'broadcast',
+            keys: [v3a.fcD08[1]],
+          },
+          {
+            titleKey: v3a.oliverLabel,
+            kind: 'dialogue',
+            keys: v3a.fcD08Oliver,
+          },
+          {
+            titleUi: 'fcPhoneNoAnswer',
+            kind: 'scene',
+            keys: v3a.fcD08Phone,
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d09',
+        year: '1900',
+        tick: 'D09',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleUi: 'fcQuietTitle',
+        emptyNoteUi: 'fcNoBroadcast',
+        blocks: [],
+      },
+      {
+        id: 'fourth-city-d10',
+        year: '1900',
+        tick: 'D10',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleUi: 'fcQuietTitle',
+        emptyNoteUi: 'fcNoBroadcast',
+        blocks: [],
+      },
+      {
+        id: 'fourth-city-d11',
+        year: '1900',
+        tick: 'D11',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleKey: v3a.fcD11[0],
+        blocks: [
+          {
+            titleKey: v3a.fcD11[0],
+            stationKey: v3a.radioStation,
+            kind: 'broadcast',
+            keys: [v3a.fcD11[1]],
+          },
+          {
+            titleUi: 'fcPhoneLineGone',
+            kind: 'scene',
+            keys: v3a.fcD11Phone,
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d12',
+        year: '1900',
+        tick: 'D12',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleKey: v3a.fcD12[0],
+        blocks: [
+          {
+            titleKey: v3a.fcD12[0],
+            stationKey: v3a.radioStation,
+            kind: 'broadcast',
+            keys: [v3a.fcD12[1]],
+          },
+        ],
+      },
+      {
+        id: 'fourth-city-d13',
+        year: '1900',
+        tick: 'D13',
+        precision: 'phase',
+        stamp: 'vermilion',
+        titleUi: 'fcD13Title',
+        blocks: [
+          {
+            titleKey: v3a.loanSharkLabel,
+            kind: 'dialogue',
+            keys: v3a.fcD13LoanShark,
+          },
+          {
+            titleKey: v3a.directorLabel,
+            kind: 'dialogue',
+            keys: v3a.fcD13Director,
+            choices: [4],
+          },
+        ],
+      },
+      {
+        id: 'atlas-fusion',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'atlasFusionTitle',
+        blocks: [
+          {
+            titleKey: v3a.wakeTitle,
+            kind: 'scene',
+            keys: v3a.wakeScene,
+            choices: [1],
+          },
+        ],
+      },
+      {
+        id: 'atlas-aftermath',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'atlasAftermathTitle',
+        blocks: [
+          {
+            titleKey: v3a.directorLabel,
+            kind: 'dialogue',
+            keys: v3a.directorCheckup,
+            choices: [1, 5],
+          },
+          {
+            titleKey: v3a.perfumerLabel,
+            kind: 'dialogue',
+            keys: v3a.perfumerConsult,
+          },
+        ],
       },
     ],
     appendix: [],
