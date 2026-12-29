@@ -181,15 +181,15 @@
   "ore": false,
   "descZh": "法顿霍姆上城区的有钱人，出于个人兴趣收藏各种矿石。\n\n他的资产中，最昂贵的是矿石收藏，第二昂贵的则是存放那些矿石的仓库。",
   "descs": {
-   "en": "A crude clay idol shaped like a child, with a rough texture and traces of firing on the surface. Believed to originate from the early Terracotta civilisation, used in some ritual or alchemical ceremony. Though its exact purpose is unknown, some collectors consider it an ill omen.",
-   "zh-Hant": "外形似孩童般的陶質偶像，質地粗糙，表面殘留少量燒製痕跡。據信出自紅陶文明早期，用作某種祭祀或煉金儀式。雖然沒有明確用途，但仍被部分收藏家視為不祥之物。",
-   "ja": "幼子をかたどった陶製の像。手触りは粗く、表面にはわずかに焼成の跡が残る。紅陶文明の初期に作られ、祭祀か錬金術の儀式に用いられたとされている。用途は定かでないが、不吉な品とみなす収集家もいる。",
-   "ko": "아이의 모습을 한 도기 우상. 재질이 거칠고 표면에 구운 흔적이 조금 남아 있다. 홍도 문명 초기에 만들어져 제사나 연금술 의식에 쓰였다고 여겨진다. 정확한 용도는 밝혀지지 않았으나 일부 수집가는 불길한 물건으로 여긴다.",
-   "de": "Eine grob gearbeitete Tonfigur in Gestalt eines Kindes, mit leichten Brandspuren auf der Oberfläche. Sie stammt vermutlich aus der frühen Rotton-Zivilisation und könnte einem religiösen oder alchemistischen Ritual gedient haben. Ihr genauer Zweck ist unklar, doch manche Sammler halten sie für unheilbringend.",
-   "fr": "Une idole en terre cuite à l’apparence d’un enfant. Sa texture est grossière et sa surface conserve quelques traces de cuisson. On l’attribue aux débuts de la civilisation de la poterie rouge et on suppose qu’elle servait à des rites sacrificiels ou alchimiques. Son usage précis reste inconnu, mais certains collectionneurs y voient un objet de mauvais augure.",
-   "es": "Figurilla de barro con forma de niño, de textura tosca y con restos de cocción en la superficie. Se cree que procede de los inicios de la civilización de la cerámica roja y que se usaba en algún rito sacrificial o alquímico. Aunque se desconoce su función exacta, algunos coleccionistas la consideran un objeto de mal agüero.",
-   "ru": "Грубый глиняный идол в форме ребёнка, с шероховатой поверхностью и остаточными следами обжига. Считается, что он создан на заре красноглиняной цивилизации и служил для жертвоприношений или алхимических обрядов. Хотя его точное назначение неизвестно, некоторые коллекционеры по-прежнему считают его недобрым знаком.",
-   "pt-BR": "Um ídolo de argila com forma de criança, de textura grosseira e com vestígios de queima na superfície. Acredita-se que tenha surgido no início da civilização Terracota, para algum ritual religioso ou alquímico. Embora seu uso exato seja desconhecido, alguns colecionadores ainda o consideram um mau presságio."
+   "en": "A wealthy person from the Upper District of Fathomholm, who collects various ores as a personal hobby.\n\nAmong his assets, the most expensive is his ore collection, and the second most expensive is the warehouse that stores those ores.",
+   "zh-Hant": "法頓霍姆上城區的有錢人，出於個人興趣收藏各種礦石。\n\n他的資產中，最昂貴的是礦石收藏，第二昂貴的則是存放那些礦石的倉庫。",
+   "ja": "ファゾムホルムの上層区に住む裕福な男。趣味でさまざまな鉱石を集めている。\n\n彼の資産でいちばん値が張るのは鉱石のコレクション。その次が、それを収める倉庫だ。",
+   "ko": "패덤홀름 상성구의 부유한 인물. 개인 취미로 여러 광석을 모은다.\n\n자산 중 가장 값비싼 것은 광석 수집품이고, 두 번째는 그것을 보관하는 창고다.",
+   "de": "Ein reicher Bewohner der Oberstadt von Fathomholm, der aus persönlichem Interesse verschiedene Erze sammelt.\n\nSein wertvollster Besitz ist die Erzsammlung, der zweitwertvollste das Lagerhaus, in dem diese Erze aufbewahrt werden.",
+   "fr": "Un riche habitant du quartier supérieur de Fathomholm, qui collectionne toutes sortes de minerais par goût personnel.\n\nSon bien le plus coûteux est sa collection de minerais. Le deuxième est l’entrepôt où il la conserve.",
+   "es": "Un hombre rico del Distrito Alto de Fathomholm que colecciona diversos minerales por interés personal.\n\nDe sus bienes, lo más caro es su colección de minerales, y lo segundo, el almacén donde la guarda.",
+   "ru": "Богач из Верхнего города Фатомхольма, который коллекционирует разные руды из личного интереса.\n\nСамое дорогое из его имущества — коллекция руды. На втором месте склад, где она хранится.",
+   "pt-BR": "Um homem rico do Distrito Superior de Fathomholm, que coleciona minérios por interesse pessoal.\nSeu bem mais caro é a coleção de minérios. O segundo mais caro é o depósito onde a guarda."
   }
  },
  "缎白夫人": {
@@ -268,15 +268,15 @@
   "ore": false,
   "descZh": "专门收购高度腐化矿石的客人。",
   "descs": {
-   "en": "Find the Case Bearer a substantial piece of corrupted ore of Fine quality or better.",
-   "zh-Hant": "幫抱匣人準備一塊帶有腐化的礦石，品質須達到優良以上，分量不能太輕。",
-   "ja": "小箱を抱えた人のために、腐敗を帯びた鉱石をひとつ用意する。品質は優良以上で、ある程度の重さが必要。",
-   "ko": "함을 안은 사람에게 줄 부패가 깃든 광석 한 덩이를 준비하자. 품질은 우량 이상이어야 하고 무게도 너무 가벼워선 안 된다.",
-   "de": "Besorge dem Kassettenträger ein Stück verdorbenes Erz. Es darf nicht zu leicht sein und muss mindestens von guter Qualität sein.",
-   "fr": "Préparez un morceau de minerai corrompu pour le porteur de coffret. Il doit être d’un poids suffisant et de qualité excellente ou supérieure.",
-   "es": "Consigue para el portador del estuche una pieza de mineral corrompido. No debe ser demasiado ligera, y su calidad debe ser excelente o superior.",
-   "ru": "Подготовьте для Человека с ларцом кусок руды, тронутой порчей. Он должен быть достаточно тяжёлым, а его качество — хорошим или выше.",
-   "pt-BR": "Prepare para o Homem com o Estojo um pedaço de minério corrompido de qualidade boa ou superior. O pedaço precisa ter um peso razoável."
+   "en": "A visitor who specialises in buying heavily corrupted ore.",
+   "zh-Hant": "專門收購高度腐化礦石的客人。",
+   "ja": "腐化がかなり進んだ鉱石を専門に買い取る客。",
+   "ko": "부패가 심한 광석을 전문적으로 사들이는 손님입니다.",
+   "de": "Ein Gast, der stark verdorbenes Erz ankauft.",
+   "fr": "Un visiteur spécialisé dans l’achat de minerai fortement corrompu.",
+   "es": "Un cliente especializado en comprar minerales muy corrompidos.",
+   "ru": "Посетитель, скупающий руду с высокой степенью порчи.",
+   "pt-BR": "Um visitante especializado em comprar minérios muito corrompidos."
   }
  },
  "威廉明娜，寰茵目录长": {

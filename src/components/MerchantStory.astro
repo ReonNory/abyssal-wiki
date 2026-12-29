@@ -1,4 +1,6 @@
 ---
+import fees from '../data/association-fees.json';
+import loans from '../data/loans.json';
 import { stories } from '../data/merchant-story';
 import labels from '../i18n/merchant-story.json';
 import localization from '../data/localization.json';
@@ -9,27 +11,51 @@ const scenes = stories[slug];
 const ui = labels[locale as keyof typeof labels];
 const lang = locale === 'zh-CN' ? 'zh' : locale;
 const source = localization as Record<string, Record<string, string>>;
+const coin = import.meta.env.BASE_URL.replace(/\/$/, '') + '/currency/millennial-note.webp';
+const coinTag = '<img id="Currency_MillennialNote"/>';
+const licences = ['Copper', 'Silver', 'Gold', 'Crystal', 'Emerald', 'Sapphire', 'Ruby', 'Diamond', 'Master'];
 function translate(key: string) {
   const value = source[key]?.[lang];
   if (!value) throw new Error(`Missing story text for ${lang}: ${key}`);
-  return value
-    .replaceAll('{reputationlevel3}', source['StringTable_ReputationLicense/Gold'][lang])
+  // Only the first paragraph is fixed. The next one depends on the billing interval.
+  const text = key === '/9DC7AF5B43368B97DBAD9AB52D9CED5A' ? value.split(/\r?\n/)[0] : value;
+  return text
+    .replace(/\{reputationlevel([1-9])\}/g, (_, tier) => source['StringTable_ReputationLicense/' + licences[Number(tier) - 1]][lang])
+    .replaceAll('{rate}', String(loans[0].rate))
+    .replaceAll('{numday}', String(loans[0].days))
+    .replaceAll('{badnumday}', '2')
+    .replaceAll('{badrate}', '20%')
+    .replace(/\{AssociationLicenseFee(\d+)\}/g, (_, tier) => {
+      const fee = fees[Number(tier) - 1]?.fee;
+      if (fee == null) throw new Error('Unverified dues for tier ' + tier);
+      return String(fee);
+    })
     .replaceAll('{gold.facetmethod}', source['/F3A86596E2CA7F1D5DA58917FAD5EF14'][lang])
     .replaceAll('{gold.mineral}', source['/CC5D1C8E3D47451AA01531BB23134C97'][lang]);
 }
+// Several supply lines can share a translation in one locale and differ in another.
+function uniqueLines(lines: string[]) {
+  return [...new Map(lines.map(key => [translate(key), key])).values()];
+}
+const coinLabel = scenes ? translate('/AF0DD5B44227B4D2ABA220832DD2A94E') : '';
 ---
 {scenes && (
   <details class="merchant-story" data-pagefind-ignore>
     <summary>{ui[0]}</summary>
-    {scenes.map(({ title, lines }, index) => (
+    {scenes.map(({ title, lines, afterNote, deduplicate }, index) => (
       <section class:list={{ alternatives: title === 8 }}>
-        <h3><span>{String(index + 1).padStart(2, '0')}</span>{typeof title === 'number' ? ui[title] : translate(title)}</h3>
-        {lines.map(line => (
+        <h3><span>{String(index + 1).padStart(2, '0')}</span>{(typeof title === 'number' ? ui[title] : translate(title)).split(coinTag).map((text, i) => (
+          <>{i > 0 && <img class="coin" src={coin} alt={coinLabel} />}{text}</>
+        ))}</h3>
+        {(deduplicate ? uniqueLines(lines) : lines).map(line => (
           <p class:list={{ choice: line.startsWith('>'), note: line.startsWith('*') }}>
             {translate(line.replace(/^[>*]/, '')).split(/<highlight>|<\/>/i).map((part, i) =>
-              i % 2 ? <strong>{part}</strong> : part)}
+              i % 2 ? <strong>{part}</strong> : part.split(coinTag).map((text, j) => (
+                <>{j > 0 && <img class="coin" src={coin} alt={coinLabel} />}{text}</>
+              )))}
           </p>
         ))}
+        {afterNote != null && <aside class="note"><em>{ui[afterNote]}</em></aside>}
       </section>
     ))}
   </details>
@@ -56,5 +82,6 @@ function translate(key: string) {
   p { margin-block: .55rem; line-height: 1.85; white-space: pre-line; }
   .choice { border-inline-start: 3px solid var(--sl-color-accent); padding-inline-start: .85rem; color: var(--sl-color-accent-high); }
   .alternatives p { border-inline-start: 2px solid var(--sl-color-gray-4); padding-inline-start: 1rem; margin-block: 1rem; }
+  .coin { display: inline-block; width: 1em; height: 1em; margin: 0; vertical-align: -.12em; }
   .note { padding: .65rem .9rem; background: var(--sl-color-gray-6); font-size: .94em; }
 </style>

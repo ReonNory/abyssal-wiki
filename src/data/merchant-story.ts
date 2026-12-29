@@ -1,6 +1,9 @@
+import { oreStories } from './ore-merchant-stories';
+
 // Game text keys grouped by scene. A leading > marks a player response, * a document or item.
-export type Scene = { title: number | string; lines: string[] };
+export type Scene = { title: number | string; lines: string[]; afterNote?: number; deduplicate?: boolean };
 export const stories: Record<string, Scene[]> = {
+  ...oreStories,
   'mason-ironmonger': [
     { title: 1, lines: [
       '/76BA1C9642A6DBB3CE4EE6BE7AD15BCC', // 我是梅森，住在两个社区旁的工具商。听
@@ -312,6 +315,206 @@ export const stories: Record<string, Scene[]> = {
       '>/FB5B150D57604299588EE703AAD33914', // 收好相片
       '/FB5B150D57604299588EE703DB8734D4', // 那么，就这样吧？以后拍到有意思的东西，还
       '*/C04F5E5A47C3E5DF588EE703DB8734D4', // 相纸背面留着他拇指的印子。
+    ] },
+  ],
+  'book-selling-moneylender': [
+    { title: 1, lines: [
+      '/71648CB6453499DC22664FAFE9C7689B', // 我听说你成了家珠宝店的店主，就顺路来看看
+      '/AE0C6ED640C3657B50AC6CA326173214', // 不错。位置很好，陈设也还体面。尤其这把椅
+      '/FAA8B2E74EB858DD4F48F78FCE531DDD', // 店里要是急着用钱，可以打这个号码找我。这
+      '/D93A08E24B627C2A65C98F9F53A7F0ED', // 当然，也欢迎你光顾我的老本行，我最近入手
+    ] },
+    { title: 23, lines: [
+      '/BDCC726B4C87E5D76C95D1913DD8C75B', // 我这次多带了几本书，你现在的身份，应该看
+      '>/CEDF3E064BDF19B0C8F7698554052640', // 为什么一个书商做起了放贷生意？
+      '/E1C781AB49903E7DFC94F2AD6884498C', // 知识与债务关系的基础都是信用。
+      '/082414A244CD1E7CF3F8F5A954E24A76', // 哈，说了句漂亮话。实际上，我只是在失忆热
+      '/15AD30004670E392EB24F78C84544B6B', // 如今城里有人忘了自己欠过钱，也有人忘了自
+      '/CC54C4914C94E663E34E97820B1673E8', // 而我是这个城市里能提供信用的少数人。
+    ] },
+    { title: 24, lines: [
+      '>/D726BD9D49ED84ECDD6B2585B4F427CF', // 我想要借些钱。
+      '/118508564ADD76635E4F25A656A7C652', // 可以。按你当前的执照等级，我能给出这几档
+      '/E9D796CB4DE21591A7A4CA89B51B359C', // 打扰了店主，我来收账。
+      '/5932B01942948B10A35062974B7E2F11', // 能按时合上的账本总是令人愉快。
+    ] },
+    { title: 25, lines: [
+      '/AEB02A784BCD877F723EDFB619582F54', // 暂时无力支付，是吗？
+      '/54BEB0BA422B34B538BBF6AEB683B33D', // 之后每{badnumday}天，我都会上
+      '/AA36D065430DCC0907A8969AE75B1913', // 当然，呵呵，我也相信你迟早能把这一页翻过
+      '/AE83E4774CA29A3715D6B6BBD019409C', // 我来收取本期滞纳金了。
+      '>/E47DAA0348338C1166F3A6AD8BB6324E', // 我要结清逾账。
+      '/EB048F274183E6FC257E85AFE8078EAC', // 很好，一页合上，你的信用恢复了。
+    ] },
+    { title: 26, lines: [
+      'FourthCity/DlgNode_放贷人_第四城_Detail', // 给你透个小道消息，别往外传。
+      'FourthCity/DlgNode_放贷人_第四城1_Detail', // 裂口封得太突然，城市上升也来得太突然——
+      '>/CE97037940FC5C4F7DC54AAFFDA1F7CF', // 你知道今天的雾笛声是怎么回事吗？
+      '/AD9056D14C17DA869CAE59BE5A0F986D', // 嗯……关于这个，有诸多传闻。
+      '/DDFB264F44272F9E552EE1AF9B449D6C', // 浪漫主义者会说，这是深渊对逐渐远离它的城
+      '/F107883B415C76B42DAAF48716953A1F', // 大图书馆则认为这只是某种奇特的地层活动现
+      '/05339FE84BB8E1D356B504949D00E9C0', // 听说市面上出现了一批特殊的水晶矿石，有能
+    ] },
+    { title: '/821F760DCA268788588EE703AAD33914', lines: [
+      '/821F760DCA268788588EE703DB8734D4', // 我有个生意伙伴，欠款拖了很久。我们还得同
+      '/1E3C60831CC47642588EE703DB8734D4', // 主石我想用告解石，或者俯首石。工钱嘛，我
+      '*/E8D04B8F3ABA8869113F6B3627D047F8', // 给放贷人的生意伙伴做一条项链。主石用告解
+    ] },
+    { title: '/09716AEA91E80D47588EE703AAD33914', lines: [
+      '/09716AEA91E80D47588EE703DB8734D4', // 稿子就在柜台上。你可以在这儿翻。
+    ] },
+    { title: '/74063F704341DD76E8C5A4AC840D24CC', lines: [
+      '*/CBA090564E971CC5CE0B479416FFB5DC', // 大图书馆撤去的一个版本。纸页薄得透光，实
+      '*/1B3A91295CB9058E588EE703DB8734D4', // 催化石碑的凹槽里还留着上次试验的石粉。换
+      '>/2A3F1CC840D2E721588EE703AAD33914', // 翻看附记
+      '*/2A3F1CC840D2E721588EE703DB8734D4', // 附记写在原来的页码外面，墨色稍浅些。
+    ] },
+  ],
+  'satin-white-lady': [
+    { title: 13, lines: [
+      'GCMC.DailyRequests/HighTier_lady6', // 这次只想挑颗切好的宝石。怎么镶，我还没想
+      'GCMC.DailyRequests/HighTier_lady8gem', // 请替我切一颗宝石。我喜欢把它拿在手里，慢
+      'GCMC.DailyRequests/HighTier_lady8jew', // 我想订一件饰品。先替我挑好主石，再看怎么
+    ] },
+    { title: '/0E27550949D34412F6C1AE9B1AEBFCB0', lines: [
+      '/A5A913764908D7C884DF0D92C425AE94', // 珠宝匠，沙龙里一位熟客托我带话，想订一件
+      '/A36D2F5E466E6D7947D57DB96234C635', // 要求我都写在单子上了，请看看吧，不管怎么
+      '*/9AB7DB054B5B899CF3C8C791D8DC6517', // 缎白夫人代一位不愿留名的上城区客人订制的
+      '>/6B9B5B01436BC8684934B2A55AD62317', // 他为什么要静默石？
+      '/905EE1374E62221D5C25C0ABCE4A9528', // 城里有些传言，说是如果患上失忆热，把自己
+      '/CC5EAD3A41535958DCDD6594C1E23FC8', // 那位客人还听信了一些别的流言，他相信只要
+      '>/86E1297940FA916A3A487BB442601E7D', // 关于那件静默石饰品的委托……
+      '/F7AAEF134C6CCE2BEB9AA1AE5C4F0397', // 那位熟客还在等静默石的饰品，要求都写在委
+      '/7AE5DEB8429F1B186BE63B90F0B49AB4', // 先前那件静默石饰品，我已经交到客人手里了
+    ] },
+    { title: 'DT_MineralMaterial/BlindMansCandle_Name', lines: [
+      '/E0D155C14ED83F8723AC6583595E5C88', // 还记得先前订静默石饰品的客人吗？
+      '/07525522474D02F8B7FA43BB2547F18C', // 他说只隔住声音还是不放心，总觉得暗处还有
+      '/225202A44131DBAC8C52039E260B4F1E', // 这回他想再添一件用盲者烛的饰品。细则都记
+      '*/3DAD6C6E407213B2FC511B8C55745CB1', // 同一位匿名客人的追加订单。须以铜为主体金
+      '>/B600B9CF46EFC8800FB4E7B3DE86FB4C', // 他知道盲者烛会让人失明吗？
+      '/2159782F41178237773E88942660401A', // 他连信都是口述让仆人代笔的，说只要看不见
+      '>/6FBE9BCC4ACA81B6AB91E485671D29D1', // 关于那件盲者烛饰品的委托……
+      '/A6DBACF3451C8B28D11084ACB954CB9A', // 那位熟客仍在等盲者烛的饰品，要求都写在单
+    ] },
+    { title: 27, lines: [
+      '/4E1ADB8A4ABBEDB3D29F418F7C14F6CB', // 管家说他把自己关在卧室里，双手总是紧紧攥
+      '/BAA2103041694B89F9C057AAC8DB9CDC', // 就算在贵族里，这样神经质的人也很少见了。
+    ] },
+  ],
+  'collector': [
+    { title: 13, lines: [
+      'GCMC.DailyRequests/HighTier_collector5', // 给我留块原样的吧，我想和手头那几块摆在一
+      'GCMC.DailyRequests/HighTier_collector7', // 标本盒里还空着一格。我想留给一块少见的原
+      'GCMC.DailyRequests/HighTier_collector9', // 我的钻石都是切好的，倒缺一块原矿。你替我
+    ] },
+    { title: 28, lines: [
+      '/A6EDAE5048B724615006DEAC088A54FD', // 说来奇怪……我好像委托过你一件事。
+      '/0D8341FF456C614D7C7303ADF463C863', // ……大概是我记错了吧。
+    ] },
+    { title: 'DT_MineralMaterial/Waybane_Name', lines: [
+      '/D453F6DD4539AA2004351BA5D0E42CE6', // 有位不便具名的学者托我打听错时岩，他想研
+      '/1488D2925F21A6A9588EE703DB8734D4', // 方便的话，替我找一块以错时岩为主的原矿吧
+      '*/ABDB991FE59625968771EBDE27D047F8', // 替一位不具名学者寻一块以错时岩为主的原矿
+      '>/038B46D45312926D588EE70368E4ED06', // 那块错时岩，学者收到了吗？
+      '/038B46D45312926D588EE703DB8734D4', // 已经替你原样转交过去了。他收下后没多说什
+    ] },
+    { title: 'DT_MineralMaterial/MotherOfCorruption_Name', lines: [
+      '/A5937E094A97C712A18373B1E13D0FDD', // 珠宝匠，我有个私人的请求。
+      '/4F1F59F20A4B9EB3588EE703DB8734D4', // 我希望你准备一块能传染腐化的特殊矿石。
+      '/EC33AA3062E05ABA588EE703DB8734D4', // 我不能告诉你它的用途。若你在意，可以不接
+      '*/B3B75A584B945FA18771EBDE27D047F8', // 腐化之母原矿一块。原矿仍带有可传染的腐化
+    ] },
+  ],
+  'the-case-bearer': [
+    { title: 1, lines: [
+      '/DACB7EC0FFD6E91C588EE703DB8734D4', // 打扰了，这里有受腐化影响的矿石出手吗？腐
+    ] },
+    { title: 29, lines: [
+      '/E01E2C8F4EDEEE3D7D10C9AC985F1403', // 我又来打扰了。今天要是有腐化矿石出手……
+      '*/4094379F4C31CD6EAF6D64A086215535', // 一对弯钩攀上桌沿。
+      '/C2B6046F4A447E4C6C6C3DB4B3E29EE6', // ……实在对不住，匣扣松了。别担心，它不咬
+      '/4D2814C94CCCECFEECDC2EA81288754B', // 还请千万替我保密。这笔钱你收下，算是我的
+      '>/AA814FA44C03FC0FFEBFAFB2036E3989', // 你匣子里养的到底是什么？
+      '/F2B42FF64C53BBF8D7BF3DB914360E77', // 早年在矿道里捡着的小东西，几天不吃腐化矿
+      '>/98249DF54FD1C848D4FE8EB7FCE12E6F', // 收下封口费
+      '/271BFC5A424997561E5855B655475440', // 多谢体谅。
+    ] },
+    { title: 30, lines: [
+      '/694B0B704F4FB7E34080C7B7A86775D7', // 有件事想请你帮个忙。匣子里那小家伙最近越
+      '/F10344B4435C2CAFEBB24CB73448D96E', // 得要一块分量足的腐化矿石给它垫垫肚子。
+      '*/C7CA037B426DBA1260196B85E8A3F61A', // 帮抱匣人备一块带腐化的矿石，品质需达到优
+      '/2068EA7F4561D147AFF0E0A4313BCAC0', // 上次那块矿石它吃得干干净净，总算安分了两
+    ] },
+    { title: 31, afterNote: 34, lines: [
+      '/A21AC0BE4D617A90B3D8D5BFC261FD65', // 实在不好意思，又得麻烦你一趟。它这阵子胃
+      '/99C7FA0440B5305B2EB8699A0A4A49D9', // 这次得找一块更大的腐化矿石，酬金我再往上
+      '*/6AD9579C48E10362685F6BA45D75A7E7', // 帮抱匣人备一块重度腐化的大块矿石，宝石等
+      '/F5269995415A373DC35C9EA98EA09E2D', // 真是多亏了你，小家伙总算安静下来了。
+    ] },
+  ],
+  'association-officer': [
+    { title: 1, lines: [
+      '*/3B54100C488BFB1C0C7583A2904DCDA4', // 珠宝协会的外勤员把皮箱放上柜台，翻开手里
+      '/17BD09784E3D9C184ED23DB58BD7319F', // 你就是希帕蒂娅的手足？
+      '/A50546214DCA6DEF11028EB4FCB9C881', // 我跟她很熟，不过还是第一次见到你。
+      '*/3375BFC0441B3915FCEFD0A37BBF3DCB', // 他抬头看向柜台上的百叶帘。
+      '/BAFEE6174B97AB4133112DBE51A64E18', // 接待区做了视线阻断。很好。
+      '/F336B8B14316CBE78B30A683EB62115B', // 按现在的失忆热规程，经营者和客人需避免对
+      '*/3528C1CA450500E2480964A2A093726A', // 他从皮箱里取出一张折好的传单，推到你面前
+      '/84811142428EAB91B93B9999924FFD3C', // 然后是执照问题……嗯，朱红馆停业太久，旧
+      '/9DC7AF5B43368B97DBAD9AB52D9CED5A', // 从今日起，协会把朱红馆重新登记为{rep
+      '/AB28C8D94BBD26EF36C1F29420C8CA96', // 想要提升朱红馆的声誉，需要完成客人的委托
+      '/6D6613444540B7AEFBBD45A655A2A81D', // 声誉达到标准后，可以联系我登记新执照。执
+      '/5D7311D34D52DB59DB3DE49AE2704A8C', // 就这样吧。期待你能继承她的手艺与体面。
+    ] },
+    { title: 'Association/CalendarFeeTitle', lines: [
+      '*Association/CalendarEveningVisit', // 外勤员将在缴费日晚上来访。
+      '>/6B782A809E837D15588EE703AAD33914', // 缴纳会费
+      '*Association/FeeChangeNotice', // 新一期起，会费按新执照收取。
+    ] },
+    { title: '/6EF308509EF0549B588EE703AAD33914', lines: [
+      '/6EF308509EF0549B588EE703DB8734D4', // 办理条件已核对过了。现在登记新执照吗？
+      '>/4C30494CAC81A3D3588EE703AAD33914', // 确认登记{reputationlevel
+      '/54D154B2418B216B2D5FAE8B01DCC056', // {reputationlevel2}登记
+      '/CDDCD2958166DBC6588EE703DB8734D4', // 再往上申请执照，除了声誉，还要让店铺吸引
+      '/A63180D44023667BA21D2BADF624C0C9', // 或许你也听过，城里有个名为千年俱乐部的组
+      '/A3B6389F4DADE9FCB54C3996960E0EA8', // 等朱红馆的声名再传得远些，他们便会注意到
+      '/FBB2D0A547A551B61C3C51B238915177', // 他们定期举办矿石与矿石制品主题的拍卖会，
+    ] },
+    { title: '22C2A462582411137149E71C2D314417/16726BA040CE621255A45DAF92184B52', lines: [
+      '>/E72A37DCCFE264B0588EE703AAD33914', // 确认登记{reputationlevel
+      '/E72A37DCCFE264B0588EE703DB8734D4', // {reputationlevel3}登记
+      '>/7084498BEFAFE00E588EE703AAD33914', // 确认登记{reputationlevel
+      '>/1787C92528057486588EE703AAD33914', // 确认登记{reputationlevel
+      '>/EB8D1824F4DFF15B588EE703AAD33914', // 确认登记{reputationlevel
+      '>/0D60B44CA18D3BD2588EE703AAD33914', // 确认登记{reputationlevel
+      '>/F5EBB7F042B58314165370A4BF08B1A8', // 确认登记钻石执照
+      '>/3FC4667645D2D23C8DE09ABB2017AE10', // 确认登记大师执照
+      '*Association/MasterLicenseReached', // 已达最高执照
+    ] },
+    { title: 32, lines: [
+      '/4E15D70F474DE3DEAD69D685AC0D7BA1', // 这种天也得出外勤。外套上全是鳞粉，拍都拍
+    ] },
+  ],
+  'tea-merchant': [
+    { title: 33, lines: [
+      '/84C062FD4BA7F540E66C90994EC19319', // 新到了几样东西，要不要先尝一口？
+      '/C454017C419978A30A2FBAAAC67CD6EC', // 今天我进了些不错的好货。
+    ] },
+    { title: '/74D195724218C53CFB51EFB359B7BB6F', lines: [
+      '/D41ACCB549B322026E680E9747C6BFBA', // 我带了一批蓝弧汽水过来，原本这种饮料只在
+      '*/8897D4A04DF73AC712E0F393E384F050', // 与闪电同色的蓝色饮料，饮用以庆贺闪电节，
+    ] },
+    { title: '/92D3AE324510D657DD8C268A2AB0023B', lines: [
+      '/4A042133427F90B5234844B443174288', // 一年又走到头了，我带了九十二日茶过来。
+      '*/8133B41D44D8DF3AD112CABD6982EAA1', // 以糖、烈酒和菌饼调制的浓茶，是法顿霍姆家
+    ] },
+    { title: '/7338735D471BA5EBE69726A1602A0A88', lines: [
+      '*/33D20B4845EDAFBADE26888CA4A349D1', // 千年俱乐部在某些活动中供应的酒水。酒色金
+    ] },
+    { title: '/C65A41CC4EDC0DAD670BF5BE52A38EB1', lines: [
+      '*/15311AA74FBC96F0A655B18EFF772A04', // 据称使用大图书馆城市目录收藏的旧烟叶制成
     ] },
   ],
 };

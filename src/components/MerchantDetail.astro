@@ -774,7 +774,7 @@ const supplyTotal = isBookMerchant
 
 			{oreInfo ? (
 				<>
-					<table class="tier-table">
+					<table class="tier-table ore-tiers">
 						<thead>
 							<tr>
 								<th scope="col">{ui.tierCol}</th>
@@ -1120,6 +1120,20 @@ const supplyTotal = isBookMerchant
 		mask: var(--mask-license);
 	}
 	.ore { white-space: nowrap; }
+	@media (max-width: 48rem) {
+		:is(.loans, .fees) .tier-table { table-layout: auto; }
+		.ore-tiers thead th:first-child { width: 35%; }
+		.tier-table :is(thead, tbody) :is(th, td) {
+			width: auto;
+			padding-inline: .4rem;
+			white-space: normal;
+			overflow-wrap: anywhere;
+			hyphens: auto;
+		}
+		.tier-table .lic { max-width: 100%; }
+		.tier-table .lic-icon { flex-shrink: 0; }
+		.ore-tiers .ore { white-space: normal; }
+	}
 	.sep { color: var(--sl-color-gray-3); }
 	.note {
 		margin-top: 1.75rem;
