@@ -4,23 +4,21 @@ import LastUpdated from 'virtual:starlight/components/LastUpdated';
 import Pagination from 'virtual:starlight/components/Pagination';
 import site from '../data/site-info.json';
 
-// 页脚的数据版本标注：公开站要让访客一眼看出数据是不是当前游戏版本。
 // 版本号改在 src/data/site-info.json，这里只负责显示。
 const V = site.gameVersion;
-const base = site.dataVersion;
 const D = site.calibratedAt;
 
 const TEXT: Record<string, string> = {
-	'zh-CN': `游戏 ${V} · 数据 ${base} · 最近校准 ${D}`,
-	en: `Game ${V} · Data ${base} · last calibrated ${D}`,
-	'zh-Hant': `遊戲 ${V} · 資料 ${base} · 最近校準 ${D}`,
-	ja: `ゲーム ${V} · データ ${base} · 最終校正 ${D}`,
-	ko: `게임 ${V} · 데이터 ${base} · 최근 보정 ${D}`,
-	de: `Spiel ${V} · Daten ${base} · zuletzt abgeglichen am ${D}`,
-	fr: `Jeu ${V} · Données ${base} · dernière vérification ${D}`,
-	es: `Juego ${V} · Datos ${base} · última revisión ${D}`,
-	ru: `Игра ${V} · Данные ${base} · сверено ${D}`,
-	'pt-BR': `Jogo ${V} · Dados ${base} · última revisão ${D}`,
+	'zh-CN': `游戏 ${V} · 最近校准 ${D}`,
+	en: `Game ${V} · last calibrated ${D}`,
+	'zh-Hant': `遊戲 ${V} · 最近校準 ${D}`,
+	ja: `ゲーム ${V} · 最終校正 ${D}`,
+	ko: `게임 ${V} · 최근 보정 ${D}`,
+	de: `Spiel ${V} · zuletzt abgeglichen am ${D}`,
+	fr: `Jeu ${V} · dernière vérification ${D}`,
+	es: `Juego ${V} · última revisión ${D}`,
+	ru: `Игра ${V} · сверено ${D}`,
+	'pt-BR': `Jogo ${V} · última revisão ${D}`,
 };
 
 // 非官方声明：公开站必须写清楚，避免和官方混淆，也说明素材归属
