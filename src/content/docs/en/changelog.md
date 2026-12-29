@@ -49,6 +49,12 @@ What do you mean the game data I hadn't finished got hot-updated while I was asl
 
 Page additions and removals, structural changes and data corrections are recorded. Style and layout tweaks are not.
 
+### 2026-12-30
+
+- The Master Perfumer, Great Library Pigment Master and Anomaly Researcher now have stories on their profile pages about blending perfume, preserving colour and taking photographs.
+- Stories are also available for the Book-selling Moneylender, Satin-White Lady, Collector, Case Bearer, Guild Assessor and Tea Merchant Kamala Sahni. Story sections are collapsed by default to avoid spoilers.
+- The 15 ore merchants’ profiles now group 84 lines of dialogue by scene and include 73 new supply announcements. Identical announcements appear only once. Also added notes on the Archaeologist’s minerals, the Courier Rat Trainer’s manual and leg band, and how the Mystery Merchant’s Lenten Stone relates to the Master Perfumer’s necklace commission.
+
 ### 2026-12-29
 
 - Added the standalone "Fathomholm Chronicle" page in all 10 languages: an interactive chronicle timeline with a scroll-synced calendar dial and full-text / outline view toggle. Volume I (*The Shop Reopens*) includes Days 1–6 (tentative), Days 7–9 (verified in-game), and undated opening encounters and tasks.

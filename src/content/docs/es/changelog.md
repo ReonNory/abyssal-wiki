@@ -49,6 +49,12 @@ El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres 
 
 Se registran altas y bajas de páginas, cambios estructurales y correcciones de datos. Los ajustes de estilo y maquetación no se incluyen.
 
+### 2026-12-30
+
+- Las fichas del Maestro perfumista, el Pigmentador de la Gran Biblioteca y el Investigador de Anomalías incluyen relatos sobre la creación de un perfume, la conservación del color y un encargo fotográfico.
+- También se añadieron las historias del prestamista librero, la Señora Satén Blanco, el Coleccionista, el portador del estuche, el Agente de la Asociación de Joyería y la comerciante de té Kamala Sahni. Para evitar spoilers, las historias aparecen plegadas por defecto.
+- Las fichas de los 15 comerciantes de minerales reúnen 84 líneas de diálogo por escena y 73 avisos de nuevos proveedores. Los avisos idénticos solo aparecen una vez. También se detallan los minerales del Arqueólogo, el manual y la anilla de las ratas mensajeras y la relación entre la piedra del ayuno del Comerciante misterioso y el collar que encarga el Maestro perfumista.
+
 ### 2026-12-29
 
 - Se añadió la página independiente «Crónica de Fathomholm» en los 10 idiomas: una línea temporal con indicador de fecha sincronizado con el desplazamiento y cambio entre «Texto completo / Resumen». El Volumen I (*La tienda vuelve a abrir*) recoge los días 1 a 6 (provisionales), los días 7 a 9 (verificados en el juego) y los encuentros y tareas sin fecha.

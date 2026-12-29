@@ -49,6 +49,12 @@ Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualiza�
 
 São registradas inclusões e remoções de páginas, mudanças estruturais e correções de dados. Ajustes de estilo e layout não entram.
 
+### 2026-12-30
+
+- As páginas do Mestre Perfumista, do Mestre de Pigmentos da Grande Biblioteca e do Pesquisador de Anomalias agora trazem histórias sobre a criação de um perfume, a preservação de uma cor e uma encomenda de fotografias.
+- Também foram incluídas as histórias do Credor Livreiro, da Dama Branca de Cetim, do Colecionador, do Homem com o Estojo, do Agente da Associação e da comerciante de chá Kamala Sahni. Para evitar spoilers, as histórias ficam recolhidas por padrão.
+- As páginas dos 15 comerciantes de minério reúnem 84 falas organizadas por cena e 73 avisos de novos fornecedores. Avisos idênticos aparecem apenas uma vez. Também há informações sobre os minerais do Arqueólogo, o manual e a anilha dos ratos-correio e a ligação entre a Pedra do Jejum do Comerciante Misterioso e o colar encomendado pelo Mestre Perfumista.
+
 ### 2026-12-29
 
 - Nova página independente «Crônica de Fathomholm» nos 10 idiomas: linha do tempo interativa com marcador de data sincronizado à rolagem e alternância entre «Texto completo / Resumo». O Volume I (*A loja reabre*) reúne os dias 1–6 (provisórios), os dias 7–9 (confirmados no jogo) e os encontros e tarefas iniciais sem data.

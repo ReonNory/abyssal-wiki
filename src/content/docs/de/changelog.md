@@ -49,6 +49,12 @@ Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war,
 
 Erfasst werden Seiten hinzufügen/entfernen, strukturelle Änderungen und Datenkorrekturen. Stil- und Layout-Anpassungen nicht.
 
+### 2026-12-30
+
+- Die Seiten von Meisterparfümeur, Pigmentmacher der Großen Bibliothek und Anomalieforscher erzählen nun von der Parfümherstellung, einer beständigen Farbe und einem Fotoauftrag.
+- Auch der Geldverleiher und Buchhändler, Madame Seidenweiß, der Sammler, der Kassettenträger, der Außendienstmitarbeiter des Juwelierverbands und die Teehändlerin Kamala Sahni haben eigene Geschichten. Zum Schutz vor Spoilern sind sie zunächst eingeklappt.
+- Die Seiten der 15 Erzhändler enthalten 84 nach Szene geordnete Dialogzeilen und 73 Hinweise auf neue Bezugsquellen. Gleiche Hinweise erscheinen nur einmal. Hinzu kommen die Mineralien des Archäologen, das Handbuch und der Fußring der Briefratten sowie der Zusammenhang zwischen dem Fastenstein des Mystischen Händlers und dem Halskettenauftrag des Meisterparfümeurs.
+
 ### 2026-12-29
 
 - Neue eigenständige Seite »Fathomholm-Chronik« in allen 10 Sprachen: eine interaktive Zeitleiste mit beim Scrollen mitlaufender Datumsanzeige sowie Umschaltung zwischen Volltext und Übersicht. Band I (*Der Laden öffnet wieder*) umfasst die Tage 1–6 (vorläufig), Tage 7–9 (im Spiel bestätigt) sowie undatierte Begegnungen und Aufgaben.

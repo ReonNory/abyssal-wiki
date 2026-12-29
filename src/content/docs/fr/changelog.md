@@ -49,6 +49,12 @@ Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à j
 
 Ajouts et suppressions de pages, changements structurels et corrections de données sont notés. Les ajustements de style et de mise en page ne le sont pas.
 
+### 2026-12-30
+
+- Les fiches du Maître parfumeur, du Préparateur de pigments de la Grande Bibliothèque et du Chercheur en anomalies racontent la création d’un parfum, la préservation d’une couleur et une commande de photographies.
+- Le prêteur libraire, Madame Satin Blanc, le Collectionneur, le porteur de coffret, l’Agent de terrain de l’Association des Joailliers et la marchande de thé Kamala Sahni ont aussi leurs récits. Ils sont repliés par défaut pour éviter les spoilers.
+- Les fiches des 15 marchands de minerais regroupent 84 répliques par scène et 73 annonces de nouvelles sources d’approvisionnement. Les annonces identiques ne figurent qu’une fois. On y trouve aussi les minéraux de l’Archéologue, le manuel et la bague de patte des rats messagers, ainsi que le lien entre la pierre de jeûne du Marchand mystérieux et le collier demandé par le Maître parfumeur.
+
 ### 2026-12-29
 
 - Ajout de la page dédiée « Chronique de Fathomholm » dans les 10 langues : une frise chronologique avec repère de date synchronisé au défilement et bascule « Texte complet / Sommaire ». Le Volume I (*Réouverture de la boutique*) rassemble les jours 1 à 6 (provisoires), les jours 7 à 9 (vérifiés en jeu) ainsi que les rencontres et tâches sans date.
