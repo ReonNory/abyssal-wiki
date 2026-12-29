@@ -1,6 +1,8 @@
 import { passages as lines, labels } from './story-opening';
 import { vol2Passages as v2 } from './story-vol2';
 import { vol3aPassages as v3a } from './story-vol3a';
+import { vol3bPassages as v3b } from './story-vol3b';
+import { vol4Passages as v4 } from './story-vol4';
 
 export type EntryPrecision = 'confirmed' | 'tentative' | 'phase' | 'undated';
 export type PassageKind = 'letter' | 'note' | 'scene' | 'dialogue' | 'broadcast' | 'signal' | 'task';
@@ -657,6 +659,314 @@ export const VOLUMES: ChronicleVolume[] = [
             titleKey: v3a.perfumerLabel,
             kind: 'dialogue',
             keys: v3a.perfumerConsult,
+          },
+        ],
+      },
+    ],
+    appendix: [],
+  },
+  {
+    id: 'vol-3b',
+    numUi: 'vol3bNum',
+    titleUi: 'vol3bTitle',
+    year: '1900',
+    entries: [
+      {
+        id: 'vermilion-ancestors',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'vermilionAncestorsTitle',
+        blocks: [
+          {
+            titleKey: v3b.dropOfVermilionTitle,
+            kind: 'note',
+            keys: v3b.dropOfVermilionDesc,
+          },
+          {
+            titleKey: v3b.intrusionTitle,
+            kind: 'scene',
+            keys: v3b.intrusionScene,
+          },
+          {
+            titleKey: v3b.unityNoteTitle,
+            kind: 'note',
+            keys: v3b.unityNoteBody,
+          },
+          {
+            titleKey: v3b.steles2FTitle,
+            kind: 'scene',
+            keys: v3b.steleMonologue,
+          },
+        ],
+      },
+      {
+        id: 'vermilion-hypatia',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'vermilionHypatiaTitle',
+        blocks: [
+          {
+            titleKey: v3b.directorLabel,
+            kind: 'dialogue',
+            keys: v3b.grandfatherMain,
+            choices: [0],
+          },
+          {
+            titleUi: 'grandfatherExtraTitle',
+            kind: 'dialogue',
+            keys: v3b.grandfatherExtra,
+            optional: true,
+            collapsedByDefault: true,
+          },
+          {
+            titleUi: 'lukanLetterTitle',
+            kind: 'letter',
+            keys: v3b.lukanLetter,
+            signatureLast: true,
+          },
+          {
+            titleKey: v3b.oliverLabel,
+            kind: 'dialogue',
+            keys: v3b.oliverAttendance,
+          },
+          {
+            titleKey: v3b.withdrawnPaperTitle,
+            kind: 'note',
+            keys: v3b.withdrawnPaperBody,
+          },
+          {
+            titleKey: v3b.radiantPaperTitle,
+            kind: 'note',
+            keys: v3b.radiantPaperBody,
+          },
+          {
+            titleUi: 'hypatiaWorksTitle',
+            kind: 'note',
+            keys: v3b.hypatiaWorks,
+          },
+        ],
+      },
+      {
+        id: 'wilhelmina-markers',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'wilhelminaMarkersTitle',
+        blocks: [
+          {
+            titleUi: 'markersIntroTitle',
+            kind: 'dialogue',
+            keys: v3b.markersIntro,
+            choices: [0, 3],
+            optional: true,
+            collapsedByDefault: true,
+          },
+          {
+            titleUi: 'marker1Title',
+            kind: 'dialogue',
+            keys: v3b.marker1Dialogue,
+            choices: [3, 7],
+          },
+          {
+            titleKey: v3b.marker1ReportTitle,
+            kind: 'note',
+            keys: v3b.marker1ReportBody,
+          },
+          {
+            titleUi: 'marker2Title',
+            kind: 'dialogue',
+            keys: v3b.marker2Dialogue,
+            choices: [4, 8],
+          },
+          {
+            titleKey: v3b.marker2ReportTitle,
+            kind: 'note',
+            keys: v3b.marker2ReportBody,
+          },
+          {
+            titleUi: 'marker3Title',
+            kind: 'dialogue',
+            keys: v3b.marker3Dialogue,
+            choices: [3, 8],
+          },
+          {
+            titleKey: v3b.marker3ReportTitle,
+            kind: 'note',
+            keys: v3b.marker3ReportBody,
+          },
+        ],
+      },
+    ],
+    appendix: [],
+  },
+  {
+    id: 'vol-4',
+    numUi: 'vol4Num',
+    titleUi: 'vol4Title',
+    year: '1900',
+    entries: [
+      {
+        id: 'abyss-foghorn',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'abyssFoghornTitle',
+        emptyNoteUi: 'abyssFoghornNote',
+        blocks: [
+          {
+            titleKey: v4.loanSharkLabel,
+            kind: 'dialogue',
+            keys: v4.foghornLoanShark,
+            choices: [0],
+          },
+        ],
+      },
+      {
+        id: 'radiation-flash',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'radiationFlashTitle',
+        blocks: [
+          {
+            titleKey: v4.boltglassTitle,
+            kind: 'note',
+            keys: v4.boltglassDesc,
+          },
+          {
+            titleKey: v4.masonLabel,
+            kind: 'dialogue',
+            keys: v4.radiationMason,
+          },
+          {
+            titleKey: v4.loanSharkLabel,
+            kind: 'dialogue',
+            keys: v4.radiationLoanShark,
+          },
+        ],
+      },
+      {
+        id: 'workbench-shadow',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'workbenchShadowTitle',
+        emptyNoteUi: 'workbenchShadowNote',
+        blocks: [],
+      },
+      {
+        id: 'moth-swarm',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleKey: v4.mothBroadcastTitle,
+        phenomena: ['月蛾'],
+        blocks: [
+          {
+            titleKey: v4.mothBroadcastTitle,
+            stationKey: v4.cityStation,
+            kind: 'broadcast',
+            keys: v4.mothBroadcastBody,
+          },
+          {
+            titleKey: v4.balconyDoorLabel,
+            kind: 'scene',
+            keys: v4.mothDoorLock,
+          },
+          {
+            titleKey: v4.masonLabel,
+            kind: 'dialogue',
+            keys: v4.mothMason,
+          },
+          {
+            titleKey: v4.assessorLabel,
+            kind: 'dialogue',
+            keys: v4.mothAssessor,
+          },
+        ],
+      },
+      {
+        id: 'warehouse-sealed',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleKey: v4.warehouseTitle,
+        blocks: [
+          {
+            titleKey: v4.warehouseTitle,
+            stationKey: v4.minerStation,
+            kind: 'broadcast',
+            keys: v4.warehouseBody,
+          },
+        ],
+      },
+      {
+        id: 'assembly-four-pieces',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'assemblyPiecesTitle',
+        blocks: [
+          {
+            titleUi: 'assemblyPiece1Title',
+            kind: 'dialogue',
+            keys: v4.piece1Dialogue,
+          },
+          {
+            titleUi: 'assemblyOrder1Title',
+            kind: 'task',
+            keys: v4.piece1Order,
+          },
+          {
+            titleUi: 'assemblyPiece2Title',
+            kind: 'dialogue',
+            keys: v4.piece2Dialogue,
+          },
+          {
+            titleUi: 'assemblyOrder2Title',
+            kind: 'task',
+            keys: v4.piece2Order,
+          },
+          {
+            titleUi: 'assemblyPiece3Title',
+            kind: 'dialogue',
+            keys: v4.piece3Dialogue,
+          },
+          {
+            titleUi: 'assemblyOrder3Title',
+            kind: 'task',
+            keys: v4.piece3Order,
+          },
+          {
+            titleUi: 'assemblyPiece4Title',
+            kind: 'dialogue',
+            keys: v4.piece4Dialogue,
+          },
+          {
+            titleUi: 'assemblyOrder4Title',
+            kind: 'task',
+            keys: v4.piece4Order,
+          },
+        ],
+      },
+      {
+        id: 'coronation-invitation',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'coronationInviteTitle',
+        blocks: [
+          {
+            titleKey: v4.unknownVisitorLabel,
+            kind: 'dialogue',
+            keys: v4.invitationDialogue,
+          },
+          {
+            titleKey: v4.invitationNumberTitle,
+            kind: 'note',
+            keys: v4.invitationNumberDesc,
           },
         ],
       },

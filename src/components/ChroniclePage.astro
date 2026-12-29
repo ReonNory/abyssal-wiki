@@ -21,12 +21,24 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 const LP = locale === 'zh-CN' ? '' : `/${locale}`;
 const storyHref = `${BASE}${LP}/story/`;
 
+const resolveKey = (k: string): string => texts[k]?.[lang] ?? texts[k]?.zh ?? '';
+const stelePlaceholders = {
+	'{mercury.facetmethod}': resolveKey('/1FD8CEF54B211D4E26D236A5C7F02784'),
+	'{mercury.mineral}': resolveKey('/665C04324B20D8E90A7428A9510AA21C'),
+	'{gold.facetmethod}': resolveKey('/F3A86596E2CA7F1D5DA58917FAD5EF14'),
+	'{gold.mineral}': resolveKey('/CC5D1C8E3D47451AA01531BB23134C97'),
+};
+
 function text(key: string): string {
-	const raw = texts[key]?.[lang] ?? texts[key]?.zh ?? '';
+	const raw = resolveKey(key);
 	return raw
 		.replace(/<highlight>|<\/>/gi, '')
 		.replaceAll('{Input_ToolAdjust1}', '〔' + ui.lower + '〕')
-		.replaceAll('{Input_ToolAdjust2}', '〔' + ui.raise + '〕');
+		.replaceAll('{Input_ToolAdjust2}', '〔' + ui.raise + '〕')
+		.replaceAll('{mercury.facetmethod}', stelePlaceholders['{mercury.facetmethod}'])
+		.replaceAll('{mercury.mineral}', stelePlaceholders['{mercury.mineral}'])
+		.replaceAll('{gold.facetmethod}', stelePlaceholders['{gold.facetmethod}'])
+		.replaceAll('{gold.mineral}', stelePlaceholders['{gold.mineral}']);
 }
 
 function label(name: keyof typeof labels): string {
