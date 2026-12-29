@@ -1,0 +1,57 @@
+---
+import { stories } from '../data/merchant-story';
+import labels from '../i18n/merchant-story.json';
+import localization from '../data/localization.json';
+
+interface Props { locale: string; slug: string }
+const { locale, slug } = Astro.props;
+const scenes = stories[slug];
+const ui = labels[locale as keyof typeof labels];
+const lang = locale === 'zh-CN' ? 'zh' : locale;
+const source = localization as Record<string, Record<string, string>>;
+function translate(key: string) {
+  const value = source[key]?.[lang];
+  if (!value) throw new Error(`Missing story text for ${lang}: ${key}`);
+  return value.replaceAll('{reputationlevel3}', source['StringTable_ReputationLicense/Gold'][lang]);
+}
+---
+{scenes && (
+  <details class="merchant-story" data-pagefind-ignore>
+    <summary>{ui[0]}</summary>
+    {scenes.map(({ title, lines }, index) => (
+      <section class:list={{ alternatives: title === 8 }}>
+        <h3><span>{String(index + 1).padStart(2, '0')}</span>{typeof title === 'number' ? ui[title] : translate(title)}</h3>
+        {lines.map(line => (
+          <p class:list={{ choice: line.startsWith('>'), note: line.startsWith('*') }}>
+            {translate(line.replace(/^[>*]/, '')).split(/<highlight>|<\/>/i).map((part, i) =>
+              i % 2 ? <strong>{part}</strong> : part)}
+          </p>
+        ))}
+      </section>
+    ))}
+  </details>
+)}
+
+<style>
+  .merchant-story {
+    margin-block: 2rem;
+    border-block: 1px solid var(--sl-color-gray-5);
+    overflow-wrap: anywhere;
+  }
+  summary {
+    cursor: pointer;
+    padding: 1rem;
+    background: var(--sl-color-gray-6);
+    color: var(--sl-color-white);
+    font-weight: 650;
+  }
+  summary::marker, h3 span, strong { color: var(--sl-color-accent-high); }
+  section { max-width: 46rem; margin: 0 auto; padding: 1.35rem 1rem; }
+  section + section { border-top: 1px dashed var(--sl-color-gray-5); }
+  h3 { font-size: 1.1rem; margin: 0 0 1rem; }
+  h3 span { margin-inline-end: .8em; font: normal .88em monospace; }
+  p { margin-block: .55rem; line-height: 1.85; white-space: pre-line; }
+  .choice { border-inline-start: 3px solid var(--sl-color-accent); padding-inline-start: .85rem; color: var(--sl-color-accent-high); }
+  .alternatives p { border-inline-start: 2px solid var(--sl-color-gray-4); padding-inline-start: 1rem; margin-block: 1rem; }
+  .note { padding: .65rem .9rem; background: var(--sl-color-gray-6); font-size: .94em; }
+</style>

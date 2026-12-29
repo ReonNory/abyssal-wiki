@@ -1,4 +1,5 @@
 ---
+import MerchantStory from './MerchantStory.astro';
 import notes from '../i18n/upgrade-notes.json';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import pages from '../data/merchant-pages.json';
@@ -882,6 +883,7 @@ const supplyTotal = isBookMerchant
 	) : (
 		<p>{ui.empty}</p>
 	)}
+	<MerchantStory {locale} {slug} />
 </StarlightPage>
 
 <style is:global>
