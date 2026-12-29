@@ -7,8 +7,9 @@ description: A versão do jogo a que os dados correspondem, como as atualizaçõ
 
 | Item | Valor |
 | --- | --- |
-| Versão do jogo | 1.0.7 |
-| Steam buildid | 27480323 |
+| Versão do jogo | 1.0.8 |
+| Dados | 1.0.7 |
+| Steam buildid (1.0.7) | 27480323 |
 | Última calibração | 2026-12-25 |
 
 Os dados vêm de três fontes: uma planilha «Referência rápida de gemas (versão final)» preparada por um amigo, os resultados descompilados de uma ferramenta de consulta da comunidade, e a desempacotamento do próprio jogo (textos de localização e recursos). Os cortes de facetas e as melhorias da bancada de facetamento foram lidos diretamente dos recursos do jogo.
@@ -18,6 +19,11 @@ O site registra preços apenas na dificuldade **Padrão**. O jogo tem três difi
 ## Como as atualizações do jogo afetam os dados
 
 Como assim os dados do jogo que eu ainda nem tinha terminado receberam atualização a quente enquanto eu dormia?
+
+### 1.0.8 · 2026-12-28
+
+- Segundo o anúncio oficial, basta obter o documento para descobrir o efeito da estela sem precisar lê-lo. A atualização adiciona suporte a controles, texto ampliado e modelos em branco de colares e coroas. A exibição no Steam Deck foi aprimorada.
+- Foram corrigidos problemas nos pagamentos de leilões, na quitação de empréstimos, no uso de consumíveis e na perda de minérios ao carregar o jogo. Algumas traduções foram revistas. Não foram anunciadas mudanças de preços ou receitas.
 
 ### 1.0.7
 
@@ -47,6 +53,7 @@ São registradas inclusões e remoções de páginas, mudanças estruturais e co
 
 - Nova página independente «Crônica de Fathomholm» nos 10 idiomas: linha do tempo interativa com marcador de data sincronizado à rolagem e alternância entre «Texto completo / Resumo». O Volume I (*A loja reabre*) reúne os dias 1–6 (provisórios), os dias 7–9 (confirmados no jogo) e os encontros e tarefas iniciais sem data.
 - Adicionado um calendário de mesa de madeira na estante da página inicial levando diretamente à Crônica, com estante em dois níveis no celular.
+- A crônica agora tem 42 registros. As 13 etapas da quarta cidade mantêm os selos vermelhos. As histórias de Mason, Reinhold e do visitante de cinza ficam recolhidas por padrão nas respectivas páginas.
 
 ### 2026-12-27
 

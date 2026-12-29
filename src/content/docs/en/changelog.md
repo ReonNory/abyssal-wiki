@@ -7,8 +7,9 @@ description: The game version the data matches, how game updates affect the data
 
 | Item | Value |
 | --- | --- |
-| Game version | 1.0.7 |
-| Steam buildid | 27480323 |
+| Game version | 1.0.8 |
+| Data | 1.0.7 |
+| Steam buildid (1.0.7) | 27480323 |
 | Last calibrated | 2026-12-25 |
 
 The data comes from three sources: a friend's *Release Gem Quick Reference* spreadsheet, decompiled results from a community lookup tool, and unpacking the game itself (localization text and assets). Faceting cuts and faceting-table upgrades were parsed directly from game assets.
@@ -18,6 +19,11 @@ The site only records prices at **Standard** difficulty. The game has three diff
 ## How game updates affect the data
 
 What do you mean the game data I hadn't finished got hot-updated while I was asleep?
+
+### 1.0.8 · 2026-12-28
+
+- According to the official notes, obtaining the relevant document now reveals what a stele does without having to read it. The update adds controller support, larger text and blank necklace and crown templates, and improves Steam Deck display.
+- Fixes cover auction payouts, loan repayments, consumable use and missing ore after loading. Some translations changed. The notes mention no price or recipe changes.
 
 ### 1.0.7
 
@@ -47,6 +53,7 @@ Page additions and removals, structural changes and data corrections are recorde
 
 - Added the standalone "Fathomholm Chronicle" page in all 10 languages: an interactive chronicle timeline with a scroll-synced calendar dial and full-text / outline view toggle. Volume I (*The Shop Reopens*) includes Days 1–6 (tentative), Days 7–9 (verified in-game), and undated opening encounters and tasks.
 - Added a wooden desk calendar on the homepage bookshelf linking directly to the Chronicle, and arranged the mobile homepage into a two-tier bookshelf.
+- The chronicle now has 42 entries, with vermilion stamps on all 13 stages of the Fourth City. Mason, Reinhold and the Grey-Clad Visitor now have story sections that are collapsed by default.
 
 ### 2026-12-27
 

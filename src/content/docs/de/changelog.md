@@ -7,8 +7,9 @@ description: Die Spielversion, zu der die Daten passen, wie Spiel-Updates die Da
 
 | Punkt | Wert |
 | --- | --- |
-| Spielversion | 1.0.7 |
-| Steam buildid | 27480323 |
+| Spielversion | 1.0.8 |
+| Daten | 1.0.7 |
+| Steam buildid (1.0.7) | 27480323 |
 | Zuletzt abgeglichen | 2026-12-25 |
 
 Die Daten stammen aus drei Quellen: einer von einem Freund zusammengestellten Tabelle »Edelstein-Kurzreferenz (Release)«, den dekompilierten Ergebnissen eines Community-Nachschlagewerkzeugs und dem Auspacken des Spiels selbst (Lokalisierungstexte und Assets). Facettenschliffe und Upgrades des Facettiertisches wurden direkt aus den Spiel-Assets ausgelesen.
@@ -18,6 +19,11 @@ Die Seite erfasst Preise nur auf Schwierigkeit **Standard**. Das Spiel kennt dre
 ## Wie Spiel-Updates die Daten beeinflussen
 
 Was soll das heißen, dass die Spieledaten, mit denen ich noch nicht fertig war, im Schlaf ein Hotfix bekamen?
+
+### 1.0.8 · 2026-12-28
+
+- Laut offizieller Ankündigung genügt der Erhalt des Dokuments, um die Wirkung der Stele zu erfahren. Neu sind Controller-Unterstützung, größere Schrift und leere Vorlagen für Halsketten und Kronen. Die Anzeige auf dem Steam Deck wurde verbessert.
+- Fehler bei Auktionserlösen, Rückzahlungen, Verbrauchsmaterialien und fehlendem Erz nach dem Laden wurden behoben. Einige Übersetzungen wurden überarbeitet. Preis- oder Rezeptänderungen werden nicht erwähnt.
 
 ### 1.0.7
 
@@ -47,6 +53,7 @@ Erfasst werden Seiten hinzufügen/entfernen, strukturelle Änderungen und Datenk
 
 - Neue eigenständige Seite »Fathomholm-Chronik« in allen 10 Sprachen: eine interaktive Zeitleiste mit beim Scrollen mitlaufender Datumsanzeige sowie Umschaltung zwischen Volltext und Übersicht. Band I (*Der Laden öffnet wieder*) umfasst die Tage 1–6 (vorläufig), Tage 7–9 (im Spiel bestätigt) sowie undatierte Begegnungen und Aufgaben.
 - Ein hölzerner Tischkalender im Bücherregal der Startseite führt direkt zur Chronik; auf Mobilgeräten wird das Regal nun zweistöckig dargestellt.
+- Die Chronik umfasst jetzt 42 Einträge. Alle 13 Phasen der Vierten Stadt tragen zinnoberrote Stempel. Die Geschichten von Mason, Reinhold und dem grau gekleideten Besucher sind auf ihren Seiten zunächst eingeklappt.
 
 ### 2026-12-27
 

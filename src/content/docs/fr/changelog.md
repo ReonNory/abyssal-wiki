@@ -7,8 +7,9 @@ description: La version du jeu à laquelle correspondent les données, l'effet d
 
 | Élément | Valeur |
 | --- | --- |
-| Version du jeu | 1.0.7 |
-| Steam buildid | 27480323 |
+| Version du jeu | 1.0.8 |
+| Données | 1.0.7 |
+| Steam buildid (1.0.7) | 27480323 |
 | Dernier calage | 2026-12-25 |
 
 Les données proviennent de trois sources : un tableur « Référence rapide des gemmes (version finale) » préparé par un ami, les résultats décompilés d'un outil de consultation communautaire, et le dépaquetage du jeu lui-même (textes de localisation et ressources). Les tailles de facettes et les améliorations de l'établi de facettage ont été lues directement dans les ressources du jeu.
@@ -18,6 +19,11 @@ Le site n'enregistre que les prix en difficulté **Standard**. Le jeu propose tr
 ## Effet des mises à jour du jeu sur les données
 
 Quoi ? Les données du jeu que je n'avais pas encore finies ont été mises à jour à chaud pendant que je dormais ?
+
+### 1.0.8 · 2026-12-28
+
+- Selon l’annonce officielle, obtenir le document suffit pour connaître l’effet de la stèle sans le lire. La mise à jour ajoute la prise en charge des manettes, le texte agrandi et des modèles vierges de colliers et de couronnes. L’affichage sur Steam Deck a été amélioré.
+- Correctifs concernant les paiements aux enchères, les remboursements, les consommables et les minerais disparus au chargement. Certaines traductions ont été revues. Aucun changement de prix ou de recette n’est annoncé.
 
 ### 1.0.7
 
@@ -47,6 +53,7 @@ Ajouts et suppressions de pages, changements structurels et corrections de donn�
 
 - Ajout de la page dédiée « Chronique de Fathomholm » dans les 10 langues : une frise chronologique avec repère de date synchronisé au défilement et bascule « Texte complet / Sommaire ». Le Volume I (*Réouverture de la boutique*) rassemble les jours 1 à 6 (provisoires), les jours 7 à 9 (vérifiés en jeu) ainsi que les rencontres et tâches sans date.
 - Ajout d'un calendrier de table en bois sur l'étagère d'accueil menant à la Chronique, avec une étagère à deux niveaux sur mobile.
+- La chronique compte désormais 42 entrées. Les 13 étapes de la quatrième ville gardent leur sceau vermillon. Les récits de Mason, de Reinhold et du visiteur vêtu de gris sont repliés par défaut sur leurs fiches.
 
 ### 2026-12-27
 

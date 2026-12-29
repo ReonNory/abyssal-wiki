@@ -7,8 +7,9 @@ description: La versión del juego a la que corresponden los datos, cómo afecta
 
 | Elemento | Valor |
 | --- | --- |
-| Versión del juego | 1.0.7 |
-| Steam buildid | 27480323 |
+| Versión del juego | 1.0.8 |
+| Datos | 1.0.7 |
+| Steam buildid (1.0.7) | 27480323 |
 | Última calibración | 2026-12-25 |
 
 Los datos vienen de tres fuentes: una hoja «Referencia rápida de gemas (versión final)» preparada por un amigo, los resultados descompilados de una herramienta de consulta de la comunidad, y el desempaquetado del propio juego (textos de localización y recursos). Las tallas de facetas y las mejoras del banco de facetado se leyeron directamente de los recursos del juego.
@@ -18,6 +19,11 @@ El sitio solo registra precios en dificultad **Estándar**. El juego tiene tres 
 ## Cómo afectan las actualizaciones del juego a los datos
 
 ¿Cómo que los datos del juego que aún no había terminado se actualizaron en caliente mientras dormía?
+
+### 1.0.8 · 2026-12-28
+
+- Según el anuncio oficial, basta con obtener el documento para conocer el efecto de la estela sin leerlo. Se añaden soporte para mandos, texto ampliado y plantillas en blanco para collares y coronas. Mejora la visualización en Steam Deck.
+- Se corrigieron errores en los pagos de subastas, la devolución de préstamos, el uso de consumibles y la pérdida de minerales al cargar. Se revisaron algunas traducciones. No se anunciaron cambios de precios ni de recetas.
 
 ### 1.0.7
 
@@ -47,6 +53,7 @@ Se registran altas y bajas de páginas, cambios estructurales y correcciones de 
 
 - Se añadió la página independiente «Crónica de Fathomholm» en los 10 idiomas: una línea temporal con indicador de fecha sincronizado con el desplazamiento y cambio entre «Texto completo / Resumen». El Volumen I (*La tienda vuelve a abrir*) recoge los días 1 a 6 (provisionales), los días 7 a 9 (verificados en el juego) y los encuentros y tareas sin fecha.
 - Se añadió un calendario de escritorio de madera en la estantería de inicio como acceso directo a la Crónica, y la versión móvil ahora muestra una estantería de dos niveles.
+- La crónica ya tiene 42 entradas. Las 13 etapas de la cuarta ciudad conservan su sello bermellón. Las historias de Mason, Reinhold y el visitante vestido de gris aparecen plegadas por defecto en sus fichas.
 
 ### 2026-12-27
 

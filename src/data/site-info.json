@@ -1,5 +1,6 @@
 {
- "gameVersion": "1.0.7",
- "gameBuild": "27480323",
+ "gameVersion": "1.0.8",
+ "dataVersion": "1.0.7",
+ "dataBuild": "27480323",
  "calibratedAt": "2026-12-25"
 }
