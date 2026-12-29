@@ -1,4 +1,5 @@
 import { passages as lines, labels } from './story-opening';
+import { vol2Passages as v2 } from './story-vol2';
 
 export type EntryPrecision = 'confirmed' | 'tentative' | 'phase' | 'undated';
 export type PassageKind = 'letter' | 'note' | 'scene' | 'dialogue' | 'broadcast' | 'signal' | 'task';
@@ -246,5 +247,82 @@ export const VOLUMES: ChronicleVolume[] = [
         ],
       },
     ],
+  },
+  {
+    id: 'vol-2',
+    numUi: 'vol2Num',
+    titleUi: 'vol2Title',
+    year: '1900',
+    entries: [
+      {
+        id: 'erasure-stone',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleKey: v2.erasureTitle,
+        blocks: [
+          {
+            titleKey: v2.collectorLabel,
+            kind: 'dialogue',
+            keys: v2.erasureCollector,
+          },
+        ],
+      },
+      {
+        id: 'sun-anomaly',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleKey: v2.sunBroadcast[1],
+        blocks: [
+          {
+            titleKey: v2.sunBroadcast[1],
+            stationKey: v2.sunBroadcast[0],
+            kind: 'broadcast',
+            keys: v2.sunBroadcast.slice(2),
+          },
+        ],
+      },
+      {
+        id: 'domefall-metal',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleKey: v2.domefallTitle,
+        blocks: [
+          {
+            titleKey: v2.domefallTitle,
+            kind: 'scene',
+            keys: v2.domefallScene,
+          },
+          {
+            titleKey: v2.domefallTask[0],
+            kind: 'task',
+            keys: v2.domefallTask.slice(1),
+          },
+          {
+            titleKey: v2.domefallChunk[0],
+            kind: 'scene',
+            keys: v2.domefallChunk.slice(1),
+            choices: [1],
+          },
+          {
+            titleKey: v2.domefallOre[0],
+            kind: 'note',
+            keys: v2.domefallOre.slice(1),
+          },
+        ],
+      },
+      {
+        id: 'door-prank',
+        year: '1900',
+        tick: '—',
+        precision: 'undated',
+        titleUi: 'doorPrankTitle',
+        emptyNoteUi: 'doorPrankNote',
+        blocks: [],
+      },
+    ],
+    appendix: [],
   },
 ];
