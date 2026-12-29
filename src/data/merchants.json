@@ -645,7 +645,17 @@
    "oreCount": null,
    "licCount": null,
    "descZh": "姐姐在大图书馆的老同事。",
-   "descs": {},
+   "descs": {
+    "en": "An old colleague of your sister's at the Great Library.",
+    "zh-Hant": "姊姊在大圖書館的老同事。",
+    "ja": "大図書館で姉と長く一緒に働いていた同僚。",
+    "ko": "대도서관에서 히파티아와 오랫동안 함께 일한 동료.",
+    "de": "Ein alter Kollege deiner Schwester aus der Großen Bibliothek.",
+    "fr": "Un ancien collègue de votre sœur à la Grande Bibliothèque.",
+    "es": "Un antiguo colega de tu hermana en la Gran Biblioteca.",
+    "ru": "Давний коллега вашей сестры по Великой библиотеке.",
+    "pt-BR": "Um antigo colega da sua irmã na Grande Biblioteca."
+   },
    "locName": "/5681A6EE49BD2A594242B39443E6A290"
   },
   {
@@ -699,15 +709,15 @@
    "licCount": null,
    "descZh": "大图书馆三大目录中，寰茵目录的目录长。",
    "descs": {
-    "en": "Extract a Marker I from ore and bring it to Wilhelmina.",
-    "zh-Hant": "從礦石中挖出一枚標識物·I，交給威廉明娜。",
-    "ja": "鉱石から標識物・Iを一つ掘り出し、ウィルヘルミナに渡そう。",
-    "ko": "광석에서 표식물·I을 하나 발굴해 빌헬미나에게 건네자.",
-    "de": "Birg ein Markierungsobjekt · I aus dem Erz und bring es zu Wilhelmina.",
-    "fr": "Extraire un Marqueur · I du minerai et le remettre à Wilhelmine.",
-    "es": "Extrae una Baliza · I de una mena y entrégasela a Guillermina.",
-    "ru": "Извлеките из руды одну метку · I и передайте Вильгельмине.",
-    "pt-BR": "Extraia um Marcador I de um minério e entregue-o a Wilhelmina."
+    "en": "The Catalog Master of the Vasternity Catalog, one of the three major catalogs of the Great Library.",
+    "zh-Hant": "大圖書館三大目錄中，寰茵目錄的目錄長。",
+    "ja": "大図書館の三大目録の一つ、カンユイン目録の目録長。",
+    "ko": "대도서관의 세 가지 목록 중, 환인 목록의 목록장입니다.",
+    "de": "Die Leiterin des Vasternity-Katalogs, eines der drei Hauptkataloge der Großen Bibliothek.",
+    "fr": "Responsable du Catalogue de Vasternité, l’un des trois grands catalogues de la Grande Bibliothèque.",
+    "es": "Directora del Catálogo de Vasternidad, uno de los tres grandes catálogos de la Gran Biblioteca.",
+    "ru": "Заведующая Каталогом Хуаньиня, одним из трёх главных каталогов Великой библиотеки.",
+    "pt-BR": "Chefe do Catálogo de Vasternity, um dos três grandes catálogos da Grande Biblioteca."
    },
    "locName": "/4DA5792548808F656307149C442E8AE9",
    "locDesc": "/1C4B90064829924BA115C790B448F1D2"
